@@ -4,18 +4,18 @@
     "description": "system.description"
   },
   "folders": {
-    "Class Features": "Class Features",
+    "Class Features": "Spécificités de classe",
     "Seraph": "Seraph",
-    "Class Items": "Class Items",
+    "Class Items": "Objets de classe",
     "Bard": "Bard",
     "Druid": "Druid",
-    "Guardian": "Guardian",
+    "Guardian": "Gardien",
     "Ranger": "Ranger",
-    "Rogue": "Rogue",
-    "Warrior": "Warrior",
+    "Rogue": "Roublard",
+    "Warrior": "Guerrier",
     "Wizard": "Wizard",
-    "Sorcerer": "Sorcerer",
-    "Standard Take": "Standard Take"
+    "Sorcerer": "Ensorceleur",
+    "Standard Take": "Prise standard"
   },
   "entries": {
     "Hold Them Off": {
@@ -67,16 +67,16 @@
       "description": ""
     },
     "Arcane Sense": {
-      "name": "Arcane Sense",
-      "description": "<p>You can sense the presence of magical people and objects within Close range.</p>"
+      "name": "Sens arcanique",
+      "description": "<p>Vous sentez la présence de personnes et d’objets magiques à Courte portée.</p>"
     },
     "Rogue": {
       "name": "Rogue",
       "description": "<p>Rogues are scoundrels, often in both attitude and practice. Broadly known as liars and thieves, the best among this class move through the world anonymously. Utilizing their sharp wits and blades, rogues trick their foes through social manipulation as easily as breaking locks, climbing through windows, or dealing underhanded blows. These masters of magical craft manipulate shadow and movement, adding an array of useful and deadly tools to their repertoire. Rogues frequently establish guilds to meet future accomplices, hire out jobs, and hone secret skills, proving that there’s honor among thieves for those who know where to look.</p>"
     },
     "Sorcerer": {
-      "name": "Sorcerer",
-      "description": "<p>Not all innate magic users choose to hone their craft, but those who do can become powerful sorcerers. The gifts of these wielders are passed down through families, even if the family is unaware of or reluctant to practice them. A sorcerer’s abilities can range from the elemental to the illusionary and beyond, and many practitioners band together into collectives based on their talents. The act of becoming a formidable sorcerer is not the practice of acquiring power, but learning to cultivate and control the power one already possesses. The magic of a misguided or undisciplined sorcerer is a dangerous</p><p>force indeed.</p>"
+      "name": "Ensorceleur",
+      "description": "<p>Tous les utilisateurs de magie innée ne choisissent pas d'affiner leur art, mais ceux qui le font peuvent devenir de puissants ensorceleurs. Les dons de ces utilisateurs se transmettent de génération en génération, même si la famille ignore leur existence ou est réticente à les pratiquer. Les capacités d'un ensorceleur peuvent aller de l'élémentaire à l'illusoire et au-delà, et de nombreux praticiens se regroupent en collectifs en fonction de leurs talents. Devenir un ensorceleur redoutable ne consiste pas à acquérir des pouvoirs, mais à apprendre à cultiver et à contrôler ceux que l'on possède déjà. La magie d'un ensorceleur malavisé ou indiscipliné est en effet une force dangereuse.</p>"
     },
     "Grappling Hook": {
       "name": "Grappling Hook",
@@ -99,8 +99,8 @@
       "description": "<p>Spend <strong>3 Hope</strong> to temporarily <strong>Distract a target</strong> within <strong>Close</strong> range, giving them a <strong>-2 penalty</strong> to their Difficulty.</p>"
     },
     "Channel Raw Power": {
-      "name": "Channel Raw Power",
-      "description": "<p>Once per long rest, you can place a domain card from your loadout into your vault and choose to either:</p><ul><li><p>Gain Hope equal to the level of the card.</p></li><li><p>Enhance a spell that deals damage, gaining a bonus to your damage roll equal to twice the level of the card.</p></li></ul>"
+      "name": "Canaliser la puissance brute",
+      "description": "<p>Une fois par long repos, vous pouvez placer une carte de domaine de votre main dans votre Caveau et choisir de :</p><ul><li><p>Soit gagner un montant d’Espoir égal au niveau de la carte.</p></li><li><p>Soit améliorez un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal à deux fois le niveau de la carte.</p></li></ul>"
     },
     "Beastform": {
       "name": "Beastform",
@@ -155,8 +155,8 @@
       "description": ""
     },
     "Minor Illusion": {
-      "name": "Minor Illusion",
-      "description": "<p>Make a <strong>Spellcast Roll (10)</strong>. On a success, you create a minor visual illusion no larger than yourself within Close range. This illusion is convincing to anyone at Close range or farther.</p>"
+      "name": "Illusion mineure",
+      "description": "<p>Faites un <strong>Jet d'incantation (10)</strong>. Sur un succès, vous créez une illusion visuelle mineure pas plus grande que vous-même à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou plus loin.</p>"
     },
     "Totem from Mentor": {
       "name": "Totem from Mentor",
@@ -227,7 +227,7 @@
       "description": "<p><strong>Note: At level 5 use Rally (Level 5) instead of Rally under class feature. (Automation will be implemented in a later release)</strong></p><p><br />Bards are the most charismatic people in all the realms. Members of this class are masters of captivation and specialize in a variety of performance types, including singing, playing musical instruments, weaving tales, or telling jokes. Whether performing for an audience or speaking to an individual, bards thrive in social situations. Members of this profession bond and train at schools or guilds, but a current of egotism runs through those of the bardic persuasion. While they may be the most likely class to bring people together, a bard of ill temper can just as easily tear a party apart.</p>"
     },
     "Warrior": {
-      "name": "Warrior",
+      "name": "Guerrier",
       "description": "<p>Becoming a warrior requires years, often a lifetime, of training and dedication to the mastery of weapons and violence. While many who seek to fight hone only their strength, warriors understand the importance of an agile body and mind, making them some of the most sought-after fighters across the realms. Frequently, warriors find employment within an army, a band of mercenaries, or even a royal guard, but their potential is wasted in any position where they cannot continue to improve and expand their skills. Warriors are known to have a favored weapon; to come between them and their blade would be a grievous mistake.</p>"
     },
     "Set of Forgery Tools": {

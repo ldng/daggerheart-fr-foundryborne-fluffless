@@ -1,5 +1,5 @@
 {
-  "label": "Adversaries",
+  "label": "Adversaires",
   "mapping": {
     "description": "system.description",
     "motivesAndTactics": "system.motivesAndTactics"

@@ -1,28 +1,28 @@
 {
-  "label": "Domains",
+  "label": "Domaines",
   "mapping": {
     "description": "system.description"
   },
   "folders": {
-    "Level 1": "Level 1",
-    "Arcana": "Arcana",
-    "Level 2": "Level 2",
-    "Level 3": "Level 3",
-    "Level 4": "Level 4",
-    "Level 5": "Level 5",
-    "Level 6": "Level 6",
-    "Level 7": "Level 7",
-    "Level 8": "Level 8",
-    "Level 9": "Level 9",
-    "Blade": "Blade",
-    "Bone": "Bone",
+    "Level 1": "Niveau 1",
+    "Arcana": "Arcane",
+    "Level 2": "Niveau 2",
+    "Level 3": "Niveau 3",
+    "Level 4": "Niveau 4",
+    "Level 5": "Niveau 5",
+    "Level 6": "Niveau 6",
+    "Level 7": "Niveau 7",
+    "Level 8": "Niveau 8",
+    "Level 9": "Niveau 9",
+    "Blade": "Lame",
+    "Bone": "Os",
     "Codex": "Codex",
-    "Grace": "Grace",
-    "Midnight": "Midnight",
-    "Level 10": "Level 10",
-    "Sage": "Sage",
-    "Splendor": "Splendor",
-    "Valor": "Valor"
+    "Grace": "Grâce",
+    "Midnight": "Minuit",
+    "Level 10": "Niveau 10",
+    "Sage": "Sagesse",
+    "Splendor": "Splendeur",
+    "Valor": "Vaillance"
   },
   "entries": {
     "Forager": {
@@ -31,35 +31,35 @@
     },
     "Chain Lightning": {
       "name": "Chain Lightning",
-      "description": "<p class=\"Body-Foundation\"><strong>Mark 2 Stress</strong> to make a <strong>Spellcast Roll</strong>, unleashing lightning on all targets within Close range. Targets you succeed against must make a reaction roll with a Difficulty equal to the result of your Spellcast Roll. Targets who fail take <strong>2d8+4</strong> magic damage. Additional adversaries not already targeted by Chain Lightning and within Close range of previous targets who took damage must also make the reaction roll. Targets who fail take <strong>2d8+4</strong> magic damage. This chain continues until there are no more adversaries within range.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>Mark 2 Stress</strong> to Effectuez un <strong>Jet d’incantation</strong>, unleashing lightning on all targets within Close range. Targets you succeed against must make a reaction roll with a Difficulty equal to the result of your Spellcast Roll. Targets who fail take <strong>2d8+4</strong> magic damage. Additional adversaries not already targeted by Chain Lightning and within Close range of previous targets who took damage must also make the reaction roll. Targets who fail take <strong>2d8+4</strong> magic damage. This chain continues until there are no more adversaries within range.</p>"
     },
     "Phantom Retreat": {
       "name": "Phantom Retreat",
-      "description": "<p class=\"Body-Foundation\"><strong>Spend a Hope</strong> to activate Phantom Retreat where you’re currently standing. <strong>Spend another Hope</strong> at any time before your next rest to disappear from where you are and reappear where you were standing when you activated Phantom Retreat. This spell ends after you reappear.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> to activate Phantom Retreat where you’re currently standing. <strong>Spend another Hope</strong> at any time before your next rest to disappear from where you are and reappear where you were standing when you activated Phantom Retreat. This spell ends after you reappear.</p>"
     },
     "Wall Walk": {
       "name": "Wall Walk",
-      "description": "<p class=\"Body-Foundation\"><strong>Spend a Hope</strong> to allow a creature you can touch to climb on walls and ceilings as easily as walking on the ground. This lasts until the end of the scene or you cast Wall Walk again.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> to allow a creature you can touch to climb on walls and ceilings as easily as walking on the ground. This lasts until the end of the scene or you cast Wall Walk again.</p>"
     },
     "Book of Tyfar": {
       "name": "Book of Tyfar",
-      "description": "<p class=\"Card-Feature\"><em><strong>Wild Flame:</strong></em> Make a <strong>Spellcast Roll</strong> against up to three adversaries within Melee range. Targets you succeed against take <strong>2d6</strong> magic damage and must mark a Stress as flames erupt from your hand.</p><p class=\"Card-Feature\"><em><strong>Magic Hand:</strong></em> You conjure a magical hand with the same size and strength as your own within Far range.</p><p class=\"Card-Feature\"><em><strong>Mysterious Mist:</strong></em> Make a <strong>Spellcast Roll (13)</strong> to cast a temporary thick fog that gathers in a stationary area within Very Close range. The fog heavily obscures this area and everything in it.</p><p></p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Wild Flame:</strong></em> Effectuez un <strong>Jet d’incantation</strong> against up to three adversaries within Melee range. Targets you succeed against take <strong>2d6</strong> magic damage and must mark a Stress as flames erupt from your hand.</p><p class=\"Card-Feature\"><em><strong>Magic Hand:</strong></em> You conjure a magical hand with the same size and strength as your own within Far range.</p><p class=\"Card-Feature\"><em><strong>Mysterious Mist:</strong></em> Effectuez un <strong>Spellcast Roll (13)</strong> to cast a temporary thick fog that gathers in a stationary area within Very Close range. The fog heavily obscures this area and everything in it.</p><p></p>"
     },
     "Preservation Blast": {
       "name": "Preservation Blast",
-      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Spellcast Roll</strong></tooltip> against all targets within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"melee\" nexus=\"daggerheart\">Melee</tooltip> range. Targets you succeed against are forced back to <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">Far</tooltip> range and take <strong>d8+3</strong> magic damage using your Spellcast trait. </p></p>"
+      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’incantation</strong></tooltip> against all targets within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"melee\" nexus=\"daggerheart\">Melee</tooltip> range. Targets you succeed against are forced back to <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">Far</tooltip> range and take <strong>d8+3</strong> magic damage using your Spellcast trait. </p></p>"
     },
     "Hypnotic Shimmer": {
       "name": "Hypnotic Shimmer",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against all adversaries in front of you within Close range. Once per rest on a success, create an illusion of flashing colors and lights that temporarily <em>Stuns</em> targets you succeed against and forces them to mark a Stress. While <em>Stunned</em>, they can’t use reactions and can’t take any other actions until they clear this condition.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> against all adversaries in front of you within Close range. Once per rest on a success, create an illusion of flashing colors and lights that temporarily <em>Stuns</em> targets you succeed against and forces them to mark a Stress. While <em>Stunned</em>, they can’t use reactions and can’t take any other actions until they clear this condition.</p>"
     },
     "Reckless": {
       "name": "Reckless",
-      "description": "<p class=\"Body-Foundation\"><strong>Mark a Stress</strong> to gain advantage on an attack.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>cocher un Stress</strong> to gain advantage on an attack.</p>"
     },
     "Deft Deceiver": {
       "name": "Deft Deceiver",
-      "description": "<p class=\"Body-Foundation\"><strong>Spend a Hope</strong> to gain advantage on a roll to deceive or trick someone into believing a lie you tell them</p><p></p>"
+      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> to gain advantage on a roll to deceive or trick someone into believing a lie you tell them</p><p></p>"
     },
     "Copycat": {
       "name": "Copycat",
@@ -71,15 +71,15 @@
     },
     "Salvation Beam": {
       "name": "Salvation Beam",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (16)</strong>. On a success, <strong>mark any number of Stress</strong> to target a line of allies within Far range. You can clear Hit Points on the targets equal to the number of Stress marked, divided among them however you’d like.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (16)</strong>. On a success, <strong>mark any number of Stress</strong> to target a line of allies within Far range. You can clear Hit Points on the targets equal to the number of Stress marked, divided among them however you’d like.</p>"
     },
     "Flight": {
       "name": "Flight",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (15)</strong>. On a success, place a number of tokens equal to your Agility on this card (minimum 1). When you make an action roll while flying, spend a token from this card. After the action that spends the last token is resolved, you descend to the ground directly below you.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (15)</strong>. On a success, place a number of tokens equal to your Agility on this card (minimum 1). When you make an action roll while flying, spend a token from this card. After the action that spends the last token is resolved, you descend to the ground directly below you.</p>"
     },
     "Cinder Grasp": {
       "name": "Cinder Grasp",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against a target within Melee range. On a success, the target instantly bursts into flames, takes <strong>1d20+3</strong> magic damage, and is temporarily lit <em>On Fire</em>.</p><p class=\"Body-Foundation\">When a creature acts while <em>On Fire</em>, they must take an extra <strong>2d6</strong> magic damage if they are still <em>On Fire</em> at the end of their action.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> against a target within Melee range. On a success, the target instantly bursts into flames, takes <strong>1d20+3</strong> magic damage, and is temporarily lit <em>On Fire</em>.</p><p class=\"Body-Foundation\">When a creature acts while <em>On Fire</em>, they must take an extra <strong>2d6</strong> magic damage if they are still <em>On Fire</em> at the end of their action.</p>"
     },
     "Arcana-Touched": {
       "name": "Arcana-Touched",
@@ -95,7 +95,7 @@
     },
     "Eclipse": {
       "name": "Eclipse",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (16)</strong>. Once per long rest on a success, plunge the entire area within Far range into complete darkness only you and your allies can see through. Attack rolls have disadvantage when targeting you or an ally within this shadow.</p><p class=\"Body-Foundation\">Additionally, when you or an ally succeeds with Hope against an adversary within this shadow, the target must mark a Stress.</p><p class=\"Body-Foundation\">This spell lasts until the GM spends a <strong>Fear</strong> on their turn to clear this effect or you take Severe damage.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (16)</strong>. Once per long rest on a success, plunge the entire area within Far range into complete darkness only you and your allies can see through. Attack rolls have disadvantage when targeting you or an ally within this shadow.</p><p class=\"Body-Foundation\">Additionally, when you or an ally succeeds with Hope against an adversary within this shadow, the target must mark a Stress.</p><p class=\"Body-Foundation\">This spell lasts until the GM spends a <strong>Fear</strong> on their turn to clear this effect or you take Severe damage.</p>"
     },
     "Counterspell": {
       "name": "Counterspell",
@@ -111,7 +111,7 @@
     },
     "Breaking Blow": {
       "name": "Breaking Blow",
-      "description": "<p class=\"Body-Foundation\">When you make a successful attack, you can <strong>mark a Stress</strong> to make the next successful attack against that same target deal an extra <strong>2d12</strong> damage.</p>"
+      "description": "<p class=\"Body-Foundation\">When you make a successful attack, you can <strong>cocher un Stress</strong> to make the next successful attack against that same target deal an extra <strong>2d12</strong> damage.</p>"
     },
     "Share the Burden": {
       "name": "Share the Burden",
@@ -122,16 +122,16 @@
       "description": "<p class=\"Body-Foundation\">Make an Agility Roll against all targets within Close range.<strong> Spend a Hope</strong> to move targets you succeed against, and any willing allies within Close range, to another point within Close range.</p><p>@Template[type:emanation|range:c]</p>"
     },
     "Untouchable": {
-      "name": "Untouchable",
-      "description": "<p class=\"Body-Foundation\">Gain a bonus to your Evasion equal to half your Agility.</p>"
+      "name": "Intouchable",
+      "description": "<p class=\"Body-Foundation\">Vous bénéficiez d’un bonus à votre Esquive égal à la moitié de votre Agilité.</p>"
     },
     "Plant Dominion": {
       "name": "Plant Dominion",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (18)</strong>. Once per long rest on a success, you reshape the natural world, changing the surrounding plant life anywhere within Far range of you. For example, you can grow trees instantly, clear a path through dense vines, or create a wall of roots.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (18)</strong>. Once per long rest on a success, you reshape the natural world, changing the surrounding plant life anywhere within Far range of you. For example, you can grow trees instantly, clear a path through dense vines, or create a wall of roots.</p>"
     },
     "Wild Fortress": {
       "name": "Wild Fortress",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (13)</strong>. On a success, <strong>spend 2 Hope</strong> to grow a natural barricade in the shape of a dome that you and one ally can take cover within. While inside the dome, a creature can’t be targeted by attacks and can’t make attacks. Attacks made against the dome automatically succeed. The dome has a Major damage threshold of 15 and a Severe damage threshold of 30, and lasts until it marks 3 Hit Points. Place tokens on this card to represent marking Hit Points.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (13)</strong>. On a success, <strong>spend 2 Hope</strong> to grow a natural barricade in the shape of a dome that you and one ally can take cover within. While inside the dome, a creature can’t be targeted by attacks and can’t make attacks. Attacks made against the dome automatically succeed. The dome has a Major damage threshold of 15 and a Severe damage threshold of 30, and lasts until it marks 3 Hit Points. Place tokens on this card to represent marking Hit Points.</p>"
     },
     "Shadowhunter": {
       "name": "Shadowhunter",
@@ -143,23 +143,23 @@
     },
     "Banish": {
       "name": "Banish",
-      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Spellcast Roll</strong></tooltip> against a target within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">Close</tooltip> range. On a success, roll a number of <strong>d20</strong>s equal to your Spellcast trait. The target must make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"reaction-roll\" nexus=\"daggerheart\">reaction roll</tooltip> with a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"difficulty\" nexus=\"daggerheart\">Difficulty</tooltip> equal to your highest result. On a success, the target must mark a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">Stress</tooltip> but isn’t banished. Once per rest on a failure, they are banished from this realm. </p><p class=\"Body-Foundation\">When the PCs roll with <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"fear\" nexus=\"daggerheart\">Fear</tooltip>, the Difficulty gains a −1 penalty and the target makes another reaction roll. On a success, they return from banishment.</p></p>"
+      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’incantation</strong></tooltip> against a target within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">Close</tooltip> range. On a success, roll a number of <strong>d20</strong>s equal to your Spellcast trait. The target must make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"reaction-roll\" nexus=\"daggerheart\">reaction roll</tooltip> with a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"difficulty\" nexus=\"daggerheart\">Difficulty</tooltip> equal to your highest result. On a success, the target must mark a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">Stress</tooltip> but isn’t banished. Once per rest on a failure, they are banished from this realm. </p><p class=\"Body-Foundation\">When the PCs roll with <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"fear\" nexus=\"daggerheart\">Fear</tooltip>, the Difficulty gains a −1 penalty and the target makes another reaction roll. On a success, they return from banishment.</p></p>"
     },
     "Thought Delver": {
       "name": "Thought Delver",
-      "description": "<p class=\"Body-Foundation\">You can peek into the minds of others. <strong>Spend a Hope</strong> to read the vague surface thoughts of a target within Far range. Make a<strong> Spellcast Roll </strong>against the target to delve for deeper, more hidden thoughts.</p><p class=\"Body-Foundation\">On a roll with Fear, the target might, at the GM’s discretion, become aware that you’re reading their thoughts.</p>"
+      "description": "<p class=\"Body-Foundation\">You can peek into the minds of others. <strong>dépenser un Espoir</strong> to read the vague surface thoughts of a target within Far range. Make a<strong> Spellcast Roll </strong>against the target to delve for deeper, more hidden thoughts.</p><p class=\"Body-Foundation\">On a roll with Fear, the target might, at the GM’s discretion, become aware that you’re reading their thoughts.</p>"
     },
     "Glyph of Nightfall": {
       "name": "Glyph of Nightfall",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against a target within Very Close range. On a success, <strong>spend a Hope</strong> to conjure a dark glyph upon their body that exposes their weak points, temporarily reducing the target’s Difficulty by a value equal to your Knowledge (minimum 1).</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> against a target within Very Close range. On a success, <strong>dépenser un Espoir</strong> to conjure a dark glyph upon their body that exposes their weak points, temporarily reducing the target’s Difficulty by a value equal to your Knowledge (minimum 1).</p>"
     },
     "Get Back Up": {
       "name": "Get Back Up",
-      "description": "<p class=\"Body-Foundation\">When you take Severe damage, you can <strong>mark a Stress</strong> to reduce the severity by one threshold.</p>"
+      "description": "<p class=\"Body-Foundation\">When you take Severe damage, you can <strong>cocher un Stress</strong> to reduce the severity by one threshold.</p>"
     },
     "Bolt Beacon": {
       "name": "Bolt Beacon",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against a target within Far range. On a success, <strong>spend a Hope</strong> to send a bolt of shimmering light toward them, dealing <strong>d8+2</strong> magic damage using your Proficiency. The target becomes temporarily <em>Vulnerable</em> and glows brightly until this condition is cleared.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> contre une cible à Longue portée. On a success, <strong>dépenser un Espoir</strong> to send a bolt of shimmering light toward them, dealing <strong>d8+2</strong> magic damage using your Proficiency. The target becomes temporarily <em>Vulnérable</em> and glows brightly until this condition is cleared.</p>"
     },
     "Lean on Me": {
       "name": "Lean on Me",
@@ -167,7 +167,7 @@
     },
     "Earthquake": {
       "name": "Earthquake",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (16)</strong>. Once per rest on a success, all targets within Very Far range who aren’t flying must make a Reaction Roll (18). Targets who fail take <strong>3d10+8</strong> physical damage and are temporarily <em>Vulnerable</em>. Targets who succeed take half damage.</p><p class=\"Body-Foundation\">Additionally, when you succeed on the Spellcast Roll, all terrain within Very Far range becomes difficult to move through and structures within this range might sustain damage or crumble.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (16)</strong>. Once per rest on a success, all targets within Very Far range who aren’t flying must make a Reaction Roll (18). Targets who fail take <strong>3d10+8</strong> physical damage and are temporarily <em>Vulnérable</em>. Targets who succeed take half damage.</p><p class=\"Body-Foundation\">Additionally, when you succeed on the Spellcast Roll, all terrain within Very Far range becomes difficult to move through and structures within this range might sustain damage or crumble.</p>"
     },
     "Unbreakable": {
       "name": "Unbreakable",
@@ -175,7 +175,7 @@
     },
     "Wild Surge": {
       "name": "Wild Surge",
-      "description": "<p class=\"Body-Foundation\">Once per long rest, <strong>mark a Stress</strong> to channel the natural world around you and enhance yourself. Describe how your appearance changes, then place a <strong>d6</strong> on this card with the 1 value facing up.</p><p class=\"Body-Foundation\">While the Wild Surge Die is active, you add its value to every action roll you make. After you add its value to a roll, increase the Wild Surge Die’s value by one. When the die’s value would exceed 6 or you take a rest, this form drops and you must <strong>mark an additional Stress</strong>.</p>"
+      "description": "<p class=\"Body-Foundation\">Once per long rest, <strong>cocher un Stress</strong> to channel the natural world around you and enhance yourself. Describe how your appearance changes, then place a <strong>d6</strong> on this card with the 1 value facing up.</p><p class=\"Body-Foundation\">While the Wild Surge Die is active, you add its value to every action roll you make. After you add its value to a roll, increase the Wild Surge Die’s value by one. When the die’s value would exceed 6 or you take a rest, this form drops and you must <strong>mark an additional Stress</strong>.</p>"
     },
     "Battle Cry": {
       "name": "Battle Cry",
@@ -187,15 +187,15 @@
     },
     "Midnight Spirit": {
       "name": "Midnight Spirit",
-      "description": "<p class=\"Body-Foundation\"><strong>Spend a Hope</strong> to summon a humanoid-sized spirit that can move or carry things for you until your next rest.</p><p class=\"Body-Foundation\">You can also send it to attack an adversary. When you do, make a <strong>Spellcast Roll</strong> against a target within Very Far range. On a success, the spirit moves into Melee range with that target. Roll a number of <strong>d6s</strong> equal to your Spellcast trait and deal that much magic damage to the target. The spirit then dissipates. You can only have one spirit at a time.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> to summon a humanoid-sized spirit that can move or carry things for you until your next rest.</p><p class=\"Body-Foundation\">You can also send it to attack an adversary. When you do, Effectuez un <strong>Jet d’incantation</strong> against a target within Very Far range. On a success, the spirit moves into Melee range with that target. Roll a number of <strong>d6s</strong> equal to your Spellcast trait and deal that much magic damage to the target. The spirit then dissipates. You can only have one spirit at a time.</p>"
     },
     "Telekinesis": {
       "name": "Telekinesis",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against a target within Far range. On a success, you can use your mind to move them anywhere within Far range of their original position. You can throw the lifted target as an attack by making an additional Spellcast Roll against the second target you’re trying to attack. On a success, deal<strong> d12+4</strong> physical damage to the second target using your Proficiency. This spell then ends.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> contre une cible à Longue portée. On a success, you can use your mind to move them anywhere within Far range of their original position. You can throw the lifted target as an attack by making an additional Spellcast Roll against the second target you’re trying to attack. On a success, deal<strong> d12+4</strong> physical damage to the second target using your Proficiency. This spell then ends.</p>"
     },
     "Vanishing Dodge": {
       "name": "Vanishing Dodge",
-      "description": "<p class=\"Body-Foundation\">When an attack made against you that would deal physical damage fails, you can <strong>spend a Hope</strong> to envelop yourself in shadow, becoming <em>Hidden</em> and teleporting to a point within Close range of the attacker. You remain <em>Hidden</em> until the next time you make an action roll.</p>"
+      "description": "<p class=\"Body-Foundation\">When an attack made against you that would deal physical damage fails, you can <strong>dépenser un Espoir</strong> to envelop yourself in shadow, becoming <em>Hidden</em> and teleporting to a point within Close range of the attacker. You remain <em>Hidden</em> until the next time you make an action roll.</p>"
     },
     "Rune Ward": {
       "name": "Rune Ward",
@@ -203,7 +203,7 @@
     },
     "Rage Up": {
       "name": "Rage Up",
-      "description": "<p class=\"Body-Foundation\">Before you make an attack, you can <strong>mark a Stress</strong> to gain a bonus to your damage roll equal to twice your Strength.</p><p class=\"Body-Foundation\">You can Rage Up twice per attack.</p>"
+      "description": "<p class=\"Body-Foundation\">Before you make an attack, you can <strong>cocher un Stress</strong> to gain a bonus to your damage roll equal to twice your Strength.</p><p class=\"Body-Foundation\">You can Rage Up twice per attack.</p>"
     },
     "Blade-Touched": {
       "name": "Blade-Touched",
@@ -219,35 +219,35 @@
     },
     "Tell No Lies": {
       "name": "Tell No Lies",
-      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Spellcast Roll</strong></tooltip><strong> </strong>against a target within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"very-close\" nexus=\"daggerheart\">Very Close</tooltip> range. On a success, they can’t lie to you while they remain within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">Close</tooltip> range, but they are not compelled to speak. If you ask them a question and they refuse to answer, they must mark a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">Stress</tooltip> and the effect ends. The target is typically unaware this spell has been cast on them until it causes them to utter the truth.</p></p>"
+      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’incantation</strong></tooltip><strong> </strong>against a target within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"very-close\" nexus=\"daggerheart\">Very Close</tooltip> range. On a success, they can’t lie to you while they remain within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">Close</tooltip> range, but they are not compelled to speak. If you ask them a question and they refuse to answer, they must mark a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">Stress</tooltip> and the effect ends. The target is typically unaware this spell has been cast on them until it causes them to utter the truth.</p></p>"
     },
     "Pick and Pull": {
-      "name": "Pick and Pull",
-      "description": "<p class=\"Body-Foundation\">You have advantage on action rolls to pick nonmagical locks, disarm nonmagical traps, or steal items from a target (either through stealth or by force).</p>"
+      "name": "Crocheter et subtiliser",
+      "description": "<p class=\"Body-Foundation\">Vous avez un avantage sur les jets d’action pour crocheter des serrures non magiques, désarmer des pièges non magiques ou voler des objets à une cible (soit discrètement, soit de force).</p>"
     },
     "Teleport": {
       "name": "Teleport",
-      "description": "<p class=\"Body-Foundation\">Once per long rest, you can instantly teleport yourself and any number of willing targets within Close range to a place you’ve been before. Choose one of the following options, then make a <strong>Spellcast Roll (16)</strong>:</p><ul><li class=\"vertical-card-list\">If you know the place very well, gain a +3 bonus.</li><li class=\"vertical-card-list\">If you’ve visited the place frequently, gain a +1 bonus.</li><li class=\"vertical-card-list\">If you’ve visited the place infrequently, gain no modifier.</li><li class=\"vertical-card-list\">If you’ve only been there once, gain a −2 penalty.</li></ul><p class=\"Body-Foundation\">On a success, you appear where you were intending to go. On a failure, you appear off course, with the range of failure determining how far off course.</p>"
+      "description": "<p class=\"Body-Foundation\">Once per long rest, you can instantly teleport yourself and any number of willing targets within Close range to a place you’ve been before. Choose one of the following options, then Effectuez un <strong>Spellcast Roll (16)</strong>:</p><ul><li class=\"vertical-card-list\">If you know the place very well, gain a +3 bonus.</li><li class=\"vertical-card-list\">If you’ve visited the place frequently, gain a +1 bonus.</li><li class=\"vertical-card-list\">If you’ve visited the place infrequently, gain no modifier.</li><li class=\"vertical-card-list\">If you’ve only been there once, gain a −2 penalty.</li></ul><p class=\"Body-Foundation\">On a success, you appear where you were intending to go. On a failure, you appear off course, with the range of failure determining how far off course.</p>"
     },
     "Rejuvenation Barrier": {
       "name": "Rejuvenation Barrier",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (15)</strong>. Once per rest on a success, create a temporary barrier of protective energy around you at Very Close range. You and all allies within the barrier when this spell is cast clear <strong>1d4</strong> Hit Points. While the barrier is up, you and all allies within have resistance to physical damage from outside the barrier.</p><p class=\"Body-Foundation\">When you move, the barrier follows you.</p><p>@Template[type:emanation|range:vc]</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (15)</strong>. Once per rest on a success, create a temporary barrier of protective energy around you at Very Close range. You and all allies within the barrier when this spell is cast clear <strong>1d4</strong> Hit Points. While the barrier is up, you and all allies within have resistance to physical damage from outside the barrier.</p><p class=\"Body-Foundation\">When you move, the barrier follows you.</p><p>@Template[type:emanation|range:vc]</p>"
     },
     "Goad Them On": {
       "name": "Goad Them On",
-      "description": "<p class=\"Body-Foundation\">Describe how you taunt a target within Close range, then make a <strong>Presence Roll</strong> against them. On a success, the target must mark a Stress, and the next time the GM spotlights them, they must target you with an attack, which they make with disadvantage.</p>"
+      "description": "<p class=\"Body-Foundation\">Describe how you taunt a target within Close range, then Effectuez un <strong>Presence Roll</strong> against them. On a success, the target must mark a Stress, and the next time the GM spotlights them, they must target you with an attack, which they make with disadvantage.</p>"
     },
     "Onslaught": {
       "name": "Onslaught",
-      "description": "<p class=\"Body-Foundation\">When you successfully make an attack with your weapon, you never deal damage beneath a target’s Major damage threshold (the target always marks a minimum of 2 Hit Points).</p><p class=\"Body-Foundation\">Additionally, when a creature within your weapon’s range deals damage to an ally with an attack that doesn’t include you, you can <strong>mark a Stress</strong> to force them to make a Reaction Roll (15). On a failure, the target must mark a Hit Point.</p>"
+      "description": "<p class=\"Body-Foundation\">When you successfully make an attack with your weapon, you never deal damage beneath a target’s Major damage threshold (the target always marks a minimum of 2 Hit Points).</p><p class=\"Body-Foundation\">Additionally, when a creature within your weapon’s range deals damage to an ally with an attack that doesn’t include you, you can <strong>cocher un Stress</strong> to force them to make a Reaction Roll (15). On a failure, the target must mark a Hit Point.</p>"
     },
     "Notorious": {
       "name": "Notorious",
-      "description": "<p class=\"Body-Foundation\">People know who you are and what you’ve done, and they treat you differently because of it. When you leverage your notoriety to get what you want, you can <strong>mark a Stress</strong> before you roll to gain a +10 bonus to the result. Your food and drinks are always free wherever you go, and everything else you buy is reduced in price by one bag of gold (to a minimum of one handful).</p><p class=\"Body-Foundation\">This card doesn’t count against your loadout’s domain card maximum of 5 and can’t be placed in your vault.</p>"
+      "description": "<p class=\"Body-Foundation\">People know who you are and what you’ve done, and they treat you differently because of it. When you leverage your notoriety to get what you want, you can <strong>cocher un Stress</strong> before you roll to gain a +10 bonus to the result. Your food and drinks are always free wherever you go, and everything else you buy is reduced in price by one bag of gold (to a minimum of one handful).</p><p class=\"Body-Foundation\">This card doesn’t count against your loadout’s domain card maximum of 5 and can’t be placed in your vault.</p>"
     },
     "Book of Yarrow": {
       "name": "Book of Yarrow",
-      "description": "<p><p class=\"Card-Feature\"><em><strong>Timejammer:</strong></em> Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Spellcast Roll</strong></tooltip><strong> (18)</strong>. On a success, time temporarily slows to a halt for everyone within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">Far</tooltip> range except for you. It resumes the next time you make an <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"action-roll\" nexus=\"daggerheart\">action roll</tooltip> that targets another creature.</p><p class=\"Card-Feature\"><em><strong>Magic Immunity:</strong></em> <strong>Spend 5 </strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\"><strong>Hope</strong></tooltip> to become immune to <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"magic-damage-type\" nexus=\"daggerheart\">magic</tooltip> damage until your next rest.        </p></p>"
+      "description": "<p><p class=\"Card-Feature\"><em><strong>Timejammer:</strong></em> Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’incantation</strong></tooltip><strong> (18)</strong>. On a success, time temporarily slows to a halt for everyone within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">Far</tooltip> range except for you. It resumes the next time you make an <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"action-roll\" nexus=\"daggerheart\">action roll</tooltip> that targets another creature.</p><p class=\"Card-Feature\"><em><strong>Magic Immunity:</strong></em> <strong>Spend 5 </strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\"><strong>Hope</strong></tooltip> to become immune to <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"magic-damage-type\" nexus=\"daggerheart\">magic</tooltip> damage until your next rest.        </p></p>"
     },
     "Splendor-Touched": {
       "name": "Splendor-Touched",
@@ -259,15 +259,15 @@
     },
     "Troublemaker": {
       "name": "Troublemaker",
-      "description": "<p class=\"Body-Foundation\">When you taunt or provoke a target within Far range, make a <strong>Presence Roll</strong> against them. Once per rest on a success, roll a number of <strong>d4s</strong> equal to your Proficiency. The target must mark Stress equal to the highest result rolled.</p>"
+      "description": "<p class=\"Body-Foundation\">When you taunt or provoke a target within Far range, Effectuez un <strong>Presence Roll</strong> against them. Once per rest on a success, roll a number of <strong>d4s</strong> equal to your Proficiency. The target must mark Stress equal to the highest result rolled.</p>"
     },
     "Forest Sprites": {
       "name": "Forest Sprites",
-      "description": "<p class=\"Body\">Make a <strong>Spellcast Roll (13)</strong>. On a success, <strong>spend any number of Hope</strong> to create an equal number of small forest sprites who appear at points you choose within Far range, providing the following benefits:</p><ul><li class=\"vertical-card-list\"><p>Your allies gain a +3 bonus to attack rolls against adversaries within Melee range of a sprite.</p></li><li class=\"vertical-card-list\"><p>An ally who marks an Armor Slot while within Melee range of a sprite can mark an additional Armor Slot.</p></li></ul><p class=\"Body\">A sprite vanishes after granting a benefit or taking any damage.</p>"
+      "description": "<p class=\"Body\">Effectuez un <strong>Spellcast Roll (13)</strong>. On a success, <strong>spend any number of Hope</strong> to create an equal number of small forest sprites who appear at points you choose within Far range, providing the following benefits:</p><ul><li class=\"vertical-card-list\"><p>Your allies gain a +3 bonus to attack rolls against adversaries within Melee range of a sprite.</p></li><li class=\"vertical-card-list\"><p>An ally who marks an Armor Slot while within Melee range of a sprite can mark an additional Armor Slot.</p></li></ul><p class=\"Body\">A sprite vanishes after granting a benefit or taking any damage.</p>"
     },
     "Shrug It Off": {
       "name": "Shrug It Off",
-      "description": "<p class=\"Body-Foundation\">When you would take damage, you can <strong>mark a Stress</strong> to reduce the severity of the damage by one threshold. When you do, roll a <strong>d6</strong>. On a result of 3 or lower, place this card in your vault.</p>"
+      "description": "<p class=\"Body-Foundation\">When you would take damage, you can <strong>cocher un Stress</strong> to reduce the severity of the damage by one threshold. When you do, roll a <strong>d6</strong>. On a result of 3 or lower, place this card in your vault.</p>"
     },
     "Arcane Reflection": {
       "name": "Arcane Reflection",
@@ -283,15 +283,15 @@
     },
     "Invisibility": {
       "name": "Invisibility",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (10)</strong>. On a success, <strong>mark a Stress</strong> and choose yourself or an ally within Melee range to become <em>Invisible</em>. An <em>Invisible</em> creature can’t be seen except through magical means and attack rolls against them are made with disadvantage. Place a number of tokens on this card equal to your Spellcast trait. When the <em>Invisible</em> creature takes an action, spend a token from this card. After the action that spends the last token is resolved, the effect ends.</p><p class=\"Body-Foundation\">You can only hold Invisibility on one creature at a time.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (10)</strong>. On a success, <strong>cocher un Stress</strong> and choose yourself or an ally within Melee range to become <em>Invisible</em>. An <em>Invisible</em> creature can’t be seen except through magical means and attack rolls against them are made with disadvantage. Place a number of tokens on this card equal to your Spellcast trait. When the <em>Invisible</em> creature takes an action, spend a token from this card. After the action that spends the last token is resolved, the effect ends.</p><p class=\"Body-Foundation\">You can only hold Invisibility on one creature at a time.</p>"
     },
     "I Am Your Shield": {
-      "name": "I Am Your Shield",
-      "description": "<p class=\"Body-Foundation\">When an ally within Very Close range would take damage, you can <strong>mark a Stress</strong> to stand in the way and make yourself the target of the attack instead. When you take damage from this attack, you can mark any number of Armor Slots.</p>"
+      "name": "Je suis ton bouclier",
+      "description": "<p class=\"Body-Foundation\">Lorsqu’un allié à Très courte portée subit des dégâts, vous pouvez <strong>cocher un Stress</strong> pour vous mettre en travers du chemin et faire de vous la cible de l’attaque à sa place. Lorsque vous subissez des dégâts de cette attaque, vous pouvez cocher autant d'emplacements d’armure que vous le souhaitez.</p>"
     },
     "I See It Coming": {
-      "name": "I See It Coming",
-      "description": "<p class=\"Body-Foundation\">When you’re targeted by an attack made from beyond Melee range, you can <strong>mark a Stress</strong> to roll a <strong>d4</strong> and gain a bonus to your Evasion equal to the result against the attack.</p>"
+      "name": "Je l’avais vu venir",
+      "description": "<p class=\"Body-Foundation\">Lorsque vous êtes ciblé par une attaque effectuée depuis une portée supérieure à Mêlée, vous pouvez <strong>cocher un Stress</strong> pour lancer un <strong>d4</strong> et ajouter le résultat à votre Esquive égal en tant que bonus contre cette attaque.</p>"
     },
     "Signature Move": {
       "name": "Signature Move",
@@ -299,11 +299,11 @@
     },
     "Force of Nature": {
       "name": "Force of Nature",
-      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\"><strong>Mark a Stress</strong> to transform into a hulking nature spirit, gaining the following benefits:</p><ul><li class=\"vertical-card-list\"><p>When you succeed on an attack or Spellcast Roll, gain a +10 bonus to the damage roll.</p></li><li class=\"vertical-card-list\"><p>When you deal enough damage to defeat a creature within Close range, you absorb them and clear an Armor Slot.</p></li><li class=\"vertical-card-list\"><p>You can’t be <em>Restrained</em>.</p></li></ul><p class=\"Body-Foundation\">Before you make an action roll, you must <strong>spend a Hope</strong>. If you can’t, you revert to your normal form.</p>"
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\"><strong>cocher un Stress</strong> to transform into a hulking nature spirit, gaining the following benefits:</p><ul><li class=\"vertical-card-list\"><p>When you succeed on an attack or Spellcast Roll, gain a +10 bonus to the damage roll.</p></li><li class=\"vertical-card-list\"><p>When you deal enough damage to defeat a creature within Close range, you absorb them and clear an Armor Slot.</p></li><li class=\"vertical-card-list\"><p>You can’t be <em>Restrained</em>.</p></li></ul><p class=\"Body-Foundation\">Before you make an action roll, you must <strong>dépenser un Espoir</strong>. If you can’t, you revert to your normal form.</p>"
     },
     "Reaper’s Strike": {
       "name": "Reaper’s Strike",
-      "description": "<p class=\"Body-Foundation\">Once per long rest, <strong>spend a Hope</strong> to make an attack roll. The GM tells you which targets within range it would succeed against. Choose one of these targets and force them to mark 5 Hit Points.</p>"
+      "description": "<p class=\"Body-Foundation\">Once per long rest, <strong>dépenser un Espoir</strong> to make an attack roll. The GM tells you which targets within range it would succeed against. Choose one of these targets and force them to mark 5 Hit Points.</p>"
     },
     "Frenzy": {
       "name": "Frenzy",
@@ -311,23 +311,23 @@
     },
     "Never Upstaged": {
       "name": "Never Upstaged",
-      "description": "<p class=\"Body-Foundation\">When you mark 1 or more Hit Points from an attack, you can <strong>mark a Stress</strong> to place a number of tokens equal to the number of Hit Points you marked on this card. On your next successful attack, gain a +5 bonus to your damage roll for each token on this card, then clear all tokens.</p>"
+      "description": "<p class=\"Body-Foundation\">When you mark 1 or more Hit Points from an attack, you can <strong>cocher un Stress</strong> to place a number of tokens equal to the number of Hit Points you marked on this card. On your next successful attack, gain a +5 bonus to your damage roll for each token on this card, then clear all tokens.</p>"
     },
     "Stealth Expertise": {
       "name": "Stealth Expertise",
-      "description": "<p class=\"Body-Foundation\">When you roll with Fear while attempting to move unnoticed through a dangerous area, you can <strong>mark a Stress</strong> to roll with Hope instead.</p><p class=\"Body-Foundation\">If an ally within Close range is also attempting to move unnoticed and rolls with Fear, you can <strong>mark a Stress</strong> to change their result to a roll with Hope.</p>"
+      "description": "<p class=\"Body-Foundation\">When you roll with Fear while attempting to move unnoticed through a dangerous area, you can <strong>cocher un Stress</strong> to roll with Hope instead.</p><p class=\"Body-Foundation\">If an ally within Close range is also attempting to move unnoticed and rolls with Fear, you can <strong>cocher un Stress</strong> to change their result to a roll with Hope.</p>"
     },
     "Final Words": {
       "name": "Final Words",
-      "description": "<p class=\"Body-Foundation\">You can infuse a corpse with a moment of life to speak with it. Make a <strong>Spellcast Roll (13)</strong>. On a success with Hope, the corpse answers up to three questions. On a success with Fear, the corpse answers one question. The corpse answers truthfully, but it can’t impart information it didn’t know in life. On a failure, or once the corpse has finished answering your questions, the body turns to dust.</p>"
+      "description": "<p class=\"Body-Foundation\">You can infuse a corpse with a moment of life to speak with it. Effectuez un <strong>Spellcast Roll (13)</strong>. On a success with Hope, the corpse answers up to three questions. On a success with Fear, the corpse answers one question. The corpse answers truthfully, but it can’t impart information it didn’t know in life. On a failure, or once the corpse has finished answering your questions, the body turns to dust.</p>"
     },
     "Battle-Hardened": {
       "name": "Battle-Hardened",
-      "description": "<p class=\"Body-Foundation\">Once per long rest when you would make a Death Move, you can <strong>spend a Hope</strong> to clear a Hit Point instead.</p>"
+      "description": "<p class=\"Body-Foundation\">Once per long rest when you would make a Death Move, you can <strong>dépenser un Espoir</strong> to clear a Hit Point instead.</p>"
     },
     "Know Thy Enemy": {
       "name": "Know Thy Enemy",
-      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">When observing a creature, you can make an <strong>Instinct Roll</strong> against them. On a success, <strong>spend a Hope</strong> and ask the GM for one set of information about the target from the following options:</p><ul><li class=\"vertical-card-list-found\"><p>Their unmarked Hit Points and Stress.</p></li><li class=\"vertical-card-list-found\"><p>Their Difficulty and damage thresholds.</p></li><li class=\"vertical-card-list-found\">Their tactics and standard attack damage dice.</li><li class=\"vertical-card-list-found\"><p>Their features and Experiences.</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">Additionally on a success, you can <strong>mark a Stress</strong> to remove a Fear from the GM’s Fear Pool.</p>"
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">When observing a creature, you can make an <strong>Instinct Roll</strong> against them. On a success, <strong>dépenser un Espoir</strong> and ask the GM for one set of information about the target from the following options:</p><ul><li class=\"vertical-card-list-found\"><p>Their unmarked Hit Points and Stress.</p></li><li class=\"vertical-card-list-found\"><p>Their Difficulty and damage thresholds.</p></li><li class=\"vertical-card-list-found\">Their tactics and standard attack damage dice.</li><li class=\"vertical-card-list-found\"><p>Their features and Experiences.</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">Additionally on a success, you can <strong>cocher un Stress</strong> to remove a Fear from the GM’s Fear Pool.</p>"
     },
     "Bone-Touched": {
       "name": "Bone-Touched",
@@ -347,23 +347,23 @@
     },
     "Brace": {
       "name": "Brace",
-      "description": "<p class=\"Body-Foundation\">When you mark an Armor Slot to reduce incoming damage, you can <strong>mark a Stress</strong> to mark an additional Armor Slot.</p>"
+      "description": "<p class=\"Body-Foundation\">When you mark an Armor Slot to reduce incoming damage, you can <strong>cocher un Stress</strong> to mark an additional Armor Slot.</p>"
     },
     "Blink Out": {
       "name": "Blink Out",
-      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Spellcast Roll</strong></tooltip><strong> (12)</strong>. On a success, <strong>spend a </strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\"><strong>Hope</strong></tooltip> to teleport to another point you can see within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">Far</tooltip> range. If any willing creatures are within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"very-close\" nexus=\"daggerheart\">Very Close</tooltip> range, <strong>spend an additional Hope</strong> for each creature to bring them with you.        </p></p>"
+      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’incantation</strong></tooltip><strong> (12)</strong>. On a success, <strong>spend a </strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\"><strong>Hope</strong></tooltip> to teleport to another point you can see within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">Far</tooltip> range. If any willing creatures are within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"very-close\" nexus=\"daggerheart\">Very Close</tooltip> range, <strong>spend an additional Hope</strong> for each creature to bring them with you.        </p></p>"
     },
     "Book of Grynn": {
       "name": "Book of Grynn",
-      "description": "<p class=\"Card-Feature\"><em><strong>Arcane Deflection:</strong></em> Once per long rest, <strong>spend a Hope</strong> to negate the damage of an attack targeting you or an ally within Very Close range.</p><p class=\"Card-Feature\"><em><strong>Time Lock:</strong></em> Target an object within Far range. That object stops in time and space exactly where it is until your next rest. If a creature tries to move it, make a <strong>Spellcast Roll</strong> against them to maintain this spell.</p><p class=\"Card-Feature\"><em><strong>Wall of Flame:</strong></em> Make a <strong>Spellcast Roll (15)</strong>. On a success, create a wall of magical flame between two points within Far range. All creatures in its path must choose a side to be on, and anything that subsequently passes through the wall takes <strong>4d10+3</strong> magic damage.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Arcane Deflection:</strong></em> Once per long rest, <strong>dépenser un Espoir</strong> to negate the damage of an attack targeting you or an ally within Very Close range.</p><p class=\"Card-Feature\"><em><strong>Time Lock:</strong></em> Target an object within Far range. That object stops in time and space exactly where it is until your next rest. If a creature tries to move it, Effectuez un <strong>Jet d’incantation</strong> against them to maintain this spell.</p><p class=\"Card-Feature\"><em><strong>Wall of Flame:</strong></em> Effectuez un <strong>Spellcast Roll (15)</strong>. On a success, create a wall of magical flame between two points within Far range. All creatures in its path must choose a side to be on, and anything that subsequently passes through the wall takes <strong>4d10+3</strong> magic damage.</p>"
     },
     "Chokehold": {
       "name": "Chokehold",
-      "description": "<p></p><p class=\"Body-Foundation\">When you position yourself behind a creature who’s about your size, you can <strong>mark a Stress</strong> to pull them into a chokehold, making them temporarily <em>Vulnerable</em>.</p><p class=\"Body-Foundation\">When a creature attacks a target who is <em>Vulnerable</em> in this way, they deal an extra <strong>2d6</strong> damage.</p><p></p>"
+      "description": "<p></p><p class=\"Body-Foundation\">When you position yourself behind a creature who’s about your size, you can <strong>cocher un Stress</strong> to pull them into a chokehold, making them temporarily <em>Vulnérable</em>.</p><p class=\"Body-Foundation\">When a creature attacks a target who is <em>Vulnérable</em> in this way, they deal an extra <strong>2d6</strong> damage.</p><p></p>"
     },
     "Confusing Aura": {
       "name": "Confusing Aura",
-      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Make a <strong>Spellcast Roll (14)</strong>. Once per long rest on a success, you create a layer of illusion over your body that makes it hard to tell exactly where you are. <strong>Mark any number of Stress</strong> to make that many additional layers. When an adversary makes an attack against you, roll a number of <strong>d6s</strong> equal to the number of layers currently active. If any roll a 5 or higher, one layer of the aura is destroyed and the attack fails. If all the results are 4 or lower, you take the damage and this spell ends.</p>"
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Effectuez un <strong>Spellcast Roll (14)</strong>. Once per long rest on a success, you create a layer of illusion over your body that makes it hard to tell exactly where you are. <strong>Mark any number of Stress</strong> to make that many additional layers. When an adversary makes an attack against you, roll a number of <strong>d6s</strong> equal to the number of layers currently active. If any roll a 5 or higher, one layer of the aura is destroyed and the attack fails. If all the results are 4 or lower, you take the damage and this spell ends.</p>"
     },
     "Sigil of Retribution": {
       "name": "Sigil of Retribution",
@@ -375,7 +375,7 @@
     },
     "Book of Ronin": {
       "name": "Book of Ronin",
-      "description": "<p class=\"Card-Feature\"><em><strong>Transform:</strong></em> Make a <strong>Spellcast Roll (15)</strong>. On a success, transform into an inanimate object no larger than twice your normal size. You can remain in this shape until you take damage.</p><p class=\"Card-Feature\"><em><strong>Eternal Enervation:</strong> </em>Once per long rest, make a <strong>Spellcast Roll</strong> against a target within Close range. On a success, they become permanently <em>Vulnerable</em>. They can’t clear this condition by any means.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Transform:</strong></em> Effectuez un <strong>Spellcast Roll (15)</strong>. On a success, transform into an inanimate object no larger than twice your normal size. You can remain in this shape until you take damage.</p><p class=\"Card-Feature\"><em><strong>Eternal Enervation:</strong> </em>Once per long rest, Effectuez un <strong>Jet d’incantation</strong> against a target within Close range. On a success, they become permanently <em>Vulnérable</em>. They can’t clear this condition by any means.</p>"
     },
     "Full Surge": {
       "name": "Full Surge",
@@ -387,35 +387,35 @@
     },
     "Uncanny Disguise": {
       "name": "Uncanny Disguise",
-      "description": "<p class=\"Body-Foundation\">When you have a few minutes to prepare, you can <strong>mark a Stress</strong> to don the facade of any humanoid you can picture clearly in your mind. While disguised, you have advantage on Presence Rolls to avoid scrutiny.</p><p class=\"Body-Foundation\">Place a number of tokens equal to your Spellcast trait on this card. When you take an action while disguised, spend a token from this card. After the action that spends the last token is resolved, the disguise drops.</p>"
+      "description": "<p class=\"Body-Foundation\">When you have a few minutes to prepare, you can <strong>cocher un Stress</strong> to don the facade of any humanoid you can picture clearly in your mind. While disguised, you have advantage on Presence Rolls to avoid scrutiny.</p><p class=\"Body-Foundation\">Place a number of tokens equal to your Spellcast trait on this card. When you take an action while disguised, spend a token from this card. After the action that spends the last token is resolved, the disguise drops.</p>"
     },
     "Splintering Strike": {
       "name": "Splintering Strike",
-      "description": "<p class=\"Body-Foundation\"><strong>Spend a Hope</strong> and make an attack against all adversaries within your weapon’s range. Once per long rest, on a success against any targets, add up the damage dealt, then redistribute that damage however you wish between the targets you succeeded against. When you deal damage to a target, roll an additional damage die and add its result to the damage you deal to that target.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> and make an attack against all adversaries within your weapon’s range. Once per long rest, on a success against any targets, add up the damage dealt, then redistribute that damage however you wish between the targets you succeeded against. When you deal damage to a target, roll an additional damage die and add its result to the damage you deal to that target.</p>"
     },
     "Natural Familiar": {
       "name": "Natural Familiar",
-      "description": "<p class=\"Body-Foundation\"><strong>Spend a Hope</strong> to summon a small nature spirit or forest critter to your side until your next rest, you cast Natural Familiar again, or the familiar is targeted by an attack. If you <strong>spend an additional Hope</strong>, you can summon a familiar that flies. You can communicate with them, make a <strong>Spellcast Roll</strong> to command them to perform simple tasks, and <strong>mark a Stress</strong> to see through their eyes.</p><p class=\"Body-Foundation\">When you deal damage to an adversary within Melee range of your familiar, you add a <strong>d6</strong> to your damage roll.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> to summon a small nature spirit or forest critter to your side until your next rest, you cast Natural Familiar again, or the familiar is targeted by an attack. If you <strong>spend an additional Hope</strong>, you can summon a familiar that flies. You can communicate with them, Effectuez un <strong>Jet d’incantation</strong> to command them to perform simple tasks, and <strong>cocher un Stress</strong> to see through their eyes.</p><p class=\"Body-Foundation\">When you deal damage to an adversary within Melee range of your familiar, you add a <strong>d6</strong> to your damage roll.</p>"
     },
     "Manifest Wall": {
       "name": "Manifest Wall",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (15)</strong>. Once per rest on a success, <strong>spend a Hope</strong> to create a temporary magical wall between two points within Far range. It can be up to 50 feet high and form at any angle. Creatures or objects in its path are shunted to a side of your choice. The wall stays up until your next rest or you cast Manifest Wall again.</p><p>@Template[type:ray|range:f]</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (15)</strong>. Once per rest on a success, <strong>dépenser un Espoir</strong> to create a temporary magical wall between two points within Far range. It can be up to 50 feet high and form at any angle. Creatures or objects in its path are shunted to a side of your choice. The wall stays up until your next rest or you cast Manifest Wall again.</p><p>@Template[type:ray|range:f]</p>"
     },
     "Smite": {
       "name": "Smite",
       "description": "<p class=\"Body-Foundation\">Once per rest, <strong>spend 3 Hope</strong> to charge your powerful smite. When you next successfully attack with a weapon, double the result of your damage roll. This attack deals magic damage regardless of the weapon’s damage type.</p>"
     },
     "Rain of Blades": {
-      "name": "Rain of Blades",
-      "description": "<p class=\"Body-Foundation\"><strong>Spend a Hope</strong> to make a <strong>Spellcast Roll</strong> and conjure throwing blades that strike out at all targets within Very Close range. Targets you succeed against take <strong>d8+2</strong> magic damage using your Proficiency.</p><p class=\"Body-Foundation\">If a target you hit is <em>Vulnerable</em>, they take an extra <strong>1d8</strong> damage.</p>"
+      "name": "Pluie de lames",
+      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> pour faire un <strong>Jet d’incantation</strong> et invoquer des lames de jet qui frappent toutes les cibles à Très courte portée. Les cibles contre lesquelles vous réussissez subissent <strong>d8+2</strong> magiques en utilisant votre Compétence.</p><p class=\"Body-Foundation\">Si une cible que vous touchez est <em>Vulnérable</em>, elle subit <strong>1d8</strong> de dégâts supplémentaires.</p>"
     },
     "Boost": {
       "name": "Boost",
-      "description": "<p class=\"Body-Foundation\"><strong>Mark a Stress</strong> to boost off a willing ally within Close range, fling yourself into the air, and perform an aerial attack against a target within Far range. You have advantage on the attack, add a<strong> d10</strong> to the damage roll, and end your move within Melee range of the target.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>cocher un Stress</strong> to boost off a willing ally within Close range, fling yourself into the air, and perform an aerial attack contre une cible à Longue portée. You have advantage on the attack, add a<strong> d10</strong> to the damage roll, and end your move within Melee range of the target.</p>"
     },
     "Book of Vyola": {
       "name": "Book of Vyola",
-      "description": "<p class=\"Card-Feature\"><em><strong>Memory Delve:</strong></em> Make a <strong>Spellcast Roll</strong> against a target within Far range. On a success, peer into the target’s mind and ask the GM a question. The GM describes any memories the target has pertaining to the answer.</p><p class=\"Card-Feature\"><em><strong>Shared Clarity:</strong> </em>Once per long rest, <strong>spend a Hope</strong> to choose two willing creatures. When one of them would mark Stress, they can choose between the two of them who marks it. This spell lasts until their next rest.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Memory Delve:</strong></em> Effectuez un <strong>Jet d’incantation</strong> contre une cible à Longue portée. On a success, peer into the target’s mind and ask the GM a question. The GM describes any memories the target has pertaining to the answer.</p><p class=\"Card-Feature\"><em><strong>Shared Clarity:</strong> </em>Once per long rest, <strong>dépenser un Espoir</strong> to choose two willing creatures. When one of them would mark Stress, they can choose between the two of them who marks it. This spell lasts until their next rest.</p>"
     },
     "Sage-Touched": {
       "name": "Sage-Touched",
@@ -431,19 +431,19 @@
     },
     "Healing Hands": {
       "name": "Healing Hands",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (13)</strong> and target a creature other than yourself within Melee range. On a success, <strong>mark a Stress</strong> to clear 2 Hit Points or 2 Stress on the target. On a failure, <strong>mark a Stress</strong> to clear a Hit Point or a Stress on the target. You can’t heal the same target again until your next long rest.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (13)</strong> and target a creature other than yourself within Melee range. On a success, <strong>cocher un Stress</strong> to clear 2 Hit Points or 2 Stress on the target. On a failure, <strong>cocher un Stress</strong> to clear a Hit Point or a Stress on the target. You can’t heal the same target again until your next long rest.</p>"
     },
     "Ground Pound": {
       "name": "Ground Pound",
-      "description": "<p class=\"Body-Foundation\"><strong>Spend 2 Hope</strong> to strike the ground where you stand and make a <strong>Strength Roll</strong> against all targets within Very Close range. Targets you succeed against are thrown back to Far range and must make a Reaction Roll (17). Targets who fail take <strong>4d10+8</strong> damage. Targets who succeed take half damage.</p><p>@Template[type:emanation|range:vc]</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>Spend 2 Hope</strong> to strike the ground where you stand and Effectuez un <strong>Strength Roll</strong> against all targets within Very Close range. Targets you succeed against are thrown back to Far range and must make a Reaction Roll (17). Targets who fail take <strong>4d10+8</strong> damage. Targets who succeed take half damage.</p><p>@Template[type:emanation|range:vc]</p>"
     },
     "Book of Norai": {
       "name": "Book of Norai",
-      "description": "<p class=\"Card-Feature\"><em><strong>Mystic Tether:</strong></em> Make a <strong>Spellcast Roll</strong> against a target within Far range. On a success, they’re temporarily <em>Restrained</em> and must mark a Stress. If you target a flying creature, this spell grounds and temporarily <em>Restrains</em> them.</p><p class=\"Card-Feature\"><em><strong>Fireball:</strong></em> Make a <strong>Spellcast Roll</strong> against a target within Very Far range. On a success, hurl a sphere of fire toward them that explodes on impact. The target and all creatures within Very Close range of them must make a Reaction Roll (13). Targets who fail take<strong> d20+5</strong> magic damage using your Proficiency. Targets who succeed take half damage.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Mystic Tether:</strong></em> Effectuez un <strong>Jet d’incantation</strong> contre une cible à Longue portée. On a success, they’re temporarily <em>Restrained</em> and must mark a Stress. If you target a flying creature, this spell grounds and temporarily <em>Restrains</em> them.</p><p class=\"Card-Feature\"><em><strong>Fireball:</strong></em> Effectuez un <strong>Jet d’incantation</strong> against a target within Very Far range. On a success, hurl a sphere of fire toward them that explodes on impact. The target and all creatures within Very Close range of them must make a Reaction Roll (13). Targets who fail take<strong> d20+5</strong> magic damage using your Proficiency. Targets who succeed take half damage.</p>"
     },
     "Tempest": {
       "name": "Tempest",
-      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Choose one of the following tempests and make a <strong>Spellcast Roll</strong> against all targets within Far range. Targets you succeed against experience its effects until the GM spends a Fear on their turn to end this spell.</p><ul><li class=\"vertical-card-list\"><p><em><strong>Blizzard:</strong></em> Deal <strong>2d20+8</strong> magic damage and targets are temporarily <em>Vulnerable</em>.</p></li><li class=\"vertical-card-list\"><em><strong>Hurricane: </strong></em>Deal <strong>3d10+10</strong> magic damage and choose a direction the wind is blowing. Targets can’t move against the wind.</li><li class=\"vertical-card-list\"><p><em><strong>Sandstorm:</strong></em> Deal <strong>5d6+9</strong> magic damage. Attacks made from beyond Melee range have disadvantage.</p><p></p></li></ul>"
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Choose one of the following tempests and Effectuez un <strong>Jet d’incantation</strong> against all targets within Far range. Targets you succeed against experience its effects until the GM spends a Fear on their turn to end this spell.</p><ul><li class=\"vertical-card-list\"><p><em><strong>Blizzard:</strong></em> Deal <strong>2d20+8</strong> magic damage and targets are temporarily <em>Vulnérable</em>.</p></li><li class=\"vertical-card-list\"><em><strong>Hurricane: </strong></em>Deal <strong>3d10+10</strong> magic damage and choose a direction the wind is blowing. Targets can’t move against the wind.</li><li class=\"vertical-card-list\"><p><em><strong>Sandstorm:</strong></em> Deal <strong>5d6+9</strong> magic damage. Attacks made from beyond Melee range have disadvantage.</p><p></p></li></ul>"
     },
     "Invigoration": {
       "name": "Invigoration",
@@ -463,23 +463,23 @@
     },
     "Astral Projection": {
       "name": "Astral Projection",
-      "description": "<p class=\"Body-Foundation\">Once per long rest, <strong>mark a Stress</strong> to create a projected copy of yourself that can appear anywhere you’ve been before.</p><p class=\"Body-Foundation\">You can see and hear through the projection as though it were you and affect the world as though you were there. A creature investigating the projection can tell it’s of magical origin. This effect lasts until your next rest or your projection takes any damage.</p>"
+      "description": "<p class=\"Body-Foundation\">Once per long rest, <strong>cocher un Stress</strong> to create a projected copy of yourself that can appear anywhere you’ve been before.</p><p class=\"Body-Foundation\">You can see and hear through the projection as though it were you and affect the world as though you were there. A creature investigating the projection can tell it’s of magical origin. This effect lasts until your next rest or your projection takes any damage.</p>"
     },
     "Lead by Example": {
       "name": "Lead by Example",
-      "description": "<p class=\"Body-Foundation\">When you deal damage to an adversary, you can <strong>mark a Stress</strong> and describe how you encourage your allies. The next PC to make an attack against that adversary can clear a Stress or gain a Hope.</p>"
+      "description": "<p class=\"Body-Foundation\">When you deal damage to an adversary, you can <strong>cocher un Stress</strong> and describe how you encourage your allies. The next PC to make an attack against that adversary can clear a Stress or gain a Hope.</p>"
     },
     "Book of Ava": {
       "name": "Book of Ava",
-      "description": "<p class=\"Card-Feature\"><em><strong>Power Push:</strong></em> Make a <strong>Spellcast Roll</strong> against a target within Melee range. On a success, they’re knocked back to Far range and take <strong>d10+2</strong> magic damage using your Proficiency.</p><p class=\"Card-Feature\"><em><strong>Tava’s Armor:</strong></em> <strong>Spend a Hope</strong> to give a target you can touch a +1 bonus to their Armor Score until their next rest or you cast Tava’s Armor again.</p><p class=\"Card-Feature\"><em><strong>Ice Spike:</strong></em> Make a <strong>Spellcast Roll (12)</strong> to summon a large ice spike within Far range. If you use it as a weapon, make the Spellcast Roll against the target’s Difficulty instead. On a success, deal <strong>d6</strong> physical damage using your Proficiency.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Power Push:</strong></em> Effectuez un <strong>Jet d’incantation</strong> against a target within Melee range. On a success, they’re knocked back to Far range and take <strong>d10+2</strong> magic damage using your Proficiency.</p><p class=\"Card-Feature\"><em><strong>Tava’s Armor:</strong></em> <strong>dépenser un Espoir</strong> to give a target you can touch a +1 bonus to their Armor Score until their next rest or you cast Tava’s Armor again.</p><p class=\"Card-Feature\"><em><strong>Ice Spike:</strong></em> Effectuez un <strong>Spellcast Roll (12)</strong> to summon a large ice spike within Far range. If you use it as a weapon, make the Spellcast Roll against the target’s Difficulty instead. On a success, deal <strong>d6</strong> physical damage using your Proficiency.</p>"
     },
     "Cloaking Blast": {
       "name": "Cloaking Blast",
-      "description": "<p class=\"Body-Foundation\">When you make a successful <strong>Spellcast Roll</strong> to cast a different spell, you can <strong>spend a Hope</strong> to become <em>Cloaked</em>. While <em>Cloaked</em>, you remain unseen if you are stationary when an adversary moves to where they would normally see you. When you move into or within an adversary’s line of sight or make an attack, you are no longer <em>Cloaked</em>.</p>"
+      "description": "<p class=\"Body-Foundation\">When you make a successful <strong>Jet d’incantation</strong> to cast a different spell, you can <strong>dépenser un Espoir</strong> to become <em>Cloaked</em>. While <em>Cloaked</em>, you remain unseen if you are stationary when an adversary moves to where they would normally see you. When you move into or within an adversary’s line of sight or make an attack, you are no longer <em>Cloaked</em>.</p>"
     },
     "Words of Discord": {
       "name": "Words of Discord",
-      "description": "<p class=\"Body-Foundation\">Whisper words of discord to an adversary within Melee range and make a <strong>Spellcast Roll (13)</strong>. On a success, the target must mark a Stress and make an attack against another adversary instead of against you or your allies.</p><p class=\"Body-Foundation\">Once this attack is over, the target realizes what happened. The next time you cast Words of Discord on them, gain a −5 penalty to the Spellcast Roll.</p>"
+      "description": "<p class=\"Body-Foundation\">Whisper words of discord to an adversary within Melee range and Effectuez un <strong>Spellcast Roll (13)</strong>. On a success, the target must mark a Stress and make an attack against another adversary instead of against you or your allies.</p><p class=\"Body-Foundation\">Once this attack is over, the target realizes what happened. The next time you cast Words of Discord on them, gain a −5 penalty to the Spellcast Roll.</p>"
     },
     "Adjust Reality": {
       "name": "Adjust Reality",
@@ -487,7 +487,7 @@
     },
     "Enrapture": {
       "name": "Enrapture",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against a target within Close range. On a success, they become temporarily <em>Enraptured</em>. While <em>Enraptured</em>, a target’s attention is fixed on you, narrowing their field of view and drowning out any sound but your voice. Once per rest on a success, you can <strong>mark a Stress</strong> to force the <em>Enraptured</em> target to mark a Stress as well.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> against a target within Close range. On a success, they become temporarily <em>Enraptured</em>. While <em>Enraptured</em>, a target’s attention is fixed on you, narrowing their field of view and drowning out any sound but your voice. Once per rest on a success, you can <strong>cocher un Stress</strong> to force the <em>Enraptured</em> target to mark a Stress as well.</p>"
     },
     "Premonition": {
       "name": "Premonition",
@@ -499,15 +499,15 @@
     },
     "Book of Vagras": {
       "name": "Book of Vagras",
-      "description": "<p class=\"Card-Feature\"><em><strong>Runic Lock:</strong></em> Make a <strong>Spellcast Roll (15)</strong> on an object you’re touching that can close (such as a lock, chest, or box). Once per rest on a success, you can lock the object so it can only be opened by creatures of your choice. Someone with access to magic and an hour of time to study the spell can break it.</p><p class=\"Card-Feature\"><em><strong>Arcane Door:</strong></em> When you have no adversaries within Melee range, make a <strong>Spellcast Roll (13)</strong>. On a success, <strong>spend a Hope</strong> to create a portal from where you are to a point within Far range you can see. It closes once a creature has passed through it.</p><p class=\"Card-Feature\"><em><strong>Reveal:</strong></em> Make a <strong>Spellcast Roll</strong>. If there is anything magically hidden within Close range the roll would succeed against, it is revealed.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Runic Lock:</strong></em> Effectuez un <strong>Spellcast Roll (15)</strong> on an object you’re touching that can close (such as a lock, chest, or box). Once per rest on a success, you can lock the object so it can only be opened by creatures of your choice. Someone with access to magic and an hour of time to study the spell can break it.</p><p class=\"Card-Feature\"><em><strong>Arcane Door:</strong></em> When you have no adversaries within Melee range, Effectuez un <strong>Spellcast Roll (13)</strong>. On a success, <strong>dépenser un Espoir</strong> to create a portal from where you are to a point within Far range you can see. It closes once a creature has passed through it.</p><p class=\"Card-Feature\"><em><strong>Reveal:</strong></em> Effectuez un <strong>Jet d’incantation</strong>. If there is anything magically hidden within Close range the roll would succeed against, it is revealed.</p>"
     },
     "Whirlwind": {
-      "name": "Whirlwind",
-      "description": "<p class=\"Body-Foundation\">When you make a successful attack against a target within Very Close range, you can <strong>spend a Hope</strong> to use the attack against all other targets within Very Close range. All additional adversaries you succeed against with this ability take half damage.</p><p>@Template[type:emanation|range:vc]</p>"
+      "name": "Tourbillon",
+      "description": "<p class=\"Body-Foundation\">Lorsque vous réussissez une attaque contre une cible à Très courte portée, vous pouvez <strong>dépenser un Espoir</strong> pour utiliser l’attaque contre toutes les autres cibles à Très courte portée. Tous les adversaires supplémentaires que vous touchez avec cette capacité subissent la moitié des dégâts.</p><p>@Template[type:emanation|range:vc]</p>"
     },
     "Nature’s Tongue": {
       "name": "Nature’s Tongue",
-      "description": "<p class=\"Body-Foundation\">You can speak the language of the natural world. When you want to speak to the plants and animals around you, make an <strong>Instinct Roll (12)</strong>. On a success, they’ll give you the information they know. On a roll with Fear, their knowledge might be limited or come at a cost.</p><p class=\"Body-Foundation\">Additionally, before you make a Spellcast Roll while within a natural environment, you can <strong>spend a Hope</strong> to gain a +2 bonus to the roll.</p>"
+      "description": "<p class=\"Body-Foundation\">You can speak the language of the natural world. When you want to speak to the plants and animals around you, make an <strong>Instinct Roll (12)</strong>. On a success, they’ll give you the information they know. On a roll with Fear, their knowledge might be limited or come at a cost.</p><p class=\"Body-Foundation\">Additionally, before you make a Spellcast Roll while within a natural environment, you can <strong>dépenser un Espoir</strong> to gain a +2 bonus to the roll.</p>"
     },
     "Cruel Precision": {
       "name": "Cruel Precision",
@@ -515,11 +515,11 @@
     },
     "Book of Korvax": {
       "name": "Book of Korvax",
-      "description": "<p class=\"Card-Feature\"><em><strong>Levitation:</strong></em> Make a <strong>Spellcast Roll</strong> to temporarily lift a target you can see up into the air and move them within Close range of their original position.</p><p class=\"Card-Feature\"><em><strong>Recant:</strong></em> <strong>Spend a Hope</strong> to force a target within Melee range to make a Reaction Roll (15). On a failure, they forget the last minute of your conversation.</p><p class=\"Card-Feature\"><em><strong>Rune Circle:</strong></em> <strong>Mark a Stress</strong> to create a temporary magical circle on the ground where you stand. All adversaries within Melee range, or who enter Melee range, take <strong>2d12+4</strong> magic damage and are knocked back to Very Close range.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Levitation:</strong></em> Effectuez un <strong>Jet d’incantation</strong> to temporarily lift a target you can see up into the air and move them within Close range of their original position.</p><p class=\"Card-Feature\"><em><strong>Recant:</strong></em> <strong>dépenser un Espoir</strong> to force a target within Melee range to make a Reaction Roll (15). On a failure, they forget the last minute of your conversation.</p><p class=\"Card-Feature\"><em><strong>Rune Circle:</strong></em> <strong>cocher un Stress</strong> to create a temporary magical circle on the ground where you stand. All adversaries within Melee range, or who enter Melee range, take <strong>2d12+4</strong> magic damage and are knocked back to Very Close range.</p>"
     },
     "Inspirational Words": {
-      "name": "Inspirational Words",
-      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Your speech is imbued with power. After a long rest, place a number of tokens on this card equal to your Presence. When you speak with an ally, you can spend a token from this card to give them one benefit from the following options:</p><ul><li class=\"vertical-card-list-found\"><p>Your ally clears a Stress.</p></li><li class=\"vertical-card-list-found\"><p>Your ally clears a Hit Point.</p></li><li class=\"vertical-card-list-found\"><p>Your ally gains a Hope.</p></li></ul><p class=\"Body-Foundation\">When you take a long rest, clear all unspent tokens.</p>"
+      "name": "Paroles inspirantes",
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Votre discours est imprégné de puissance. Après un long repos, placez sur cette carte un nombre de jetons égal à votre Présence. Lorsque vous parlez à un allié, vous pouvez dépenser un jeton de cette carte pour lui donner un avantage parmi les options suivantes :</p><ul><li class=\"vertical-card-list-found\"><p>Votre allié enlève un Stress.</p></li><li class=\"vertical-card-list-found\"><p>Votre allié récupère un point de vie.</p></li><li class=\"vertical-card-list-found\"><p>Votre allié gagne un Espoir.</p></li></ul><p class=\"Body-Foundation\">Lorsque vous prenez un long repos, rangez tous les jetons non dépensés.</p>"
     },
     "Armorer": {
       "name": "Armorer",
@@ -527,11 +527,11 @@
     },
     "Mass Disguise": {
       "name": "Mass Disguise",
-      "description": "<p class=\"Body-Foundation\">When you have a few minutes of silence to focus, you can <strong>mark a Stress</strong> to change the appearance of all willing creatures within Close range. Their new forms must share a general body structure and size, and can be somebody or something you’ve seen before or entirely fabricated. A disguised creature has advantage on Presence Rolls to avoid scrutiny.</p><p class=\"Body-Foundation\">Activate a Countdown (8). It ticks down as a consequence the GM chooses. When it triggers, the disguise drops.</p>"
+      "description": "<p class=\"Body-Foundation\">When you have a few minutes of silence to focus, you can <strong>cocher un Stress</strong> to change the appearance of all willing creatures within Close range. Their new forms must share a general body structure and size, and can be somebody or something you’ve seen before or entirely fabricated. A disguised creature has advantage on Presence Rolls to avoid scrutiny.</p><p class=\"Body-Foundation\">Activate a Countdown (8). It ticks down as a consequence the GM chooses. When it triggers, the disguise drops.</p>"
     },
     "Shape Material": {
       "name": "Shape Material",
-      "description": "<p class=\"Body-Foundation\"><strong>Spend a Hope</strong> to shape a section of natural material you’re touching (such as stone, ice, or wood) to suit your purpose. The area of the material can be no larger than you. For example, you can form a rudimentary tool or create a door.</p><p class=\"Body-Foundation\">You can only affect the material within Close range of where you’re touching it.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> to shape a section of natural material you’re touching (such as stone, ice, or wood) to suit your purpose. The area of the material can be no larger than you. For example, you can form a rudimentary tool or create a door.</p><p class=\"Body-Foundation\">You can only affect the material within Close range of where you’re touching it.</p>"
     },
     "Deft Maneuvers": {
       "name": "Deft Maneuvers",
@@ -539,11 +539,11 @@
     },
     "Book of Illiat": {
       "name": "Book of Illiat",
-      "description": "<p class=\"Card-Feature\"><em><strong>Slumber:</strong></em> Make a <strong>Spellcast Roll</strong> against a target within Very Close range. On a success, they’re <em>Asleep</em> until they take damage or the GM spends a <strong>Fear</strong> on their turn to clear this condition.</p><p class=\"Card-Feature\"><em><strong>Arcane Barrage:</strong></em> Once per rest, <strong>spend any number of Hope</strong> and shoot magical projectiles that strike a target of your choice within Close range. Roll a number of <strong>d6s</strong> equal to the Hope spent and deal that much magic damage to the target.</p><p class=\"Card-Feature\"><em><strong>Telepathy:</strong></em> <strong>Spend a Hope</strong> to open a line of mental communication with one target you can see. This connection lasts until your next rest or you cast Telepathy again.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Slumber:</strong></em> Effectuez un <strong>Jet d’incantation</strong> against a target within Very Close range. On a success, they’re <em>Asleep</em> until they take damage or the GM spends a <strong>Fear</strong> on their turn to clear this condition.</p><p class=\"Card-Feature\"><em><strong>Arcane Barrage:</strong></em> Once per rest, <strong>spend any number of Hope</strong> and shoot magical projectiles that strike a target of your choice within Close range. Roll a number of <strong>d6s</strong> equal to the Hope spent and deal that much magic damage to the target.</p><p class=\"Card-Feature\"><em><strong>Telepathy:</strong></em> <strong>dépenser un Espoir</strong> to open a line of mental communication with one target you can see. This connection lasts until your next rest or you cast Telepathy again.</p>"
     },
     "Book of Sitil": {
       "name": "Book of Sitil",
-      "description": "<p class=\"Card-Feature\"><em><strong>Adjust Appearance:</strong></em> You magically shift your appearance and clothing to avoid recognition.</p><p class=\"Card-Feature\"><em><strong>Parallela:</strong></em><strong> Spend 2 Hope</strong> to cast this spell on yourself or an ally within Close range. The next time the target makes an attack, they can hit an additional target within range that their attack roll would succeed against. You can only hold this spell on one creature at a time.</p><p class=\"Card-Feature\"><em><strong>Illusion:</strong></em> Make a <strong>Spellcast Roll (14)</strong>. On a success, create a temporary visual illusion no larger than you within Close range that lasts for as long as you look at it. It holds up to scrutiny until an observer is within Melee range.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Adjust Appearance:</strong></em> You magically shift your appearance and clothing to avoid recognition.</p><p class=\"Card-Feature\"><em><strong>Parallela:</strong></em><strong> Spend 2 Hope</strong> to cast this spell on yourself or an ally within Close range. The next time the target makes an attack, they can hit an additional target within range that their attack roll would succeed against. You can only hold this spell on one creature at a time.</p><p class=\"Card-Feature\"><em><strong>Illusion:</strong></em> Effectuez un <strong>Spellcast Roll (14)</strong>. On a success, create a temporary visual illusion no larger than you within Close range that lasts for as long as you look at it. It holds up to scrutiny until an observer is within Melee range.</p>"
     },
     "Spellcharge": {
       "name": "Spellcharge",
@@ -551,7 +551,7 @@
     },
     "Redirect": {
       "name": "Redirect",
-      "description": "<p class=\"Body-Foundation\">When an attack made against you from beyond Melee range fails, roll a number of <strong>d6s</strong> equal to your Proficiency. If any roll a 6, you can <strong>mark a Stress</strong> to redirect the attack to damage an adversary within Very Close range instead.</p>"
+      "description": "<p class=\"Body-Foundation\">When an attack made against you from beyond Melee range fails, roll a number of <strong>d6s</strong> equal to your Proficiency. If any roll a 6, you can <strong>cocher un Stress</strong> to redirect the attack to damage an adversary within Very Close range instead.</p>"
     },
     "Second Wind": {
       "name": "Second Wind",
@@ -559,35 +559,35 @@
     },
     "Book of Homet": {
       "name": "Book of Homet",
-      "description": "<p class=\"Card-Feature\"><em><strong>Pass Through:</strong></em> Make a <strong>Spellcast Roll (13)</strong>. Once per rest on a success, you and all creatures touching you can pass through a wall or door within Close range. The effect ends once everyone is on the other side.</p><p class=\"Card-Feature\"><em><strong>Plane Gate:</strong></em> Make a <strong>Spellcast Roll (14)</strong>. Once per long rest on a success, open a gateway to a location in another dimension or plane of existence you’ve been to before. This gateway lasts until your next rest.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Pass Through:</strong></em> Effectuez un <strong>Spellcast Roll (13)</strong>. Once per rest on a success, you and all creatures touching you can pass through a wall or door within Close range. The effect ends once everyone is on the other side.</p><p class=\"Card-Feature\"><em><strong>Plane Gate:</strong></em> Effectuez un <strong>Spellcast Roll (14)</strong>. Once per long rest on a success, open a gateway to a location in another dimension or plane of existence you’ve been to before. This gateway lasts until your next rest.</p>"
     },
     "Veil of Night": {
       "name": "Veil of Night",
-      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Spellcast Roll</strong></tooltip><strong> (13)</strong>. On a success, you can create a temporary curtain of darkness between two points within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">Far</tooltip> range. Only you can see through this darkness. You’re considered <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hidden\" nexus=\"daggerheart\"><em>Hidden</em></tooltip> to adversaries on the other side of the veil, and you have <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"advantage-and-disadvantage\" nexus=\"daggerheart\">advantage</tooltip> on attacks you make through the darkness. The veil remains until you cast another spell.</p></p>"
+      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’incantation</strong></tooltip><strong> (13)</strong>. On a success, you can create a temporary curtain of darkness between two points within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">Far</tooltip> range. Only you can see through this darkness. You’re considered <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hidden\" nexus=\"daggerheart\"><em>Hidden</em></tooltip> to adversaries on the other side of the veil, and you have <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"advantage-and-disadvantage\" nexus=\"daggerheart\">advantage</tooltip> on attacks you make through the darkness. The veil remains until you cast another spell.</p></p>"
     },
     "Sensory Projection": {
       "name": "Sensory Projection",
-      "description": "<p><p class=\"Body-Foundation\">Once per rest, make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Spellcast Roll</strong></tooltip><strong> (15)</strong>. On a success, drop into a vision that lets you clearly see and hear any place you have been before as though you are standing there in this moment. You can move freely in this vision and are not constrained by the physics or impediments of a physical body. This spell cannot be detected by mundane or magical means. You drop out of this vision upon taking damage or casting another spell.</p></p>"
+      "description": "<p><p class=\"Body-Foundation\">Once per rest, make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’incantation</strong></tooltip><strong> (15)</strong>. On a success, drop into a vision that lets you clearly see and hear any place you have been before as though you are standing there in this moment. You can move freely in this vision and are not constrained by the physics or impediments of a physical body. This spell cannot be detected by mundane or magical means. You drop out of this vision upon taking damage or casting another spell.</p></p>"
     },
     "Recovery": {
       "name": "Recovery",
-      "description": "<p class=\"Body-Foundation\">During a short rest, you can choose a long rest downtime move instead. You can <strong>spend a Hope</strong> to let an ally do the same.</p>"
+      "description": "<p class=\"Body-Foundation\">During a short rest, you can choose a long rest downtime move instead. You can <strong>dépenser un Espoir</strong> to let an ally do the same.</p>"
     },
     "Hush": {
       "name": "Hush",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against a target within Close range. On a success, <strong>spend a Hope</strong> to conjure suppressive magic around the target that encompasses everything within Very Close range of them and follows them as they move.</p><p class=\"Body-Foundation\">The target and anything within the area is <em>Silenced </em>until the GM spends a Fear on their turn to clear this condition, you cast Hush again, or you take Major damage. While <em>Silenced</em>, they can’t make noise and can’t cast spells.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> against a target within Close range. On a success, <strong>dépenser un Espoir</strong> to conjure suppressive magic around the target that encompasses everything within Very Close range of them and follows them as they move.</p><p class=\"Body-Foundation\">The target and anything within the area is <em>Silenced </em>until the GM spends a Fear on their turn to clear this condition, you cast Hush again, or you take Major damage. While <em>Silenced</em>, they can’t make noise and can’t cast spells.</p>"
     },
     "Falling Sky": {
       "name": "Falling Sky",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against all adversaries within Far range. <strong>Mark any number of Stress</strong> to make shards of arcana rain down from above. Targets you succeed against take <strong>1d20+2</strong> magic damage for each Stress marked.</p><p>@Template[type:emanation|range:f]</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> against all adversaries within Far range. <strong>Mark any number of Stress</strong> to make shards of arcana rain down from above. Targets you succeed against take <strong>1d20+2</strong> magic damage for each Stress marked.</p><p>@Template[type:emanation|range:f]</p>"
     },
     "Overwhelming Aura": {
       "name": "Overwhelming Aura",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (15)</strong> to magically empower your aura. On a success, <strong>spend 2 Hope</strong> to make your Presence equal to your Spellcast trait until your next long rest.</p><p class=\"Body-Foundation\">While this spell is active, an adversary must mark a Stress when they target you with an attack.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (15)</strong> to magically empower your aura. On a success, <strong>spend 2 Hope</strong> to make your Presence equal to your Spellcast trait until your next long rest.</p><p class=\"Body-Foundation\">While this spell is active, an adversary must mark a Stress when they target you with an attack.</p>"
     },
     "Specter of the Dark": {
       "name": "Specter of the Dark",
-      "description": "<p class=\"Body-Foundation\"><strong>Mark a Stress</strong> to become <em>Spectral </em>until you make an action roll targeting another creature. While <em>Spectral</em>, you’re immune to physical damage and can float and pass through solid objects. Other creatures can still see you while you’re in this form.</p>"
+      "description": "<p class=\"Body-Foundation\"><strong>cocher un Stress</strong> to become <em>Spectral </em>until you make an action roll targeting another creature. While <em>Spectral</em>, you’re immune to physical damage and can float and pass through solid objects. Other creatures can still see you while you’re in this form.</p>"
     },
     "Reassurance": {
       "name": "Reassurance",
@@ -607,19 +607,19 @@
     },
     "Hold the Line": {
       "name": "Hold the Line",
-      "description": "<p class=\"Body-Foundation\">Describe the defensive stance you take and <strong>spend a Hope</strong>. If an adversary moves within Very Close range, they’re pulled into Melee range and <em>Restrained.</em></p><p class=\"Body-Foundation\">This condition lasts until you move or fail a roll with Fear, or the GM spends 2 Fear on their turn to clear it.</p>"
+      "description": "<p class=\"Body-Foundation\">Describe the defensive stance you take and <strong>dépenser un Espoir</strong>. If an adversary moves within Very Close range, they’re pulled into Melee range and <em>Restrained.</em></p><p class=\"Body-Foundation\">This condition lasts until you move or fail a roll with Fear, or the GM spends 2 Fear on their turn to clear it.</p>"
     },
     "Shadowbind": {
       "name": "Shadowbind",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against all adversaries within Very Close range. Targets you succeed against are temporarily <em>Restrained</em> as their shadow binds them in place.</p><p>@Template[type:emanation|range:vc]</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> against all adversaries within Very Close range. Targets you succeed against are temporarily <em>Restrained</em> as their shadow binds them in place.</p><p>@Template[type:emanation|range:vc]</p>"
     },
     "Disintegration Wave": {
       "name": "Disintegration Wave",
-      "description": "<p class=\"Body\">Make a <strong>Spellcast Roll (18)</strong>. Once per long rest on a success, the GM tells you which adversaries within Far range have a Difficulty of 18 or lower. <strong>Mark a Stress</strong> for each one you wish to hit with this spell. They are killed and can’t come back to life by any means.</p>"
+      "description": "<p class=\"Body\">Effectuez un <strong>Spellcast Roll (18)</strong>. Once per long rest on a success, the GM tells you which adversaries within Far range have a Difficulty of 18 or lower. <strong>cocher un Stress</strong> for each one you wish to hit with this spell. They are killed and can’t come back to life by any means.</p>"
     },
     "Encore": {
       "name": "Encore",
-      "description": "<p><p class=\"Body-Foundation\">When an ally within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">Close</tooltip> range deals damage to an adversary, you can make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Spellcast Roll</strong></tooltip> against that same target. On a success, you deal the same damage to the target that your ally dealt. If your Spellcast Roll succeeds with <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"fear\" nexus=\"daggerheart\">Fear</tooltip>, place this card in your <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">vault</tooltip>.</p></p>"
+      "description": "<p><p class=\"Body-Foundation\">When an ally within <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">Close</tooltip> range deals damage to an adversary, you can make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’incantation</strong></tooltip> against that same target. On a success, you deal the same damage to the target that your ally dealt. If your Spellcast Roll succeeds with <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"fear\" nexus=\"daggerheart\">Fear</tooltip>, place this card in your <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">vault</tooltip>.</p></p>"
     },
     "Bare Bones": {
       "name": "Bare Bones",
@@ -627,11 +627,11 @@
     },
     "Zone of Protection": {
       "name": "Zone of Protection",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll (16)</strong>. Once per long rest on a success, choose a point within Far range and create a visible zone of protection there for all allies within Very Close range of that point. When you do, place a <strong>d6</strong> on this card with the 1 value facing up. When an ally in this zone takes damage, they reduce it by the die’s value. You then increase the die’s value by one. When the die’s value would exceed 6, this effect ends.</p><p><span style=\"color:oklab(0.952331 0.000418991 -0.00125992);font-family:'gg mono', 'Source Code Pro', Consolas, 'Andale Mono WT', 'Andale Mono', 'Lucida Console', 'Lucida Sans Typewriter', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Liberation Mono', 'Nimbus Mono L', Monaco, 'Courier New', Courier, monospace;font-size:13.6px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:left;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:pre-wrap;background-color:oklab(0.57738 0.0140701 -0.208587 / 0.0784314);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">@Template[type:emanation|range:vc]</span></p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Spellcast Roll (16)</strong>. Once per long rest on a success, choose a point within Far range and create a visible zone of protection there for all allies within Very Close range of that point. When you do, place a <strong>d6</strong> on this card with the 1 value facing up. When an ally in this zone takes damage, they reduce it by the die’s value. You then increase the die’s value by one. When the die’s value would exceed 6, this effect ends.</p><p><span style=\"color:oklab(0.952331 0.000418991 -0.00125992);font-family:'gg mono', 'Source Code Pro', Consolas, 'Andale Mono WT', 'Andale Mono', 'Lucida Console', 'Lucida Sans Typewriter', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Liberation Mono', 'Nimbus Mono L', Monaco, 'Courier New', Courier, monospace;font-size:13.6px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:left;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:pre-wrap;background-color:oklab(0.57738 0.0140701 -0.208587 / 0.0784314);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">@Template[type:emanation|range:vc]</span></p>"
     },
     "Stunning Sunlight": {
       "name": "Stunning Sunlight",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> to unleash powerful rays of burning sunlight against all adversaries in front of you within Far range. On a success, <strong>spend any number of Hope</strong> and force that many targets you succeeded against to make a Reaction Roll (14).</p><p class=\"Body-Foundation\">Targets who succeed take <strong>3d20+3</strong> magic damage. Targets who fail take <strong>4d20+5</strong> magic damage and are temporarily <em>Stunned</em>. While <em>Stunned</em>, they can’t use reactions and can’t take any other actions until they clear this condition.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> to unleash powerful rays of burning sunlight against all adversaries in front of you within Far range. On a success, <strong>spend any number of Hope</strong> and force that many targets you succeeded against to make a Reaction Roll (14).</p><p class=\"Body-Foundation\">Targets who succeed take <strong>3d20+3</strong> magic damage. Targets who fail take <strong>4d20+5</strong> magic damage and are temporarily <em>Stunned</em>. While <em>Stunned</em>, they can’t use reactions and can’t take any other actions until they clear this condition.</p>"
     },
     "Safe Haven": {
       "name": "Safe Haven",
@@ -639,15 +639,15 @@
     },
     "Towering Stalk": {
       "name": "Towering Stalk",
-      "description": "<p class=\"Body-Foundation\">Once per rest, you can conjure a thick, twisting stalk within Close range that can be easily climbed. Its height can grow up to Far range.</p><p class=\"Body-Foundation\"><strong>Mark a Stress</strong> to use this spell as an attack. Make a <strong>Spellcast Roll</strong> against an adversary or group of adversaries within Close range. The erupting stalk lifts targets you succeed against into the air and drops them, dealing <strong>d8</strong> physical damage using your Proficiency.</p>"
+      "description": "<p class=\"Body-Foundation\">Once per rest, you can conjure a thick, twisting stalk within Close range that can be easily climbed. Its height can grow up to Far range.</p><p class=\"Body-Foundation\"><strong>Cocher un Stress</strong> to use this spell as an attack. Effectuez un <strong>Jet d’incantation</strong> against an adversary or group of adversaries within Close range. The erupting stalk lifts targets you succeed against into the air and drops them, dealing <strong>d8</strong> physical damage using your Proficiency.</p>"
     },
     "Glancing Blow": {
       "name": "Glancing Blow",
-      "description": "<p class=\"Body-Foundation\">When you fail an attack, you can <strong>mark a Stress</strong> to deal weapon damage using half your Proficiency.</p>"
+      "description": "<p class=\"Body-Foundation\">When you fail an attack, you can <strong>cocher un Stress</strong> to deal weapon damage using half your Proficiency.</p>"
     },
     "Unleash Chaos": {
-      "name": "Unleash Chaos",
-      "description": "<p class=\"Body-Foundation\">At the beginning of a session, place a number of tokens equal to your Spellcast trait on this card.</p><p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against a target within Far range and spend any number of tokens to channel raw energy from within yourself to unleash against them. On a success, roll a number of<strong> d10s</strong> equal to the tokens you spent and deal that much magic damage to the target. <strong>Mark a Stress</strong> to replenish this card with tokens (up to your Spellcast trait).</p><p class=\"Body-Foundation\">At the end of each session, clear all unspent tokens.</p>"
+      "name": "Déchaîner le chaos",
+      "description": "<p class=\"Body-Foundation\">Au début d’une session, placez sur cette carte un nombre de jetons égal à votre Trait d’incantation.</p><p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> contre une cible à Longue portée et dépensez n’importe quel nombre de jetons pour canaliser l’énergie enfouie en vous et la déchaîner contre elle. Sur un succès, lancez un nombre de <strong>d10</strong> égal au nombre de jetons que vous avez dépensés et infligez tout autant de dégâts magiques à la cible. <strong>Cocher un Stress</strong> pour refaire le plein de jetons sur cette carte (sans dépasser un montant égal à votre Trait d’incantation).</p><p class=\"Body-Foundation\">À la fin de chaque session, rangez tous les jetons non dépensés.</p>"
     },
     "Rise Up": {
       "name": "Rise Up",
@@ -655,7 +655,7 @@
     },
     "Thorn Skin": {
       "name": "Thorn Skin",
-      "description": "<p class=\"Body-Foundation\">Once per rest, <strong>spend a Hope</strong> to sprout thorns all over your body. When you do, place a number of tokens equal to your Spellcast trait on this card. When you take damage, you can spend any number of tokens to roll that number of <strong>d6s</strong>. Add the results together and reduce the incoming damage by that amount. If you’re within Melee range of the attacker, deal that amount of damage back to them.</p><p class=\"Body-Foundation\">When you take a rest, clear all unspent tokens.</p>"
+      "description": "<p class=\"Body-Foundation\">Once per rest, <strong>dépenser un Espoir</strong> to sprout thorns all over your body. When you do, place a number of tokens equal to your Spellcast trait on this card. When you take damage, you can spend any number of tokens to roll that number of <strong>d6s</strong>. Add the results together and reduce the incoming damage by that amount. If you’re within Melee range of the attacker, deal that amount of damage back to them.</p><p class=\"Body-Foundation\">When you take a rest, clear all unspent tokens.</p>"
     },
     "Fortified Armor": {
       "name": "Fortified Armor",
@@ -663,7 +663,7 @@
     },
     "Book of Exota": {
       "name": "Book of Exota",
-      "description": "<p class=\"Card-Feature\"><em><strong>Repudiate:</strong></em> You can interrupt a magical effect taking place. Make a reaction roll using your Spellcast trait. Once per rest on a success, the effect stops and any consequences are avoided.</p><p class=\"Card-Feature\"><em><strong>Create Construct:</strong></em> <strong>Spend a Hope</strong> to choose a group of objects around you and create an animated construct from them that obeys basic commands. Make a <strong>Spellcast Roll</strong> to command them to take action. When necessary, they share your Evasion and traits and their attacks deal <strong>2d10+3</strong> physical damage. You can only maintain one construct at a time, and they fall apart when they take any amount of damage.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Repudiate:</strong></em> You can interrupt a magical effect taking place. Make a reaction roll using your Spellcast trait. Once per rest on a success, the effect stops and any consequences are avoided.</p><p class=\"Card-Feature\"><em><strong>Create Construct:</strong></em> <strong>dépenser un Espoir</strong> to choose a group of objects around you and create an animated construct from them that obeys basic commands. Effectuez un <strong>Jet d’incantation</strong> to command them to take action. When necessary, they share your Evasion and traits and their attacks deal <strong>2d10+3</strong> physical damage. You can only maintain one construct at a time, and they fall apart when they take any amount of damage.</p>"
     },
     "Rousing Strike": {
       "name": "Rousing Strike",
@@ -671,15 +671,15 @@
     },
     "Corrosive Projectile": {
       "name": "Corrosive Projectile",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against a target within Far range. On a success, deal <strong>d6+4</strong> magic damage using your Proficiency. Additionally, <strong>mark 2 or more Stress</strong> to make them permanently <em>Corroded</em>. While a target is <em>Corroded</em>, they gain a −1 penalty to their Difficulty for every 2 Stress you spent. This condition can stack.</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> contre une cible à Longue portée. On a success, deal <strong>d6+4</strong> magic damage using your Proficiency. Additionally, <strong>mark 2 or more Stress</strong> to make them permanently <em>Corroded</em>. While a target is <em>Corroded</em>, they gain a −1 penalty to their Difficulty for every 2 Stress you spent. This condition can stack.</p>"
     },
     "Vicious Entangle": {
-      "name": "Vicious Entangle",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against a target within Far range. On a success, roots and vines reach out from the ground, dealing <strong>1d8+1</strong> physical damage and temporarily <em>Restraining</em> the target.</p><p class=\"Body-Foundation\">Additionally on a success, you can <strong>spend a Hope</strong> to temporarily <em>Restrain</em> another adversary within Very Close range of your target.</p>"
+      "name": "Enchevêtrement vicieux",
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> contre une cible à Longue portée. En cas de succès, des racines et des lianes sortent du sol, infligeant <strong>1d8+1</strong> dégâts physiques et <em>Bloquant</em> temporairement la cible.</p><p class=\"Body-Foundation\">De plus, en cas de succès, vous pouvez <strong>dépenser un Espoir</strong> pour <em>Bloquer</em> temporairement un autre adversaire à Très courte de votre cible.</p>"
     },
     "Conjure Swarm": {
       "name": "Conjure Swarm",
-      "description": "<p class=\"Card-Feature\"><em><strong>Tekaira Armored Beetles:</strong></em> <strong>Mark a Stress</strong> to conjure armored beetles that encircle you. When you next take damage, reduce the severity by one threshold. You can <strong>spend a Hope</strong> to keep the beetles conjured after taking damage.</p><p class=\"Card-Feature\"><em><strong>Fire Flies:</strong></em> Make a <strong>Spellcast Roll</strong> against all adversaries within Close range. <strong>Spend a Hope</strong> to deal <strong>2d8+3</strong> magic damage to targets you succeeded against.</p>"
+      "description": "<p class=\"Card-Feature\"><em><strong>Tekaira Armored Beetles:</strong></em> <strong>cocher un Stress</strong> to conjure armored beetles that encircle you. When you next take damage, reduce the severity by one threshold. You can <strong>dépenser un Espoir</strong> to keep the beetles conjured after taking damage.</p><p class=\"Card-Feature\"><em><strong>Fire Flies:</strong></em> Effectuez un <strong>Jet d’incantation</strong> against all adversaries within Close range. <strong>dépenser un Espoir</strong> to deal <strong>2d8+3</strong> magic damage to targets you succeeded against.</p>"
     },
     "Shield Aura": {
       "name": "Shield Aura",
@@ -707,27 +707,27 @@
     },
     "Endless Charisma": {
       "name": "Endless Charisma",
-      "description": "<p class=\"Body-Foundation\">After you make an action roll to persuade, lie, or garner favor, you can <strong>spend a Hope</strong> to reroll the Hope or Fear Die.</p>"
+      "description": "<p class=\"Body-Foundation\">After you make an action roll to persuade, lie, or garner favor, you can <strong>dépenser un Espoir</strong> to reroll the Hope or Fear Die.</p>"
     },
     "Rapid Riposte": {
       "name": "Rapid Riposte",
-      "description": "<p class=\"Body-Foundation\">When an attack made against you from within Melee range fails, you can <strong>mark a Stress</strong> and seize the opportunity to deal the weapon damage of one of your active weapons to the attacker.</p>"
+      "description": "<p class=\"Body-Foundation\">When an attack made against you from within Melee range fails, you can <strong>cocher un Stress</strong> and seize the opportunity to deal the weapon damage of one of your active weapons to the attacker.</p>"
     },
     "Bold Presence": {
       "name": "Bold Presence",
-      "description": "<p class=\"Body-Foundation\">When you make a Presence Roll, you can <strong>spend a Hope</strong> to add your Strength to the roll.</p><p class=\"Body-Foundation\">Additionally, once per rest when you would gain a condition, you can describe how your bold presence aids you in the situation and avoid gaining the condition.</p>"
+      "description": "<p class=\"Body-Foundation\">When you make a Presence Roll, you can <strong>dépenser un Espoir</strong> to add your Strength to the roll.</p><p class=\"Body-Foundation\">Additionally, once per rest when you would gain a condition, you can describe how your bold presence aids you in the situation and avoid gaining the condition.</p>"
     },
     "Midnight-Touched": {
       "name": "Midnight-Touched",
-      "description": "<p class=\"Body-Foundation\">When 4 or more of the domain cards in your loadout are from the Midnight domain, gain the following benefits:</p><ul><li class=\"vertical-card-list-found\"><p>Once per rest, when you have 0 Hope and the GM would gain a Fear, you can gain a Hope instead.</p></li><li class=\"vertical-card-list-found\"><p>When you make a successful attack, you can <strong>mark a Stress</strong> to add the result of your Fear Die to your damage roll.</p></li></ul>"
+      "description": "<p class=\"Body-Foundation\">When 4 or more of the domain cards in your loadout are from the Midnight domain, gain the following benefits:</p><ul><li class=\"vertical-card-list-found\"><p>Once per rest, when you have 0 Hope and the GM would gain a Fear, you can gain a Hope instead.</p></li><li class=\"vertical-card-list-found\"><p>When you make a successful attack, you can <strong>cocher un Stress</strong> to add the result of your Fear Die to your damage roll.</p></li></ul>"
     },
     "Mass Enrapture": {
       "name": "Mass Enrapture",
-      "description": "<p class=\"Body-Foundation\">Make a <strong>Spellcast Roll</strong> against all targets within Far range. Targets you succeed against become temporarily <em>Enraptured</em>. While <em>Enraptured</em>, a target’s attention is fixed on you, narrowing their field of view and drowning out any sound but your voice. <strong>Mark a Stress</strong> to force all <em>Enraptured</em> targets to mark a Stress, ending this spell.</p><p>@Template[type:emanation|range:f]</p>"
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’incantation</strong> against all targets within Far range. Targets you succeed against become temporarily <em>Enraptured</em>. While <em>Enraptured</em>, a target’s attention is fixed on you, narrowing their field of view and drowning out any sound but your voice. <strong>cocher un Stress</strong> to force all <em>Enraptured</em> targets to mark a Stress, ending this spell.</p><p>@Template[type:emanation|range:f]</p>"
     },
     "Rift Walker": {
       "name": "Rift Walker",
-      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Make a <strong>Spellcast Roll (15)</strong>. On a success, you place an arcane marking on the ground where you currently stand. The next time you successfully cast Rift Walker, a rift in space opens up, providing safe passage back to the exact spot where the marking was placed. This rift stays open until you choose to close it or you cast another spell.</p><p class=\"Body-Foundation-No-BOLDITALIC\">You can drop the spell at any time to cast Rift Walker again and place the marking somewhere new.</p>"
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Effectuez un <strong>Spellcast Roll (15)</strong>. On a success, you place an arcane marking on the ground where you currently stand. The next time you successfully cast Rift Walker, a rift in space opens up, providing safe passage back to the exact spot where the marking was placed. This rift stays open until you choose to close it or you cast another spell.</p><p class=\"Body-Foundation-No-BOLDITALIC\">You can drop the spell at any time to cast Rift Walker again and place the marking somewhere new.</p>"
     },
     "Floating Eye": {
       "name": "Floating Eye",
@@ -735,23 +735,23 @@
     },
     "Versatile Fighter": {
       "name": "Versatile Fighter",
-      "description": "<p class=\"Body-Foundation\">You can use a different character trait for an equipped weapon, rather than the trait the weapon calls for.</p><p class=\"Body-Foundation\">When you deal damage, you can <strong>mark a Stress</strong> to use the maximum result of one of your damage dice instead of rolling it.</p>"
+      "description": "<p class=\"Body-Foundation\">You can use a different character trait for an equipped weapon, rather than the trait the weapon calls for.</p><p class=\"Body-Foundation\">When you deal damage, you can <strong>cocher un Stress</strong> to use the maximum result of one of your damage dice instead of rolling it.</p>"
     },
     "Restoration": {
       "name": "Restoration",
-      "description": "<p class=\"Body-Foundation\">After a long rest, place a number of tokens equal to your Spellcast trait on this card. Touch a creature and spend any number of tokens to clear 2 Hit Points or 2 Stress for each token spent.</p><p class=\"Body-Foundation\">You can also spend a token from this card when touching a creature to clear the <em>Vulnerable</em> condition or heal a physical or magical ailment (the GM might require additional tokens depending on the strength of the ailment).</p><p class=\"Body-Foundation\">When you take a long rest, clear all unspent tokens.</p>"
+      "description": "<p class=\"Body-Foundation\">After a long rest, place a number of tokens equal to your Spellcast trait on this card. Touch a creature and spend any number of tokens to clear 2 Hit Points or 2 Stress for each token spent.</p><p class=\"Body-Foundation\">You can also spend a token from this card when touching a creature to clear the <em>Vulnérable</em> condition or heal a physical or magical ailment (the GM might require additional tokens depending on the strength of the ailment).</p><p class=\"Body-Foundation\">When you take a long rest, clear all unspent tokens.</p>"
     },
     "Death Grip": {
       "name": "Death Grip",
-      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Make a <strong>Spellcast Roll</strong> against a target within Close range and choose one of the following options:</p><ul><li class=\"vertical-card-list\"><p>You pull the target into Melee range or pull yourself into Melee range of them.</p></li><li class=\"vertical-card-list\"><p>You constrict the target and force them to mark 2 Stress.</p></li><li class=\"vertical-card-list\"><p>All adversaries between you and the target must succeed on a Reaction Roll (13) or be hit by vines, taking <strong>3d6+2</strong> physical damage.</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">On a success, vines reach out from your hands, causing the chosen effect and temporarily <em>Restraining</em> the target.</p>"
+      "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Effectuez un <strong>Jet d’incantation</strong> against a target within Close range and choose one of the following options:</p><ul><li class=\"vertical-card-list\"><p>You pull the target into Melee range or pull yourself into Melee range of them.</p></li><li class=\"vertical-card-list\"><p>You constrict the target and force them to mark 2 Stress.</p></li><li class=\"vertical-card-list\"><p>All adversaries between you and the target must succeed on a Reaction Roll (13) or be hit by vines, taking <strong>3d6+2</strong> physical damage.</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">On a success, vines reach out from your hands, causing the chosen effect and temporarily <em>Bloquant</em> the target.</p>"
     },
     "Deathrun": {
       "name": "Deathrun",
       "description": "<p class=\"Body-Foundation\"><strong>Spend 3 Hope</strong> to run a straight path through the battlefield to a point within Far range, making an attack against all adversaries within your weapon’s range along that path. Choose the order in which you deal damage to the targets you succeeded against. For the first, roll your weapon damage with a +1 bonus to your Proficiency. Then remove a die from your damage roll and deal the remaining damage to the next target. Continue to remove a die for each subsequent target until you have no more damage dice or adversaries.</p><p class=\"Body-Foundation\">You can’t target the same adversary more than once per attack.</p>"
     },
     "Not Good Enough": {
-      "name": "Not Good Enough",
-      "description": "<p><p class=\"Body-Foundation\">When you roll your damage dice, you can reroll any 1s or 2s.</p></p>"
+      "name": "Pas assez bon",
+      "description": "<p><p class=\"Body-Foundation\">Lorsque vous lancez vos dés de dégâts, vous pouvez relancer n’importe combien de 1 ou 2.</p></p>"
     },
     "Deadly Focus": {
       "name": "Deadly Focus",
@@ -763,15 +763,15 @@
     },
     "Dark Whispers": {
       "name": "Dark Whispers",
-      "description": "<p class=\"Body-Foundation\">You can speak into the mind of any person with whom you’ve made physical contact. Once you’ve opened a channel with them, they can speak back into your mind. Additionally, you can <strong>mark a Stress</strong> to make a <strong>Spellcast Roll</strong> against them. On a success, you can ask the GM one of the following questions and receive an answer:</p><ul><li class=\"vertical-card-list-found\">Where are they?</li><li class=\"vertical-card-list-found\">What are they doing?</li><li class=\"vertical-card-list-found\">What are they afraid of?</li><li class=\"vertical-card-list-found\">What do they cherish most in the world?</li></ul>"
+      "description": "<p class=\"Body-Foundation\">You can speak into the mind of any person with whom you’ve made physical contact. Once you’ve opened a channel with them, they can speak back into your mind. Additionally, you can <strong>cocher un Stress</strong> to Effectuez un <strong>Jet d’incantation</strong> against them. On a success, you can ask the GM one of the following questions and receive an answer:</p><ul><li class=\"vertical-card-list-found\">Where are they?</li><li class=\"vertical-card-list-found\">What are they doing?</li><li class=\"vertical-card-list-found\">What are they afraid of?</li><li class=\"vertical-card-list-found\">What do they cherish most in the world?</li></ul>"
     },
     "Resurrection": {
       "name": "Resurrection",
-      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Spellcast Roll</strong></tooltip><strong> (20)</strong>. On a success, restore one creature who has been dead no longer than 100 years to full strength. Then roll a <strong>d6</strong>. On a result of 5 or lower, place this card in your <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">vault</tooltip> permanently.</p><p class=\"Body-Foundation\">On a failure, you can’t cast Resurrection again for a week.</p></p>"
+      "description": "<p><p class=\"Body-Foundation\">Make a <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’incantation</strong></tooltip><strong> (20)</strong>. On a success, restore one creature who has been dead no longer than 100 years to full strength. Then roll a <strong>d6</strong>. On a result of 5 or lower, place this card in your <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">vault</tooltip> permanently.</p><p class=\"Body-Foundation\">On a failure, you can’t cast Resurrection again for a week.</p></p>"
     },
     "Forceful Push": {
       "name": "Forceful Push",
-      "description": "<p class=\"Body-Foundation\">Make an attack with your primary weapon against a target within Melee range. On a success, you deal damage and knock them back to Close range. On a success with Hope, add a <strong>d6</strong> to your damage roll.</p><p class=\"Body-Foundation\">Additionally, you can <strong>spend a Hope</strong> to make them temporarily <em>Vulnerable</em>.</p>"
+      "description": "<p class=\"Body-Foundation\">Make an attack with your primary weapon against a target within Melee range. On a success, you deal damage and knock them back to Close range. On a success with Hope, add a <strong>d6</strong> to your damage roll.</p><p class=\"Body-Foundation\">Additionally, you can <strong>dépenser un Espoir</strong> to make them temporarily <em>Vulnérable</em>.</p>"
     },
     "On the Brink": {
       "name": "On the Brink",
@@ -779,7 +779,7 @@
     },
     "Night Terror": {
       "name": "Night Terror",
-      "description": "<p class=\"Body-Foundation\">Once per long rest, choose any targets within Very Close range to perceive you as a nightmarish horror. The targets must succeed on a Reaction Roll (16) or become temporarily <em>Horrified</em>. While <em>Horrified</em>, they’re <em>Vulnerable</em>. Steal a number of Fear from the GM equal to the number of targets that are <em>Horrified</em> (up to the number of Fear in the GM’s pool). Roll a number of <strong>d6s</strong> equal to the number of stolen Fear and deal the total damage to each <em>Horrified</em> target. Discard the stolen Fear.</p><p>@Template[type:emanation|range:vc]</p>"
+      "description": "<p class=\"Body-Foundation\">Once per long rest, choose any targets within Very Close range to perceive you as a nightmarish horror. The targets must succeed on a Reaction Roll (16) or become temporarily <em>Horrified</em>. While <em>Horrified</em>, they’re <em>Vulnérable</em>. Steal a number of Fear from the GM equal to the number of targets that are <em>Horrified</em> (up to the number of Fear in the GM’s pool). Roll a number of <strong>d6s</strong> equal to the number of stolen Fear and deal the total damage to each <em>Horrified</em> target. Discard the stolen Fear.</p><p>@Template[type:emanation|range:vc]</p>"
     }
   }
 }

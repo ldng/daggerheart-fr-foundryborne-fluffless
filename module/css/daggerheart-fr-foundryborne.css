@@ -33,3 +33,10 @@ body {
 /* End
 ====================================================== */
 
+.directory .directory-item.document,
+.compendium-sidebar .compendium {
+    height: 49px;
+}
+.compendium-sidebar .compendium .compendium-banner {
+    height: 82%;
+}

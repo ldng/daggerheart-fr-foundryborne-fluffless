@@ -1,5 +1,5 @@
 {
-  "label": "Armors",
+  "label": "Armures",
   "mapping": {
     "description": "system.description"
   },
@@ -8,7 +8,7 @@
     "Tier 1": "Tier 1",
     "Tier 2": "Tier 2",
     "Tier 3": "Tier 3",
-    "Special": "Special"
+    "Special": "Spéciale"
   },
   "entries": {
     "Full Fortified Armor": {
@@ -104,7 +104,7 @@
       "description": ""
     },
     "Chainmail Armor": {
-      "name": "Chainmail Armor",
+      "name": "Cotte de mailles",
       "description": ""
     },
     "Advanced Leather Armor": {
@@ -124,7 +124,7 @@
       "description": ""
     },
     "Leather Armor": {
-      "name": "Leather Armor",
+      "name": "Armure en cuir",
       "description": ""
     },
     "Improved Leather Armor": {
@@ -148,7 +148,7 @@
       "description": ""
     },
     "Gambeson Armor": {
-      "name": "Gambeson Armor",
+      "name": "Gambison",
       "description": ""
     }
   }

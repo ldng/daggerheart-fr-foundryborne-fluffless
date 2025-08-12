@@ -1,22 +1,22 @@
 {
-  "label": "Subclasses",
+  "label": "Sous-classes",
   "mapping": {
     "description": "system.description"
   },
   "folders": {
     "Bard": "Bard",
     "Druid": "Druid",
-    "Guardian": "Guardian",
+    "Guardian": "Gardien",
     "Ranger": "Ranger",
-    "Rogue": "Rogue",
-    "Warrior": "Warrior",
+    "Rogue": "Roublard",
+    "Warrior": "Guerrier",
     "Seraph": "Seraph",
     "Wizard": "Wizard",
-    "Sorcerer": "Sorcerer",
-    "Foundation Features": "Foundation Features",
-    "Specialization Features": "Specialization Features",
-    "Mastery Features": "Mastery Features",
-    "Subclass Features": "Subclass Features"
+    "Sorcerer": "Ensorceleur",
+    "Foundation Features": "Spécificités de base",
+    "Specialization Features": "Spécificités de spécialisation",
+    "Mastery Features": "Spécificités de maîtrise",
+    "Subclass Features": "Spécificités de sous-classe"
   },
   "entries": {
     "Accomplished": {
@@ -60,8 +60,8 @@
       "description": "<p>Your moving words boost morale. Once per session, when you encourage an ally, you can do one of the following: </p><ul><li><p>Allow them to find a mundane object or tool they need.</p></li><li><p>Help an Ally without spending Hope.</p></li><li><p>Give them an additional downtime move during their next rest.</p></li></ul>"
     },
     "Iron Will": {
-      "name": "Iron Will",
-      "description": "<p>When you take physical damage, you can <strong>mark an additional Armor Slot</strong> to reduce the severity.</p>"
+      "name": "Volonté de fer",
+      "description": "<p>Lorsque vous subissez des dégâts physiques, vous pouvez <strong>cocher un emplacement d’armure supplémentaire</strong> pour réduire leur gravité.</p>"
     },
     "Well-Connected": {
       "name": "Well-Connected",
@@ -116,8 +116,8 @@
       "description": "<p>When an ally within Very Close range takes damage, you can mark an Armor Slot to reduce the severity by one threshold.</p>"
     },
     "Primal Origin": {
-      "name": "Primal Origin",
-      "description": "<p>Play the Primal Origin if you want to extend the versatility of your spells in powerful ways.</p>"
+      "name": "Origine primordiale",
+      "description": "<p>Jouez la carte Origine primordiale si vous souhaitez étendre la polyvalence de vos sorts de manière spectaculaire.</p>"
     },
     "Sparing Touch": {
       "name": "Sparing Touch",
@@ -160,8 +160,8 @@
       "description": "<p>When you have an equipped weapon with a range of Melee or Very Close, it can fly from your hand to attack an adversary within Close range and then return to you. You can <strong>mark a Stress</strong> to target an additional adversary within range with the same attack roll.</p>"
     },
     "Call Of The Brave": {
-      "name": "Call Of The Brave",
-      "description": "<p>Play the Call of the Brave if you want to use the might of your enemies to fuel your own power. </p>"
+      "name": "L'appel des braves",
+      "description": "<p>Jouez l'appel des braves si vous souhaitez utiliser la puissance de vos ennemis pour alimenter votre propre force.</p>"
     },
     "Rousing Speech": {
       "name": "Rousing Speech",
@@ -172,8 +172,8 @@
       "description": "<p>You can use your “Contacts Everywhere” feature three times per session. The following options are added to the list of benefits you can choose from when you use that feature: </p><ul><li><p>When you mark 1 or more Hit Points, they can rush out to shield you, reducing the Hit Points marked by 1.</p></li><li><p>When you make a Presence Roll in conversation, they back you up. You can roll a d20 as your Hope Die.</p></li></ul>"
     },
     "Ruthless Predator": {
-      "name": "Ruthless Predator",
-      "description": "<p>When you make a damage roll, you can mark a Stress to gain a +1 bonus to your Proficiency. Additionally, when you deal Severe damage to an adversary, they must mark a Stress.</p>"
+      "name": "Prédateur impitoyable",
+      "description": "<p>Lorsque vous effectuez un jet de dégâts, vous pouvez cocher un Stress pour obtenir un bonus de +1 à votre Compétence. De plus, lorsque vous infligez des dégâts Graves à un adversaire, il doit cocher un stress.</p>"
     },
     "Vengeance": {
       "name": "Vengeance",
@@ -188,16 +188,16 @@
       "description": "<p>You can call forth your element to protect you from harm. When an attack roll against you succeeds, you can <strong>mark a Stress</strong> and describe how you use your element to defend you. When you do, roll a <strong>d6</strong> and add its result to your Evasion against the attack.</p>"
     },
     "Manipulate Magic": {
-      "name": "Manipulate Magic",
-      "description": "<p>Your primal origin allows you to modify the essence of magic itself. After you cast a spell or make an attack using a weapon that deals magic damage, you can mark a Stress to do one of the following:</p><ul><li><p>Extend the spell or attack’s reach by one range</p></li><li><p>Gain a +2 bonus to the action roll’s result</p></li><li><p>Double a damage die of your choice</p></li><li><p>Hit an additional target within range</p></li></ul>"
+      "name": "Manipulez la magie",
+      "description": "<p>Votre origine primordiale vous permet de modifier l’essence de la magie elle-même. Après avoir lancé un sort ou effectué une attaque à l’aide d’une arme qui inflige des dégâts magiques, vous pouvez cochez un Stress pour effectuer l’une des actions suivantes :</p><ul><li><p>Augmenter la portée du sort ou de l’attaque d’un cran</p></li><li><p>Gagner un bonus de +2 au résultat du jet d’action</p></li><li><p>Doubler un dé de dégâts de votre choix</p></li><li><p>Toucher une cible supplémentaire à portée</p></li></ul>"
     },
     "Warden of the Elements": {
       "name": "Warden of the Elements",
       "description": "<p>You wish to embody the natural elements of the wild.</p>"
     },
     "Unwavering": {
-      "name": "Unwavering",
-      "description": "<p>Gain a permanent +1 bonus to your damage thresholds.</p>"
+      "name": "Inébranlable",
+      "description": "<p>Vous bénéficiez d’un bonus permanent de +1 à vos seuils de dégâts.</p>"
     },
     "Wordsmith": {
       "name": "Wordsmith",
@@ -264,12 +264,12 @@
       "description": "<p>Make <strong>a Spellcast Roll (15)</strong>. On a success, create a temporary dark cloud that covers any area within Close range. Anyone in this cloud can’t see outside of it, and anyone outside of it can’t see in. You’re considered Cloaked from any adversary for whom the cloud blocks line of sight.</p><p>@Template[type:emanation|range:c]</p>"
     },
     "Nightwalker": {
-      "name": "Nightwalker",
-      "description": "<p>You wish to manipulate shadows to maneuver through the environment.</p>"
+      "name": "Marchenuit",
+      "description": "<p>Vous souhaitez manipuler les ombres pour vous faufiler dans le décor.</p>"
     },
     "Shadow Stepper": {
-      "name": "Shadow Stepper",
-      "description": "<p>You can move from shadow to shadow. When you move into an area of darkness or a shadow cast by another creature or object, you can mark a Stress to disappear from where you are and reappear inside another shadow within Far range. When you reappear, you are Cloaked.</p>"
+      "name": "Pas des ombres",
+      "description": "<p>Vous pouvez vous déplacer d’une ombre à l’autre. Lorsque vous vous déplacez dans une zone d’obscurité ou une ombre projetée par une autre créature ou un objet, vous pouvez cocher un Stress pour disparaître de l’endroit où vous vous trouvez et réapparaître à l’intérieur d’une autre ombre à Longue portée. Lorsque vous réapparaissez, vous êtes Camouflé.</p>"
     },
     "Fueled by Fear": {
       "name": "Fueled by Fear",
@@ -309,7 +309,7 @@
     },
     "Courage": {
       "name": "Courage",
-      "description": "<p>When you fail a roll with Fear, you gain a Hope.</p>"
+      "description": "<p>Lorsque vous ratez un jet avec Peur, vous gagnez un Espoir.</p>"
     },
     "Regenerative Reach": {
       "name": "Regenerative Reach",
@@ -328,12 +328,12 @@
       "description": "<p><em>Play the School of Knowledge if you want a keen understanding of the world around you.</em></p>"
     },
     "Battle Ritual": {
-      "name": "Battle Ritual",
-      "description": "<p>Once per long rest, before you attempt something incredibly dangerous or face off against a foe who clearly outmatches you, describe what ritual you perform or preparations you make. When you do, clear 2 Stress and gain 2 Hope.</p>"
+      "name": "Rituel de combat",
+      "description": "<p>Une fois par long repos, avant de tenter quelque chose d’incroyablement dangereux ou d’affronter un ennemi qui vous surpasse clairement, décrivez le rituel que vous effectuez ou les préparatifs que vous faites. Cela vous permet d'enlever 2 Stress et de gagner 2 Espoirs.</p>"
     },
     "Stalwart": {
-      "name": "Stalwart",
-      "description": "<p>You wish to take heavy blows and keep fighting</p>"
+      "name": "Robuste",
+      "description": "<p>Vous souhaitez encaisser des coups violents et continuer à vous battre.</p>"
     },
     "Transcendence": {
       "name": "Transcendence",
@@ -352,8 +352,8 @@
       "description": "<p>Choose two additional level-up options for your companion.</p>"
     },
     "Path Forward": {
-      "name": "Path Forward",
-      "description": "<p>When you’re traveling to a place you’ve previously visited or you carry an object that has been at the location before, you can identify the shortest, most direct path to your destination.</p>"
+      "name": "Itinéraire direct",
+      "description": "<p>Lorsque vous vous rendez à un endroit que vous avez déjà visité ou bien un endroit où se trouvait un objet actuellement en votre possession, vous identifiez le chemin le plus court et le plus direct vers votre destination.</p>"
     },
     "Adept": {
       "name": "Adept",
@@ -388,8 +388,8 @@
       "description": "<p>You can gather magical energy to enhance your capabilities. When you take magic damage, you become Charged. Alternatively, you can spend 2 Hope to become Charged. When you successfully make an attack that deals magic damage while Charged, you can clear your Charge to either gain a +10 bonus to the damage roll or gain a +3 bonus to the Difficulty of a reaction roll the spell causes the target to make. You stop being Charged at your next long rest.</p>"
     },
     "Wayfinder": {
-      "name": "Wayfinder",
-      "description": "<p>You wish to hunt your prey and strike with deadly force.</p>"
+      "name": "Explorateur",
+      "description": "<p>Vous souhaitez traquer votre proie et frapper avec une force mortelle.</p>"
     }
   }
 }
