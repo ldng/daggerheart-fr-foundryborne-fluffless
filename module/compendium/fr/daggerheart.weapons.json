@@ -1,0 +1,835 @@
+{
+  "label": "Weapons",
+  "mapping": {
+    "description": "system.description"
+  },
+  "folders": {
+    "Tier 1": "Tier 1",
+    "Combat Wheelchairs": "Combat Wheelchairs",
+    "Secondary Weapons": "Secondary Weapons",
+    "Tier 3": "Tier 3",
+    "Tier 4": "Tier 4",
+    "Tier 2": "Tier 2",
+    "Magical Weapons": "Magical Weapons",
+    "Physical Weapons": "Physical Weapons",
+    "Primary Weapons": "Primary Weapons"
+  },
+  "entries": {
+    "Advanced Whip": {
+      "name": "Advanced Whip",
+      "description": ""
+    },
+    "Legendary Hallowed Axe": {
+      "name": "Legendary Hallowed Axe",
+      "description": ""
+    },
+    "Yutari Bloodbow": {
+      "name": "Yutari Bloodbow",
+      "description": ""
+    },
+    "Hammer of Exota": {
+      "name": "Hammer of Exota",
+      "description": ""
+    },
+    "Advanced Small Dagger": {
+      "name": "Advanced Small Dagger",
+      "description": ""
+    },
+    "Legendary Longsword": {
+      "name": "Legendary Longsword",
+      "description": ""
+    },
+    "Legendary Halberd": {
+      "name": "Legendary Halberd",
+      "description": ""
+    },
+    "Legendary Crossbow": {
+      "name": "Legendary Crossbow",
+      "description": ""
+    },
+    "Siphoning Gauntlets": {
+      "name": "Siphoning Gauntlets",
+      "description": ""
+    },
+    "Hammer of Wrath": {
+      "name": "Hammer of Wrath",
+      "description": ""
+    },
+    "Legendary Quarterstaff": {
+      "name": "Legendary Quarterstaff",
+      "description": ""
+    },
+    "Broadsword": {
+      "name": "Broadsword",
+      "description": ""
+    },
+    "Swinging Ropeblade": {
+      "name": "Swinging Ropeblade",
+      "description": ""
+    },
+    "Legendary Battleaxe": {
+      "name": "Legendary Battleaxe",
+      "description": ""
+    },
+    "Casting Sword": {
+      "name": "Casting Sword",
+      "description": ""
+    },
+    "Advanced Scepter": {
+      "name": "Advanced Scepter",
+      "description": ""
+    },
+    "Legendary Hand Crossbow": {
+      "name": "Legendary Hand Crossbow",
+      "description": ""
+    },
+    "Advanced Crossbow": {
+      "name": "Advanced Crossbow",
+      "description": ""
+    },
+    "Improved Grappler": {
+      "name": "Improved Grappler",
+      "description": ""
+    },
+    "Floating Bladeshards": {
+      "name": "Floating Bladeshards",
+      "description": ""
+    },
+    "Hand Runes": {
+      "name": "Hand Runes",
+      "description": ""
+    },
+    "Advanced Greatstaff": {
+      "name": "Advanced Greatstaff",
+      "description": ""
+    },
+    "Legendary Spear": {
+      "name": "Legendary Spear",
+      "description": ""
+    },
+    "Returning Blade": {
+      "name": "Returning Blade",
+      "description": ""
+    },
+    "Improved Crossbow": {
+      "name": "Improved Crossbow",
+      "description": ""
+    },
+    "Bladed Whip": {
+      "name": "Bladed Whip",
+      "description": ""
+    },
+    "Improved Shortbow": {
+      "name": "Improved Shortbow",
+      "description": ""
+    },
+    "Steelforged Halberd": {
+      "name": "Steelforged Halberd",
+      "description": ""
+    },
+    "Improved Wand": {
+      "name": "Improved Wand",
+      "description": ""
+    },
+    "Ghostblade": {
+      "name": "Ghostblade",
+      "description": ""
+    },
+    "Greatsword": {
+      "name": "Greatsword",
+      "description": ""
+    },
+    "Advanced Grappler": {
+      "name": "Advanced Grappler",
+      "description": ""
+    },
+    "Advanced Warhammer": {
+      "name": "Advanced Warhammer",
+      "description": ""
+    },
+    "Widogast Pendant": {
+      "name": "Widogast Pendant",
+      "description": ""
+    },
+    "Advanced Longsword": {
+      "name": "Advanced Longsword",
+      "description": ""
+    },
+    "Legendary Round Shield": {
+      "name": "Legendary Round Shield",
+      "description": ""
+    },
+    "Black Powder Revolver": {
+      "name": "Black Powder Revolver",
+      "description": ""
+    },
+    "Improved Quarterstaff": {
+      "name": "Improved Quarterstaff",
+      "description": ""
+    },
+    "Legendary Rapier": {
+      "name": "Legendary Rapier",
+      "description": ""
+    },
+    "Midas Scythe": {
+      "name": "Midas Scythe",
+      "description": ""
+    },
+    "Advanced Hallowed Axe": {
+      "name": "Advanced Hallowed Axe",
+      "description": ""
+    },
+    "Firestaff": {
+      "name": "Firestaff",
+      "description": ""
+    },
+    "Advanced Light-Frame Wheelchair": {
+      "name": "Advanced Light-Frame Wheelchair",
+      "description": ""
+    },
+    "Devouring Dagger": {
+      "name": "Devouring Dagger",
+      "description": ""
+    },
+    "Advanced Halberd": {
+      "name": "Advanced Halberd",
+      "description": ""
+    },
+    "Tower Shield": {
+      "name": "Tower Shield",
+      "description": ""
+    },
+    "Cutlass": {
+      "name": "Cutlass",
+      "description": ""
+    },
+    "Whip": {
+      "name": "Whip",
+      "description": ""
+    },
+    "Legendary Shortstaff": {
+      "name": "Legendary Shortstaff",
+      "description": ""
+    },
+    "Legendary Hand Runes": {
+      "name": "Legendary Hand Runes",
+      "description": ""
+    },
+    "Improved Round Shield": {
+      "name": "Improved Round Shield",
+      "description": ""
+    },
+    "Ricochet Axes": {
+      "name": "Ricochet Axes",
+      "description": ""
+    },
+    "Runes of Ruination": {
+      "name": "Runes of Ruination",
+      "description": ""
+    },
+    "Buckler": {
+      "name": "Buckler",
+      "description": ""
+    },
+    "Improved Halberd": {
+      "name": "Improved Halberd",
+      "description": ""
+    },
+    "Improved Greatsword": {
+      "name": "Improved Greatsword",
+      "description": ""
+    },
+    "Advanced Battleaxe": {
+      "name": "Advanced Battleaxe",
+      "description": ""
+    },
+    "Curved Dagger": {
+      "name": "Curved Dagger",
+      "description": ""
+    },
+    "Returning Axe": {
+      "name": "Returning Axe",
+      "description": ""
+    },
+    "Ego Blade": {
+      "name": "Ego Blade",
+      "description": ""
+    },
+    "Scepter": {
+      "name": "Scepter",
+      "description": ""
+    },
+    "Meridian Cutlass": {
+      "name": "Meridian Cutlass",
+      "description": ""
+    },
+    "Legendary Dagger": {
+      "name": "Legendary Dagger",
+      "description": ""
+    },
+    "Thistlebow": {
+      "name": "Thistlebow",
+      "description": ""
+    },
+    "Legendary Scepter": {
+      "name": "Legendary Scepter",
+      "description": ""
+    },
+    "Advanced Glowing Rings": {
+      "name": "Advanced Glowing Rings",
+      "description": ""
+    },
+    "Bloodstaff": {
+      "name": "Bloodstaff",
+      "description": ""
+    },
+    "Legendary Grappler": {
+      "name": "Legendary Grappler",
+      "description": ""
+    },
+    "Wand": {
+      "name": "Wand",
+      "description": ""
+    },
+    "Longsword": {
+      "name": "Longsword",
+      "description": ""
+    },
+    "Elder Bow": {
+      "name": "Elder Bow",
+      "description": ""
+    },
+    "Advanced Shortbow": {
+      "name": "Advanced Shortbow",
+      "description": ""
+    },
+    "Advanced Rapier": {
+      "name": "Advanced Rapier",
+      "description": ""
+    },
+    "Improved Heavy-Frame Wheelchair": {
+      "name": "Improved Heavy-Frame Wheelchair",
+      "description": ""
+    },
+    "Improved Greatstaff": {
+      "name": "Improved Greatstaff",
+      "description": ""
+    },
+    "Improved Rapier": {
+      "name": "Improved Rapier",
+      "description": ""
+    },
+    "Advanced Hand Crossbow": {
+      "name": "Advanced Hand Crossbow",
+      "description": ""
+    },
+    "Advanced Longbow": {
+      "name": "Advanced Longbow",
+      "description": ""
+    },
+    "Advanced Greatsword": {
+      "name": "Advanced Greatsword",
+      "description": ""
+    },
+    "Greatbow": {
+      "name": "Greatbow",
+      "description": ""
+    },
+    "Legendary Tower Shield": {
+      "name": "Legendary Tower Shield",
+      "description": ""
+    },
+    "Improved Shortstaff": {
+      "name": "Improved Shortstaff",
+      "description": ""
+    },
+    "Hand Cannon": {
+      "name": "Hand Cannon",
+      "description": ""
+    },
+    "Improved Glowing Rings": {
+      "name": "Improved Glowing Rings",
+      "description": ""
+    },
+    "Improved Arcane-Frame Wheelchair": {
+      "name": "Improved Arcane-Frame Wheelchair",
+      "description": ""
+    },
+    "Improved Longbow": {
+      "name": "Improved Longbow",
+      "description": ""
+    },
+    "Spiked Bow": {
+      "name": "Spiked Bow",
+      "description": ""
+    },
+    "Improved Broadsword": {
+      "name": "Improved Broadsword",
+      "description": ""
+    },
+    "Advanced Tower Shield": {
+      "name": "Advanced Tower Shield",
+      "description": ""
+    },
+    "Sledge Axe": {
+      "name": "Sledge Axe",
+      "description": ""
+    },
+    "Arcane Gauntlets": {
+      "name": "Arcane Gauntlets",
+      "description": ""
+    },
+    "Advanced Hand Runes": {
+      "name": "Advanced Hand Runes",
+      "description": ""
+    },
+    "Legendary Glowing Rings": {
+      "name": "Legendary Glowing Rings",
+      "description": ""
+    },
+    "Legendary Small Dagger": {
+      "name": "Legendary Small Dagger",
+      "description": ""
+    },
+    "Braveshield": {
+      "name": "Braveshield",
+      "description": ""
+    },
+    "Bravesword": {
+      "name": "Bravesword",
+      "description": ""
+    },
+    "Improved Longsword": {
+      "name": "Improved Longsword",
+      "description": ""
+    },
+    "Hand Sling": {
+      "name": "Hand Sling",
+      "description": ""
+    },
+    "Legendary Cutlass": {
+      "name": "Legendary Cutlass",
+      "description": ""
+    },
+    "Legendary Mace": {
+      "name": "Legendary Mace",
+      "description": ""
+    },
+    "Legendary Heavy-Frame Wheelchair": {
+      "name": "Legendary Heavy-Frame Wheelchair",
+      "description": ""
+    },
+    "Knuckle Claws": {
+      "name": "Knuckle Claws",
+      "description": ""
+    },
+    "Improved Returning Blade": {
+      "name": "Improved Returning Blade",
+      "description": ""
+    },
+    "Blunderbuss": {
+      "name": "Blunderbuss",
+      "description": ""
+    },
+    "Improved Dagger": {
+      "name": "Improved Dagger",
+      "description": ""
+    },
+    "Primer Shard": {
+      "name": "Primer Shard",
+      "description": ""
+    },
+    "Advanced Shortstaff": {
+      "name": "Advanced Shortstaff",
+      "description": ""
+    },
+    "Spear": {
+      "name": "Spear",
+      "description": ""
+    },
+    "Ilmari's Rifle": {
+      "name": "Ilmari's Rifle",
+      "description": ""
+    },
+    "Sword of Light & Flame": {
+      "name": "Sword of Light & Flame",
+      "description": ""
+    },
+    "Knuckle Blades": {
+      "name": "Knuckle Blades",
+      "description": ""
+    },
+    "Legendary Longbow": {
+      "name": "Legendary Longbow",
+      "description": ""
+    },
+    "Hallowed Axe": {
+      "name": "Hallowed Axe",
+      "description": ""
+    },
+    "Gilded Falchion": {
+      "name": "Gilded Falchion",
+      "description": ""
+    },
+    "Legendary Warhammer": {
+      "name": "Legendary Warhammer",
+      "description": ""
+    },
+    "Legendary Whip": {
+      "name": "Legendary Whip",
+      "description": ""
+    },
+    "Advanced Mace": {
+      "name": "Advanced Mace",
+      "description": ""
+    },
+    "Advanced Broadsword": {
+      "name": "Advanced Broadsword",
+      "description": ""
+    },
+    "Advanced Dualstaff": {
+      "name": "Advanced Dualstaff",
+      "description": ""
+    },
+    "Improved Hand Crossbow": {
+      "name": "Improved Hand Crossbow",
+      "description": ""
+    },
+    "Mage Orb": {
+      "name": "Mage Orb",
+      "description": ""
+    },
+    "Arcane-Frame Wheelchair": {
+      "name": "Arcane-Frame Wheelchair",
+      "description": ""
+    },
+    "Heavy-Frame Wheelchair": {
+      "name": "Heavy-Frame Wheelchair",
+      "description": ""
+    },
+    "Legendary Light-Frame Wheelchair": {
+      "name": "Legendary Light-Frame Wheelchair",
+      "description": ""
+    },
+    "Axe of Fortunis": {
+      "name": "Axe of Fortunis",
+      "description": ""
+    },
+    "Longbow": {
+      "name": "Longbow",
+      "description": ""
+    },
+    "Greatstaff": {
+      "name": "Greatstaff",
+      "description": ""
+    },
+    "Improved Light-Frame Wheelchair": {
+      "name": "Improved Light-Frame Wheelchair",
+      "description": ""
+    },
+    "Warhammer": {
+      "name": "Warhammer",
+      "description": ""
+    },
+    "Impact Gauntlet": {
+      "name": "Impact Gauntlet",
+      "description": ""
+    },
+    "Wand of Essek": {
+      "name": "Wand of Essek",
+      "description": ""
+    },
+    "Scepter of Elias": {
+      "name": "Scepter of Elias",
+      "description": ""
+    },
+    "Powered Gauntlet": {
+      "name": "Powered Gauntlet",
+      "description": ""
+    },
+    "Advanced Cutlass": {
+      "name": "Advanced Cutlass",
+      "description": ""
+    },
+    "Improved Tower Shield": {
+      "name": "Improved Tower Shield",
+      "description": ""
+    },
+    "Mace": {
+      "name": "Mace",
+      "description": ""
+    },
+    "Shortsword": {
+      "name": "Shortsword",
+      "description": ""
+    },
+    "Gilded Bow": {
+      "name": "Gilded Bow",
+      "description": ""
+    },
+    "Crossbow": {
+      "name": "Crossbow",
+      "description": ""
+    },
+    "Legendary Shortsword": {
+      "name": "Legendary Shortsword",
+      "description": ""
+    },
+    "Improved Cutlass": {
+      "name": "Improved Cutlass",
+      "description": ""
+    },
+    "Advanced Heavy-Frame Wheelchair": {
+      "name": "Advanced Heavy-Frame Wheelchair",
+      "description": ""
+    },
+    "Improved Dualstaff": {
+      "name": "Improved Dualstaff",
+      "description": ""
+    },
+    "Extended Polearm": {
+      "name": "Extended Polearm",
+      "description": ""
+    },
+    "Battleaxe": {
+      "name": "Battleaxe",
+      "description": ""
+    },
+    "Improved Whip": {
+      "name": "Improved Whip",
+      "description": ""
+    },
+    "Legendary Arcane-Frame Wheelchair": {
+      "name": "Legendary Arcane-Frame Wheelchair",
+      "description": ""
+    },
+    "Advanced Arcane Gauntlets": {
+      "name": "Advanced Arcane Gauntlets",
+      "description": ""
+    },
+    "Advanced Round Shield": {
+      "name": "Advanced Round Shield",
+      "description": ""
+    },
+    "Retractable Saber": {
+      "name": "Retractable Saber",
+      "description": ""
+    },
+    "Grappler": {
+      "name": "Grappler",
+      "description": ""
+    },
+    "Dagger": {
+      "name": "Dagger",
+      "description": ""
+    },
+    "Light-Frame Wheelchair": {
+      "name": "Light-Frame Wheelchair",
+      "description": ""
+    },
+    "Labrys Axe": {
+      "name": "Labrys Axe",
+      "description": ""
+    },
+    "Aantari Bow": {
+      "name": "Aantari Bow",
+      "description": ""
+    },
+    "Improved Spear": {
+      "name": "Improved Spear",
+      "description": ""
+    },
+    "Legendary Shortbow": {
+      "name": "Legendary Shortbow",
+      "description": ""
+    },
+    "Dualstaff": {
+      "name": "Dualstaff",
+      "description": ""
+    },
+    "Legendary Greatstaff": {
+      "name": "Legendary Greatstaff",
+      "description": ""
+    },
+    "Magus Revolver": {
+      "name": "Magus Revolver",
+      "description": ""
+    },
+    "Improved Hand Runes": {
+      "name": "Improved Hand Runes",
+      "description": ""
+    },
+    "Advanced Wand": {
+      "name": "Advanced Wand",
+      "description": ""
+    },
+    "Talon Blades": {
+      "name": "Talon Blades",
+      "description": ""
+    },
+    "Improved Arcane Gauntlets": {
+      "name": "Improved Arcane Gauntlets",
+      "description": ""
+    },
+    "Advanced Arcane-Frame Wheelchair": {
+      "name": "Advanced Arcane-Frame Wheelchair",
+      "description": ""
+    },
+    "Legendary Returning Blade": {
+      "name": "Legendary Returning Blade",
+      "description": ""
+    },
+    "Quarterstaff": {
+      "name": "Quarterstaff",
+      "description": ""
+    },
+    "Advanced Dagger": {
+      "name": "Advanced Dagger",
+      "description": ""
+    },
+    "Round Shield": {
+      "name": "Round Shield",
+      "description": ""
+    },
+    "Blessed Anlace": {
+      "name": "Blessed Anlace",
+      "description": ""
+    },
+    "Improved Small Dagger": {
+      "name": "Improved Small Dagger",
+      "description": ""
+    },
+    "Dual-Ended Sword": {
+      "name": "Dual-Ended Sword",
+      "description": ""
+    },
+    "Improved Battleaxe": {
+      "name": "Improved Battleaxe",
+      "description": ""
+    },
+    "Legendary Dualstaff": {
+      "name": "Legendary Dualstaff",
+      "description": ""
+    },
+    "Advanced Shortsword": {
+      "name": "Advanced Shortsword",
+      "description": ""
+    },
+    "Shortbow": {
+      "name": "Shortbow",
+      "description": ""
+    },
+    "Advanced Spear": {
+      "name": "Advanced Spear",
+      "description": ""
+    },
+    "Improved Warhammer": {
+      "name": "Improved Warhammer",
+      "description": ""
+    },
+    "Keeper's Staff": {
+      "name": "Keeper's Staff",
+      "description": ""
+    },
+    "Halberd": {
+      "name": "Halberd",
+      "description": ""
+    },
+    "Improved Shortsword": {
+      "name": "Improved Shortsword",
+      "description": ""
+    },
+    "Advanced Returning Blade": {
+      "name": "Advanced Returning Blade",
+      "description": ""
+    },
+    "Wand of Enthrallment": {
+      "name": "Wand of Enthrallment",
+      "description": ""
+    },
+    "Parrying Dagger": {
+      "name": "Parrying Dagger",
+      "description": ""
+    },
+    "Improved Scepter": {
+      "name": "Improved Scepter",
+      "description": ""
+    },
+    "Fusion Gloves": {
+      "name": "Fusion Gloves",
+      "description": ""
+    },
+    "Legendary Arcane Gauntlets": {
+      "name": "Legendary Arcane Gauntlets",
+      "description": ""
+    },
+    "Shortstaff": {
+      "name": "Shortstaff",
+      "description": ""
+    },
+    "Spiked Shield": {
+      "name": "Spiked Shield",
+      "description": ""
+    },
+    "Improved Hallowed Axe": {
+      "name": "Improved Hallowed Axe",
+      "description": ""
+    },
+    "Glowing Rings": {
+      "name": "Glowing Rings",
+      "description": ""
+    },
+    "Small Dagger": {
+      "name": "Small Dagger",
+      "description": ""
+    },
+    "Legendary Wand": {
+      "name": "Legendary Wand",
+      "description": ""
+    },
+    "Flickerfly Blade": {
+      "name": "Flickerfly Blade",
+      "description": ""
+    },
+    "Double Flail": {
+      "name": "Double Flail",
+      "description": ""
+    },
+    "Legendary Broadsword": {
+      "name": "Legendary Broadsword",
+      "description": ""
+    },
+    "Finehair Bow": {
+      "name": "Finehair Bow",
+      "description": ""
+    },
+    "War Scythe": {
+      "name": "War Scythe",
+      "description": ""
+    },
+    "Urok Broadsword": {
+      "name": "Urok Broadsword",
+      "description": ""
+    },
+    "Advanced Quarterstaff": {
+      "name": "Advanced Quarterstaff",
+      "description": ""
+    },
+    "Legendary Greatsword": {
+      "name": "Legendary Greatsword",
+      "description": ""
+    },
+    "Improved Mace": {
+      "name": "Improved Mace",
+      "description": ""
+    },
+    "Rapier": {
+      "name": "Rapier",
+      "description": ""
+    },
+    "Hand Crossbow": {
+      "name": "Hand Crossbow",
+      "description": ""
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "label": "Armors",
+  "mapping": {
+    "description": "system.description"
+  },
+  "folders": {
+    "Tier 4": "Tier 4",
+    "Tier 1": "Tier 1",
+    "Tier 2": "Tier 2",
+    "Tier 3": "Tier 3",
+    "Special": "Special"
+  },
+  "entries": {
+    "Full Fortified Armor": {
+      "name": "Full Fortified Armor",
+      "description": ""
+    },
+    "Savior Chainmail": {
+      "name": "Savior Chainmail",
+      "description": ""
+    },
+    "Improved Full Plate Armor": {
+      "name": "Improved Full Plate Armor",
+      "description": ""
+    },
+    "Monett's Cloak": {
+      "name": "Monett's Cloak",
+      "description": ""
+    },
+    "Legendary Chainmail Armor": {
+      "name": "Legendary Chainmail Armor",
+      "description": ""
+    },
+    "Bare Bones": {
+      "name": "Bare Bones",
+      "description": "<p></p><p class=\"Body-Foundation\">When you choose not to equip armor, you have a base Armor Score of 3 + your Strength and use the following as your base damage thresholds:</p><ul><li class=\"vertical-card-list-found\"><em><strong>Tier 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Tier 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Tier 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Tier 4:</strong></em> 15/38</li></ul>"
+    },
+    "Improved Chainmail Armor": {
+      "name": "Improved Chainmail Armor",
+      "description": ""
+    },
+    "Advanced Chainmail Armor": {
+      "name": "Advanced Chainmail Armor",
+      "description": ""
+    },
+    "Veritas Opal Armor": {
+      "name": "Veritas Opal Armor",
+      "description": ""
+    },
+    "Runes of Fortification": {
+      "name": "Runes of Fortification",
+      "description": ""
+    },
+    "Tyris Soft Armor": {
+      "name": "Tyris Soft Armor",
+      "description": ""
+    },
+    "Elundrian Chain Mail": {
+      "name": "Elundrian Chain Mail",
+      "description": ""
+    },
+    "Spiked Plate Armor": {
+      "name": "Spiked Plate Armor",
+      "description": ""
+    },
+    "Legendary Full Plate Armor": {
+      "name": "Legendary Full Plate Armor",
+      "description": ""
+    },
+    "Legendary Leather Armor": {
+      "name": "Legendary Leather Armor",
+      "description": ""
+    },
+    "Full Plate Armor": {
+      "name": "Full Plate Armor",
+      "description": ""
+    },
+    "Bellamoi Fine Armor": {
+      "name": "Bellamoi Fine Armor",
+      "description": ""
+    },
+    "Emberwoven Armor": {
+      "name": "Emberwoven Armor",
+      "description": ""
+    },
+    "Legendary Gambeson Armor": {
+      "name": "Legendary Gambeson Armor",
+      "description": ""
+    },
+    "Advanced Full Plate Armor": {
+      "name": "Advanced Full Plate Armor",
+      "description": ""
+    },
+    "Harrowbone Armor": {
+      "name": "Harrowbone Armor",
+      "description": ""
+    },
+    "Advanced Gambeson Armor": {
+      "name": "Advanced Gambeson Armor",
+      "description": ""
+    },
+    "Dunamis Silkchain": {
+      "name": "Dunamis Silkchain",
+      "description": ""
+    },
+    "Chainmail Armor": {
+      "name": "Chainmail Armor",
+      "description": ""
+    },
+    "Advanced Leather Armor": {
+      "name": "Advanced Leather Armor",
+      "description": ""
+    },
+    "Improved Gambeson Armor": {
+      "name": "Improved Gambeson Armor",
+      "description": ""
+    },
+    "Bladefare Armor": {
+      "name": "Bladefare Armor",
+      "description": ""
+    },
+    "Dragonscale Armor": {
+      "name": "Dragonscale Armor",
+      "description": ""
+    },
+    "Leather Armor": {
+      "name": "Leather Armor",
+      "description": ""
+    },
+    "Improved Leather Armor": {
+      "name": "Improved Leather Armor",
+      "description": ""
+    },
+    "Runetan Floating Armor": {
+      "name": "Runetan Floating Armor",
+      "description": ""
+    },
+    "Rosewild Armor": {
+      "name": "Rosewild Armor",
+      "description": ""
+    },
+    "Irontree Breastplate Armor": {
+      "name": "Irontree Breastplate Armor",
+      "description": ""
+    },
+    "Channeling Armor": {
+      "name": "Channeling Armor",
+      "description": ""
+    },
+    "Gambeson Armor": {
+      "name": "Gambeson Armor",
+      "description": ""
+    }
+  }
+}

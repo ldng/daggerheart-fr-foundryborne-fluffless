@@ -1,0 +1,68 @@
+{
+  "id": "daggerheart-fr-foundryborne",
+  "title": "Daggerheart en français",
+  "description": "Daggerheart Foundryborne en français.<br /> Version française non officielle et gratuite - Ne peut être vendue.",
+  "version": "v13.347.101.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13",
+    "maximum": "13"
+  },
+  "authors": [
+    {
+      "name": "Sasmira",
+      "email": "sasmyra@gmail.com",
+      "discord": "Sasmira",
+      "flags": {}
+    }
+  ],
+    "esmodules": [
+    "register.js"
+  ],
+  "styles": [
+    "css/daggerheart-fr-foundryborne.css"
+  ],
+    "languages": [
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json",
+      "flags": {}
+    }
+  ],
+    "media": [
+    {
+      "type": "setup",
+      "url": "modules/daggerheart-fr-foundryborne/assets/artwork/dh-fr-thumb.webp",
+      "loop": false,
+      "flags": {}
+    }
+  ],
+  "packs": [
+    {
+      "name": "foundryborne-daggerheart",
+      "label": "Kit de démarrage",
+      "banner": "./modules/daggerheart-fr-foundryborne/assets/artwork/dh-compendium-banner.webp",
+      "path": "packs/foundryborne-daggerheart",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "daggerheart",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "daggerheart",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "url": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne",
+  "manifest": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/raw/main/module/module.json",
+  "download": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/jobs/artifacts/v13.347.101.1/raw/daggerheart-fr-foundryborne.zip?job=build"
+}

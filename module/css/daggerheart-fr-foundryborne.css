@@ -1,0 +1,35 @@
+:root {
+  --scrollbar-thumb-background: #453249;
+  --scrollbar-thumb-background-hover: #c678dd;
+  --text-shadow: 0px 1px 2px black;
+}
+
+/* Pause
+====================================================== */
+
+@keyframes pulsate-light {
+  0% {
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px var(--scrollbar-thumb-background-hover));
+  }
+  100% {
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+}
+#pause > img {
+    content: url("../assets/logo/bbe-logo.webp");
+    animation: pulsate-light 3s infinite ease-in-out;
+}
+
+/* Background
+====================================================== */
+
+body {
+    background-image: url(../assets/artwork/dh-background-4K.webp);
+    background-size: cover;
+}
+/* End
+====================================================== */
+
