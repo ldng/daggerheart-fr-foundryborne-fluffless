@@ -52,20 +52,48 @@ function autoRegisterBabel() {
 * IMPORT ADVENTURE HOOK
 */
 Hooks.on("importAdventure", async (adventure) => {
-  ui.notifications.notify("Importation encours ! Merci d'attendre la fin de l'importation de toutes les scènes !", {
-    permanent: true
+ui.notifications.notify("Importation encours ! Merci d'attendre la fin de l'importation de toutes les scènes !", {
+  permanent: true
+});
+
+let updates = [];
+
+for (let scene of adventure.scenes) {
+  let sceneId = scene._id;
+  let sceneImported = game.scenes.get(sceneId);
+  const { thumb } = await sceneImported.createThumbnail();
+  updates.push({
+    _id: scene.id,
+    thumb
   });
-  
-  let updates = [];
-  
-  for (let scene of adventure.scenes) {
-    let sceneId = scene._id;
-    let sceneImported = game.scenes.get(sceneId);
-    const { thumb } = await sceneImported.createThumbnail();
-    updates.push({
-      _id: scene.id,
-      thumb
-    });
+}
+Scene.updateDocuments(updates);
+});
+/*
+* AUTO IMPORT AVENTURE
+*/
+Hooks.once('init', () => {
+  game.settings.register('daggerheart-fr-foundryborne', 'startup', {
+    name: "foundryborne-daggerheart",
+    scope: 'world',
+    config: false,
+    type: Boolean,
+    default: false,
+  });
+});
+Hooks.on('ready', async () => {
+  const module = game.modules.get('daggerheart-fr-foundryborne');
+  const firstStartup = false === game.settings.get('daggerheart-fr-foundryborne', 'startup');
+
+  if (firstStartup) {
+    for (const p of module.packs) {
+      const pack = game.packs.get(`daggerheart-fr-foundryborne.${p.name}`);
+      const adventures = await pack.getDocuments();
+      for (const adventure of adventures) {
+        adventure.sheet.render(true);
+      }
+    }
+
+    game.settings.set('daggerheart-fr-foundryborne', 'startup', true);
   }
-  Scene.updateDocuments(updates);
 });

@@ -5,10 +5,10 @@
     "impulses": "system.impulses"
   },
   "folders": {
-    "Tier 1": "Tier 1",
-    "Tier 4": "Tier 4",
-    "Tier 3": "Tier 3",
-    "Tier 2": "Tier 2"
+    "Tier 1": "Rang 1",
+    "Tier 4": "Rang 4",
+    "Tier 3": "Rang 3",
+    "Tier 2": "Rang 2"
   },
   "entries": {
     "Castle Siege": {

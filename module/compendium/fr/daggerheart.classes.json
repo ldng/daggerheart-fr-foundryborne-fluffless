@@ -19,24 +19,24 @@
   },
   "entries": {
     "Hold Them Off": {
-      "name": "Hold Them Off",
-      "description": "<p>Spend 3 Hope when you succeed on an attack with a weapon to use that same roll against two additional adversaries within range of the attack.</p>"
+      "name": "N'avancez pas",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> lorsque vous réussissez une attaque avec une arme pour utiliser ce même jet contre deux adversaires supplémentaires à portée de l’attaque.</p>"
     },
     "Attack Of Opportunity": {
-      "name": "Attack Of Opportunity",
-      "description": "<p>If an adversary within Melee range attempts to leave that range, make a reaction roll using a trait of your choice against their Difficulty. Choose one effect on a success, or two if you critically succeed:</p><ul><li><p>They can’t move from where they are.</p></li><li><p>You deal damage to them equal to your primary weapon’s damage.</p></li><li><p>You move with them.</p></li></ul>"
+      "name": "Attaque d'opportunité",
+      "description": "<p>Lorsqu’un adversaire en Mêlée tente de quitter cette portée, effec- tuez un jet de réaction en utilisant un trait de votre choix contre sa Difficulté. Choisissez un effet sur un succès, ou deux si vous remportez un succès critique :</p><ul><li><p>Il ne peut pas bouger de là où il se trouve.</p></li><li><p>Vous lui infligez des dégâts égaux à ceux de votre arme principale.</p></li><li><p>Vous vous déplacez avec lui.</p></li></ul>"
     },
     "Cloaked": {
-      "name": "Cloaked",
-      "description": "<p>Any time you would be Hidden, you are instead Cloaked. In addition to the benefits of the Hidden condition, while Cloaked you remain unseen if you are stationary when an adversary moves to where they would normally see you. After you make an attack or end a move within line of sight of an adversary, you are no longer Cloaked.</p>"
+      "name": "Camouflé",
+      "description": "<p>Chaque fois que vous devriez être Caché, vous êtes à la place Camouflé. En plus des avantages de l'état Caché, tant que vous êtes Camouflé et que vous restez immobile, vous êtes invisible aux yeux des adversaires qui se déplacent à un endroit où ils devraient normalement vous voir. Une fois que vous avez lancé une attaque ou terminé un mouvement dans la ligne de mire d’un adversaire, vous n’êtes plus Camouflé.</p>"
     },
     "Wizard": {
       "name": "Wizard",
       "description": "<p>Whether through an institution or individual study, those known as wizards acquire and hone immense magical power over years of learning using a variety of tools, including books, stones, potions, and herbs. Some wizards dedicate their lives to mastering a particular school of magic, while others learn from a wide variety of disciplines. Many wizards become wise and powerful figures in their communities, advising rulers, providing medicines and healing, and even leading war councils. While these mages all work toward the common goal of collecting magical knowledge, wizards often have the most conflict within their own ranks, as the acquisition, keeping, and sharing of powerful secrets is a topic of intense debate that has resulted in innumerable deaths.</p>"
     },
     "Sneak Attack": {
-      "name": "Sneak Attack",
-      "description": "<p>When you succeed on an attack while Cloaked or while an ally is within Melee range of your target, add a number of d6s equal to your tier to your damage roll. </p><ul><li><p>Level 1 -&gt; Tier 1</p></li><li><p>Levels 2–4 -&gt; Tier 2 </p></li><li><p>Levels 5–7 -&gt; Tier 3 </p></li><li><p>Levels 8–10 -&gt; Tier 4</p></li></ul>"
+      "name": "Attaque sournoise",
+      "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>"
     },
     "Seraph": {
       "name": "Seraph",
@@ -48,22 +48,22 @@
     },
     "Evolution": {
       "name": "Evolution",
-      "description": "<p><strong>Spend 3 Hope</strong> to transform into a Beastform without marking a Stress. When you do, choose one trait to raise by +1 until you drop out of that Beastform.<br /><br /><strong>Note: Manually increase your trait on character sheet if this is in effect.</strong></p>"
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> to transform into a Beastform without marking a Stress. When you do, choose one trait to raise by +1 until you drop out of that Beastform.<br /><br /><strong>Note: Manually increase your trait on character sheet if this is in effect.</strong></p>"
     },
     "Broken Compass": {
-      "name": "Broken Compass",
+      "name": "Boussole cassée",
       "description": ""
     },
     "Whispering Orb": {
-      "name": "Whispering Orb",
+      "name": "Orbe de chuchotement",
       "description": ""
     },
     "Ranger": {
       "name": "Ranger",
-      "description": "<p>Rangers are highly skilled hunters who, despite their martial abilities, rarely lend their skills to an army. Through mastery of the body and a deep understanding of the wilderness, rangers become sly tacticians, pursuing their quarry with cunning and patience. Many rangers track and fight alongside an animal companion with whom they’ve forged a powerful spiritual bond. By honing their skills in the wild, rangers become expert trackers, as likely to ensnare their foes in a trap as they are to assail them head-on.</p>"
+      "description": "<p>Les rangers sont des chasseurs hautement qualifiés qui, malgré leurs compétences martiales, mettent rarement leurs talents au service d'une armée. Grâce à leur maîtrise du corps et à leur connaissance approfondie de la nature sauvage, les rangers deviennent des tacticiens rusés, poursuivant leurs proies avec habileté et patience. De nombreux rangers traquent et combattent aux côtés d'un animal de compagnie avec lequel ils ont tissé un lien spirituel puissant. En affinant leurs compétences dans la nature, les rangers deviennent des pisteurs experts, aussi aptes à piéger leurs ennemis qu'à les attaquer de front.</p>"
     },
     "A Romance Novel": {
-      "name": "A Romance Novel",
+      "name": "Un roman d'amour",
       "description": ""
     },
     "Arcane Sense": {
@@ -71,27 +71,27 @@
       "description": "<p>Vous sentez la présence de personnes et d’objets magiques à Courte portée.</p>"
     },
     "Rogue": {
-      "name": "Rogue",
-      "description": "<p>Rogues are scoundrels, often in both attitude and practice. Broadly known as liars and thieves, the best among this class move through the world anonymously. Utilizing their sharp wits and blades, rogues trick their foes through social manipulation as easily as breaking locks, climbing through windows, or dealing underhanded blows. These masters of magical craft manipulate shadow and movement, adding an array of useful and deadly tools to their repertoire. Rogues frequently establish guilds to meet future accomplices, hire out jobs, and hone secret skills, proving that there’s honor among thieves for those who know where to look.</p>"
+      "name": "Roublard",
+      "description": "<p>Les roublards sont des scélérats, tant dans leur attitude que dans leurs actes. Généralement connus pour être des menteurs et des voleurs, les meilleurs d'entre eux évoluent dans l'anonymat. Grâce à leur intelligence et à leur habileté au combat, les roublards manipulent leurs ennemis aussi facilement qu'ils crochètent des serrures, escaladent des fenêtres ou assènent des coups sournois. Ces maîtres de la magie manipulent les ombres et les mouvements, ajoutant ainsi à leur répertoire toute une gamme d'outils utiles et mortels. Les roublards créent souvent des guildes pour rencontrer de futurs complices, trouver des missions et perfectionner leurs compétences secrètes, prouvant ainsi qu'il existe un code d'honneur parmi les roublards pour ceux qui savent où chercher.</p>"
     },
     "Sorcerer": {
       "name": "Ensorceleur",
       "description": "<p>Tous les utilisateurs de magie innée ne choisissent pas d'affiner leur art, mais ceux qui le font peuvent devenir de puissants ensorceleurs. Les dons de ces utilisateurs se transmettent de génération en génération, même si la famille ignore leur existence ou est réticente à les pratiquer. Les capacités d'un ensorceleur peuvent aller de l'élémentaire à l'illusoire et au-delà, et de nombreux praticiens se regroupent en collectifs en fonction de leurs talents. Devenir un ensorceleur redoutable ne consiste pas à acquérir des pouvoirs, mais à apprendre à cultiver et à contrôler ceux que l'on possède déjà. La magie d'un ensorceleur malavisé ou indiscipliné est en effet une force dangereuse.</p>"
     },
     "Grappling Hook": {
-      "name": "Grappling Hook",
+      "name": "Grappin",
       "description": ""
     },
     "Drawing Of A Lover": {
-      "name": "Drawing Of A Lover",
+      "name": "Dessin d'un être cher",
       "description": ""
     },
     "A Sharpening Stone": {
-      "name": "A Sharpening Stone",
+      "name": "Une pierre à aiguiser",
       "description": ""
     },
     "Strange Dirty Penant": {
-      "name": "Strange Dirty Penant",
+      "name": "Étrange fanion sale",
       "description": ""
     },
     "Make a Scene": {
@@ -107,8 +107,8 @@
       "description": "<p>Mark a Stress to magically transform into a creature of your tier or lower from the Beastform list. You can drop out of this form at any time. While transformed, you can’t use weapons or cast spells from domain cards, but you can still use other features or abilities you have access to. Spells you cast before you transform stay active and last for their normal duration, and you can talk and communicate as normal. Additionally, you gain the Beastform’s features, add their Evasion bonus to your Evasion, and use the trait specified in their statistics for your attack. While you’re in a Beastform, your armor becomes part of your body and you mark Armor Slots as usual; when you drop out of a Beastform, those marked Armor Slots remain marked. If you mark your last Hit Point, you automatically drop out of this form.</p>"
     },
     "Unstoppable": {
-      "name": "Unstoppable",
-      "description": "<p><strong>(Note: This needs to be manually implemented. Unstoppable die feature is not implemented as of this time)</strong><br /><br />Once per long rest, you can become Unstoppable. You gain an Unstoppable Die. At level 1, your Unstoppable Die is a d4. Place it on your character sheet in the space provided, starting with the 1 value facing up. After you make a damage roll that deals 1 or more Hit Points to a target, increase the Unstoppable Die value by one. When the die’s value would exceed its maximum value or when the scene ends, remove the die and drop out of Unstoppable. At level 5, your Unstoppable Die increases to a d6. While Unstoppable, you gain the following benefits:</p><ul><li><p>You reduce the severity of physical damage by one threshold (Severe to Major, Major to Minor, Minor to None).</p></li><li><p>You add the current value of the Unstoppable Die to your damage roll.</p></li><li><p>You can’t be Restrained or Vulnerable.</p></li></ul><blockquote><p>Tip: If your Unstoppable Die is a d4 and the 4 is currently facing up, you remove the die the next time you would increase it. However, if your Unstoppable Die has increased to a d6 and the 4 is currently facing up, you’ll turn it to 5 the next time you would increase it. In this case, you’ll remove the die after you would need to increase it higher than 6.</p></blockquote>"
+      "name": "Inarrêtable",
+      "description": "<p><strong>(Remarque : cette fonctionnalité doit être implémentée manuellement. La fonctionnalité « Inarrêtable » n'est pas implémentée pour le moment.)</strong><br /><br />Une fois par long repos, vous pouvez devenir Inarrêtable. Vous gagnez un dé Inarrêtable. Au niveau 1, c'est un d4. Placez-le sur cette feuille dans l’espace prévu à cet effet, en mettant le 1 sur le dessus. Une fois que vous avez effectué un jet de dégâts qui inflige 1 point de dégâts ou plus à une cible, augmentez la valeur du dé Inarrêtable de 1. Lorsque la valeur de ce dé devrait dépasser sa valeur maximale ou à la fin de la scène, retirez le déce qui met fin à Inarrêtable. Au niveau 5, votre dé Inarrêtable devient un d6. Pendant la durée d’In- arrêtable, vous bénéficiez des avantages suivants :</p><ul><li><p>Vous réduisez la gravité des dégâts physiques d’un seuil (Grave à Majeur, Majeur à Mineur, Mineur à Aucun).</p></li><li><p>Vous ajoutez la valeur actuelle du dé Inarrêtable à votre jet de dégâts.</p></li><li><p>Vous ne pouvez pas être Bloqué ni Vulnérable.</p></li></ul><blockquote><p>Tip: si votre dé Inarrêtable est un d4 et que le 4 est actuellement face vers le haut, vous retirez le dé la prochaine fois que vous l'augmenteriez. Cependant, si votre dé Inarrêtable est passé à un d6 et que le 4 est actuellement face vers le haut, vous le tournez sur 5 la prochaine fois que vous l'augmenteriez. Dans ce cas, vous retirez le dé après avoir dû l'augmenter au-delà de 6.</p></blockquote>"
     },
     "Rally": {
       "name": "Rally",
@@ -123,15 +123,15 @@
       "description": "<p>Once per session, describe how you rally the party and give yourself and each of your allies a Rally Die. At level 1, your Rally Die is a d6. A PC can spend their Rally Die to roll it, adding the result to their action roll, reaction roll, damage roll, or to clear a number of Stress equal to the result. At the end of each session, clear all unspent Rally Dice. At level 5, your Rally Die increases to a d8.</p>"
     },
     "Tiny Elemental Pet": {
-      "name": "Tiny Elemental Pet",
-      "description": "<p>A tiny elemental pet</p>"
+      "name": "Petit familier élémentaire",
+      "description": "<p>Un petit familier élémentaire</p>"
     },
     "Secret Key": {
-      "name": "Secret Key",
+      "name": "Clef secrète",
       "description": ""
     },
     "Letter(Never Opened)": {
-      "name": "Letter(Never Opened)",
+      "name": "Lettre (jamais ouverte)",
       "description": ""
     },
     "Prayer Dice": {
@@ -139,11 +139,11 @@
       "description": "<p>At the beginning of each session, roll a number of d4s equal to your subclass’s Spellcast trait and place them on your character sheet in the space provided. These are your Prayer Dice. You can spend any number of Prayer Dice to aid yourself or an ally within Far range. You can use a spent die’s value to reduce incoming damage, add to a roll’s result after the roll is made, or gain Hope equal to the result. At the end of each session, clear all unspent Prayer Dice.</p>"
     },
     "Frontline Tank": {
-      "name": "Frontline Tank",
-      "description": "<p><strong>Spend 3 Hope</strong> to clear 2 Armor Slots</p>"
+      "name": "Tank en première ligne",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour libérer 2 Emplacements d’armure.</p>"
     },
     "Family Heirloom": {
-      "name": "Family Heirloom",
+      "name": "Héritage familial",
       "description": ""
     },
     "Druid": {
@@ -151,7 +151,7 @@
       "description": "<p>Becoming a druid is more than an occupation; it’s a calling for those who wish to learn from and protect the magic of the wilderness. While one might underestimate a gentle druid who practices the often-quiet work of cultivating flora, druids who channel the untamed forces of nature are terrifying to behold. Druids cultivate their abilities in small groups, often connected by a specific ethos or locale, but some choose to work alone. Through years of study and dedication, druids can learn to transform into beasts and shape nature itself.</p>"
     },
     "Bundle of Offerings": {
-      "name": "Bundle of Offerings",
+      "name": "Un lot de cadeaux",
       "description": ""
     },
     "Minor Illusion": {
@@ -159,20 +159,20 @@
       "description": "<p>Faites un <strong>Jet d'incantation (10)</strong>. Sur un succès, vous créez une illusion visuelle mineure pas plus grande que vous-même à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou plus loin.</p>"
     },
     "Totem from Mentor": {
-      "name": "Totem from Mentor",
+      "name": "Totem de mentor",
       "description": ""
     },
     "Combat Training": {
-      "name": "Combat Training",
-      "description": "<p>You ignore burden when equipping weapons. When you deal physical damage, you gain a bonus to your damage roll equal to your level.</p>"
+      "name": "Entraînement au combat",
+      "description": "<p>Vous ignorez l'encombrement lorsque vous équipez des armes. Lorsque vous infligez des dégâts physiques, vous gagnez un bonus à votre jet de dégâts égal à votre niveau.</p>"
     },
     "Trophy from your First Kill": {
-      "name": "Trophy from your First Kill",
+      "name": "Trophée de votre première victime",
       "description": ""
     },
     "Untranslated Book": {
-      "name": "Untranslated Book",
-      "description": "<p>A book you’re trying to translate.</p>"
+      "name": "Livre non traduit",
+      "description": "<p>Un livre que vous essayez de traduire.</p>"
     },
     "Wildtouch": {
       "name": "Wildtouch",
@@ -180,46 +180,46 @@
     },
     "Not This Time": {
       "name": "Not This Time",
-      "description": "<p><strong>Spend 3 Hope</strong> to force an adversary within Far range to reroll an attack or damage roll.</p>"
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> to force an adversary within Far range to reroll an attack or damage roll.</p>"
     },
     "50ft of Rope": {
-      "name": "50ft of Rope",
+      "name": "Corde de 15 m",
       "description": ""
     },
     "Rogue's Dodge": {
-      "name": "Rogue's Dodge",
-      "description": "<p><strong>Spend 3 Hope</strong> to gain a +2 bonus to your Evasion until the next time an attack succeeds against you. Otherwise, this bonus lasts until your next rest.</p>"
+      "name": "Esquive du roublard",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obtenir un bonus de +2 à l'Esquive jusqu'à ce qu'une attaque vous touche. Ce bonus persiste jusqu’à votre prochain repos.</p>"
     },
     "Volatile Magic": {
-      "name": "Volatile Magic",
-      "description": "<p><strong>Spend 3 Hope</strong> to reroll any number of your damage dice on an attack that deals magic damage.</p>"
+      "name": "Magie volatile",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour relancer autant de vos dés de dégâts que vous le souhaitez sur une attaque qui inflige des dégâts magiques.</p>"
     },
     "Life Support": {
       "name": "Life Support",
-      "description": "<p><strong>Spend 3 Hope</strong> to clear a Hit Point on an ally within Close range.</p>"
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> to clear a Hit Point on an ally within Close range.</p>"
     },
     "Guardian": {
-      "name": "Guardian",
-      "description": "<p>The title of guardian represents an array of martial professions, speaking more to their moral compass and unshakeable fortitude than the means by which they fight. While many guardians join groups of militants for either a country or cause, they’re more likely to follow those few they truly care for, majority be damned. Guardians are known for fighting with remarkable ferocity even against overwhelming odds, defending their cohort above all else. Woe betide those who harm the ally of a guardian, as the guardian will answer this injury in kind.</p>"
+      "name": "Gardien",
+      "description": "<p>Le titre de gardien désigne toute une gamme de professions martiales, qui reflète davantage la boussole morale et la force inébranlable de ses détenteurs que leurs techniques de combat. Si de nombreux gardiens rejoignent des groupes militants pour défendre un pays ou une cause, ils sont plus enclins à suivre les quelques personnes qui leur sont chères, au mépris du reste. Les gardiens sont connus pour leur férocité au combat, même face à un ennemi supérieur en nombre, et pour leur dévouement sans faille envers leurs compagnons. Malheur à ceux qui s'en prennent à un allié d'un gardien, car celui- ci ripostera sans pitié.</p>"
     },
     "Ranger's Focus": {
-      "name": "Ranger's Focus",
-      "description": "<p>Spend a Hope and make an attack against a target. On a success, deal your attack’s normal damage and temporarily make the attack’s target your Focus. Until this feature ends or you make a different creature your Focus, you gain the following benefits against your Focus: </p><ul><li><p>You know precisely what direction they are in. </p></li><li><p>When you deal damage to them, they must mark a Stress. </p></li><li><p>When you fail an attack against them, you can end your Ranger’s Focus feature to reroll your Duality Dice.</p></li></ul>"
+      "name": "Proie du rôdeur",
+      "description": "<p><strong>Dépensez un Espoir</strong> et lancez une attaque contre une cible. En cas de succès, vous infligez les dégâts normaux de votre attaque et votre cible devient temporairement votre Proie. Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous savez précisément dans quelle direction elle se trouve. </p></li><li><p>Lorsque vous lui infligez des dégâts, elle doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>"
     },
     "No Mercy": {
-      "name": "No Mercy",
-      "description": "<p><strong>Spend 3 Hope</strong> to gain a +1 bonus to your attack rolls until your next rest.</p>"
+      "name": "Pas de pitié",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +1 à vos jets d’attaque jusqu’à votre prochain repos.</p>"
     },
     "Sigil of Your God": {
-      "name": "Sigil of Your God",
+      "name": "Sceau de votre Dieu",
       "description": ""
     },
     "Small Bag (Rocks & Bones)": {
-      "name": "Small Bag (Rocks & Bones)",
+      "name": "Petit sac (pierres et os)",
       "description": ""
     },
     "Basic Supplies": {
-      "name": "Basic Supplies",
+      "name": "Fournitures de base",
       "description": ""
     },
     "Bard": {
@@ -228,14 +228,14 @@
     },
     "Warrior": {
       "name": "Guerrier",
-      "description": "<p>Becoming a warrior requires years, often a lifetime, of training and dedication to the mastery of weapons and violence. While many who seek to fight hone only their strength, warriors understand the importance of an agile body and mind, making them some of the most sought-after fighters across the realms. Frequently, warriors find employment within an army, a band of mercenaries, or even a royal guard, but their potential is wasted in any position where they cannot continue to improve and expand their skills. Warriors are known to have a favored weapon; to come between them and their blade would be a grievous mistake.</p>"
+      "description": "<p>Devenir un guerrier nécessite des années, voire toute une vie, d'entraînement et de dévouement pour maîtriser les armes et la violence. Alors que beaucoup de ceux qui cherchent à se battre ne font que perfectionner leur force, les guerriers comprennent l'importance d'un corps et d'un esprit agiles, ce qui fait d'eux les combattants les plus recherchés dans tous les royaumes. Souvent, les guerriers trouvent un emploi dans une armée, une bande de mercenaires ou même une garde royale, mais leur potentiel est gaspillé dans toute position où ils ne peuvent pas continuer à améliorer et à développer leurs compétences. Les guerriers sont connus pour avoir une arme préférée ; se mettre entre eux et leur lame serait une grave erreur.</p>"
     },
     "Set of Forgery Tools": {
-      "name": "Set of Forgery Tools",
+      "name": "Jeu d'outils de contrefaçon",
       "description": ""
     },
     "Torch": {
-      "name": "Torch",
+      "name": "Torche",
       "description": ""
     }
   }

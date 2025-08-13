@@ -122,8 +122,8 @@
       "description": "<p>You can eat this meal to clear all HP and Stress and gain 1d4 Hope.</p>"
     },
     "Minor Stamina Potion": {
-      "name": "Minor Stamina Potion",
-      "description": "<p>Clear 1d4 Stress.</p>"
+      "name": "Potion d’endurance mineure",
+      "description": "<p>Enlève 1d4 Stress.</p>"
     },
     "Jumping Root": {
       "name": "Jumping Root",
@@ -218,8 +218,8 @@
       "description": "<p>You can apply this saliva to a weapon that deals physical damage to add a d12 to your next damage roll with that weapon.</p>"
     },
     "Minor Health Potion": {
-      "name": "Minor Health Potion",
-      "description": "<p>Clear 1d4 HP.</p>"
+      "name": "Potion de santé mineure",
+      "description": "<p>Rend 1d4 PV.</p>"
     },
     "Dragonbloom Tea": {
       "name": "Dragonbloom Tea",
