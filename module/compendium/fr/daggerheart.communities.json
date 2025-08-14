@@ -64,8 +64,8 @@
       "description": "<p>You have advantage on rolls to negotiate with criminals, detect lies, or find a safe place to hide.</p>"
     },
     "Low-Light Living": {
-      "name": "Vie dans la pénombre",
-      "description": "<p>Lorsque vous vous trouvez dans une zone où la lumière est faible ou l’ombre épaisse, vous avez un avantage sur les jets pour vous cacher, enquêter ou percevoir des détails dans cette zone.</p>"
+      "name": "Low-Light Living",
+      "description": "<p>When you’re in an area with low light or heavy shadow, you have advantage on rolls to hide, investigate, or perceive details within that area.</p>"
     },
     "Underborne": {
       "name": "Souterraine",
