@@ -2,7 +2,7 @@
   "id": "daggerheart-fr-foundryborne",
   "title": "Daggerheart DRS",
   "description": "<p>Daggerheart Foundryborne en français.<br />Version française non officielle et gratuite - Ne peut être vendue.</p>",
-  "version": "v13.347.101.0b",
+  "version": "v13.347.103.0a",
   "compatibility": {
     "minimum": "13",
     "verified": "13",
@@ -65,6 +65,6 @@
   },
   "url": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne",
   "manifest": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/raw/main/module/module.json",
-  "download": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/jobs/artifacts/v13.347.101.0b/raw/daggerheart-fr-foundryborne.zip?job=build",
+  "download": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/jobs/artifacts/v13.347.103.0a/raw/daggerheart-fr-foundryborne.zip?job=build",
   "flags": {}
 }
