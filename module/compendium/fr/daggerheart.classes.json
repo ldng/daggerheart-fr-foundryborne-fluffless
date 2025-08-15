@@ -5,15 +5,15 @@
   },
   "folders": {
     "Class Features": "Spécificités de classe",
-    "Seraph": "Seraph",
+    "Seraph": "Séraphin",
     "Class Items": "Objets de classe",
-    "Bard": "Bard",
-    "Druid": "Druid",
+    "Bard": "Barde",
+    "Druid": "Druide",
     "Guardian": "Gardien",
     "Ranger": "Ranger",
     "Rogue": "Roublard",
     "Warrior": "Guerrier",
-    "Wizard": "Wizard",
+    "Wizard": "Magicien",
     "Sorcerer": "Ensorceleur",
     "Standard Take": "Prise standard"
   },
@@ -24,31 +24,31 @@
     },
     "Attack Of Opportunity": {
       "name": "Attaque d'opportunité",
-      "description": "<p>Lorsqu’un adversaire en Mêlée tente de quitter cette portée, effec- tuez un jet de réaction en utilisant un trait de votre choix contre sa Difficulté. Choisissez un effet sur un succès, ou deux si vous remportez un succès critique :</p><ul><li><p>Il ne peut pas bouger de là où il se trouve.</p></li><li><p>Vous lui infligez des dégâts égaux à ceux de votre arme principale.</p></li><li><p>Vous vous déplacez avec lui.</p></li></ul>"
+      "description": "<p>Lorsqu’un adversaire en Mêlée tente de quitter cette portée, effectuez un jet de réaction en utilisant un trait de votre choix contre sa Difficulté. Choisissez un effet sur un succès, ou deux si vous remportez un succès critique :</p><ul><li><p>Il ne peut pas bouger de là où il se trouve.</p></li><li><p>Vous lui infligez des dégâts égaux à ceux de votre arme principale.</p></li><li><p>Vous vous déplacez avec lui.</p></li></ul>"
     },
     "Cloaked": {
       "name": "Camouflé",
       "description": "<p>Chaque fois que vous devriez être Caché, vous êtes à la place Camouflé. En plus des avantages de l'état Caché, tant que vous êtes Camouflé et que vous restez immobile, vous êtes invisible aux yeux des adversaires qui se déplacent à un endroit où ils devraient normalement vous voir. Une fois que vous avez lancé une attaque ou terminé un mouvement dans la ligne de mire d’un adversaire, vous n’êtes plus Camouflé.</p>"
     },
     "Wizard": {
-      "name": "Wizard",
-      "description": "<p>Whether through an institution or individual study, those known as wizards acquire and hone immense magical power over years of learning using a variety of tools, including books, stones, potions, and herbs. Some wizards dedicate their lives to mastering a particular school of magic, while others learn from a wide variety of disciplines. Many wizards become wise and powerful figures in their communities, advising rulers, providing medicines and healing, and even leading war councils. While these mages all work toward the common goal of collecting magical knowledge, wizards often have the most conflict within their own ranks, as the acquisition, keeping, and sharing of powerful secrets is a topic of intense debate that has resulted in innumerable deaths.</p>"
+      "name": "Magicien",
+      "description": "<p>Que ce soit dans le cadre d'une institution ou d'études individuelles, ceux que l'on appelle les magiciens acquièrent et perfectionnent d'immenses pouvoirs magiques au fil d'années d'apprentissage à l'aide de divers outils, notamment des livres, des pierres, des potions et des herbes. Certains magiciens consacrent leur vie à la maîtrise d'une école de magie particulière, tandis que d'autres s'initient à un large éventail de disciplines. De nombreux magiciens deviennent des figures sages et puissantes au sein de leurs communautés, conseillant les dirigeants, fournissant des médicaments et des soins, et même dirigeant des conseils de guerre. Bien que tous ces mages travaillent dans le but commun d'acquérir des connaissances magiques, les magiciens sont souvent ceux qui connaissent le plus de conflits au sein de leurs propres rangs, car l'acquisition, la conservation et le partage de secrets puissants sont des sujets de débats intenses qui ont entraîné d'innombrables morts.</p>"
     },
     "Sneak Attack": {
       "name": "Attaque sournoise",
       "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>"
     },
     "Seraph": {
-      "name": "Seraph",
-      "description": "<p>Seraphs are divine fighters and healers imbued with sacred purpose. A wide array of deities exist within the realms, and thus numerous kinds of seraphs are appointed by these gods. Their ethos traditionally aligns with the domain or goals of their god, such as defending the weak, exacting vengeance, protecting a land or artifact, or upholding a particular faith. Some seraphs ally themselves with an army or locale, much to the satisfaction of their rulers, but other crusaders fight in opposition to the follies of the Mortal Realm. It is better to be a seraph’s ally than their enemy, as they are terrifying foes to those who defy their purpose.</p>"
+      "name": "Séraphin",
+      "description": "<p>Les séraphins sont des guerriers et des guérisseurs divins animés d'une mission sacrée. Il existe une grande variété de divinités dans les royaumes, et ces dieux nomment donc de nombreux types de séraphins. Leur éthique s'aligne traditionnellement sur le domaine ou les objectifs de leur dieu, tels que défendre les faibles, exercer la vengeance, protéger une terre ou un artefact, ou défendre une foi particulière. Certains séraphins s'allient à une armée ou à une région, pour le plus grand bonheur de leurs dirigeants, mais d'autres croisés combattent les folies du royaume des mortels. Il vaut mieux être l'allié d'un séraphin que son ennemi, car ils sont des adversaires redoutables pour ceux qui défient leur mission.</p>"
     },
     "Strange Patterns": {
-      "name": "Strange Patterns",
-      "description": "<p>Choose a number between 1 and 12. When you roll that number on a Duality Die, gain a Hope or clear a Stress.</p><p></p><p>You can change this number when you take a long rest.</p>"
+      "name": "Motifs étranges",
+      "description": "<p>Choisissez un nombre compris entre 1 et 12. Lorsque vous obtenez ce nombre en lançant un dé de dualité, gagnez un point d'Espoir ou éliminez un point de Stress.</p>"
     },
     "Evolution": {
-      "name": "Evolution",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> to transform into a Beastform without marking a Stress. When you do, choose one trait to raise by +1 until you drop out of that Beastform.<br /><br /><strong>Note: Manually increase your trait on character sheet if this is in effect.</strong></p>"
+      "name": "Évolution",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour vous transformer en Forme animale sans subir de Stress. Lorsque vous le faites, choisissez un trait à augmenter de +1 jusqu'à ce que vous quittiez cette Forme animale.<br /><br /><strong>Remarque : augmentez manuellement votre trait sur la fiche de personnage si cela est en vigueur.</strong></p>"
     },
     "Broken Compass": {
       "name": "Boussole cassée",
@@ -71,7 +71,7 @@
       "description": "<p>Vous sentez la présence de personnes et d’objets magiques à Courte portée.</p>"
     },
     "Rogue": {
-      "name": "Roublard",
+      "name": "roublard",
       "description": "<p>Les roublards sont des scélérats, tant dans leur attitude que dans leurs actes. Généralement connus pour être des menteurs et des voleurs, les meilleurs d'entre eux évoluent dans l'anonymat. Grâce à leur intelligence et à leur habileté au combat, les roublards manipulent leurs ennemis aussi facilement qu'ils crochètent des serrures, escaladent des fenêtres ou assènent des coups sournois. Ces maîtres de la magie manipulent les ombres et les mouvements, ajoutant ainsi à leur répertoire toute une gamme d'outils utiles et mortels. Les roublards créent souvent des guildes pour rencontrer de futurs complices, trouver des missions et perfectionner leurs compétences secrètes, prouvant ainsi qu'il existe un code d'honneur parmi les roublards pour ceux qui savent où chercher.</p>"
     },
     "Sorcerer": {
@@ -95,32 +95,32 @@
       "description": ""
     },
     "Make a Scene": {
-      "name": "Make a Scene",
-      "description": "<p>Spend <strong>3 Hope</strong> to temporarily <strong>Distract a target</strong> within <strong>Close</strong> range, giving them a <strong>-2 penalty</strong> to their Difficulty.</p>"
+      "name": "Mise en Scène",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour <strong>Distraire temporairement une cible</strong> à portée <strong>Courte</strong>, lui infligeant une <strong>pénalité de -2</strong> à sa difficulté.</p>"
     },
     "Channel Raw Power": {
       "name": "Canaliser la puissance brute",
       "description": "<p>Une fois par long repos, vous pouvez placer une carte de domaine de votre main dans votre Caveau et choisir de :</p><ul><li><p>Soit gagner un montant d’Espoir égal au niveau de la carte.</p></li><li><p>Soit améliorez un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal à deux fois le niveau de la carte.</p></li></ul>"
     },
     "Beastform": {
-      "name": "Beastform",
-      "description": "<p>Mark a Stress to magically transform into a creature of your tier or lower from the Beastform list. You can drop out of this form at any time. While transformed, you can’t use weapons or cast spells from domain cards, but you can still use other features or abilities you have access to. Spells you cast before you transform stay active and last for their normal duration, and you can talk and communicate as normal. Additionally, you gain the Beastform’s features, add their Evasion bonus to your Evasion, and use the trait specified in their statistics for your attack. While you’re in a Beastform, your armor becomes part of your body and you mark Armor Slots as usual; when you drop out of a Beastform, those marked Armor Slots remain marked. If you mark your last Hit Point, you automatically drop out of this form.</p>"
+      "name": "Forme animale",
+      "description": "<p>Cochez un Stress pour vous transformer magiquement en une créature de votre niveau ou d'un niveau inférieur dans la liste des Formes animales. Vous pouvez abandonner cette forme à tout moment. Pendant la transformation, vous ne pouvez pas utiliser d'armes ni lancer de sorts à partir de cartes de domaine, mais vous pouvez toujours utiliser les autres caractéristiques ou spécificités auxquelles vous avez accès. Les sorts que vous lancez avant votre transformation restent actifs et durent pendant leur durée normale, et vous pouvez parler et communiquer normalement. De plus, vous gagnez les caractéristiques de la Forme animale, ajoutez son bonus d'Évasion à votre Évasion et utilisez le trait spécifié dans ses statistiques pour votre attaque. Lorsque vous êtes sous une Forme animale, votre armure fait partie de votre corps et vous cochez les emplacements d'armure comme d'habitude ; lorsque vous quittez une Forme animale, les emplacements d'armure cochés restent cochés. Si vous cochez votre dernier point de vie, vous quittez automatiquement cette forme.</p>"
     },
     "Unstoppable": {
       "name": "Inarrêtable",
       "description": "<p><strong>(Remarque : cette fonctionnalité doit être implémentée manuellement. La fonctionnalité « Inarrêtable » n'est pas implémentée pour le moment.)</strong><br /><br />Une fois par long repos, vous pouvez devenir Inarrêtable. Vous gagnez un dé Inarrêtable. Au niveau 1, c'est un d4. Placez-le sur cette feuille dans l’espace prévu à cet effet, en mettant le 1 sur le dessus. Une fois que vous avez effectué un jet de dégâts qui inflige 1 point de dégâts ou plus à une cible, augmentez la valeur du dé Inarrêtable de 1. Lorsque la valeur de ce dé devrait dépasser sa valeur maximale ou à la fin de la scène, retirez le déce qui met fin à Inarrêtable. Au niveau 5, votre dé Inarrêtable devient un d6. Pendant la durée d’In- arrêtable, vous bénéficiez des avantages suivants :</p><ul><li><p>Vous réduisez la gravité des dégâts physiques d’un seuil (Grave à Majeur, Majeur à Mineur, Mineur à Aucun).</p></li><li><p>Vous ajoutez la valeur actuelle du dé Inarrêtable à votre jet de dégâts.</p></li><li><p>Vous ne pouvez pas être Bloqué ni Vulnérable.</p></li></ul><blockquote><p>Tip: si votre dé Inarrêtable est un d4 et que le 4 est actuellement face vers le haut, vous retirez le dé la prochaine fois que vous l'augmenteriez. Cependant, si votre dé Inarrêtable est passé à un d6 et que le 4 est actuellement face vers le haut, vous le tournez sur 5 la prochaine fois que vous l'augmenteriez. Dans ce cas, vous retirez le dé après avoir dû l'augmenter au-delà de 6.</p></blockquote>"
     },
     "Rally": {
-      "name": "Rally",
-      "description": "<p>Once per session, describe how you rally the party and give yourself and each of your allies a Rally Die. At level 1, your Rally Die is a d6. A PC can spend their Rally Die to roll it, adding the result to their action roll, reaction roll, damage roll, or to clear a number of Stress equal to the result. At the end of each session, clear all unspent Rally Dice. At level 5, your Rally Die increases to a d8.</p>"
+      "name": "Ralliement",
+      "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de ralliement. Au niveau 1, votre dé de ralliement est un d6. Un PJ peut dépenser son dé de ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou effacer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de ralliement non utilisés. Au niveau 5, votre dé de ralliement passe à un d8.</p>"
     },
     "Prestidigitation": {
       "name": "Prestidigitation",
-      "description": "<p>You can perform harmless, subtle magical effects at will. For example, you can change an object’s color, create a smell, light a candle, cause a tiny object to f loat, illuminate a room, or repair a small object.</p>"
+      "description": "<p>Vous pouvez créer des effets magiques subtils et inoffensifs à volonté. Par exemple, vous pouvez changer la couleur d'un objet, créer une odeur, allumer une bougie, faire flotter un petit objet, éclairer une pièce ou réparer de petits objets.</p>"
     },
     "Rally (Level 5)": {
-      "name": "Rally (Level 5)",
-      "description": "<p>Once per session, describe how you rally the party and give yourself and each of your allies a Rally Die. At level 1, your Rally Die is a d6. A PC can spend their Rally Die to roll it, adding the result to their action roll, reaction roll, damage roll, or to clear a number of Stress equal to the result. At the end of each session, clear all unspent Rally Dice. At level 5, your Rally Die increases to a d8.</p>"
+      "name": "Ralliement (Niveau 5)",
+      "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de ralliement. Au niveau 1, votre dé de ralliement est un d6. Un PJ peut dépenser son dé de ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou effacer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de ralliement non utilisés. Au niveau 5, votre dé de ralliement passe à un d8.</p>"
     },
     "Tiny Elemental Pet": {
       "name": "Petit familier élémentaire",
@@ -135,8 +135,8 @@
       "description": ""
     },
     "Prayer Dice": {
-      "name": "Prayer Dice",
-      "description": "<p>At the beginning of each session, roll a number of d4s equal to your subclass’s Spellcast trait and place them on your character sheet in the space provided. These are your Prayer Dice. You can spend any number of Prayer Dice to aid yourself or an ally within Far range. You can use a spent die’s value to reduce incoming damage, add to a roll’s result after the roll is made, or gain Hope equal to the result. At the end of each session, clear all unspent Prayer Dice.</p>"
+      "name": "Dé de prière",
+      "description": "<p>Au début de chaque session, lancez un nombre de dés d4 égal à la caractéristique d'Incantation de votre sous-classe et placez-les sur votre feuille de personnage dans l'espace prévu à cet effet. Ce sont vos dés de prière. Vous pouvez dépenser n'importe quel nombre de dés de prière pour vous aider ou aider un allié à portée longue. Vous pouvez utiliser la valeur d'un dé dépensé pour réduire les dégâts subis, ajouter au résultat d'un jet après que celui-ci ait été effectué, ou gagner un Espoir égal au résultat. À la fin de chaque session, retirez tous les dés de prière non dépensés.</p>"
     },
     "Frontline Tank": {
       "name": "Tank en première ligne",
@@ -147,8 +147,8 @@
       "description": ""
     },
     "Druid": {
-      "name": "Druid",
-      "description": "<p>Becoming a druid is more than an occupation; it’s a calling for those who wish to learn from and protect the magic of the wilderness. While one might underestimate a gentle druid who practices the often-quiet work of cultivating flora, druids who channel the untamed forces of nature are terrifying to behold. Druids cultivate their abilities in small groups, often connected by a specific ethos or locale, but some choose to work alone. Through years of study and dedication, druids can learn to transform into beasts and shape nature itself.</p>"
+      "name": "Druide",
+      "description": "<p>Devenir druide est plus qu'un métier, c'est une vocation pour ceux qui souhaitent apprendre de la magie de la nature sauvage et la protéger. Si l'on peut sous-estimer un druide bienveillant qui se consacre à la culture discrète des plantes, les druides qui canalisent les forces indomptées de la nature sont terrifiants à voir. Les druides cultivent leurs capacités en petits groupes, souvent liés par une philosophie ou un lieu spécifique, mais certains choisissent de travailler seuls. Grâce à des années d'étude et de dévouement, les druides peuvent apprendre à se transformer en animales et à façonner la nature elle-même.</p>"
     },
     "Bundle of Offerings": {
       "name": "Un lot de cadeaux",
@@ -175,12 +175,12 @@
       "description": "<p>Un livre que vous essayez de traduire.</p>"
     },
     "Wildtouch": {
-      "name": "Wildtouch",
-      "description": "<p>You can perform harmless, subtle effects that involve nature—such as causing a flower to rapidly grow, summoning a slight gust of wind, or starting a campfire— at will.</p>"
+      "name": "Toucher sauvage",
+      "description": "<p>Vous pouvez créer à volonté des effets inoffensifs et subtils liés à la nature, comme faire pousser rapidement une fleur, provoquer une légère rafale de vent ou allumer un feu de camp.</p>"
     },
     "Not This Time": {
-      "name": "Not This Time",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> to force an adversary within Far range to reroll an attack or damage roll.</p>"
+      "name": "Pas cette fois",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obliger un adversaire situé à portée Longue à relancer un jet d'attaque ou de dégâts.</p>"
     },
     "50ft of Rope": {
       "name": "Corde de 15 m",
@@ -195,8 +195,8 @@
       "description": "<p><strong>Dépensez 3 Espoirs</strong> pour relancer autant de vos dés de dégâts que vous le souhaitez sur une attaque qui inflige des dégâts magiques.</p>"
     },
     "Life Support": {
-      "name": "Life Support",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> to clear a Hit Point on an ally within Close range.</p>"
+      "name": "Soutien vital",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour soigner un point de vie d'un allié à portée Courte.</p>"
     },
     "Guardian": {
       "name": "Gardien",
@@ -223,8 +223,8 @@
       "description": ""
     },
     "Bard": {
-      "name": "Bard",
-      "description": "<p><strong>Note: At level 5 use Rally (Level 5) instead of Rally under class feature. (Automation will be implemented in a later release)</strong></p><p><br />Bards are the most charismatic people in all the realms. Members of this class are masters of captivation and specialize in a variety of performance types, including singing, playing musical instruments, weaving tales, or telling jokes. Whether performing for an audience or speaking to an individual, bards thrive in social situations. Members of this profession bond and train at schools or guilds, but a current of egotism runs through those of the bardic persuasion. While they may be the most likely class to bring people together, a bard of ill temper can just as easily tear a party apart.</p>"
+      "name": "Barde",
+      "description": "<p><strong>Remarque : au niveau 5, utilisez Ralliement (niveau 5) à la place de Ralliement dans les spécificités de classe. (L'automatisation sera implantée dans une prochaine version)</strong></p><p><br />Les bardes sont les personnes les plus charismatiques de tous les royaumes. Les membres de cette classe sont passés maîtres dans l'art de captiver leur public et se spécialisent dans divers types de performances, notamment le chant, la musique, la narration d'histoires fantastiques ou d'anecdotes humoristiques. Qu'ils se produisent devant un public ou s'adressent à un individu, les bardes s'épanouissent dans les situations sociales. Les membres de cette profession se lient et s'entraînent dans des écoles ou des guildes, mais un courant d'égocentrisme traverse ceux qui ont une prédilection pour le métier de barde. Bien qu'ils soient la classe la plus susceptible de rallier les gens, un barde de mauvaise humeur peut tout aussi facilement diviser un groupe.</p>"
     },
     "Warrior": {
       "name": "Guerrier",

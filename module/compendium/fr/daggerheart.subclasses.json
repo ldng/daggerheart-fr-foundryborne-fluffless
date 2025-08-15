@@ -4,14 +4,14 @@
     "description": "system.description"
   },
   "folders": {
-    "Bard": "Bard",
-    "Druid": "Druid",
+    "Bard": "Barde",
+    "Druid": "Druide",
     "Guardian": "Gardien",
     "Ranger": "Ranger",
     "Rogue": "Roublard",
     "Warrior": "Guerrier",
-    "Seraph": "Seraph",
-    "Wizard": "Wizard",
+    "Seraph": "Séraphin",
+    "Wizard": "Magicien",
     "Sorcerer": "Ensorceleur",
     "Foundation Features": "Spécificités de base",
     "Specialization Features": "Spécificités de spécialisation",

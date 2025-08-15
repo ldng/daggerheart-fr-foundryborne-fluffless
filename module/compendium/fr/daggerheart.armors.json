@@ -12,95 +12,95 @@
   },
   "entries": {
     "Full Fortified Armor": {
-      "name": "Full Fortified Armor",
+      "name": "Armure Entièrement Renforcée",
       "description": ""
     },
     "Savior Chainmail": {
-      "name": "Savior Chainmail",
+      "name": "Cotte de mailles du Sauveur",
       "description": ""
     },
     "Improved Full Plate Armor": {
-      "name": "Improved Full Plate Armor",
+      "name": "Armure Complète Améliorée",
       "description": ""
     },
     "Monett's Cloak": {
-      "name": "Monett's Cloak",
+      "name": "Cape de Monett",
       "description": ""
     },
     "Legendary Chainmail Armor": {
-      "name": "Legendary Chainmail Armor",
+      "name": "Cotte de mailles Légendaire",
       "description": ""
     },
     "Bare Bones": {
-      "name": "Bare Bones",
-      "description": "<p></p><p class=\"Body-Foundation\">When you choose not to equip armor, you have a base Armor Score of 3 + your Strength and use the following as your base damage thresholds:</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>"
+    "name": "Sans Armure",
+      "description": "<p></p><p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d'armure, vous disposez d'un score d'armure de base de 3 + votre force et utilisez les seuils de dégâts de base suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>"
     },
     "Improved Chainmail Armor": {
-      "name": "Improved Chainmail Armor",
+    "name": "Cotte de mailles Améliorée",
       "description": ""
     },
     "Advanced Chainmail Armor": {
-      "name": "Advanced Chainmail Armor",
+      "name": "Cotte de mailles Avancée",
       "description": ""
     },
     "Veritas Opal Armor": {
-      "name": "Veritas Opal Armor",
+      "name": "Armure Opale Veritas",
       "description": ""
     },
     "Runes of Fortification": {
-      "name": "Runes of Fortification",
+      "name": "Runes de Fortification",
       "description": ""
     },
     "Tyris Soft Armor": {
-      "name": "Tyris Soft Armor",
+      "name": "Armure Souple Tyris",
       "description": ""
     },
     "Elundrian Chain Mail": {
-      "name": "Elundrian Chain Mail",
+      "name": "Cotte de mailles d'Elundrian",
       "description": ""
     },
     "Spiked Plate Armor": {
-      "name": "Spiked Plate Armor",
+      "name": "Armure de plate à Pointes",
       "description": ""
     },
     "Legendary Full Plate Armor": {
-      "name": "Legendary Full Plate Armor",
+      "name": "Armure Complète Légendaire",
       "description": ""
     },
     "Legendary Leather Armor": {
-      "name": "Legendary Leather Armor",
+      "name": "Armure en Cuir Légendaire",
       "description": ""
     },
     "Full Plate Armor": {
-      "name": "Full Plate Armor",
+      "name": "Armure Complète",
       "description": ""
     },
     "Bellamoi Fine Armor": {
-      "name": "Bellamoi Fine Armor",
+      "name": "Armure Raffinée Bellamoi",
       "description": ""
     },
     "Emberwoven Armor": {
-      "name": "Emberwoven Armor",
+      "name": "Armure Tissée de Braises",
       "description": ""
     },
     "Legendary Gambeson Armor": {
-      "name": "Legendary Gambeson Armor",
+      "name": "Armure Gambison Légendaire",
       "description": ""
     },
     "Advanced Full Plate Armor": {
-      "name": "Advanced Full Plate Armor",
+      "name": "Armure Complète Avancée",
       "description": ""
     },
     "Harrowbone Armor": {
-      "name": "Harrowbone Armor",
+      "name": "Armur en Os Maudit",
       "description": ""
     },
     "Advanced Gambeson Armor": {
-      "name": "Advanced Gambeson Armor",
+      "name": "Armure Gambison Avancée",
       "description": ""
     },
     "Dunamis Silkchain": {
-      "name": "Dunamis Silkchain",
+      "name": "Chaîne en Soie de Dunamis",
       "description": ""
     },
     "Chainmail Armor": {
@@ -108,47 +108,47 @@
       "description": ""
     },
     "Advanced Leather Armor": {
-      "name": "Advanced Leather Armor",
+      "name": "Armure en Cuir Avancée",
       "description": ""
     },
     "Improved Gambeson Armor": {
-      "name": "Improved Gambeson Armor",
+      "name": "Armure Gambison Améliorée",
       "description": ""
     },
     "Bladefare Armor": {
-      "name": "Bladefare Armor",
+      "name": "Armure de Lames",
       "description": ""
     },
     "Dragonscale Armor": {
-      "name": "Dragonscale Armor",
+      "name": "Armure en écailles de dragon",
       "description": ""
     },
     "Leather Armor": {
-      "name": "Armure en cuir",
+      "name": "Armure en Cuir",
       "description": ""
     },
     "Improved Leather Armor": {
-      "name": "Improved Leather Armor",
+      "name": "Armure en Cuir Améliorée",
       "description": ""
     },
     "Runetan Floating Armor": {
-      "name": "Runetan Floating Armor",
+      "name": "Armure Flottante de Runetan",
       "description": ""
     },
     "Rosewild Armor": {
-      "name": "Rosewild Armor",
+      "name": "Armure de Rose Sauvage",
       "description": ""
     },
     "Irontree Breastplate Armor": {
-      "name": "Irontree Breastplate Armor",
+      "name": "cuirasse en Bois de Fer",
       "description": ""
     },
     "Channeling Armor": {
-      "name": "Channeling Armor",
+      "name": "Armure de Canalisation",
       "description": ""
     },
     "Gambeson Armor": {
-      "name": "Gambison",
+      "name": "Armure Gambison",
       "description": ""
     }
   }

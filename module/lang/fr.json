@@ -237,7 +237,7 @@
         },
         "APPLICATIONS": {
             "CharacterCreation": {
-                "setupTabs": {
+                "tabs": {
                     "ancestry": "Ascendance",
                     "community": "Communauté",
                     "class": "Classe",
