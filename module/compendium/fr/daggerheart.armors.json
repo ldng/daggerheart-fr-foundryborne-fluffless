@@ -13,19 +13,19 @@
   "entries": {
     "Full Fortified Armor": {
       "name": "Armure Entièrement Renforcée",
-      "description": ""
+      "description": "Renforcée : Lorsque vous marquez un emplacement d’armure, vous réduisez la gravité d’une attaque de deux seuils au lieu d’un seul."
     },
     "Savior Chainmail": {
       "name": "Cotte de mailles du Sauveur",
-      "description": ""
+      "description": "Difficile : −1 à tous les traits de personnage et à l’Esquive."
     },
     "Improved Full Plate Armor": {
-      "name": "Armure Complète Améliorée",
-      "description": ""
+      "name": "Harnois Améliorée",
+      "description": "Très lourde : −2 à l'Esquive ; −1 à l'Agilité"
     },
     "Monett's Cloak": {
       "name": "Cape de Monett",
-      "description": ""
+      "description": "Magique : vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts physiques."
     },
     "Legendary Chainmail Armor": {
       "name": "Cotte de mailles Légendaire",
@@ -44,64 +44,64 @@
       "description": ""
     },
     "Veritas Opal Armor": {
-      "name": "Armure Opale Veritas",
-      "description": ""
+      "name": "Armure en Opale de Vérité",
+      "description": "Recherche de la vérité : cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge."
     },
     "Runes of Fortification": {
       "name": "Runes de Fortification",
-      "description": ""
+      "description": "Douloureux : chaque fois que vous cochez un emplacement d’armure, vous devez également cocher un Stress."
     },
     "Tyris Soft Armor": {
       "name": "Armure Souple Tyris",
-      "description": ""
+      "description": "Discret : vous gagnez un bonus de +2 aux jets pour vous déplacer en silencieusement."
     },
     "Elundrian Chain Mail": {
       "name": "Cotte de mailles d'Elundrian",
-      "description": ""
+      "description": "Protégé : vous réduisez les dégâts magiques subis d’un montant égal à votre score d’armure, avant de les appliquer à vos seuils de dégâts."
     },
     "Spiked Plate Armor": {
       "name": "Armure de plate à Pointes",
-      "description": ""
+      "description": "Tranchant : Lorsqu’une attaque réussie touche une cible à portée de mêlée, ajoutez un d4 au jet de dégâts."
     },
     "Legendary Full Plate Armor": {
-      "name": "Armure Complète Légendaire",
-      "description": ""
+      "name": "Harnois Légendaire",
+      "description": "Très lourde : −2 à l'Esquive ; −1 à l'Agilité"
     },
     "Legendary Leather Armor": {
       "name": "Armure en Cuir Légendaire",
       "description": ""
     },
     "Full Plate Armor": {
-      "name": "Armure Complète",
-      "description": ""
+      "name": "Harnois",
+      "description": "Très lourde : −2 à l'Esquive ; −1 à l'Agilité"
     },
     "Bellamoi Fine Armor": {
-      "name": "Armure Raffinée Bellamoi",
-      "description": ""
+      "name": "Armure Élégante Bellamoi",
+      "description": "Doré : +1 à la Présence."
     },
     "Emberwoven Armor": {
       "name": "Armure Tissée de Braises",
-      "description": ""
+      "description": "Brûlante : lorsqu’un adversaire vous attaque à portée de mêlée, il doit cocher un Stress."
     },
     "Legendary Gambeson Armor": {
       "name": "Armure Gambison Légendaire",
-      "description": ""
+      "description": "Flexible : +1 à l'Esquive"
     },
     "Advanced Full Plate Armor": {
-      "name": "Armure Complète Avancée",
-      "description": ""
+      "name": "Harnois Avancée",
+      "description": "Très lourde : −2 à l'Esquive ; −1 à l'Agilité"
     },
     "Harrowbone Armor": {
-      "name": "Armur en Os Maudit",
-      "description": ""
+      "name": "Armure en Os Maudit",
+      "description": "Résilient : avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure."
     },
     "Advanced Gambeson Armor": {
       "name": "Armure Gambison Avancée",
-      "description": ""
+      "description": "Flexible : +1 à l'Esquive"
     },
     "Dunamis Silkchain": {
-      "name": "Chaîne en Soie de Dunamis",
-      "description": ""
+      "name": "Chaîne de soie Dunamis",
+      "description": "Ralentissement : cochez un emplacement d’armure pour lancer un d4 et ajouter le résultat à votre bonus d’Esquive contre une attaque imminente."
     },
     "Chainmail Armor": {
       "name": "Cotte de mailles",
@@ -113,15 +113,15 @@
     },
     "Improved Gambeson Armor": {
       "name": "Armure Gambison Améliorée",
-      "description": ""
+      "description": "Flexible : +1 à l'Esquive"
     },
     "Bladefare Armor": {
-      "name": "Armure de Lames",
-      "description": ""
+      "name": "Armure de Combat à Lames",
+      "description": "Physique : Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts magiques."
     },
     "Dragonscale Armor": {
       "name": "Armure en écailles de dragon",
-      "description": ""
+      "description": "Imprenable : Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress."
     },
     "Leather Armor": {
       "name": "Armure en Cuir",
@@ -133,23 +133,23 @@
     },
     "Runetan Floating Armor": {
       "name": "Armure Flottante de Runetan",
-      "description": ""
+      "description": "Fuyant : lorsqu’une attaque vous vise, vous pouvez cocher un emplacement d’armure pour que le jet d’attaque contre vous soit effectué avec un désavantage."
     },
     "Rosewild Armor": {
-      "name": "Armure de Rose Sauvage",
-      "description": ""
+      "name": "Armure de Roses Sauvages",
+      "description": "Plein d’espoir : lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place."
     },
     "Irontree Breastplate Armor": {
       "name": "cuirasse en Bois de Fer",
-      "description": ""
+      "description": "Renforcé : lorsque vous cochez votre dernier emplacement d’armure, augmentez vos seuils de dégâts de +2 jusqu’à ce qu’au moins 1 emplacement d’armure soit libéré."
     },
     "Channeling Armor": {
       "name": "Armure de Canalisation",
-      "description": ""
+      "description": "Canalisation : +1 aux jets d'Incantation"
     },
     "Gambeson Armor": {
       "name": "Armure Gambison",
-      "description": ""
+      "description": "Flexible : +1 à l'Esquive"
     }
   }
 }

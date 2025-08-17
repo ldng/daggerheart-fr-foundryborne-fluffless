@@ -15,7 +15,7 @@
     "Warrior": "Guerrier",
     "Wizard": "Magicien",
     "Sorcerer": "Ensorceleur",
-    "Standard Take": "Prise standard"
+    "Standard Take": "Objets de départ"
   },
   "entries": {
     "Hold Them Off": {
@@ -151,7 +151,7 @@
       "description": "<p>Devenir druide est plus qu'un métier, c'est une vocation pour ceux qui souhaitent apprendre de la magie de la nature sauvage et la protéger. Si l'on peut sous-estimer un druide bienveillant qui se consacre à la culture discrète des plantes, les druides qui canalisent les forces indomptées de la nature sont terrifiants à voir. Les druides cultivent leurs capacités en petits groupes, souvent liés par une philosophie ou un lieu spécifique, mais certains choisissent de travailler seuls. Grâce à des années d'étude et de dévouement, les druides peuvent apprendre à se transformer en animales et à façonner la nature elle-même.</p>"
     },
     "Bundle of Offerings": {
-      "name": "Un lot de cadeaux",
+      "name": "Un lot d'offrandes",
       "description": ""
     },
     "Minor Illusion": {

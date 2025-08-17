@@ -1,7 +1,7 @@
-2025/08/15-20:20:50.529 5dcc Recovering log #105
-2025/08/15-20:20:50.534 5dcc Delete type=0 #105
-2025/08/15-20:20:50.534 5dcc Delete type=3 #103
-2025/08/16-00:19:57.097 92ec Level-0 table #111: started
-2025/08/16-00:19:57.097 92ec Level-0 table #111: 0 bytes OK
-2025/08/16-00:19:57.098 92ec Delete type=0 #109
-2025/08/16-00:19:57.106 92ec Manual compaction at level-0 from '!adventures!O9bGc5JIIrJeHOqY' @ 72057594037927935 : 1 .. '!adventures!O9bGc5JIIrJeHOqY' @ 0 : 0; will stop at (end)
+2025/08/17-03:22:00.680 5ddc Recovering log #130
+2025/08/17-03:22:00.685 5ddc Delete type=0 #130
+2025/08/17-03:22:00.685 5ddc Delete type=3 #128
+2025/08/17-14:02:15.198 92ec Level-0 table #135: started
+2025/08/17-14:02:15.198 92ec Level-0 table #135: 0 bytes OK
+2025/08/17-14:02:15.200 92ec Delete type=0 #133
+2025/08/17-14:02:15.200 92ec Manual compaction at level-0 from '!adventures!O9bGc5JIIrJeHOqY' @ 72057594037927935 : 1 .. '!adventures!O9bGc5JIIrJeHOqY' @ 0 : 0; will stop at (end)

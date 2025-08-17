@@ -2,7 +2,8 @@
   "label": "Adversaires",
   "mapping": {
     "description": "system.description",
-    "motivesAndTactics": "system.motivesAndTactics"
+    "motivesAndTactics": "system.motivesAndTactics",
+    "atkName": "system.attack.name"
   },
   "folders": {
     "Tier 4": "Rang 4",
@@ -29,7 +30,8 @@
         }
       },
       "description": "<p>An experienced mage wielding shadow and fear.</p>",
-      "motivesAndTactics": "Curry favor, hinder foes, uncover knowledge"
+      "motivesAndTactics": "Curry favor, hinder foes, uncover knowledge",
+      "atkName": "Rune-Covered Rod"
     },
     "Archer Squadron": {
       "name": "Archer Squadron",
@@ -46,7 +48,8 @@
         }
       },
       "description": "<p>A group of trained archers bearing massive bows.</p>",
-      "motivesAndTactics": "Stick together, survive, volley fire"
+      "motivesAndTactics": "Stick together, survive, volley fire",
+      "atkName": "Longbow"
     },
     "Skeleton Warrior": {
       "name": "Skeleton Warrior",
@@ -60,7 +63,8 @@
         }
       },
       "description": "<p>A dirt-covered skeleton armed with a rusted blade.</p>",
-      "motivesAndTactics": "Feign death, gang up, steal skin"
+      "motivesAndTactics": "Feign death, gang up, steal skin",
+      "atkName": "Sword"
     },
     "Tiny Red Ooze": {
       "name": "Tiny Red Ooze",
@@ -71,7 +75,8 @@
         }
       },
       "description": "<p>A small moving mound of translucent flaming red slime</p>",
-      "motivesAndTactics": "Blaze, camouflage"
+      "motivesAndTactics": "Blaze, camouflage",
+      "atkName": "Ooze Appendage"
     },
     "Jagged Knife Sniper": {
       "name": "Jagged Knife Sniper",
@@ -82,7 +87,8 @@
         }
       },
       "description": "<p>A lanky bandit striking from cover with a shortbow.</p>",
-      "motivesAndTactics": "Ambush, hide, profit, reposition"
+      "motivesAndTactics": "Ambush, hide, profi t, reposition",
+      "atkName": "Shortbow"
     },
     "Brawny Zombie": {
       "name": "Brawny Zombie",
@@ -99,7 +105,8 @@
         }
       },
       "description": "<p>A large corpse, decay-bloated and angry.</p>",
-      "motivesAndTactics": "Crush, destroy, hail debris, slam"
+      "motivesAndTactics": "Crush, destroy, hail debris, slam",
+      "atkName": "Slam"
     },
     "Demon of Hubris": {
       "name": "Demon of Hubris",
@@ -122,7 +129,8 @@
         }
       },
       "description": "<p>A perfectly beautiful and infinitely cruel demon with a gleaming spear and elegant robes.</p>",
-      "motivesAndTactics": "Condescend, declare premature victory, prove superiority"
+      "motivesAndTactics": "Condescend, declare premature victory, prove superiority",
+      "atkName": "Perfect Spear"
     },
     "Shambling Zombie": {
       "name": "Shambling Zombie",
@@ -136,7 +144,8 @@
         }
       },
       "description": "<p>An animated corpse that moves shakily, driven only by hunger.</p>",
-      "motivesAndTactics": "Devour, hungry, mob enemy, shred flesh"
+      "motivesAndTactics": "Devour, hungry, mob enemy, shred flesh",
+      "atkName": "Bite"
     },
     "Stonewraith": {
       "name": "Stonewraith",
@@ -156,14 +165,15 @@
         }
       },
       "description": "<p>A prowling hunter, like a slinking mountain lion, with a slate-gray stone body.</p>",
-      "motivesAndTactics": "Defend territory, isolate prey, stalk"
+      "motivesAndTactics": "Defend territory, isolate prey, stalk",
+      "atkName": "Bite and Claws"
     },
     "Minor Demon": {
       "name": "Minor Demon",
       "tokenName": "Minor Demon",
       "items": {
         "Relentless (2)": {
-          "name": "Relentless (2)"
+          "name": "Implacable (2)"
         },
         "All Must fall": {
           "name": "All Must fall"
@@ -179,7 +189,8 @@
         }
       },
       "description": "<p>A crimson-hued creature from the Circles Below, consumed by rage against all mortals.</p>",
-      "motivesAndTactics": "Act erratically, corral targets, relish pain, torment"
+      "motivesAndTactics": "Act erratically, corral targets, relish pain, torment",
+      "atkName": "Griffes"
     },
     "Giant Rat": {
       "name": "Giant Rat",
@@ -193,14 +204,15 @@
         }
       },
       "description": "<p>A cat-sized rodent skilled at scavenging and survival.</p>",
-      "motivesAndTactics": "Burrow, hunger, scavenge, wear down"
+      "motivesAndTactics": "Burrow, hunger, scavenge, wear down",
+      "atkName": "Griffes"
     },
     "Kraken": {
       "name": "Kraken",
       "tokenName": "Kraken",
       "items": {
         "Relentless (3)": {
-          "name": "Relentless (3)"
+          "name": "Implacable (3)"
         },
         "Many Tentacles": {
           "name": "Many Tentacles"
@@ -216,7 +228,8 @@
         }
       },
       "description": "<p>A legendary beast of the sea, bigger than the largest galleon, with sucker-laden tentacles and a terrifying maw.</p>",
-      "motivesAndTactics": "Consume, crush, drown, grapple"
+      "motivesAndTactics": "Consume, crush, drown, grapple",
+      "atkName": "Tentacles"
     },
     "Jagged Knife Bandit": {
       "name": "Jagged Knife Bandit",
@@ -230,7 +243,8 @@
         }
       },
       "description": "<p>A cunning criminal in a cloak bearing one of the gang’s iconic knives.</p>",
-      "motivesAndTactics": "Escape, profi t, steal, throw smoke"
+      "motivesAndTactics": "Escape, profi t, steal, throw smoke",
+      "atkName": "Daggers"
     },
     "Pirate Raiders": {
       "name": "Pirate Raiders",
@@ -244,7 +258,8 @@
         }
       },
       "description": "<p>Seafaring scoundrels moving in a ravaging pack.</p>",
-      "motivesAndTactics": "Gang up, plunder, raid"
+      "motivesAndTactics": "Gang up, plunder, raid",
+      "atkName": "Cutlass"
     },
     "Demon of Wrath": {
       "name": "Demon of Wrath",
@@ -264,7 +279,8 @@
         }
       },
       "description": "<p>A hulking demon with boulder-sized fists, driven by endless rage.</p>",
-      "motivesAndTactics": "Fuel anger, impress rivals, wreak havoc"
+      "motivesAndTactics": "Fuel anger, impress rivals, wreak havoc",
+      "atkName": "Fists"
     },
     "Giant Recruit": {
       "name": "Giant Recruit",
@@ -278,7 +294,8 @@
         }
       },
       "description": "<p>A giant fighter wearing borrowed armor.</p>",
-      "motivesAndTactics": "Batter, make a living, overwhelm, terrify"
+      "motivesAndTactics": "Batter, make a living, overwhelm, terrify",
+      "atkName": "Warhammer"
     },
     "Spectral Archer": {
       "name": "Spectral Archer",
@@ -292,7 +309,8 @@
         }
       },
       "description": "<p>A ghostly fighter with an ethereal bow, unable to move on while their charge is vulnerable.</p>",
-      "motivesAndTactics": "Move through solid objects, stay out of the fray, rehash old battles"
+      "motivesAndTactics": "Move through solid objects, stay out of the fray, rehash old battles",
+      "atkName": "Longbow"
     },
     "Spectral Captain": {
       "name": "Spectral Captain",
@@ -312,7 +330,8 @@
         }
       },
       "description": "<p>A ghostly commander leading their troops beyond death.</p>",
-      "motivesAndTactics": "Move through solid objects, rally troops, rehash old battles"
+      "motivesAndTactics": "Move through solid objects, rally troops, rehash old battles",
+      "atkName": "Longbow"
     },
     "Huge Green Ooze": {
       "name": "Huge Green Ooze",
@@ -332,7 +351,8 @@
         }
       },
       "description": "<p>A translucent green mound of acid taller than most humans.</p>",
-      "motivesAndTactics": "Camouflage, creep up, envelop, multiply"
+      "motivesAndTactics": "Camouflage, creep up, envelop, multiply",
+      "atkName": "Ooze Appendage"
     },
     "Skeleton Dredge": {
       "name": "Skeleton Dredge",
@@ -346,7 +366,8 @@
         }
       },
       "description": "<p>A clattering pile of bones.</p>",
-      "motivesAndTactics": "Fall apart, overwhelm, play dead, steal skin"
+      "motivesAndTactics": "Fall apart, overwhelm, play dead, steal skin",
+      "atkName": "Bone Claws"
     },
     "Bear": {
       "name": "Bear",
@@ -363,7 +384,8 @@
         }
       },
       "description": "<p>A large bear with thick fur and powerful claws.</p>",
-      "motivesAndTactics": "Climb, defend territory, pummel, track"
+      "motivesAndTactics": "Climb, defend territory, pummel, track",
+      "atkName": "Griffes"
     },
     "Skeleton Archer": {
       "name": "Skeleton Archer",
@@ -377,7 +399,8 @@
         }
       },
       "description": "<p>A fragile skeleton with a shortbow and arrows.</p>",
-      "motivesAndTactics": "Perforate distracted targets, play dead, steal skin"
+      "motivesAndTactics": "Perforate distracted targets, play dead, steal skin",
+      "atkName": "Shortbow"
     },
     "Knight of the Realm": {
       "name": "Knight of the Realm",
@@ -397,27 +420,30 @@
         }
       },
       "description": "<p>A decorated soldier with heavy armor and a powerful steed.</p>",
-      "motivesAndTactics": "Run down, seek glory, show dominance"
+      "motivesAndTactics": "Run down, seek glory, show dominance",
+      "atkName": "Longsword"
     },
     "Acid Burrower": {
-      "name": "Acid Burrower",
-      "tokenName": "Acid Burrower",
+      "name": "Fouisseur acide",
+      "tokenName": "Fouisseur acide",
       "items": {
         "Relentless (3)": {
-          "name": "Relentless (3)"
+          "name": "Implacable (3)"
         },
         "Earth Eruption": {
-          "name": "Earth Eruption"
+          "name": "Éruption terrestre"
         },
         "Spit Acid": {
-          "name": "Spit Acid"
+          "name": "Crachat acide"
         },
         "Acid Bath": {
-          "name": "Acid Bath"
+          "name": "Bain acide",
+          "description": "blablabla"
         }
       },
-      "description": "<p>A horse-sized insect with digging claws and acidic blood.</p>",
-      "motivesAndTactics": "Burrow, drag away, feed, reposition"
+      "description": "<p>Un insecte de la taille d'un cheval, doté de griffes pour creuser et d'un sang acide.</p>",
+      "motivesAndTactics": "Creuser, traîner, nourrir, repositionner",
+      "atkName": "Griffes"
     },
     "Glass Snake": {
       "name": "Glass Snake",
@@ -434,7 +460,8 @@
         }
       },
       "description": "<p>A clear serpent with a massive head that leaves behind a glass shard trail wherever they go.</p>",
-      "motivesAndTactics": "Climb, feed, keep distance, scare"
+      "motivesAndTactics": "Climb, feed, keep distance, scare",
+      "atkName": "Glass Fangs"
     },
     "Giant Beastmaster": {
       "name": "Giant Beastmaster",
@@ -451,7 +478,8 @@
         }
       },
       "description": "<p>A leather-clad warrior bearing a whip and massive bow.</p>",
-      "motivesAndTactics": "Command, make a living, maneuver, pin down, protect companion animals"
+      "motivesAndTactics": "Command, make a living, maneuver, pin down, protect companion animals",
+      "atkName": "Longbow"
     },
     "Cave Ogre": {
       "name": "Cave Ogre",
@@ -471,14 +499,15 @@
         }
       },
       "description": "<p>A massive humanoid who sees all sapient life as food.</p>",
-      "motivesAndTactics": "Bite off  heads, feast, rip limbs, stomp, throw enemies"
+      "motivesAndTactics": "Bite off  heads, feast, rip limbs, stomp, throw enemies",
+      "atkName": "Club"
     },
     "Gorgon": {
       "name": "Gorgon",
       "tokenName": "Gorgon",
       "items": {
         "Relentless (2)": {
-          "name": "Relentless (2)"
+          "name": "Implacable (2)"
         },
         "Sunsear Arrows": {
           "name": "Sunsear Arrows"
@@ -494,7 +523,8 @@
         }
       },
       "description": "<p>A snake-headed, scaled humanoid with a gilded bow, enraged that their peace has been disturbed.</p>",
-      "motivesAndTactics": "Corner, hit-and-run, petrify, seek vengeance"
+      "motivesAndTactics": "Corner, hit-and-run, petrify, seek vengeance",
+      "atkName": "Sunsear Shortbow"
     },
     "Young Dryad": {
       "name": "Young Dryad",
@@ -511,7 +541,8 @@
         }
       },
       "description": "<p>An imperious tree-person leading their forest’s defenses.</p>",
-      "motivesAndTactics": "Command, nurture, prune the unwelcome"
+      "motivesAndTactics": "Command, nurture, prune the unwelcome",
+      "atkName": "Scythe"
     },
     "Spy": {
       "name": "Spy",
@@ -525,7 +556,8 @@
         }
       },
       "description": "<p>A skilled espionage agent with a knack for being in the right place to overhear secrets.</p>",
-      "motivesAndTactics": "Cut and run, disguise appearance, eavesdrop"
+      "motivesAndTactics": "Cut and run, disguise appearance, eavesdrop",
+      "atkName": "Dagger"
     },
     "Conscript": {
       "name": "Conscript",
@@ -539,7 +571,8 @@
         }
       },
       "description": "<p>A poorly trained civilian pressed into war.</p>",
-      "motivesAndTactics": "Follow orders, gang up, survive"
+      "motivesAndTactics": "Follow orders, gang up, survive",
+      "atkName": "Spears"
     },
     "Red Ooze": {
       "name": "Red Ooze",
@@ -556,7 +589,8 @@
         }
       },
       "description": "<p>A moving mound of translucent flaming red slime.</p>",
-      "motivesAndTactics": "Camouflage, consume and multiply, ignite, start fires"
+      "motivesAndTactics": "Camouflage, consume and multiply, ignite, start fires",
+      "atkName": "Ooze Appendage"
     },
     "Deeproot Defender": {
       "name": "Deeproot Defender",
@@ -570,7 +604,8 @@
         }
       },
       "description": "<p>A burly vegetable-person with grasping vines.</p>",
-      "motivesAndTactics": "Ambush, grab, protect, pummel"
+      "motivesAndTactics": "Ambush, grab, protect, pummel",
+      "atkName": "Vines"
     },
     "Outer Realms Abomination": {
       "name": "Outer Realms Abomination",
@@ -590,7 +625,8 @@
         }
       },
       "description": "<p>A chaotic mockery of life, constantly in flux.</p>",
-      "motivesAndTactics": "Demolish, devour, undermine"
+      "motivesAndTactics": "Demolish, devour, undermine",
+      "atkName": "Massive Pseudopod"
     },
     "Merchant": {
       "name": "Merchant",
@@ -604,7 +640,8 @@
         }
       },
       "description": "<p>A finely dressed trader with a keen eye for financial gain.</p>",
-      "motivesAndTactics": "Buy low and sell high, create demand, inflate prices, seek profit"
+      "motivesAndTactics": "Buy low and sell high, create demand, inflate prices, seek profit",
+      "atkName": "Club"
     },
     "Bladed Guard": {
       "name": "Bladed Guard",
@@ -618,7 +655,8 @@
         }
       },
       "description": "<p>An armored guard bearing a sword and shield painted in the settlement’s colors.</p>",
-      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down"
+      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
+      "atkName": "Longsword"
     },
     "Siren": {
       "name": "Siren",
@@ -632,7 +670,8 @@
         }
       },
       "description": "<p>A half-fish person with shimmering scales and an irresistible voice.</p>",
-      "motivesAndTactics": "Consume, lure prey, subdue with song"
+      "motivesAndTactics": "Consume, lure prey, subdue with song",
+      "atkName": "Distended Jaw Bite"
     },
     "Jagged Knife Lackey": {
       "name": "Jagged Knife Lackey",
@@ -646,7 +685,8 @@
         }
       },
       "description": "<p>A thief with simple clothes and small daggers, eager to prove themselves.</p>",
-      "motivesAndTactics": "Escape, profit, throw smoke"
+      "motivesAndTactics": "Escape, profit, throw smoke",
+      "atkName": "Daggers"
     },
     "Courtier": {
       "name": "Courtier",
@@ -660,7 +700,8 @@
         }
       },
       "description": "<p>An ambitious and ostentatiously dressed socialite.</p>",
-      "motivesAndTactics": "Discredit, gain favor, maneuver, scheme"
+      "motivesAndTactics": "Discredit, gain favor, maneuver, scheme",
+      "atkName": "Daggers"
     },
     "Jagged Knife Kneebreaker": {
       "name": "Jagged Knife Kneebreaker",
@@ -674,7 +715,8 @@
         }
       },
       "description": "<p>An imposing brawler carrying a large club.</p>",
-      "motivesAndTactics": "Grapple, intimidate, profit, steal"
+      "motivesAndTactics": "Grapple, intimidate, profit, steal",
+      "atkName": "Club"
     },
     "Perfected Zombie": {
       "name": "Perfected Zombie",
@@ -694,7 +736,8 @@
         }
       },
       "description": "<p>A towering, muscular zombie with magically infused strength and skill.</p>",
-      "motivesAndTactics": "Consume, hound, maim, terrify"
+      "motivesAndTactics": "Consume, hound, maim, terrify",
+      "atkName": "Greataxe"
     },
     "Failed Experiment": {
       "name": "Failed Experiment",
@@ -711,14 +754,15 @@
         }
       },
       "description": "<p>A magical necromantic experiment gone wrong, leaving them warped and ungainly.</p>",
-      "motivesAndTactics": "Devour, hunt, track"
+      "motivesAndTactics": "Devour, hunt, track",
+      "atkName": "Bite and Claw"
     },
     "Minor Fire Elemental": {
       "name": "Minor Fire Elemental",
       "tokenName": "Minor Fire Elemental",
       "items": {
         "Relentless (2)": {
-          "name": "Relentless (2)"
+          "name": "Implacable (2)"
         },
         "Scorched Earth": {
           "name": "Scorched Earth"
@@ -734,7 +778,8 @@
         }
       },
       "description": "<p>A living flame the size of a large bonfire.</p>",
-      "motivesAndTactics": "Encircle enemies, grow in size, intimidate, start fires"
+      "motivesAndTactics": "Encircle enemies, grow in size, intimidate, start fires",
+      "atkName": "Elemental Blast"
     },
     "Patchwork Zombie Hulk": {
       "name": "Patchwork Zombie Hulk",
@@ -754,7 +799,8 @@
         }
       },
       "description": "<p>A towering gestalt of corpses moving as one, with torso-sized limbs and fists as large as a grown halfling.</p>",
-      "motivesAndTactics": "Absorb corpses, flail, hunger, terrify"
+      "motivesAndTactics": "Absorb corpses, flail, hunger, terrify",
+      "atkName": "Too Many Arms"
     },
     "Royal Advisor": {
       "name": "Royal Advisor",
@@ -771,7 +817,8 @@
         }
       },
       "description": "<p>A high-ranking courtier with the ear of the local nobility.</p>",
-      "motivesAndTactics": "Curry favor, manufacture evidence, scheme"
+      "motivesAndTactics": "Curry favor, manufacture evidence, scheme",
+      "atkName": "Wand"
     },
     "Vault Guardian Sentinel": {
       "name": "Vault Guardian Sentinel",
@@ -791,7 +838,8 @@
         }
       },
       "description": "<p>A dust-covered golden construct with boxy limbs and a huge mace for a hand.</p>",
-      "motivesAndTactics": "Destroy at any cost, expunge, protect"
+      "motivesAndTactics": "Destroy at any cost, expunge, protect",
+      "atkName": "Charged Mace"
     },
     "Minor Treant": {
       "name": "Minor Treant",
@@ -805,14 +853,15 @@
         }
       },
       "description": "<p>An ambulatory sapling rising up to defend their forest.</p>",
-      "motivesAndTactics": "Crush, overwhelm, protect"
+      "motivesAndTactics": "Crush, overwhelm, protect",
+      "atkName": "Clawed Branch"
     },
     "Adult Flickerfly": {
       "name": "Adult Flickerfly",
       "tokenName": "Adult Flickerfly",
       "items": {
         "Relentless (4)": {
-          "name": "Relentless (4)"
+          "name": "Implacable (4)"
         },
         "Never Misses": {
           "name": "Never Misses"
@@ -831,7 +880,8 @@
         }
       },
       "description": "<p>A winged insect the size of a large house with iridescent scales and wings that move too fast to track.</p>",
-      "motivesAndTactics": "Collect shiny things, hunt, nest, swoop"
+      "motivesAndTactics": "Collect shiny things, hunt, nest, swoop",
+      "atkName": "Wing Slash"
     },
     "Giant Mosquitoes": {
       "name": "Giant Mosquitoes",
@@ -848,7 +898,8 @@
         }
       },
       "description": "<p>Dozens of fist-sized mosquitoes, flying together for protection.</p>",
-      "motivesAndTactics": "Fly away, harass, steal blood"
+      "motivesAndTactics": "Fly away, harass, steal blood",
+      "atkName": "Proboscis"
     },
     "Archer Guard": {
       "name": "Archer Guard",
@@ -859,7 +910,8 @@
         }
       },
       "description": "<p>A tall guard bearing a longbow and quiver with arrows fletched in the settlement’s colors.</p>",
-      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down"
+      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
+      "atkName": "Longbow"
     },
     "Vault Guardian Gaoler": {
       "name": "Vault Guardian Gaoler",
@@ -873,7 +925,8 @@
         }
       },
       "description": "<p>A boxy, dust-covered construct with thick metallic swinging doors on their torso.</p>",
-      "motivesAndTactics": "Carry away, entrap, protect, pummel"
+      "motivesAndTactics": "Carry away, entrap, protect, pummel",
+      "atkName": "Body Bash"
     },
     "Stag Knight": {
       "name": "Stag Knight",
@@ -890,7 +943,8 @@
         }
       },
       "description": "<p>A knight with huge, majestic antlers wearing armor made of dangerous thorns.</p>",
-      "motivesAndTactics": "Isolate, maneuver, protect the forest, weed the unwelcome"
+      "motivesAndTactics": "Isolate, maneuver, protect the forest, weed the unwelcome",
+      "atkName": "Bramble Sword"
     },
     "Hydra": {
       "name": "Hydra",
@@ -900,7 +954,7 @@
           "name": "Many-Headed Menace"
         },
         "Relentless (X)": {
-          "name": "Relentless (X)"
+          "name": "Implacable (X)"
         },
         "Regeneration": {
           "name": "Regeneration"
@@ -913,14 +967,15 @@
         }
       },
       "description": "<p>A quadrupedal scaled beast with multiple long-necked heads, each filled with menacing fangs.</p>",
-      "motivesAndTactics": "Devour, regenerate, terrify"
+      "motivesAndTactics": "Devour, regenerate, terrify",
+      "atkName": "Bite"
     },
     "Juvenile Flickerfly": {
       "name": "Juvenile Flickerfly",
       "tokenName": "Juvenile Flickerfly",
       "items": {
         "Relentless (3)": {
-          "name": "Relentless (3)"
+          "name": "Implacable (3)"
         },
         "Peerless Accuracy": {
           "name": "Peerless Accuracy"
@@ -933,7 +988,8 @@
         }
       },
       "description": "<p>A horse-sized insect with iridescent scales and crystalline wings moving faster than the eye can see.</p>",
-      "motivesAndTactics": "Collect shiny things, hunt, swoop"
+      "motivesAndTactics": "Collect shiny things, hunt, swoop",
+      "atkName": "Wing Slash"
     },
     "Jagged Knife Hexer": {
       "name": "Jagged Knife Hexer",
@@ -947,7 +1003,8 @@
         }
       },
       "description": "<p>A staff-wielding bandit in a cloak adorned with magical paraphernalia, using curses to vex their foes.</p>",
-      "motivesAndTactics": "Command, hex, profit"
+      "motivesAndTactics": "Command, hex, profit",
+      "atkName": "Staff"
     },
     "Zombie Pack": {
       "name": "Zombie Pack",
@@ -961,7 +1018,8 @@
         }
       },
       "description": "<p>A group of shambling corpses instinctively moving together.</p>",
-      "motivesAndTactics": "Consume flesh, hunger, maul"
+      "motivesAndTactics": "Consume flesh, hunger, maul",
+      "atkName": "Bite"
     },
     "Demonic Hound Pack": {
       "name": "Demonic Hound Pack",
@@ -978,7 +1036,8 @@
         }
       },
       "description": "<p>Unnatural hounds lit from within by hellfire.</p>",
-      "motivesAndTactics": "Cause fear, consume fl esh, please masters"
+      "motivesAndTactics": "Cause fear, consume fl esh, please masters",
+      "atkName": "Claws and Fangs"
     },
     "Giant Eagle": {
       "name": "Giant Eagle",
@@ -998,7 +1057,8 @@
         }
       },
       "description": "<p>A giant bird of prey with blood-stained talons.</p>",
-      "motivesAndTactics": "Hunt prey, stay mobile, strike decisively"
+      "motivesAndTactics": "Hunt prey, stay mobile, strike decisively",
+      "atkName": "Claws and Beak"
     },
     "Pirate Captain": {
       "name": "Pirate Captain",
@@ -1018,7 +1078,8 @@
         }
       },
       "description": "<p>A charismatic sea dog with an impressive hat, eager to raid and plunder.</p>",
-      "motivesAndTactics": "Command, make ’em walk the plank, plunder, raid"
+      "motivesAndTactics": "Command, make ’em walk the plank, plunder, raid",
+      "atkName": "Cutlass"
     },
     "Fallen Shock Troop": {
       "name": "Fallen Shock Troop",
@@ -1035,7 +1096,8 @@
         }
       },
       "description": "<p>A cursed soul bound to the Fallen’s will.</p>",
-      "motivesAndTactics": "Crush, dominate, earn relief, punish"
+      "motivesAndTactics": "Crush, dominate, earn relief, punish",
+      "atkName": "Cursed Axe"
     },
     "Elemental Spark": {
       "name": "Elemental Spark",
@@ -1049,7 +1111,8 @@
         }
       },
       "description": "<p>A blazing mote of elemental fire.</p>",
-      "motivesAndTactics": "Blast, consume, gain mass"
+      "motivesAndTactics": "Blast, consume, gain mass",
+      "atkName": "Bursts of Fire"
     },
     "Fallen Sorcerer": {
       "name": "Fallen Sorcerer",
@@ -1069,7 +1132,8 @@
         }
       },
       "description": "<p>A powerful mage bound by the bargains they made in life.</p>",
-      "motivesAndTactics": "Acquire, dishearten, dominate, torment"
+      "motivesAndTactics": "Acquire, dishearten, dominate, torment",
+      "atkName": "Corrupted Staff"
     },
     "Tangle Bramble Swarm": {
       "name": "Tangle Bramble Swarm",
@@ -1086,7 +1150,8 @@
         }
       },
       "description": "<p>A cluster of animate, blood-drinking tumbleweeds, each the size of a large gourd.</p>",
-      "motivesAndTactics": "Digest, entangle, immobilize"
+      "motivesAndTactics": "Digest, entangle, immobilize",
+      "atkName": "Thorns"
     },
     "Skeleton Knight": {
       "name": "Skeleton Knight",
@@ -1103,14 +1168,15 @@
         }
       },
       "description": "<p>A large armored skeleton with a huge blade.</p>",
-      "motivesAndTactics": "Cut down the living, steal skin, wreak havoc"
+      "motivesAndTactics": "Cut down the living, steal skin, wreak havoc",
+      "atkName": "Rusty Greatsword"
     },
     "Fallen Warlord: Undefeated Champion": {
       "name": "Fallen Warlord: Undefeated Champion",
       "tokenName": "Fallen Warlord: Undefeated Champion",
       "items": {
         "Relentless (3)": {
-          "name": "Relentless (3)"
+          "name": "Implacable (3)"
         },
         "Faltering Armor": {
           "name": "Faltering Armor"
@@ -1132,7 +1198,8 @@
         }
       },
       "description": "<p><em>That which only the most feared have a chance to fear.</em></p>",
-      "motivesAndTactics": "Dispatch merciless death, punish the defi ant, secure victory at any cost"
+      "motivesAndTactics": "Dispatch merciless death, punish the defi ant, secure victory at any cost",
+      "atkName": "Heart-Shattering Sword"
     },
     "Green Ooze": {
       "name": "Green Ooze",
@@ -1152,7 +1219,8 @@
         }
       },
       "description": "<p>A moving mound of translucent green slime.</p>",
-      "motivesAndTactics": "Camouflage, consume and multiply, creep up, envelop"
+      "motivesAndTactics": "Camouflage, consume and multiply, creep up, envelop",
+      "atkName": "Ooze Appendage"
     },
     "Demon of Jealousy": {
       "name": "Demon of Jealousy",
@@ -1172,7 +1240,8 @@
         }
       },
       "description": "<p>fickle creature of spindly limbs and insatiable desires.</p>",
-      "motivesAndTactics": "Join in on others’ success, take what belongs to others, hold grudges"
+      "motivesAndTactics": "Join in on others’ success, take what belongs to others, hold grudges",
+      "atkName": "Psychic Assault"
     },
     "Electric Eels": {
       "name": "Electric Eels",
@@ -1186,7 +1255,8 @@
         }
       },
       "description": "<p>A swarm of eels that encircle and electrocute.</p>",
-      "motivesAndTactics": "Avoid larger predators, shock prey, tear apart"
+      "motivesAndTactics": "Avoid larger predators, shock prey, tear apart",
+      "atkName": "Shocking Bite"
     },
     "Spectral Guardian": {
       "name": "Spectral Guardian",
@@ -1200,14 +1270,15 @@
         }
       },
       "description": "<p>A ghostly fighter with spears and swords, anchored by duty.</p>",
-      "motivesAndTactics": "Move through solid objects, protect treasure, rehash old battles"
+      "motivesAndTactics": "Move through solid objects, protect treasure, rehash old battles",
+      "atkName": "Spear"
     },
     "Young Ice Dragon": {
       "name": "Young Ice Dragon",
       "tokenName": "Young Ice Dragon",
       "items": {
         "Relentless (3)": {
-          "name": "Relentless (3)"
+          "name": "Implacable (3)"
         },
         "Rend and Crush": {
           "name": "Rend and Crush"
@@ -1229,7 +1300,8 @@
         }
       },
       "description": "<p>A glacier-blue dragon with four powerful limbs and frost-tinged wings.</p>",
-      "motivesAndTactics": "Avalanche, defend lair, fly, freeze, defend what is mine, maul"
+      "motivesAndTactics": "Avalanche, defend lair, fly, freeze, defend what is mine, maul",
+      "atkName": "Bite and Claws"
     },
     "Hallowed Soldier": {
       "name": "Hallowed Soldier",
@@ -1246,7 +1318,8 @@
         }
       },
       "description": "<p>Souls of the faithful, lifted up with divine weaponry.</p>",
-      "motivesAndTactics": "Obey, outmaneuver, punish, swarm"
+      "motivesAndTactics": "Obey, outmaneuver, punish, swarm",
+      "atkName": "Sword and Shield"
     },
     "Sylvan Soldier": {
       "name": "Sylvan Soldier",
@@ -1263,7 +1336,8 @@
         }
       },
       "description": "<p>A faerie warrior adorned in armor made of leaves and bark.</p>",
-      "motivesAndTactics": "Ambush, hide, overwhelm, protect, trail"
+      "motivesAndTactics": "Ambush, hide, overwhelm, protect, trail",
+      "atkName": "Scythe"
     },
     "Merchant Baron": {
       "name": "Merchant Baron",
@@ -1277,7 +1351,8 @@
         }
       },
       "description": "<p>An accomplished merchant with a large operation under their command.</p>",
-      "motivesAndTactics": "Abuse power, gather resources, mobilize minions"
+      "motivesAndTactics": "Abuse power, gather resources, mobilize minions",
+      "atkName": "Rapier"
     },
     "Arch-Necromancer": {
       "name": "Arch-Necromancer",
@@ -1300,7 +1375,8 @@
         }
       },
       "description": "<p>A decaying mage adorned in dark, tattered robes.</p>",
-      "motivesAndTactics": "Corrupt, decay, flee to fight another day, resurrect"
+      "motivesAndTactics": "Corrupt, decay, flee to fight another day, resurrect",
+      "atkName": "Necrotic Blast"
     },
     "Vampire": {
       "name": "Vampire",
@@ -1314,7 +1390,8 @@
         }
       },
       "description": "<p>An intelligent undead with blood-stained lips and a predator’s smile.</p>",
-      "motivesAndTactics": "Bite, charm, deceive, feed, intimidate"
+      "motivesAndTactics": "Bite, charm, deceive, feed, intimidate",
+      "atkName": "Rapier"
     },
     "Jagged Knife Shadow": {
       "name": "Jagged Knife Shadow",
@@ -1328,12 +1405,14 @@
         }
       },
       "description": "<p>A nimble scoundrel bearing a wicked knife and utilizing shadow magic to isolate targets.</p>",
-      "motivesAndTactics": "Ambush, conceal, divide, profit"
+      "motivesAndTactics": "Ambush, conceal, divide, profit",
+      "atkName": "Daggers"
     },
     "Oak Treant": {
       "name": "Oak Treant",
       "tokenName": "Oak Treant",
-      "description": "<p>A sturdy animate old-growth tree.</p>"
+      "description": "<p>A sturdy animate old-growth tree.</p>",
+      "atkName": "Attack"
     },
     "Tangle Bramble": {
       "name": "Tangle Bramble",
@@ -1350,7 +1429,8 @@
         }
       },
       "description": "<p>An animate, blood-drinking tumbleweed.</p>",
-      "motivesAndTactics": "Combine, drain, entangle"
+      "motivesAndTactics": "Combine, drain, entangle",
+      "atkName": "Thorns"
     },
     "Zombie Legion": {
       "name": "Zombie Legion",
@@ -1363,14 +1443,15 @@
           "name": "Unyielding"
         },
         "Relentless (2)": {
-          "name": "Relentless (2)"
+          "name": "Implacable (2)"
         },
         "Overwhelm": {
           "name": "Overwhelm"
         }
       },
       "description": "<p>A large pack of undead, still powerful despite their rotting flesh.</p>",
-      "motivesAndTactics": "Consume brain, shred fl esh, surround"
+      "motivesAndTactics": "Consume brain, shred fl esh, surround",
+      "atkName": "Tentacles"
     },
     "Shark": {
       "name": "Shark",
@@ -1387,7 +1468,8 @@
         }
       },
       "description": "<p>A large aquatic predator, always on the move.</p>",
-      "motivesAndTactics": "Find the blood, isolate prey, target the weak"
+      "motivesAndTactics": "Find the blood, isolate prey, target the weak",
+      "atkName": "Toothy Maw"
     },
     "Giant Brawler": {
       "name": "Giant Brawler",
@@ -1404,7 +1486,8 @@
         }
       },
       "description": "<p>An especially muscular giant wielding a warhammer larger than a human.</p>",
-      "motivesAndTactics": "Make a living, overwhelm, slam, topple"
+      "motivesAndTactics": "Make a living, overwhelm, slam, topple",
+      "atkName": "Warhammer"
     },
     "Weaponmaster": {
       "name": "Weaponmaster",
@@ -1421,7 +1504,8 @@
         }
       },
       "description": "<p>A master-at-arms wielding a sword twice their size.</p>",
-      "motivesAndTactics": "Act fi rst, aim for the weakest, intimidate"
+      "motivesAndTactics": "Act fi rst, aim for the weakest, intimidate",
+      "atkName": "Claymore"
     },
     "Courtesan": {
       "name": "Courtesan",
@@ -1432,7 +1516,8 @@
         }
       },
       "description": "<p>An accomplished manipulator and master of the social arts.</p>",
-      "motivesAndTactics": "Entice, maneuver, secure patrons"
+      "motivesAndTactics": "Entice, maneuver, secure patrons",
+      "atkName": "Dagger"
     },
     "Tiny Green Ooze": {
       "name": "Tiny Green Ooze",
@@ -1443,7 +1528,8 @@
         }
       },
       "description": "<p>A small moving mound of translucent green slime.</p>",
-      "motivesAndTactics": "Camouflage, creep up"
+      "motivesAndTactics": "Camouflage, creep up",
+      "atkName": "Ooze Appendage"
     },
     "Jagged Knife Lieutenant": {
       "name": "Jagged Knife Lieutenant",
@@ -1463,7 +1549,8 @@
         }
       },
       "description": "<p>A seasoned bandit in quality leathers with a strong voice and cunning eyes.</p>",
-      "motivesAndTactics": "Bully, command, profit, reinforce"
+      "motivesAndTactics": "Bully, command, profit, reinforce",
+      "atkName": "Javelin"
     },
     "Oracle of Doom": {
       "name": "Oracle of Doom",
@@ -1489,7 +1576,8 @@
         }
       },
       "description": "<p>A towering immortal and incarnation of fate, cursed to only see bad outcomes.</p>",
-      "motivesAndTactics": "Change environment, condemn, dishearten, toss aside"
+      "motivesAndTactics": "Change environment, condemn, dishearten, toss aside",
+      "atkName": "Psychic Attack"
     },
     "Elite Soldier": {
       "name": "Elite Soldier",
@@ -1503,7 +1591,8 @@
         }
       },
       "description": "<p>An armored squire or experienced commoner looking to advance.</p>",
-      "motivesAndTactics": "Gain glory, keep order, make alliances"
+      "motivesAndTactics": "Gain glory, keep order, make alliances",
+      "atkName": "Spear"
     },
     "Sellsword": {
       "name": "Sellsword",
@@ -1517,7 +1606,8 @@
         }
       },
       "description": "<p>An armed mercenary testing their luck.</p>",
-      "motivesAndTactics": "Charge, lacerate, overwhelm, profit"
+      "motivesAndTactics": "Charge, lacerate, overwhelm, profit",
+      "atkName": "Longsword"
     },
     "Vault Guardian Turret": {
       "name": "Vault Guardian Turret",
@@ -1537,7 +1627,8 @@
         }
       },
       "description": "<p>A massive living turret with reinforced armor and twelve piston-driven mechanical legs.</p>",
-      "motivesAndTactics": "Concentrate fire, lock down, mark, protect"
+      "motivesAndTactics": "Concentrate fire, lock down, mark, protect",
+      "atkName": "Magitech Cannon"
     },
     "Master Assassin": {
       "name": "Master Assassin",
@@ -1557,14 +1648,15 @@
         }
       },
       "description": "<p>A seasoned killer with a threatening voice and a deadly blade.</p>",
-      "motivesAndTactics": "Ambush, get out alive, kill, prepare for all scenarios"
+      "motivesAndTactics": "Ambush, get out alive, kill, prepare for all scenarios",
+      "atkName": "Serrated Dagger"
     },
     "Battle Box": {
       "name": "Battle Box",
       "tokenName": "Battle Box",
       "items": {
         "Relentless (2)": {
-          "name": "Relentless (2)"
+          "name": "Implacable (2)"
         },
         "Randomized Tactics": {
           "name": "Randomized Tactics"
@@ -1595,7 +1687,8 @@
         }
       },
       "description": "<p>A cube-shaped construct with a different rune on each of their six sides.</p>",
-      "motivesAndTactics": "Change tactics, trample foes, wait in disguise"
+      "motivesAndTactics": "Change tactics, trample foes, wait in disguise",
+      "atkName": "Slam"
     },
     "Greater Earth Elemental": {
       "name": "Greater Earth Elemental",
@@ -1618,14 +1711,15 @@
         }
       },
       "description": "<p>A living landslide of boulders and dust, as large as a house.</p>",
-      "motivesAndTactics": "Avalanche, knock over, pummel"
+      "motivesAndTactics": "Avalanche, knock over, pummel",
+      "atkName": "Boulder Fist"
     },
     "Volcanic Dragon: Molten Scourge": {
       "name": "Volcanic Dragon: Molten Scourge",
       "tokenName": "Volcanic Dragon: Molten Scourge",
       "items": {
         "Relentless (3)": {
-          "name": "Relentless (3)"
+          "name": "Implacable (3)"
         },
         "Cracked Scales": {
           "name": "Cracked Scales"
@@ -1647,7 +1741,8 @@
         }
       },
       "description": "<p><em>Enraged by their wounds, the dragon bursts into molten lava.</em></p>",
-      "motivesAndTactics": "Douse with lava, incinerate, repel Invaders, reposition"
+      "motivesAndTactics": "Douse with lava, incinerate, repel Invaders, reposition",
+      "atkName": "Lava-Coated Claws"
     },
     "Giant Scorpion": {
       "name": "Giant Scorpion",
@@ -1664,7 +1759,8 @@
         }
       },
       "description": "<p>A human-sized insect with tearing claws and a stinging tail.</p>",
-      "motivesAndTactics": "Ambush, feed, grapple, poison"
+      "motivesAndTactics": "Ambush, feed, grapple, poison",
+      "atkName": "Pincers"
     },
     "Rotted Zombie": {
       "name": "Rotted Zombie",
@@ -1678,7 +1774,8 @@
         }
       },
       "description": "<p>A decaying corpse ambling toward their prey.</p>",
-      "motivesAndTactics": "Eat flesh, hunger, maul, surround"
+      "motivesAndTactics": "Eat flesh, hunger, maul, surround",
+      "atkName": "Bite"
     },
     "Assassin Poisoner": {
       "name": "Assassin Poisoner",
@@ -1695,14 +1792,15 @@
         }
       },
       "description": "<p>A cunning scoundrel skilled in both poisons and ambushing.</p>",
-      "motivesAndTactics": "Anticipate, get paid, kill, taint food and water"
+      "motivesAndTactics": "Anticipate, get paid, kill, taint food and water",
+      "atkName": "Poisoned Throwing Dagger"
     },
     "Fallen Warlord: Realm Breaker": {
       "name": "Fallen Warlord: Realm Breaker",
       "tokenName": "Fallen Warlord: Realm Breaker",
       "items": {
         "Relentless (2)": {
-          "name": "Relentless (2)"
+          "name": "Implacable (2)"
         },
         "Firespite Plate Armor": {
           "name": "Firespite Plate Armor"
@@ -1721,7 +1819,8 @@
         }
       },
       "description": "<p><em>A Fallen God, wreathed in rage and resentment, bearing millennia of experience in breaking heroes’ spirits.</em></p>",
-      "motivesAndTactics": "Corrupt, dominate, punish, break the weak"
+      "motivesAndTactics": "Corrupt, dominate, punish, break the weak",
+      "atkName": "Barbed Whip"
     },
     "Head Vampire": {
       "name": "Head Vampire",
@@ -1744,7 +1843,8 @@
         }
       },
       "description": "<p>A captivating undead dressed in aristocratic finery.</p>",
-      "motivesAndTactics": "Create thralls, charm, command, fly, intimidate"
+      "motivesAndTactics": "Create thralls, charm, command, fly, intimidate",
+      "atkName": "Rapier"
     },
     "Chaos Skull": {
       "name": "Chaos Skull",
@@ -1764,7 +1864,8 @@
         }
       },
       "description": "<p>A floating humanoid skull animated by scintillating magic.</p>",
-      "motivesAndTactics": "Cackle, consume magic, serve creator"
+      "motivesAndTactics": "Cackle, consume magic, serve creator",
+      "atkName": "Energy Blast"
     },
     "Demon of Despair": {
       "name": "Demon of Despair",
@@ -1784,7 +1885,8 @@
         }
       },
       "description": "<p>A cloaked demon-creature with long limbs, seeping shadows.</p>",
-      "motivesAndTactics": "Make fear contagious, stick to the shadows, undermine resolve"
+      "motivesAndTactics": "Make fear contagious, stick to the shadows, undermine resolve",
+      "atkName": "Miasma Bolt"
     },
     "Hallowed Archer": {
       "name": "Hallowed Archer",
@@ -1798,14 +1900,15 @@
         }
       },
       "description": "<p>Spirit soldiers with sanctified bows.</p>",
-      "motivesAndTactics": "Focus fire, obey, reposition, volley"
+      "motivesAndTactics": "Focus fire, obey, reposition, volley",
+      "atkName": "Sanctified Longbow"
     },
     "Volcanic Dragon: Obsidian Predator": {
       "name": "Volcanic Dragon: Obsidian Predator",
       "tokenName": "Volcanic Dragon: Obsidian Predator",
       "items": {
         "Relentless (2)": {
-          "name": "Relentless (2)"
+          "name": "Implacable (2)"
         },
         "Flying": {
           "name": "Flying"
@@ -1824,7 +1927,8 @@
         }
       },
       "description": "<p><em>A massive winged creature with obsidian scales and impossibly sharp claws.</em></p>",
-      "motivesAndTactics": "Defend lair, dive-bomb, fly, hunt, intimidate"
+      "motivesAndTactics": "Defend lair, dive-bomb, fly, hunt, intimidate",
+      "atkName": "Obsidian Claws"
     },
     "Spellblade": {
       "name": "Spellblade",
@@ -1844,7 +1948,8 @@
         }
       },
       "description": "<p>A mercenary combining swordplay and magic to deadly effect.</p>",
-      "motivesAndTactics": "Blast, command, endure"
+      "motivesAndTactics": "Blast, command, endure",
+      "atkName": "Empowered Longsword"
     },
     "Head Guard": {
       "name": "Head Guard",
@@ -1861,7 +1966,8 @@
         }
       },
       "description": "<p>A seasoned guard with a mace, a whistle, and a bellowing voice.</p>",
-      "motivesAndTactics": "Arrest, close gates, pin down, seek glory"
+      "motivesAndTactics": "Arrest, close gates, pin down, seek glory",
+      "atkName": "Mace"
     },
     "Mortal Hunter": {
       "name": "Mortal Hunter",
@@ -1881,7 +1987,8 @@
         }
       },
       "description": "<p>An undead figure wearing a heavy leather coat, with searching eyes and a casually cruel demeanor.</p>",
-      "motivesAndTactics": "Devour, hunt, track"
+      "motivesAndTactics": "Devour, hunt, track",
+      "atkName": "Tear at Flesh"
     },
     "Pirate Tough": {
       "name": "Pirate Tough",
@@ -1895,7 +2002,8 @@
         }
       },
       "description": "<p>A thickly muscled and tattooed pirate with melon-sized fists.</p>",
-      "motivesAndTactics": "Plunder, raid, smash, terrorize"
+      "motivesAndTactics": "Plunder, raid, smash, terrorize",
+      "atkName": "Massive Fists"
     },
     "Outer Realms Thrall": {
       "name": "Outer Realms Thrall",
@@ -1909,7 +2017,8 @@
         }
       },
       "description": "<p>A vaguely humanoid form stripped of memory and identity.</p>",
-      "motivesAndTactics": "Destroy, disgust, disorient, intimidate"
+      "motivesAndTactics": "Destroy, disgust, disorient, intimidate",
+      "atkName": "Claws and Teeth"
     },
     "Outer Realms Corrupter": {
       "name": "Outer Realms Corrupter",
@@ -1923,7 +2032,8 @@
         }
       },
       "description": "<p>A shifting, formless mass seemingly made of chromatic light.</p>",
-      "motivesAndTactics": "Confuse, distract, overwhelm"
+      "motivesAndTactics": "Confuse, distract, overwhelm",
+      "atkName": "Corroding Pseudopod"
     },
     "Masked Thief": {
       "name": "Masked Thief",
@@ -1937,7 +2047,8 @@
         }
       },
       "description": "<p>A cunning thief with acrobatic skill and a flair for the dramatic.</p>",
-      "motivesAndTactics": "Evade, hide, pilfer, profit"
+      "motivesAndTactics": "Evade, hide, pilfer, profit",
+      "atkName": "Backsword"
     },
     "War Wizard": {
       "name": "War Wizard",
@@ -1960,7 +2071,8 @@
         }
       },
       "description": "<p>A battle-hardened mage trained in destructive magic.</p>",
-      "motivesAndTactics": "Develop new spells, seek power, shatter formations"
+      "motivesAndTactics": "Develop new spells, seek power, shatter formations",
+      "atkName": "Staff"
     },
     "Treant Sapling": {
       "name": "Treant Sapling",
@@ -1974,14 +2086,15 @@
         }
       },
       "description": "<p>A small, sentient tree sapling.</p>",
-      "motivesAndTactics": "Blend in, preserve the forest, pummel, surround"
+      "motivesAndTactics": "Blend in, preserve the forest, pummel, surround",
+      "atkName": "Branches"
     },
     "Volcanic Dragon: Ashen Tyrant": {
       "name": "Volcanic Dragon: Ashen Tyrant",
       "tokenName": "Volcanic Dragon: Ashen Tyrant",
       "items": {
         "Relentless (4)": {
-          "name": "Relentless (4)"
+          "name": "Implacable (4)"
         },
         "Cornered": {
           "name": "Cornered"
@@ -2003,7 +2116,8 @@
         }
       },
       "description": "<p><em>No enemy has ever had the insolence to wound the dragon so. As the lava settles, it’s ground to ash like the dragon’s past foes.</em></p>",
-      "motivesAndTactics": "Choke, fly, intimidate, kill or be killed"
+      "motivesAndTactics": "Choke, fly, intimidate, kill or be killed",
+      "atkName": "Claws and Teeth"
     },
     "Demon of Avarice": {
       "name": "Demon of Avarice",
@@ -2020,7 +2134,8 @@
         }
       },
       "description": "<p>A regal cloaked monstrosity with circular horns adorned with treasure.</p>",
-      "motivesAndTactics": "Consume, fuel greed, sow dissent"
+      "motivesAndTactics": "Consume, fuel greed, sow dissent",
+      "atkName": "Hungry Maw"
     },
     "Swarm of Rats": {
       "name": "Swarm of Rats",
@@ -2034,14 +2149,15 @@
         }
       },
       "description": "<p>A skittering mass of ordinary rodents moving as one like a ravenous wave.</p>",
-      "motivesAndTactics": "Consume, obscure, swarm"
+      "motivesAndTactics": "Consume, obscure, swarm",
+      "atkName": "Griffes"
     },
     "High Seraph": {
       "name": "High Seraph",
       "tokenName": "High Seraph",
       "items": {
         "Relentless (3)": {
-          "name": "Relentless (3)"
+          "name": "Implacable (3)"
         },
         "Divine Flight": {
           "name": "Divine Flight"
@@ -2057,7 +2173,8 @@
         }
       },
       "description": "<p>A divine champion, head of a hallowed host of warriors who enforce their god’s will.</p>",
-      "motivesAndTactics": "Enforce dogma, fl y, pronounce judgment, smite"
+      "motivesAndTactics": "Enforce dogma, fl y, pronounce judgment, smite",
+      "atkName": "Holy Sword"
     },
     "Minotaur Wrecker": {
       "name": "Minotaur Wrecker",
@@ -2074,7 +2191,8 @@
         }
       },
       "description": "<p>A massive bull-headed firbolg with a quick temper.</p>",
-      "motivesAndTactics": "Consume, gore, navigate, overpower, pursue"
+      "motivesAndTactics": "Consume, gore, navigate, overpower, pursue",
+      "atkName": "Battleaxe"
     },
     "Secret-Keeper": {
       "name": "Secret-Keeper",
@@ -2094,7 +2212,8 @@
         }
       },
       "description": "<p>A clandestine leader with a direct channel to the Fallen Gods.</p>",
-      "motivesAndTactics": "Amass great power, plot, take command"
+      "motivesAndTactics": "Amass great power, plot, take command",
+      "atkName": "Sigil-laden Staff"
     },
     "Minor Chaos Elemental": {
       "name": "Minor Chaos Elemental",
@@ -2117,7 +2236,8 @@
         }
       },
       "description": "<p>A coruscating mass of uncontrollable magic.</p>",
-      "motivesAndTactics": "Confound, destabilize, transmogrify"
+      "motivesAndTactics": "Confound, destabilize, transmogrify",
+      "atkName": "Warp Blast"
     },
     "Dire Bat": {
       "name": "Dire Bat",
@@ -2134,7 +2254,8 @@
         }
       },
       "description": "<p>A wide-winged pet endlessly loyal to their vampire owner.</p>",
-      "motivesAndTactics": "Dive-bomb, hide, protect leader"
+      "motivesAndTactics": "Dive-bomb, hide, protect leader",
+      "atkName": "Claws and Teeth"
     },
     "Cult Fang": {
       "name": "Cult Fang",
@@ -2148,14 +2269,15 @@
         }
       },
       "description": "<p>A professional killer-turned-cultist.</p>",
-      "motivesAndTactics": "Capture sacrifices, isolate prey, rise in the ranks"
+      "motivesAndTactics": "Capture sacrifices, isolate prey, rise in the ranks",
+      "atkName": "Long Knife"
     },
     "Construct": {
       "name": "Construct",
       "tokenName": "Construct",
       "items": {
         "Relentless (2)": {
-          "name": "Relentless (2)"
+          "name": "Implacable (2)"
         },
         "Weak Structure": {
           "name": "Weak Structure"
@@ -2171,7 +2293,8 @@
         }
       },
       "description": "<p>A roughly humanoid being of stone and steel, assembled and animated by magic.</p>",
-      "motivesAndTactics": "Destroy environment, serve creator, smash target, trample groups"
+      "motivesAndTactics": "Destroy environment, serve creator, smash target, trample groups",
+      "atkName": "Fist Slam"
     },
     "Harrier": {
       "name": "Harrier",
@@ -2185,7 +2308,8 @@
         }
       },
       "description": "<p>A nimble fighter armed with javelins.</p>",
-      "motivesAndTactics": "Flank, harry, kite, profit"
+      "motivesAndTactics": "Flank, harry, kite, profit",
+      "atkName": "Javelin"
     },
     "Apprentice Assassin": {
       "name": "Apprentice Assassin",
@@ -2199,7 +2323,8 @@
         }
       },
       "description": "<p>A young trainee eager to prove themselves.</p>",
-      "motivesAndTactics": "Act reckless, kill, prove their worth, show off"
+      "motivesAndTactics": "Act reckless, kill, prove their worth, show off",
+      "atkName": "Thrown Dagger"
     },
     "Dire Wolf": {
       "name": "Dire Wolf",
@@ -2213,7 +2338,8 @@
         }
       },
       "description": "<p>A large wolf with menacing teeth, seldom encountered alone.</p>",
-      "motivesAndTactics": "Defend territory, harry, protect pack, surround, trail"
+      "motivesAndTactics": "Defend territory, harry, protect pack, surround, trail",
+      "atkName": "Griffes"
     },
     "Dryad": {
       "name": "Dryad",
@@ -2230,7 +2356,8 @@
         }
       },
       "description": "<p>A nature spirit in the form of a humanoid tree.</p>",
-      "motivesAndTactics": "Command, cultivate, drive out, preserve the forest"
+      "motivesAndTactics": "Command, cultivate, drive out, preserve the forest",
+      "atkName": "Deadfall Shortbow"
     },
     "Petty Noble": {
       "name": "Petty Noble",
@@ -2247,7 +2374,8 @@
         }
       },
       "description": "<p>A richly dressed and adorned aristocrat brimming with hubris.</p>",
-      "motivesAndTactics": "Abuse power, gather resources, mobilize minions"
+      "motivesAndTactics": "Abuse power, gather resources, mobilize minions",
+      "atkName": "Rapier"
     },
     "Greater Water Elemental": {
       "name": "Greater Water Elemental",
@@ -2264,7 +2392,8 @@
         }
       },
       "description": "<p>A huge living wave that crashes down upon enemies.</p>",
-      "motivesAndTactics": "Deluge, disperse, drown"
+      "motivesAndTactics": "Deluge, disperse, drown",
+      "atkName": "Crashing Wave"
     },
     "Monarch": {
       "name": "Monarch",
@@ -2281,7 +2410,8 @@
         }
       },
       "description": "<p>The sovereign ruler of a nation, wreathed in the privilege of tradition and wielding unmatched power in their domain.</p>",
-      "motivesAndTactics": "Control vassals, destroy rivals, forge a legacy"
+      "motivesAndTactics": "Control vassals, destroy rivals, forge a legacy",
+      "atkName": "Warhammer"
     },
     "Cult Initiate": {
       "name": "Cult Initiate",
@@ -2295,7 +2425,8 @@
         }
       },
       "description": "<p>A low-ranking cultist in simple robes, eager to gain power.</p>",
-      "motivesAndTactics": "Follow orders, gain power, seek forbidden knowledge"
+      "motivesAndTactics": "Follow orders, gain power, seek forbidden knowledge",
+      "atkName": "Ritual Dagger"
     }
   }
 }

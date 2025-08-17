@@ -1,7 +1,8 @@
-# Daggerheart - Foundryborne en français.
-- Cette traduction est la propriété de Black Book Édition.
-- Elle peut être supprimée à tout moment à la demande des ayants droit.
-- Son utilisation ne peut être considérée comme une cession de droit, mais une tolérance d'usage.
+# Daggerheart DRS - Français - non officiel.
+- Ce module fournit une traduction (non officielle) du système et des compendiums de Daggerheart Foundryborne.
+- Elle est réalisée par des fans et utilise le module Babele.
+- La traduction officielle des livres de Daggerheart est la propriété de Black Book Édition.
+
 
 ## Installation
 

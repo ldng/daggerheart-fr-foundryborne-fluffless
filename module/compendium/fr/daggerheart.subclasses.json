@@ -20,120 +20,120 @@
   },
   "entries": {
     "Accomplished": {
-      "name": "Accomplished",
-      "description": "<p>Take an additional domain card of your level or lower from a domain you have access to.</p>"
+      "name": "Accompli",
+      "description": "<p>Prenez une carte de domaine supplémentaire de votre niveau ou inférieur, provenant d’un domaine auquel vous avez accès.</p>"
     },
     "Slayer": {
-      "name": "Slayer",
-      "description": "<p>You gain a pool of dice called Slayer Dice. On a roll with Hope, you can place a <strong>d6</strong> on this card instead of gaining a Hope, adding the die to the pool. You can store a number of Slayer Dice equal to your Proficiency. When you make an attack roll or damage roll, you can spend any number of these Slayer Dice, rolling them and adding their result to the roll. At the end of each session, clear any unspent Slayer Dice on this card and gain a Hope per die cleared.</p>"
+      "name": "Tueur",
+      "description": "<p>Vous gagnez une réserve de dés appelée Dés de Tueur. Lors d’un jet avec l’Espoir, vous pouvez placer un <strong>d6</strong> sur cette carte au lieu de gagner un point d’Espoir, ajoutant ainsi le dé à la réserve. Vous pouvez stocker un nombre de Dés de Tueur égal à votre Maîtrise. Lorsque vous effectuez un jet d’attaque ou de dégâts, vous pouvez dépenser autant de Dés de Tueur que vous le souhaitez, les lancer et ajouter leur résultat au jet. À la fin de chaque session, retirez tous les Dés de Tueur non utilisés de cette carte et gagnez 1 point d’Espoir par dé retiré.</p>"
     },
     "Thrive in Chaos": {
-      "name": "Thrive in Chaos",
-      "description": "<p>When you succeed on an attack, you can <strong>mark a Stress</strong> after rolling damage to force the target to mark an additional Hit Point.</p>"
+      "name": "Prospérer dans le chaos",
+      "description": "<p>Lorsque vous réussissez une attaque, vous pouvez <strong>cocher un Stress</strong> après avoir lancé les dégâts pour forcer la cible à cocher un point de vie supplémentaire.</p>"
     },
     "Brilliant": {
-      "name": "Brilliant",
-      "description": "<p>Take an additional domain card of your level or lower from a domain you have access to.</p>"
+      "name": "Brillant",
+      "description": "<p>Prenez une carte de domaine supplémentaire de votre niveau ou inférieur, provenant d’un domaine auquel vous avez accès.</p>"
     },
     "Warden’s Protection": {
-      "name": "Warden’s Protection",
-      "description": "<p>Once per long rest, spend 2 Hope to clear 2 Hit Points on 1d4 allies within Close range.</p>"
+      "name": "Protection du gardien",
+      "description": "<p>Une fois par long repos, dépensez 2 Espoir pour soigner 2 points de vie à 1d4 alliés à portée Courte.</p>"
     },
     "Elemental Aura": {
-      "name": "Elemental Aura",
-      "description": "<p>Once per rest while Channeling, you can assume an aura matching your element. The aura affects targets within Close range until your Channeling ends.</p><ul><li><p><strong>Fire</strong>: When an adversary marks 1 or more Hit Points, they must also mark a Stress.</p></li><li><p><strong>Earth</strong>: Your allies gain a +1 bonus to Strength.</p></li><li><p><strong>Water</strong>: When an adversary deals damage to you, you can mark a Stress to move them anywhere within Very Close range of where they are.</p></li><li><p><strong>Air</strong>: When you or an ally takes damage from an attack beyond Melee range, reduce the damage by 1d8.</p></li></ul>"
+      "name": "Aura élémentaire",
+      "description": "<p>Une fois par repos, tant que vous Canalisez, vous pouvez prendre une aura correspondant à votre élément. L’aura affecte les cibles dans une portée Courte jusqu’à la fin de votre Canalisation.</p><ul><li><p><strong>Feu </strong>: Lorsqu’un adversaire coche 1 ou plusieurs Points de Vie, il doit également cocher 1 Stress.</p></li><li><p><strong>Terre </strong>: Vos alliés gagnent un bonus de +1 en Force.</p></li><li><p><strong>Eau </strong>: Lorsqu’un adversaire vous inflige des dégâts, vous pouvez cocher 1 Stress pour le déplacer n’importe où dans une portée Très courte de sa position actuelle.</p></li><li><p><strong>Air </strong>: Lorsque vous ou un allié subissez des dégâts provenant d'une attaque au-delà de la portée de mêlée, réduisez les dégâts de 1d8.</p></li></ul>"
     },
     "Enchanted Aid": {
-      "name": "Enchanted Aid",
-      "description": "<p>You can enhance the magic of others with your essence. When you Help an Ally with a Spellcast Roll, you can roll a <strong>d8</strong> as your advantage die. Once per long rest, after an ally has made a Spellcast Roll with your help, you can swap the results of their Duality Dice.</p>"
+      "name": "Aide enchantée",
+      "description": "<p>Vous pouvez renforcer la magie des autres grâce à votre essence. Lorsque vous aidez un allié à effectuer un jet d'Incantation, vous pouvez lancer un <strong>d8</strong> comme dé d'avantage. Une fois par repos long, après qu'un allié ait effectué un jet d'Incantation avec votre aide, vous pouvez échanger les résultats de ses Dés de Dualité.</p>"
     },
     "Unrelenting": {
-      "name": "Unrelenting",
-      "description": "<p>Gain a permanent +2 bonus to your damage thresholds.</p>"
+      "name": "Inflexible",
+      "description": "<p>Gagnez un bonus permanent de +2 à vos seuils de dégâts.</p>"
     },
     "School Of War": {
-      "name": "School Of War",
-      "description": "<p><em>Play the School of War if you want to utilize trained magic for violence.</em></p>"
+      "name": "École de guerre",
+      "description": "<p><em>Jouez l'École de Guerre si vous souhaitez utiliser la magie pour commettre des actes violents.</em></p>"
     },
     "Eloquent": {
-      "name": "Eloquent",
-      "description": "<p>Your moving words boost morale. Once per session, when you encourage an ally, you can do one of the following: </p><ul><li><p>Allow them to find a mundane object or tool they need.</p></li><li><p>Help an Ally without spending Hope.</p></li><li><p>Give them an additional downtime move during their next rest.</p></li></ul>"
+      "name": "Éloquent",
+      "description": "<p>Vos paroles inspirantes remontent le moral. Une fois par session, lorsque vous encouragez un allié, vous pouvez effectuer l'une des actions suivantes :</p><ul><li><p>Permettez-leur de trouver un objet ou un outil usuel dont ils ont besoin.</p></li><li><p>Aidez un allié sans dépenser d’Espoir.</p></li><li><p>Donnez-leur une manœuvre supplémentaire pendant leur prochain repos.</p></li></ul>"
     },
     "Iron Will": {
       "name": "Volonté de fer",
       "description": "<p>Lorsque vous subissez des dégâts physiques, vous pouvez <strong>cocher un emplacement d’armure supplémentaire</strong> pour réduire leur gravité.</p>"
     },
     "Well-Connected": {
-      "name": "Well-Connected",
-      "description": "<p>When you arrive in a prominent town or environment, you know somebody who calls this place home. Give them a name, note how you think they could be useful, and choose one fact from the following list: </p><ul><li><p>They owe me a favor, but they’ll be hard to find.</p></li><li><p>They’re going to ask for something in exchange. </p></li><li><p>They’re always in a great deal of trouble. </p></li><li><p>We used to be together. It’s a long story. </p></li><li><p>We didn’t part on great terms.</p></li></ul>"
+      "name": "Bien connecté",
+      "description": "<p>Lorsque vous arrivez dans une ville ou un environnement important, vous connaissez quelqu'un qui vit là-bas. Donnez-lui un nom, notez en quoi il pourrait vous être utile, puis choisissez un fait dans la liste suivante :</p><ul><li><p>TIls me doivent une faveur, mais ils seront difficiles à trouver.</p></li><li><p>Ils vont demander quelque chose en échange. </p></li><li><p>Ils ont toujours beaucoup d'ennuis. </p></li><li><p>Nous étions ensemble autrefois. C'est une longue histoire.  </p></li><li><p>Nous ne nous sommes pas quittés en bons termes.</p></li></ul>"
     },
     "Undaunted": {
-      "name": "Undaunted",
-      "description": "<p>Gain a permanent +3 bonus to your damage thresholds.</p>"
+      "name": "Intrépide",
+      "description": "<p>Gagnez un bonus permanent de +3 à vos seuils de dégâts.</p>"
     },
     "Have No Fear": {
-      "name": "Have No Fear",
-      "description": "<p>The extra magic damage from your “Face Your Fear” feature increases to <strong>3d10</strong>.</p>"
+      "name": "N'ayez crainte",
+      "description": "<p>Les dégâts magiques supplémentaires infligés par votre spécificité « Affrontez votre peur » passent à <strong>3d10</strong>.</p>"
     },
     "Syndicate": {
-      "name": "Syndicate",
-      "description": "<p>You wish to have a web of contacts everywhere you go</p>"
+      "name": "Syndicat",
+      "description": "<p>Vous souhaitez disposer d'un réseau de contacts partout où vous allez.</p>"
     },
     "Gifted Performer": {
-      "name": "Gifted Performer",
-      "description": "<p>You can play three different types of songs, once each per long rest; describe how you perform for others to gain the listed benefit: </p><ul><li><p><strong>Relaxing Song:</strong> You and all allies within Close range clear a Hit Point.</p></li><li><p><strong>Epic Song:</strong> Make a target within Close range temporarily Vulnerable. </p></li><li><p><strong>Heartbreaking Song:</strong> You and all allies within Close range gain a Hope.</p></li></ul>"
+      "name": "Artiste talentueux",
+      "description": "<p>Vous pouvez jouer trois types de chansons différentes, une fois par repos long ; décrivez comment vous jouez pour que les autres bénéficient de l'avantage indiqué : </p><ul><li><p><strong>Chanson relaxante :</strong> vous et tous vos alliés à portée Courte récupérez un point de vie.</p></li><li><p><strong>EChanson épique :</strong> une cible à portée Courte devient temporairement vulnérable. </p></li><li><p><strong>Chanson déchirante :</strong> vous et tous vos alliés à portée Courte gagnez un Espoir.</p></li></ul>"
     },
     "Heart of a Poet": {
-      "name": "Heart of a Poet",
-      "description": "<p>After you make an action roll to impress, persuade, or offend someone, you can spend a Hope to add a d4 to the roll.</p>"
+      "name": "Cœur d'un poète",
+      "description": "<p>Après avoir effectué un jet d'action pour impressionner, persuader ou offenser quelqu'un, vous pouvez dépenser un Espoir pour ajouter un d4 au jet.</p>"
     },
     "Elusive Predator": {
-      "name": "Elusive Predator",
-      "description": "<p>When your Focus makes an attack against you, you gain a +2 bonus to your Evasion against the attack.</p>"
+      "name": "Prédateur insaisissable",
+      "description": "<p>Lorsque votre Focus vous attaque, vous bénéficiez d'un bonus de +2 à votre Esquive contre cette attaque.</p>"
     },
     "Face Your Fear": {
-      "name": "Face Your Fear",
-      "description": "<p>When you succeed with Fear on an attack roll, you deal an extra <strong>1d10</strong> magic damage.</p>"
+      "name": "Affrontez votre peur",
+      "description": "<p>Lorsque vous réussissez un jet d'attaque avec Peur, vous infligez <strong>1d10</strong> points de dégâts magiques supplémentaires.</p>"
     },
     "Nemesis": {
-      "name": "Nemesis",
-      "description": "<p><strong>Spend 2 Hope</strong> to Prioritize an adversary until your next rest. When you make an attack against your Prioritized adversary, you can swap the results of your Hope and Fear Dice. You can only Prioritize one adversary at a time.</p>"
+      "name": "Némésis",
+      "description": "<p><strong>Dépensez 2 Espoirs</strong> pour vous concentrer sur un adversaire jusqu’à votre prochain repos. Tant que vous attaquez cet adversaire, vous pouvez échanger les résultats de vos dés d’Espoir et de Peur. Vous ne pouvez être concentré que sur un seul adversaire à la fois.</p>"
     },
     "Sacred Resonance": {
-      "name": "Sacred Resonance",
-      "description": "<p>When you roll damage for your “Spirit Weapon” feature, if any of the die results match, double the value of each matching die. For example, if you roll two 5s, they count as two 10s.</p>"
+      "name": "Résonance sacrée",
+      "description": "<p>Lorsque vous lancez les dés pour déterminer les dégâts de votre spécificité « Arme spirituelle », tout dé dont le résultat est identique à celui d’un autre dé voit sa valeur doublée. Exemple : si vous lancez deux dés et obtenez deux 5, chacun compte pour 10 points de dégâts, soit un total de 20.</p>"
     },
     "Elemental Dominion": {
-      "name": "Elemental Dominion",
-      "description": "<p>You further embody your element. While Channeling, you gain the following benefit:</p><ul><li><p><strong>Fire</strong>: You gain a +1 bonus to your Proficiency for attacks and spells that deal damage.</p></li><li><p><strong>Earth</strong>: When you would mark Hit Points, roll a d6 per Hit Point marked. For each result of 6, reduce the number of Hit Points you mark by 1.</p></li><li><p><strong>Water</strong>: When an attack against you succeeds, you can mark a Stress to make the attacker temporarily Vulnerable.</p></li><li><p><strong>Air</strong>: You gain a +1 bonus to your Evasion and can fly</p></li></ul>"
+      "name": "Domination élémentaire",
+      "description": "<p>Vous incarnez davantage votre élément. Lorsque vous canalisez, vous bénéficiez des avantages suivants :</p><ul><li><p><strong>Feu </strong>: vous gagnez un bonus de +1 à votre Maîtrise pour les attaques et sorts infligeant des dégâts.</p></li><li><p><strong>Terre </strong>: Lorsque vous devez cocher des Points de Vie, lancez un d6 pour chacun. Pour chaque 6 obtenu, réduisez de un le nombre de Points de Vie réellement cochés.</p></li><li><p><strong>Eau </strong>: lorsqu'une attaque contre vous réussit, vous pouvez cocher un Stress pour rendre l'attaquant temporairement vulnérable.</p></li><li><p><strong>Air </strong>: vous gagnez un bonus de +1 à l'Esquive et pouvez voler.</p></li></ul>"
     },
     "Fleeting Shadow": {
-      "name": "Fleeting Shadow",
-      "description": "<p>Gain a permanent +1 bonus to your Evasion. You can use your “Shadow Stepper” feature to move within Very Far range.</p>"
+      "name": "Ombre Fugitive",
+      "description": "<p>Gagnez un bonus permanent de +1 à l'Esquive. Vous pouvez utiliser votre spécificité « Pas de l'ombre » pour vous déplacer à portée Très longue.</p>"
     },
     "Partner-in-Arms": {
-      "name": "Partner-in-Arms",
-      "description": "<p>When an ally within Very Close range takes damage, you can mark an Armor Slot to reduce the severity by one threshold.</p>"
+      "name": "Compagnon d'armes",
+      "description": "<p>Lorsque un allié à portée Très courte subit des dégâts, vous pouvez cocher un emplacement d’armure pour réduire la gravité d’un seuil.</p>"
     },
     "Primal Origin": {
       "name": "Origine primordiale",
       "description": "<p>Jouez la carte Origine primordiale si vous souhaitez étendre la polyvalence de vos sorts de manière spectaculaire.</p>"
     },
     "Sparing Touch": {
-      "name": "Sparing Touch",
-      "description": "<p>Once per long rest, touch a creature and clear 2 Hit Points or 2 Stress from them.</p>"
+      "name": "Toucher délicat",
+      "description": "<p>Une fois par repos long, touchez une créature pour lui rendre 2 Points de Vie ou retirer 2 Stress.</p>"
     },
     "Weapon Specialist": {
-      "name": "Weapon Specialist",
-      "description": "<p>You can wield multiple weapons with dangerous ease. When you succeed on an attack, you can <strong>spend a Hope</strong> to add one of the damage dice from your secondary weapon to the damage roll. Additionally, once per long rest when you roll your Slayer Dice, reroll any 1s.</p>"
+      "name": "Spécialiste des armes",
+      "description": "<p>Vous pouvez manier plusieurs armes avec une aisance redoutable. Lorsque vous réussissez une attaque, vous pouvez <strong>dépenser un Espoir</strong> pour ajouter l’un des dés de dégâts de votre arme secondaire au jet de dégâts. De plus, une fois par repos long, lorsque vous lancez vos Dés de Tueur, vous pouvez relancer tous les 1.</p>"
     },
     "Perfect Recall": {
-      "name": "Perfect Recall",
-      "description": "<p>Once per rest, when you recall a domain card in your vault, you can reduce its Recall Cost by 1.</p>"
+      "name": "Souvenir parfait",
+      "description": "<p>Une fois par repos, lorsque vous récupérez une carte de domaine dans votre caveau, vous pouvez réduire son coût de récupération de 1.</p>"
     },
     "Devout": {
-      "name": "Devout",
-      "description": "<p>When you roll your Prayer Dice, you can roll an additional die and discard the lowest result. Additionally, you can use your “Sparing Touch” feature twice instead of once per long rest.</p>"
+      "name": "Pieux",
+      "description": "<p>Lorsque vous lancez vos Dés de Prière, vous pouvez lancer un dé supplémentaire et ignorer le résultat le plus bas. De plus, vous pouvez utiliser votre spécificité « Toucher délicat » deux fois au lieu d'une seule fois par repos long.</p>"
     },
     "Defender": {
       "name": "Defender",
@@ -156,7 +156,7 @@
       "description": "<p>You have an animal companion of your choice (at the GM’s discretion). They stay by your side unless you tell them otherwise. Take the Ranger Companion sheet. When you level up your character, choose a level-up option for your companion from this sheet as well.</p>"
     },
     "Spirit Weapon": {
-      "name": "Spirit Weapon",
+      "name": "Arme spirituelle",
       "description": "<p>When you have an equipped weapon with a range of Melee or Very Close, it can fly from your hand to attack an adversary within Close range and then return to you. You can <strong>mark a Stress</strong> to target an additional adversary within range with the same attack roll.</p>"
     },
     "Call Of The Brave": {
@@ -208,8 +208,8 @@
       "description": "<p>You’ve focused your studies on becoming an unconquerable force on the battlefield. Gain an additional Hit Point slot.</p>"
     },
     "Prepared": {
-      "name": "Prepared",
-      "description": "<p>Take an additional domain card of your level or lower from a domain you have access to.</p>"
+      "name": "Préparé",
+      "description": "<p>Prenez une carte de domaine supplémentaire de votre niveau ou inférieur, provenant d’un domaine auquel vous avez accès.</p>"
     },
     "Power of the Gods": {
       "name": "Power of the Gods",
@@ -268,7 +268,7 @@
       "description": "<p>Vous souhaitez manipuler les ombres pour vous faufiler dans le décor.</p>"
     },
     "Shadow Stepper": {
-      "name": "Pas des ombres",
+      "name": "Pas de l'ombre",
       "description": "<p>Vous pouvez vous déplacer d’une ombre à l’autre. Lorsque vous vous déplacez dans une zone d’obscurité ou une ombre projetée par une autre créature ou un objet, vous pouvez cocher un Stress pour disparaître de l’endroit où vous vous trouvez et réapparaître à l’intérieur d’une autre ombre à Longue portée. Lorsque vous réapparaissez, vous êtes Camouflé.</p>"
     },
     "Fueled by Fear": {

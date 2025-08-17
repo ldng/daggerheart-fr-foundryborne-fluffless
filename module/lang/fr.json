@@ -1434,11 +1434,11 @@
                 },
                 "protective": {
                     "name": "Protectrice",
-                    "description": "Ajoute le rang de votre personnage à votre score d'Armure",
+                    "description": "Ajoutez le rang de l'objet à votre score d'armure.",
                     "effects": {
                         "protective": {
                             "name": "Protectrice",
-                            "description": "Ajoute le rang de votre personnage à votre score d'Armure"
+                            "description": "Ajoutez le rang de l'objet à votre score d'armure."
                         }
                     }
                 },

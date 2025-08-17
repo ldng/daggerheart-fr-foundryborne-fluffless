@@ -1,7 +1,8 @@
 {
   "label": "Armes",
   "mapping": {
-    "description": "system.description"
+    "description": "system.description",
+    "atkName": "system.attack.name"
   },
   "folders": {
     "Tier 1": "Rang 1",
@@ -17,819 +18,1022 @@
   "entries": {
     "Advanced Whip": {
       "name": "Fouet Avancé",
-      "description": ""
+      "description": "Surprenant : Cocher un Stress pour faire claquer le fouet et obliger tous les adversaires à portée de Mêlée de reculer jusqu'à la portée Courte.",
+      "atkName": "Attaque"
     },
     "Legendary Hallowed Axe": {
       "name": "Hache Sacrée Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Yutari Bloodbow": {
       "name": "Arc de Sang Yutari",
-      "description": ""
+      "description": "Brutal : lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.",
+      "atkName": "Attaque"
     },
     "Hammer of Exota": {
       "name": "Marteau d'Exota",
-      "description": ""
+      "description": "Explosif : Si une attaque contre une  cible à portée de Mêlée réussit, tous les autres adversaires à portée Très courte doivent réussir un Jet de réaction (14) ou subir la moitié des dégâts.",
+      "atkName": "Attaque"
     },
     "Advanced Small Dagger": {
       "name": "Petit Poignard Avancé",
-      "description": ""
+      "description": "Tandem : +4 aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Legendary Longsword": {
       "name": "Épée Longue Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Halberd": {
       "name": "Hallebarde Légendaire",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Legendary Crossbow": {
       "name": "Arbalète Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Siphoning Gauntlets": {
-    "name": "Gantelets de Siphon",
-    "description": ""
+      "name": "Gantelets siphonneurs",
+      "description": "Vol de vie : sur une attaque réussie, lancez un d6. Sur un résultat de 6, gagnez un point de vie ou supprimez un Stress.",
+      "atkName": "Attaque"
     },
     "Hammer of Wrath": {
       "name": "Marteau de la Colère",
-      "description": ""
+      "description": "Dévastateur : avant de lancer un jet d'attaque, vous pouvez cocher un Stress pour utiliser un d20 comme dé de dégâts.",
+      "atkName": "Attaque"
     },
     "Legendary Quarterstaff": {
       "name": "Bâton de Combat Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Broadsword": {
       "name": "Épée Large",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Swinging Ropeblade": {
       "name": "Lame de corde oscillante",
-      "description": ""
+      "description": "Agripper : lors d'une attaque réussie, vous pouvez dépenser un Espoir pour immobiliser la cible ou l'attirer à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Legendary Battleaxe": {
       "name": "Hache d'Armes Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Casting Sword": {
       "name": "Épée d’Incantation",
-      "description": ""
+      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Savoir, Long, d6+3.",
+      "atkName": "Attaque"
     },
     "Advanced Scepter": {
       "name": "Sceptre Avancé",
-      "description": ""
+      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+4.",
+      "atkName": "Attaque"
     },
     "Legendary Hand Crossbow": {
       "name": "Arbalète de poing Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Crossbow": {
       "name": "Arbalète Avancée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Improved Grappler": {
-      "name": "Grappler amélioré",
-      "description": ""
+      "name": "Grappin amélioré",
+      "description": "Accroché : lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée.",
+      "atkName": "Attaque"
     },
     "Floating Bladeshards": {
       "name": "Éclats de lame flottants",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Hand Runes": {
       "name": "Runes de Poing",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Greatstaff": {
       "name": "Grand Bâton Avancé",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Legendary Spear": {
       "name": "Lance Légendaire",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Returning Blade": {
       "name": "Lame Boomerang",
-      "description": ""
+      "description": "Boomerang : lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
+      "atkName": "Attaque"
     },
     "Improved Crossbow": {
       "name": "Arbalète Améliorée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Bladed Whip": {
       "name": "Fouet à Lames",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Improved Shortbow": {
       "name": "Arc Court Amélioré",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Steelforged Halberd": {
       "name": "Hallebarde en Acier Forgé",
-      "description": ""
+      "description": "Effrayant : lors d'une attaque réussie, la cible doit cocher un Stress.",
+      "atkName": "Attaque"
     },
     "Improved Wand": {
       "name": "Baguette Améliorée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Ghostblade": {
       "name": "Lame Fantôme",
-      "description": ""
+      "description": "Hors du commun : lors d'une attaque réussie, vous pouvez infliger des dégâts physiques ou magiques.",
+      "atkName": "Attaque"
     },
     "Greatsword": {
       "name": "Épée à Deux Mains",
-      "description": ""
+      "description": "Massive : −1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Advanced Grappler": {
-      "name": "Grappler Avancé",
-      "description": ""
+      "name": "Grappin Avancé",
+      "description": "Accroché : lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée.",
+      "atkName": "Attaque"
     },
     "Advanced Warhammer": {
       "name": "Marteau de Guerre Avancé",
-      "description": ""
+      "description": "Lourd : −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Widogast Pendant": {
       "name": "Pendentif de Widogast",
-      "description": ""
+      "description": "Déformation temporelle : vous choisissez la cible de votre attaque après avoir effectué votre jet d'attaque.",
+      "atkName": "Attaque"
     },
     "Advanced Longsword": {
       "name": "Épée Longue Avancée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Round Shield": {
       "name": "Bouclier Rond Légendaire",
-      "description": ""
+      "description": "Protecteur : +4 au score d'armure",
+      "atkName": "Attaque"
     },
     "Black Powder Revolver": {
       "name": "Revolver à Poudre Noire",
-      "description": ""
+      "description": "Rechargement : après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau."
     },
     "Improved Quarterstaff": {
       "name": "Bâton de Combat Amélioré",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Rapier": {
       "name": "Rapière Légendaire",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Midas Scythe": {
       "name": "Faux de Midas",
-      "description": ""
+      "description": "Cupide : Dépensez une poignée d'or pour obtenir un bonus de +1 à votre compétence lors d'un jet de dégâts.",
+      "atkName": "Attaque"
     },
     "Advanced Hallowed Axe": {
       "name": "Hache Sacrée Avancée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Firestaff": {
       "name": "Bâton de Feu",
-      "description": ""
+      "description": "Brûlure : lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress.",
+      "atkName": "Attaque"
     },
     "Advanced Light-Frame Wheelchair": {
       "name": "Fauteuil roulant avancé à châssis allégé",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Devouring Dagger": {
       "name": "Dague Dévorante",
-      "description": ""
+      "description": "Effrayant : lors d'une attaque réussie, la cible doit cocher un Stress.",
+      "atkName": "Attaque"
     },
     "Advanced Halberd": {
       "name": "Hallebarde Avancée",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Tower Shield": {
       "name": "Pavois",
-      "description": ""
+      "description": "Barrière : +2 au score d'armure ; −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Cutlass": {
       "name": "Coutelas",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Whip": {
       "name": "Fouet",
-      "description": ""
+      "description": "Surprenant : Cocher un Stress pour faire claquer le fouet et obliger tous les adversaires à portée de Mêlée de reculer jusqu'à la portée Courte.",
+      "atkName": "Attaque"
     },
     "Legendary Shortstaff": {
       "name": "Bâton Court Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Hand Runes": {
       "name": "Runes de Poing Légendaires",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Improved Round Shield": {
       "name": "Bouclier Rond Amélioré",
-      "description": ""
+      "description": "Protecteur : +2 au score d'armure",
+      "atkName": "Attaque"
     },
     "Ricochet Axes": {
       "name": "Haches Ricochet",
-      "description": ""
+      "description": "Ricochet : cochez 1 ou plusieurs Stress pour toucher autant de cibles que possible dans la zone d'attaque.",
+      "atkName": "Attaque"
     },
     "Runes of Ruination": {
       "name": "Runes de Perte",
-      "description": ""
+      "description": "Douloureux : à chaque fois que vous réussissez une attaque, vous devez cocher un Stress.",
+      "atkName": "Attaque"
     },
     "Buckler": {
       "name": "Targe",
-      "description": ""
+      "description": "Déflexion : lorsque vous êtes attaqué, vous pouvez cocher un emplacement d’armure pour gagner un bonus à votre jet d’Esquive égal à votre score d’armure contre cette attaque.",
+      "atkName": "Attaque"
     },
     "Improved Halberd": {
       "name": "Hallebarde Améliorée",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Improved Greatsword": {
       "name": "Épée à Deux Mains Améliorée",
-      "description": ""
+      "description": "Massive : −1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Advanced Battleaxe": {
       "name": "Hache d'Armes Avancée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Curved Dagger": {
       "name": "Dague Courbée",
-      "description": ""
+      "description": "Dentelé : lorsque vous obtenez un 1 sur un dé de dégâts, celui-ci inflige 8 points de dégâts à la place.",
+      "atkName": "Attaque"
     },
     "Returning Axe": {
       "name": "Hache Boomerang",
-      "description": ""
+      "description": "Boomerang : lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
+      "atkName": "Attaque"
     },
     "Ego Blade": {
-      "name": "Lame Égo",
-      "description": ""
+      "name": "Lame d'Égo",
+      "description": "Pompeux : Vous devez avoir une Présence de 0 ou moins pour utiliser cette arme.",
+      "atkName": "Attaque"
     },
     "Scepter": {
       "name": "Sceptre",
-      "description": ""
+      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8.",
+      "atkName": "Attaque"
     },
     "Meridian Cutlass": {
       "name": "Coutelas Méridien",
-      "description": ""
+      "description": "Duel : lorsqu'aucune autre créature ne se trouve à portée Courte de la cible, vous obtenez un avantage sur votre jet d'attaque contre celle-ci.",
+      "atkName": "Attaque"
     },
     "Legendary Dagger": {
       "name": "Dague Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Thistlebow": {
       "name": "Arc Chardon",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Legendary Scepter": {
       "name": "Sceptre Légendaire",
-      "description": ""
+      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+6.",
+      "atkName": "Attaque"
     },
     "Advanced Glowing Rings": {
       "name": "Anneaux Lumineux Avancés",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Bloodstaff": {
       "name": "Bâton de Sang",
-      "description": ""
+      "description": "Douloureux : à chaque fois que vous réussissez une attaque, vous devez cocher un Stress.",
+      "atkName": "Attaque"
     },
     "Legendary Grappler": {
-      "name": "Grappler Légendaire",
-      "description": ""
+      "name": "Grappin Légendaire",
+      "description": "Accroché : lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée.",
+      "atkName": "Attaque"
     },
     "Wand": {
       "name": "Baguette",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Longsword": {
       "name": "Épée Longue",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Elder Bow": {
       "name": "Arc Ancien",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Advanced Shortbow": {
       "name": "Arc Court Avancé",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Rapier": {
       "name": "Rapière Avancée",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Improved Heavy-Frame Wheelchair": {
       "name": "Fauteuil roulant amélioré à châssis Renforcé",
-      "description": ""
+      "description": "Lourd : −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Improved Greatstaff": {
       "name": "Grand Bâton Amélioré",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Improved Rapier": {
       "name": "Rapière Améliorée",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Advanced Hand Crossbow": {
       "name": "Arbalète de poing Avancée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Longbow": {
       "name": "Arc Long Avancé",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Advanced Greatsword": {
       "name": "Épée à Deux Mains Avancée",
-      "description": ""
+      "description": "Massive : −1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Greatbow": {
       "name": "Grand Arc",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Legendary Tower Shield": {
       "name": "Pavois Légendaire",
-      "description": ""
+      "description": "Barrière : +5 au score d'armure ; −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Improved Shortstaff": {
       "name": "Bâton Court Amélioré",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Hand Cannon": {
-      "name": "Pistolet à Main",
-      "description": ""
+      "name": "Canon de Poing",
+      "description": "Rechargement : après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
+      "atkName": "Attaque"
     },
     "Improved Glowing Rings": {
       "name": "Anneaux Lumineux Améliorés",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Improved Arcane-Frame Wheelchair": {
       "name": "Fauteuil roulant amélioré à châssis arcanique",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Improved Longbow": {
       "name": "Arc Long Amélioré",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Spiked Bow": {
       "name": "Arc Épineux",
-      "description": ""
+      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Agilité, Mêlée, d10+5.",
+      "atkName": "Attaque"
     },
     "Improved Broadsword": {
       "name": "Épée Large Améliorée",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Advanced Tower Shield": {
       "name": "Pavois Avancé",
-      "description": ""
+      "description": "Barrière : +4 au score d'armure ; −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Sledge Axe": {
       "name": "Merlin à fendre",
-      "description": ""
+      "description": "Destructeur : −1 à l'Agilité ; lors d'une attaque réussie, tous les adversaires à portée Très courte doivent cocher un Stress.",
+      "atkName": "Attaque"
     },
     "Arcane Gauntlets": {
-    "name": "Gantelets Arcaniques",
-    "description": ""
+      "name": "Gantelets Arcaniques",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Hand Runes": {
       "name": "Runes de Poing Avancées",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Glowing Rings": {
       "name": "Anneaux Lumineux Légendaires",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Small Dagger": {
       "name": "Petit Poignard Légendaire",
-      "description": ""
+      "description": "Tandem : +5 aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Braveshield": {
       "name": "Bouclier du Brave",
-      "description": ""
+      "description": "Mise à l’abri : lorsque vous cochez un emplacement d’armure, la réduction des dégâts s’applique à vous et à tous les alliés à portée de Mêlée ayant subi les mêmes dégâts.",
+      "atkName": "Attaque"
     },
     "Bravesword": {
       "name": "Épée du Brave",
-      "description": ""
+      "description": "Brave : −1 à l'Esquive ; +3 au seuil de dégâts Graves.",
+      "atkName": "Attaque"
     },
     "Improved Longsword": {
       "name": "Épée Longue Améliorée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Hand Sling": {
-      "name": "Fronde",
-      "description": ""
+      "name": "Fronde de poing",
+      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Finesse, Courte, d8+4.",
+      "atkName": "Attaque"
     },
     "Legendary Cutlass": {
       "name": "coutelas Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Mace": {
       "name": "Masse Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Heavy-Frame Wheelchair": {
-      "name": "Fauteuil Légendaire à Châssis Renforcé",
-      "description": ""
+      "name": "Fauteuil roulant Légendaire à Châssis Renforcé",
+      "description": "Lourd : −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Knuckle Claws": {
       "name": "Griffes Coup-de-poing",
-      "description": ""
+      "description": "Coup double : lorsque vous attaquez avec votre arme principale, vous pouvez infliger des dégâts à une autre cible à portée de mêlée.",
+      "atkName": "Attaque"
     },
     "Improved Returning Blade": {
       "name": "Lame Boomerang Améliorée",
-      "description": ""
+      "description": "Boomerang : lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
+      "atkName": "Attaque"
     },
     "Blunderbuss": {
       "name": "Tromblon",
-      "description": ""
+      "description": "Rechargement : après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
+      "atkName": "Attaque"
     },
     "Improved Dagger": {
       "name": "Dague Améliorée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Primer Shard": {
       "name": "Éclat Primaire",
-      "description": ""
+      "description": "Verrouillé : si votre attaque réussit, votre prochaine attaque contre la même cible avec votre arme principale réussit automatiquement.",
+      "atkName": "Attaque"
     },
     "Advanced Shortstaff": {
       "name": "Bâton Court Avancé",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Spear": {
       "name": "Lance",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Ilmari's Rifle": {
-      "name": "Ilmari's Rifle",
-      "description": ""
+      "name": "Fusil d'Ilmari",
+      "description": "Rechargement : après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
+      "atkName": "Attaque"
     },
     "Sword of Light & Flame": {
-      "name": "Sword of Light & Flame",
-      "description": ""
+      "name": "Épée de lumière et de flammes",
+      "description": "Brûlant : cette arme transperce les matériaux solides.",
+      "atkName": "Attaque"
     },
     "Knuckle Blades": {
       "name": "Lame Coup-de-poing",
-      "description": ""
+      "description": "Brutal : lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.",
+      "atkName": "Attaque"
     },
     "Legendary Longbow": {
       "name": "Arc Long Légendaire",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Hallowed Axe": {
       "name": "Hache Sacrée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Gilded Falchion": {
       "name": "Fauchon Doré",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Legendary Warhammer": {
       "name": "Marteau de Guerre Légendaire",
-      "description": ""
+      "description": "Lourd : −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Legendary Whip": {
       "name": "Fouet Légendaire",
-      "description": ""
+      "description": "Surprenant : Cocher un Stress pour faire claquer le fouet et obliger tous les adversaires à portée de Mêlée de reculer jusqu'à la portée Courte.",
+      "atkName": "Attaque"
     },
     "Advanced Mace": {
       "name": "Masse Avancée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Broadsword": {
       "name": "Épée Large Avancée",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Advanced Dualstaff": {
       "name": "Double bâton Avancé",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Improved Hand Crossbow": {
       "name": "Arbalète de poing Améliorée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Mage Orb": {
       "name": "Orbe de Mage",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Arcane-Frame Wheelchair": {
       "name": "Fauteuil roulant à châssis arcanique",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Heavy-Frame Wheelchair": {
       "name": "Fauteuil roulant à châssis renforcé",
-      "description": ""
+      "description": "Lourd : −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Legendary Light-Frame Wheelchair": {
       "name": "Fauteuil roulant légendaire à châssis allégé",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Axe of Fortunis": {
       "name": "Hache de Fortunis",
-      "description": ""
+      "description": "Chanceux : lors d'une attaque échouée, vous pouvez cocher un Stress pour relancer votre attaque.",
+      "atkName": "Attaque"
     },
     "Longbow": {
       "name": "Arc Long",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Greatstaff": {
       "name": "Grand Bâton",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Improved Light-Frame Wheelchair": {
       "name": "Fauteuil roulant amélioré à châssis allégé",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Warhammer": {
       "name": "Marteau de Guerre",
-      "description": ""
+      "description": "Lourd : −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Impact Gauntlet": {
       "name": "Gantelet d'Impact",
-      "description": ""
+      "description": "Concussif : lors d'une attaque réussie, vous pouvez dépenser un Espoir pour repousser la cible à portée Longue.",
+      "atkName": "Attaque"
     },
     "Wand of Essek": {
       "name": "Baguette d'Essek",
-      "description": ""
+      "description": "Déformation temporelle : vous choisissez la cible de votre attaque après avoir effectué votre jet d'attaque.",
+      "atkName": "Attaque"
     },
     "Scepter of Elias": {
       "name": "Sceptre d'Elias",
-      "description": ""
+      "description": "Revigorant : lors d'une attaque réussie, lancez un d4. Si le résultat est 4, supprimez un Stress.",
+      "atkName": "Attaque"
     },
     "Powered Gauntlet": {
       "name": "Gantelet Énergisé",
-      "description": ""
+      "description": "Chargé : cochez un Stress pour obtenir +1 à votre Maîtrise lors d’une attaque avec votre arme principale.",
+      "atkName": "Attaque"
     },
     "Advanced Cutlass": {
       "name": "Coutelas Avancé",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Improved Tower Shield": {
       "name": "Pavois Amélioré",
-      "description": ""
+      "description": "Barrière : +3 au score d'armure ; −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Mace": {
       "name": "Masse",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Shortsword": {
-      "name": "Shortsword",
-      "description": ""
+      "name": "Épée Courte",
+      "description": "Tandem : +2 aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Gilded Bow": {
       "name": "Arc Doré",
-      "description": ""
+      "description": "Auto-correction : lorsque vous obtenez un 1 sur un dé de dégâts, celui-ci inflige 6 points de dégâts à la place.",
+      "atkName": "Attaque"
     },
     "Crossbow": {
       "name": "Arbalète",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Shortsword": {
       "name": "Épée Courte Légendaire",
-      "description": ""
+      "description": "Tandem : +5 aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Improved Cutlass": {
       "name": "Coutelas Amélioré",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Heavy-Frame Wheelchair": {
       "name": "Fauteuil roulant avancé à châssis renforcé",
-      "description": ""
+      "description": "Lourd : −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Improved Dualstaff": {
       "name": "Double bâton Amélioré",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Extended Polearm": {
       "name": "Arme d'hast allongée",
-      "description": ""
+      "description": "Longue portée : l'attaque de cette arme cible tous les adversaires alignés dans son champ d'action.",
+      "atkName": "Attaque"
     },
     "Battleaxe": {
       "name": "Hache d'Armes",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Improved Whip": {
       "name": "Fouet Amélioré",
-      "description": ""
+      "description": "Surprenant : Cocher un Stress pour faire claquer le fouet et obliger tous les adversaires à portée de Mêlée de reculer jusqu'à la portée Courte.",
+      "atkName": "Attaque"
     },
     "Legendary Arcane-Frame Wheelchair": {
       "name": "Fauteuil roulant légendaire à châssis arcanique",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Advanced Arcane Gauntlets": {
       "name": "Gantelets Arcaniques Avancés",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Round Shield": {
       "name": "Bouclier Rond Avancé",
-      "description": ""
+      "description": "Protecteur : +3 au score d'armure",
+      "atkName": "Attaque"
     },
     "Retractable Saber": {
       "name": "Sabre Rétractable",
-      "description": ""
+      "description": "Rétractable : la lame peut être dissimulée dans le manche pour éviter toute détection.",
+      "atkName": "Attaque"
     },
     "Grappler": {
-      "name": "Grappler",
-      "description": ""
+      "name": "Grappin",
+      "description": "Accroché : lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée.",
+      "atkName": "Attaque"
     },
     "Dagger": {
       "name": "Dague",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Light-Frame Wheelchair": {
       "name": "Fauteuil roulant à châssis allégé",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Labrys Axe": {
       "name": "Hache de Labrys",
-      "description": ""
+      "description": "Protecteur : +1 au score d'armure",
+      "atkName": "Attaque"
     },
     "Aantari Bow": {
       "name": "Arc d'Aantari",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Improved Spear": {
       "name": "Lance Améliorée",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Legendary Shortbow": {
       "name": "Arc Court Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Dualstaff": {
       "name": "Double bâton",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Greatstaff": {
       "name": "Grand Bâton Légendaire",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Magus Revolver": {
-      "name": "Revolver Magus",
-      "description": ""
+      "name": "Revolver de Magus",
+      "description": "Rechargement : après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
+      "atkName": "Attaque"
     },
     "Improved Hand Runes": {
       "name": "Runes de Poing Améliorées",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Wand": {
       "name": "Baguette Avancée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Talon Blades": {
       "name": "Lame de Serres",
-      "description": ""
+      "description": "Brutal : lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.",
+      "atkName": "Attaque"
     },
     "Improved Arcane Gauntlets": {
       "name": "Gantelets Arcaniques Améliorés",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Arcane-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis arcanique",
-      "description": ""
+      "name": "Fauteuil roulant avancé à châssis arcanique",
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Legendary Returning Blade": {
       "name": "Lame Boomerang Légendaire",
-      "description": ""
+      "description": "Boomerang : lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
+      "atkName": "Attaque"
     },
     "Quarterstaff": {
       "name": "Bâton de Combat",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Dagger": {
       "name": "Dague Avancée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Round Shield": {
       "name": "Bouclier Rond",
-      "description": ""
+      "description": "Protecteur : +1 au score d'armure",
+      "atkName": "Attaque"
     },
     "Blessed Anlace": {
       "name": "Poignard Cérémoniel Béni",
-      "description": ""
+      "description": "Guérison : pendant une periode d'inactivité, vous récupérez automatiquement un point de vie.",
+      "atkName": "Attaque"
     },
     "Improved Small Dagger": {
       "name": "Petit Poignard Amélioré",
-      "description": ""
+      "description": "Tandem : +3 aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Dual-Ended Sword": {
       "name": "Épée Double Lame",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Improved Battleaxe": {
       "name": "Hache d'Armes Améliorée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Dualstaff": {
       "name": "Double bâton Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Shortsword": {
       "name": "Épée Courte Avancée",
-      "description": ""
+      "description": "Tandem : +4 aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Shortbow": {
       "name": "Arc court",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Advanced Spear": {
       "name": "Lance Avancée",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Improved Warhammer": {
       "name": "Marteau de Guerre Amélioré",
-      "description": ""
+      "description": "Lourd : −1 à l'Esquive",
+      "atkName": "Attaque"
     },
     "Keeper's Staff": {
       "name": "Bâton du Gardien",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Halberd": {
       "name": "Hallebarde",
-      "description": ""
+      "description": "Encombrant : −1 en Finesse",
+      "atkName": "Attaque"
     },
     "Improved Shortsword": {
       "name": "Épée Courte Améliorée",
-      "description": ""
+      "description": "Tandem : +3 aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Advanced Returning Blade": {
       "name": "Lame Boomerang Avancée",
-      "description": ""
+      "description": "Boomerang : lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
+      "atkName": "Attaque"
     },
     "Wand of Enthrallment": {
       "name": "Baguette d'envoûtement",
-      "description": ""
+      "description": "Persuasif : avant d'effectuer un jet de Présence, vous pouvez cocher un Stress pour gagner un bonus de +2 au résultat.",
+      "atkName": "Attaque"
     },
     "Parrying Dagger": {
       "name": "Dague de parade",
-      "description": ""
+      "description": "Parade : lorsque vous êtes attaqué, lancez les dés de dégâts de cette arme. Pour chaque résultat identique entre vos dés et ceux de l’attaquant, retirez ce résultat des dés de dégâts de l’attaquant avant de calculer les dégâts finaux que vous subissez.",
+      "atkName": "Attaque"
     },
     "Improved Scepter": {
       "name": "Sceptre Amélioré",
-      "description": ""
+      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+3.",
+      "atkName": "Attaque"
     },
     "Fusion Gloves": {
       "name": "Gants de fusion",
-      "description": ""
+      "description": "Lié : gagnez un bonus à vos jets de dégâts égal à votre niveau.",
+      "atkName": "Attaque"
     },
     "Legendary Arcane Gauntlets": {
       "name": "Gantelets Arcaniques Légendaires",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Shortstaff": {
       "name": "Bâton Court",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Spiked Shield": {
       "name": "Bouclier à Pointes",
-      "description": ""
+      "description": "Double fonction : +1 au score d'armure ; +1 aux dégâts de l'arme principale à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Improved Hallowed Axe": {
       "name": "Hache Sacrée Améliorée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Glowing Rings": {
       "name": "Anneaux Lumineux",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Small Dagger": {
       "name": "Petit poignard",
-      "description": ""
+      "description": "Tandem : +2 aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "atkName": "Attaque"
     },
     "Legendary Wand": {
       "name": "Baguette Légendaire",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Flickerfly Blade": {
       "name": "Lame Voltaile",
-      "description": ""
+      "description": "Aile tranchante : gagnez un bonus à vos jets de dégâts égal à votre Agilité.",
+      "atkName": "Attaque"
     },
     "Double Flail": {
       "name": "Fléau Double",
-      "description": ""
+      "description": "Puissant : lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Legendary Broadsword": {
       "name": "Épée Large Légendaire",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Finehair Bow": {
       "name": "Arc à fine corde",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "War Scythe": {
       "name": "Faux de Guerre",
-      "description": ""
+      "description": "Fiable : +1 aux jets d'attaque",
+      "atkName": "Attaque"
     },
     "Urok Broadsword": {
       "name": "Épée Large d'Urok",
-      "description": ""
+      "description": "Mortel : lorsque vous infligez des dégâts Graves, la cible doit cocher un point de vie supplémentaire.",
+      "atkName": "Attaque"
     },
     "Advanced Quarterstaff": {
       "name": "Bâton de Combat Avancé",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Greatsword": {
       "name": "Épée à Deux Mains Légendaire",
-      "description": ""
+      "description": "Massive : −1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "atkName": "Attaque"
     },
     "Improved Mace": {
       "name": "Masse Améliorée",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     },
     "Rapier": {
       "name": "Rapière",
-      "description": ""
+      "description": "Rapide : lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "atkName": "Attaque"
     },
     "Hand Crossbow": {
       "name": "Arbalète de poing",
-      "description": ""
+      "description": "",
+      "atkName": "Attaque"
     }
   }
 }
