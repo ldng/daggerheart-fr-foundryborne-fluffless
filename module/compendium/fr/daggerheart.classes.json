@@ -112,7 +112,7 @@
     },
     "Rally": {
       "name": "Ralliement",
-      "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de ralliement. Au niveau 1, votre dé de ralliement est un d6. Un PJ peut dépenser son dé de ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou effacer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de ralliement non utilisés. Au niveau 5, votre dé de ralliement passe à un d8.</p>"
+      "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou effacer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de Ralliement non utilisés. Au niveau 5, votre dé de Ralliement passe à un d8.</p>"
     },
     "Prestidigitation": {
       "name": "Prestidigitation",
@@ -120,7 +120,7 @@
     },
     "Rally (Level 5)": {
       "name": "Ralliement (Niveau 5)",
-      "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de ralliement. Au niveau 1, votre dé de ralliement est un d6. Un PJ peut dépenser son dé de ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou effacer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de ralliement non utilisés. Au niveau 5, votre dé de ralliement passe à un d8.</p>"
+      "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou effacer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de Ralliement non utilisés. Au niveau 5, votre dé de Ralliement passe à un d8.</p>"
     },
     "Tiny Elemental Pet": {
       "name": "Petit familier élémentaire",

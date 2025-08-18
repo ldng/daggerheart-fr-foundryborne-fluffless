@@ -12,200 +12,200 @@
   },
   "entries": {
     "Takedown": {
-      "name": "Takedown",
-      "description": "<p><strong>Mark a Stress</strong> to move into Melee range of a target and make an attack roll against them. On a success, you gain a +2 bonus to your Proficiency for this attack and the target must mark a Stress.</p>"
+      "name": "Abattage",
+      "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer à portée de Mêlée d’une cible et effectuer un jet d’attaque contre elle. En cas de succès, vous gagnez un bonus de +2 à votre Maîtrise pour cette attaque et la cible doit cocher un Stress.</p>"
     },
     "Striking Serpent": {
-      "name": "Striking Serpent"
+      "name": "Serpent Foudroyant"
     },
     "Venomous Bite": {
-      "name": "Venomous Bite",
-      "description": "<p>When you succeed on an attack against a target within Melee range, the target becomes temporarily Poisoned. A Poisoned creature takes <strong>1d10</strong> direct physical damage each time they act.</p>"
+      "name": "Morsure Venimeuse",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, la cible devient temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>"
     },
     "Pouncing Predator": {
-      "name": "Pouncing Predator"
+      "name": "Prédateur Bondissant"
     },
     "Terrible Lizard": {
-      "name": "Terrible Lizard"
+      "name": "Lézard Terrifiant"
     },
     "Armored Sentry": {
-      "name": "Armored Sentry"
+      "name": "Sentinelle Blindée"
     },
     "Hobbling Strike": {
-      "name": "Hobbling Strike",
-      "description": "<p>When you succeed on an attack against a target within Melee range, you can <strong>mark a Stress</strong> to make the target temporarily <em>Vulnerable</em>.</p>"
+      "name": "Coup Estropiant",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour rendre la cible temporairement <em>Vulnérable</em>.</p>"
     },
     "Rampage": {
-      "name": "Rampage",
-      "description": "<p>When you roll a 1 on a damage die, you can roll a d10 and add the result to the damage roll. Additionally, before you make an attack roll, you can <strong>mark a Stress</strong> to gain a +1 bonus to your Proficiency for that attack.</p>"
+      "name": "Carnage",
+      "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez lancer un d10 et ajouter le résultat au jet de dégâts. De plus, avant de faire un jet d’attaque, vous pouvez <strong>cocher un Stress</strong> pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>"
     },
     "Mighty Lizard": {
-      "name": "Mighty Lizard"
+      "name": "Lézard Puissant"
     },
     "Massive Stride": {
-      "name": "Massive Stride",
-      "description": "<p>You can move up to Far range without rolling. You ignore rough terrain (at the GM’s discretion) due to your size.</p>"
+      "name": "Foulée Massive",
+      "description": "<p>Vous pouvez vous déplacer jusqu’à portée Longue sans lancer de dés. Vous ignorez les terrains difficiles (à la discrétion du MJ) grâce à votre taille.</p>"
     },
     "Trample": {
-      "name": "Trample",
-      "description": "<p><strong>Mark a Stress</strong> to move up to Close range in a straight line and make an attack against all targets within Melee range of the line. Targets you succeed against take <strong>d8+1</strong> physical damage using your Proficiency and are temporarily <em>Vulnerable</em>.</p><p>@Template[type:ray|range:close]</p>"
+      "name": "Piétinement",
+      "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer en ligne droite jusqu’à portée Courte et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+1</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p><p>@Template[type:ray|range:close]</p>"
     },
     "Stalking Arachnid": {
-      "name": "Stalking Arachnid"
+      "name": "Arachnide Traqueur"
     },
     "Nimble Grazer": {
-      "name": "Nimble Grazer"
+      "name": "Brouteur Agile"
     },
     "Webslinger": {
-      "name": "Webslinger",
-      "description": "<p>You can create a strong web material useful for both adventuring and battle. The web is resilient enough to support one creature. You can temporarily <em>Restrain</em> a target within Close range by succeeding on a Finesse Roll against them.</p>"
+      "name": "Tisse-toile",
+      "description": "<p>Vous pouvez créer une toile solide utile pour l’aventure et le combat. La toile peut supporter une créature. Vous pouvez temporairement <em>Entraver</em> une cible à portée Courte en réussissant un jet de Finesse contre elle.</p>"
     },
     "Demolish": {
-      "name": "Demolish",
-      "description": "<p><strong>Spend a Hope</strong> to move up to Far range in a straight line and make an attack against all targets within Melee range of the line. Targets you succeed against take <strong>d8+10</strong> physical damage using your Proficiency and are temporarily <em>Vulnerable</em>.</p><p>@Template[type:ray|range:f]</p>"
+      "name": "Démolition",
+      "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer en ligne droite jusqu’à portée Longue et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+10</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p><p>@Template[type:ray|range:f]</p>"
     },
     "Carrier": {
-      "name": "Carrier",
-      "description": "<p>You can carry up to two willing allies with you when you move.</p>"
+      "name": "Porteur",
+      "description": "<p>Vous pouvez transporter jusqu’à deux alliés consentants lorsque vous vous déplacez.</p>"
     },
     "Bird's-Eye View": {
-      "name": "Bird's-Eye View",
-      "description": "<p>You can fly at will. Once per rest while you are airborne, you can ask the GM a question about the scene below you without needing to roll. The first time a character makes a roll to act on this information, they gain advantage on the roll.</p>"
+      "name": "Vue d’Oiseau",
+      "description": "<p>Vous pouvez voler à volonté. Une fois par repos, tant que vous êtes en vol, vous pouvez poser au MJ une question sur la scène en contrebas sans lancer de dé. La première fois qu’un personnage agit sur cette information, il bénéficie de l’avantage.</p>"
     },
     "Fleet": {
-      "name": "Fleet",
-      "description": "<p><strong>Spend a Hope</strong> to move up to Far range without rolling.</p>"
+      "name": "Rapide",
+      "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dé.</p>"
     },
     "Devastating Strikes": {
-      "name": "Devastating Strikes",
-      "description": "<p>When you deal Severe damage to a target within Melee range, you can <strong>mark a Stress</strong> to force them to mark an additional Hit Point.</p>"
+      "name": "Coups Dévastateurs",
+      "description": "<p>Lorsque vous infligez des dégâts Graves à une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à cocher un Point de Vie supplémentaire.</p>"
     },
     "Aquatic Predator": {
-      "name": "Aquatic Predator"
+      "name": "Prédateur Aquatique"
     },
     "Snapping Strike": {
-      "name": "Snapping Strike",
-      "description": "<p>When you succeed on an attack against a target within Melee range, you can <strong>spend a Hope</strong> to clamp that opponent in your jaws, making them temporarily <em>Restrained</em> and <em>Vulnerable</em>.</p>"
+      "name": "Frappe Fulgurante",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour l’attraper dans vos crocs, la rendant temporairement <em>Entravée</em> et <em>Vulnérable</em>.</p>"
     },
     "Undaunted": {
-      "name": "Undaunted",
-      "description": "<p>You gain a +2 bonus to all your damage thresholds.</p>"
+      "name": "Intrépide",
+      "description": "<p>Vous gagnez un bonus de +2 à tous vos seuils de dégâts.</p>"
     },
     "Fragile": {
       "name": "Fragile",
-      "description": "<p>When you take Major or greater damage, you drop out of Beastform.</p>"
+      "description": "<p>Lorsque vous subissez des dégâts Majeurs ou Graves, vous sortez de votre Forme animale.</p>"
     },
     "Deadly Raptor": {
-      "name": "Deadly Raptor",
-      "description": "<p>You can fly at will and move up to Far range as part of your action. When you move in a straight line into Melee range of a target from at least Close range and make an attack against that target in the same action, you can reroll all damage dice that rolled a result lower than your Proficiency.</p>"
+      "name": "Rapace Mortel",
+      "description": "<p>Vous pouvez voler à volonté et vous déplacer jusqu'à la portée Longe dans le cadre de votre action. Lorsque vous vous déplacez en ligne droite jusqu'à la portée de Mêlée  d'une cible depuis au moins la portée Courte et que vous effectuez une attaque contre cette cible dans la même action, vous pouvez relancer tous les dés de dégâts qui ont obtenu un résultat inférieur à votre Maîtrise.</p>"
     },
     "Physical Defense": {
-      "name": "Physical Defense",
-      "description": "<p>You gain a +3 bonus to your damage thresholds.</p>"
+      "name": "Défense Physique",
+      "description": "<p>Vous gagnez un bonus de +3 à vos seuils de dégâts.</p>"
     },
     "Mythic Hybrid": {
-      "name": "Mythic Hybrid"
+      "name": "Hybride Mythique"
     },
     "Pack Predator": {
-      "name": "Pack Predator"
+      "name": "Prédateur de la Meute"
     },
     "Thick Hide": {
-      "name": "Thick Hide",
-      "description": "<p>You gain a +2 bonus to your damage thresholds.</p>"
+      "name": "Peau Épaisse",
+      "description": "<p>Vous gagnez un bonus de +2 à vos seuils de dégâts.</p>"
     },
     "Elusive Prey": {
-      "name": "Elusive Prey",
-      "description": "<p>When an attack roll against you would succeed, you can <strong>mark a Stress</strong> and roll a <strong>d4</strong>. Add the result to your Evasion against this attack.</p>"
+      "name": "Proie Insaisissable",
+      "description": "<p>Lorsque qu’un jet d’attaque contre vous réussit, vous pouvez <strong>cocher un Stress</strong> et lancer un <strong>d4</strong>. Ajoutez le résultat à votre Esquive contre cette attaque.</p>"
     },
     "Agile Scout": {
-      "name": "Agile Scout"
+      "name": "Éclaireur Agile"
     },
     "Great Predator": {
-      "name": "Great Predator"
+      "name": "Grand Prédateur"
     },
     "Great Winged Beast": {
-      "name": "Great Winged Beast"
+      "name": "Grande Bête Ailée"
     },
     "Warning Hiss": {
-      "name": "Warning Hiss",
-      "description": "<p><strong>Mark a Stress</strong> to force any number of targets within Melee range to move back to Very Close range.</p>"
+      "name": "Sifflement d’Avertissement",
+      "description": "<p><strong>Cochez un Stress</strong> pour forcer un nombre illimité de cibles à portée de Mêlée à reculer jusqu’à portée Très courte.</p>"
     },
     "Pack Hunting": {
-      "name": "Pack Hunting",
-      "description": "<p>When you succeed on an attack against the same target as an ally who acts immediately before you, add a <strong>d8</strong> to your damage roll.</p>"
+      "name": "Chasse en Meute",
+      "description": "<p>Lorsque vous réussissez une attaque contre la même cible qu’un allié ayant agi immédiatement avant vous, ajoutez un <strong>d8</strong> à votre jet de dégâts.</p>"
     },
     "Household Friend": {
-      "name": "Household Friend"
+      "name": "Ami Domestique"
     },
     "Mythic Aerial Hunter": {
-      "name": "Mythic Aerial Hunter"
+      "name": "Chasseur Aérien Mythique"
     },
     "Vicious Maul": {
-      "name": "Vicious Maul",
-      "description": "<p>When you succeed on an attack against a target, you can <strong>spend a Hope</strong> to make them temporarily Vulnerable and gain a +1 bonus to your Proficiency for this attack.</p>"
+      "name": "Frappe Vicieuse",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible, vous pouvez <strong>dépenser un Espoir</strong> pour la rendre temporairement Vulnérable et obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>"
     },
     "Companion": {
-      "name": "Companion",
-      "description": "<p>When you Help an Ally, you can roll a <strong>d8</strong> as your advantage die.</p>"
+      "name": "Compagnon",
+      "description": "<p>Lorsque vous Aidez un allié, vous pouvez lancer un <strong>d8</strong> comme dé d’avantage.</p>"
     },
     "Cannonball": {
-      "name": "Cannonball",
-      "description": "<p><strong>Mark a Stress</strong> to allow an ally to throw or launch you at an adversary. To do so, the ally makes an attack roll using Agility or Strength (their choice) against a target within Close range. On a success, the adversary takes <strong>d12+2</strong> physical damage using the thrower’s Proficiency. You can <strong>spend a Hope</strong> to target an additional adversary within Very Close range of the first. The second target takes half the damage dealt to the first target.</p>"
+      "name": "Boulet de Canon",
+      "description": "<p><strong>Cochez un Stress</strong> pour permettre à un allié de vous lancer sur un adversaire. L’allié effectue un jet d’attaque utilisant Agilité ou Force (au choix) contre une cible à portée Courte. En cas de succès, la cible subit <strong>d12+2</strong> dégâts physiques selon la Maîtrise du lanceur. Vous pouvez <strong>dépenser un Espoir</strong> pour toucher une deuxième cible à portée Très courte de la première. La deuxième cible subit la moitié des dégâts infligés à la première cible.</p>"
     },
     "Mythic Beast": {
-      "name": "Mythic Beast"
+      "name": "Bête Mythique"
     },
     "Aquatic": {
-      "name": "Aquatic",
-      "description": "<p>You can breathe and move naturally underwater.</p>"
+      "name": "Aquatique",
+      "description": "<p>Vous pouvez respirer et vous déplacer naturellement sous l’eau.</p>"
     },
     "Powerful Beast": {
-      "name": "Powerful Beast"
+      "name": "Bête Puissante"
     },
     "Winged Beast": {
-      "name": "Winged Beast"
+      "name": "Bête Ailée"
     },
     "Legendary Beast": {
-      "name": "Legendary Beast"
+      "name": "Bête Légendaire"
     },
     "Armored Shell": {
-      "name": "Armored Shell",
-      "description": "<p>Your hardened exterior gives you resistance to physical damage. Additionally, <strong>mark an Armor Slot</strong> to retract into your shell. While in your shell, physical damage is reduced by a number equal to your Armor Score (after applying resistance), but you can’t perform other actions without leaving this form.</p>"
+      "name": "Carapace Blindée",
+      "description": "<p>Votre carapace durcie vous confère une résistance aux dégâts physiques. De plus, <strong>cochez un emplacement d’armure</strong> pour vous rétracter dans votre carapace. Tant que vous êtes dedans, les dégâts physiques sont réduits d’un montant égal à votre Score d’Armure (après résistance), mais vous ne pouvez effectuer aucune autre action sans sortir de cette forme.</p>"
     },
     "Massive Behemoth": {
-      "name": "Massive Behemoth"
+      "name": "Colosse Massif"
     },
     "Aquatic Scout": {
-      "name": "Aquatic Scout"
+      "name": "Éclaireur Aquatique"
     },
     "Legendary Hybrid": {
-      "name": "Legendary Hybrid"
+      "name": "Hybride Légendaire"
     },
     "Ocean Master": {
-      "name": "Ocean Master",
-      "description": "<p>You can breathe and move naturally underwater. When you succeed on an attack against a target within Melee range, you can temporarily <em>Restrain</em> them.</p>"
+      "name": "Maître des Océans",
+      "description": "<p>Vous pouvez respirer et vous déplacer naturellement sous l’eau. Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez l'<em>Entraver</em> temporairement.</p>"
     },
     "Venomous Strike": {
-      "name": "Venomous Strike",
-      "description": "<p>Make an attack against any number of targets within Very Close range. On a success, a target is temporarily Poisoned. A Poisoned creature takes <strong>1d10</strong> physical direct damage each time they act.</p>"
+      "name": "Coup Venimeux",
+      "description": "<p>Effectuez une attaque contre un nombre illimité de cibles à portée Très courte. En cas de succès, la cible est temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>"
     },
     "Unyielding": {
-      "name": "Unyielding",
-      "description": "<p>When you would mark an Armor Slot, roll a <strong>d6</strong>. On a result of 5 or higher, reduce the severity by one threshold without marking an Armor Slot.</p>"
+      "name": "Inébranlable",
+      "description": "<p>Lorsque vous devez cocher un emplacement d’armure, lancez un <strong>d6</strong>. Sur un résultat de 5 ou plus, réduisez la gravité d’un seuil sans cocher d’emplacement d’armure.</p>"
     },
     "Epic Aquatic Beast": {
-      "name": "Epic Aquatic Beast"
+      "name": "Bête Aquatique Épique"
     },
     "Agile": {
       "name": "Agile",
-      "description": "<p>Your movement is silent, and you can <strong>spend a Hope</strong> to move up to Far range without rolling.</p>"
+      "description": "<p>Votre déplacement est silencieux, et vous pouvez <strong>dépenser un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dés.</p>"
     },
     "Hollow Bones": {
-      "name": "Hollow Bones",
-      "description": "<p>You gain a −2 penalty to your damage thresholds.</p>"
+      "name": "Os Creux",
+      "description": "<p>Vous subissez une pénalité de −2 à vos seuils de dégâts.</p>"
     },
     "Mighty Strider": {
-      "name": "Mighty Strider"
+      "name": "Grande Foulée"
     }
   }
 }

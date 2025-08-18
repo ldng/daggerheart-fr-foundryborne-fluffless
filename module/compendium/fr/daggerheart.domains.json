@@ -26,12 +26,12 @@
   },
   "entries": {
     "Forager": {
-      "name": "Forager",
-      "description": "<p class=\"Domain-Ability\">As an additional downtime move you can choose, roll a d6 to see what you forage. Work with the GM to describe it and add it to your inventory as a consumable. Your party can carry up to five foraged consumables at a time.</p><ol><li><p>A unique food (Clear 2 Stress)</p></li><li><p>A beautiful relic (Gain 2 Hope)</p></li><li><p>An arcane rune (+2 to a Spellcast Roll)</p></li><li>A healing vial (Clear 2 Hit Points)</li><li>A luck charm (Reroll any die)</li><li>Choose one of the options above.</li></ol>"
+      "name": "Cueilleur",
+      "description": "<p class=\"Domain-Ability\">Comme action supplémentaire lors d’un temps de repos, vous pouvez choisir de lancer un d6 pour déterminer ce que vous avez glané. Travaillez avec le MJ pour le décrire et l’ajouter à votre inventaire en tant que consommable. Votre groupe peut transporter jusqu’à cinq consommables cueillis à la fois.</p><ol><li><p>Un aliment unique (Effacez 2 Stress)</p></li><li><p>Une relique magnifique (Gagnez 2 Espoirs)</p></li><li><p>Une rune arcanique (un bonus de +2 à un Jet d’Incantation)</p></li><li><p>Une fiole de soin (Effacez 2 Points de Vie)</p></li><li><p>Un charme de chance (Relancez n’importe quel dé)</p></li><li><p>Choisissez l’une des options ci-dessus.</p></li></ol>"
     },
     "Chain Lightning": {
-      "name": "Chain Lightning",
-      "description": "<p class=\"Body-Foundation\"><strong>Mark 2 Stress</strong> to Effectuez un <strong>Jet d’incantation</strong>, unleashing lightning on all targets within Close range. Targets you succeed against must make a reaction roll with a Difficulty equal to the result of your Spellcast Roll. Targets who fail take <strong>2d8+4</strong> magic damage. Additional adversaries not already targeted by Chain Lightning and within Close range of previous targets who took damage must also make the reaction roll. Targets who fail take <strong>2d8+4</strong> magic damage. This chain continues until there are no more adversaries within range.</p>"
+      "name": "Chaîne d’éclair",
+      "description": "<p class=\"Body-Foundation\"><strong>Cochez 2 Stress</strong> pour effectuer un <strong>Jet d’Incantation</strong>, déclenchant la foudre sur toutes les cibles à portée Courte. Les cibles contre lesquelles vous réussissez doivent effectuer un jet de réaction avec une Difficulté égale au résultat de votre Jet d’Incantation. Les cibles qui échouent subissent <strong>2d8+4</strong> dégâts magiques. Les adversaires supplémentaires qui n'ont pas encore été touchés par Chaîne d'éclair et qui se trouvent à portée Courte des cibles précédentes ayant subi des dégâts doivent également effectuer le jet de réaction. Les cibles qui échouent subissent <strong>2d8+4</strong> dégâts magiques. Cette chaîne se poursuit jusqu'à ce qu'il n'y ait plus d'adversaires à portée.</p>"
     },
     "Phantom Retreat": {
       "name": "Phantom Retreat",

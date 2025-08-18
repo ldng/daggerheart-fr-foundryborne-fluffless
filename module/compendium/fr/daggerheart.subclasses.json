@@ -29,7 +29,7 @@
     },
     "Thrive in Chaos": {
       "name": "Prospérer dans le chaos",
-      "description": "<p>Lorsque vous réussissez une attaque, vous pouvez <strong>cocher un Stress</strong> après avoir lancé les dégâts pour forcer la cible à cocher un point de vie supplémentaire.</p>"
+      "description": "<p>Lorsque vous réussissez une attaque, vous pouvez <strong>cocher un Stress</strong> après avoir lancé les dégâts pour forcer la cible à cocher un Point de Vie supplémentaire.</p>"
     },
     "Brilliant": {
       "name": "Brillant",
@@ -37,11 +37,11 @@
     },
     "Warden’s Protection": {
       "name": "Protection du gardien",
-      "description": "<p>Une fois par long repos, dépensez 2 Espoir pour soigner 2 points de vie à 1d4 alliés à portée Courte.</p>"
+      "description": "<p>Une fois par long repos, dépensez 2 Espoir pour soigner 2 Points de Vie à 1d4 alliés à portée Courte.</p>"
     },
     "Elemental Aura": {
       "name": "Aura élémentaire",
-      "description": "<p>Une fois par repos, tant que vous Canalisez, vous pouvez prendre une aura correspondant à votre élément. L’aura affecte les cibles dans une portée Courte jusqu’à la fin de votre Canalisation.</p><ul><li><p><strong>Feu </strong>: Lorsqu’un adversaire coche 1 ou plusieurs Points de Vie, il doit également cocher 1 Stress.</p></li><li><p><strong>Terre </strong>: Vos alliés gagnent un bonus de +1 en Force.</p></li><li><p><strong>Eau </strong>: Lorsqu’un adversaire vous inflige des dégâts, vous pouvez cocher 1 Stress pour le déplacer n’importe où dans une portée Très courte de sa position actuelle.</p></li><li><p><strong>Air </strong>: Lorsque vous ou un allié subissez des dégâts provenant d'une attaque au-delà de la portée de mêlée, réduisez les dégâts de 1d8.</p></li></ul>"
+      "description": "<p>Une fois par repos, tant que vous Canalisez, vous pouvez prendre une aura correspondant à votre élément. L’aura affecte les cibles dans une portée Courte jusqu’à la fin de votre Canalisation.</p><ul><li><p><strong>Feu </strong>: Lorsqu’un adversaire coche 1 ou plusieurs Points de Vie, il doit également cocher 1 Stress.</p></li><li><p><strong>Terre </strong>: Vos alliés gagnent un bonus de +1 en Force.</p></li><li><p><strong>Eau </strong>: Lorsqu’un adversaire vous inflige des dégâts, vous pouvez cocher 1 Stress pour le déplacer n’importe où dans une portée Très courte de sa position actuelle.</p></li><li><p><strong>Air </strong>: Lorsque vous ou un allié subissez des dégâts provenant d'une attaque au-delà de la portée de Mêlée, réduisez les dégâts de 1d8.</p></li></ul>"
     },
     "Enchanted Aid": {
       "name": "Aide enchantée",
@@ -80,8 +80,8 @@
       "description": "<p>Vous souhaitez disposer d'un réseau de contacts partout où vous allez.</p>"
     },
     "Gifted Performer": {
-      "name": "Artiste talentueux",
-      "description": "<p>Vous pouvez jouer trois types de chansons différentes, une fois par repos long ; décrivez comment vous jouez pour que les autres bénéficient de l'avantage indiqué : </p><ul><li><p><strong>Chanson relaxante :</strong> vous et tous vos alliés à portée Courte récupérez un point de vie.</p></li><li><p><strong>EChanson épique :</strong> une cible à portée Courte devient temporairement vulnérable. </p></li><li><p><strong>Chanson déchirante :</strong> vous et tous vos alliés à portée Courte gagnez un Espoir.</p></li></ul>"
+      "name": "Interprète talentueux",
+      "description": "<p>Vous pouvez jouer trois types de chansons différentes, une fois par repos long ; décrivez comment vous jouez pour que les autres bénéficient de l'avantage indiqué : </p><ul><li><p><strong>Chanson relaxante :</strong> vous et tous vos alliés à portée Courte récupérez un Point de Vie.</p></li><li><p><strong>EChanson épique :</strong> une cible à portée Courte devient temporairement vulnérable. </p></li><li><p><strong>Chanson déchirante :</strong> vous et tous vos alliés à portée Courte gagnez un Espoir.</p></li></ul>"
     },
     "Heart of a Poet": {
       "name": "Cœur d'un poète",
@@ -108,7 +108,7 @@
       "description": "<p>Vous incarnez davantage votre élément. Lorsque vous canalisez, vous bénéficiez des avantages suivants :</p><ul><li><p><strong>Feu </strong>: vous gagnez un bonus de +1 à votre Maîtrise pour les attaques et sorts infligeant des dégâts.</p></li><li><p><strong>Terre </strong>: Lorsque vous devez cocher des Points de Vie, lancez un d6 pour chacun. Pour chaque 6 obtenu, réduisez de un le nombre de Points de Vie réellement cochés.</p></li><li><p><strong>Eau </strong>: lorsqu'une attaque contre vous réussit, vous pouvez cocher un Stress pour rendre l'attaquant temporairement vulnérable.</p></li><li><p><strong>Air </strong>: vous gagnez un bonus de +1 à l'Esquive et pouvez voler.</p></li></ul>"
     },
     "Fleeting Shadow": {
-      "name": "Ombre Fugitive",
+      "name": "Ombre fugitive",
       "description": "<p>Gagnez un bonus permanent de +1 à l'Esquive. Vous pouvez utiliser votre spécificité « Pas de l'ombre » pour vous déplacer à portée Très longue.</p>"
     },
     "Partner-in-Arms": {
@@ -136,40 +136,40 @@
       "description": "<p>Lorsque vous lancez vos Dés de Prière, vous pouvez lancer un dé supplémentaire et ignorer le résultat le plus bas. De plus, vous pouvez utiliser votre spécificité « Toucher délicat » deux fois au lieu d'une seule fois par repos long.</p>"
     },
     "Defender": {
-      "name": "Defender",
-      "description": "<p>Your animal transformation embodies a healing guardian spirit. When you’re in Beastform and an ally within Close range marks 2 or more Hit Points, you can mark a Stress to reduce the number of Hit Points they mark by 1.</p>"
+      "name": "Défenseur",
+      "description": "<p>Votre transformation animale incarne un esprit gardien guérisseur. Lorsque vous êtes en Forme animale et qu’un allié à portée Courte doit cocher 2 Points de Vie ou plus, vous pouvez cocher un Stress pour réduire de 1 le nombre de Points de Vie qu’il coche.</p>"
     },
     "Regeneration": {
-      "name": "Regeneration",
-      "description": "<p>Touch a creature and spend 3 Hope. That creature clears 1d4 Hit Points.</p>"
+      "name": "Régénération",
+      "description": "<p>Touchez une créature et dépensez 3 Espoir. Cette créature regagne 1d4 Points de Vie.</p>"
     },
     "Wings of Light": {
-      "name": "Wings of Light",
-      "description": "<p>You can fly. While flying, you can do the following:</p><ul><li><p>Mark a Stress to pick up and carry another willing creature approximately your size or smaller.</p></li><li><p>Spend a Hope to deal an extra 1d8 damage on a successful attack.</p></li></ul>"
+      "name": "Ailes de lumière",
+      "description": "<p>Vous pouvez voler. Tant que vous êtes en vol, vous pouvez :</p><ul><li><p>Cocher un Stress pour soulever et transporter une créature consentante de taille similaire à la vôtre ou plus petite.</p></li><li><p>Dépenser un Espoir pour infliger +1d8 dégâts supplémentaires lors d’une attaque réussie.</p></li></ul>"
     },
     "Divine Wielder": {
-      "name": "Divine Wielder",
-      "description": "<p>Play the Divine Wielder if you want to dominate the battlefield with a legendary weapon.</p>"
+      "name": "Porteur divin",
+      "description": "<p>Choisissez Porteur Divin si vous souhaitez dominer le champ de bataille avec une arme légendaire.</p>"
     },
     "Companion": {
-      "name": "Companion",
-      "description": "<p>You have an animal companion of your choice (at the GM’s discretion). They stay by your side unless you tell them otherwise. Take the Ranger Companion sheet. When you level up your character, choose a level-up option for your companion from this sheet as well.</p>"
+      "name": "Compagnon",
+      "description": "<p>Vous disposez d’un compagnon animal de votre choix (selon la discrétion du MJ). Il reste à vos côtés sauf si vous lui ordonnez autrement. Utilisez la fiche de Compagnon du Ranger. Lorsque votre personnage gagne un niveau, choisissez également une option de progression pour votre compagnon depuis cette fiche.</p>"
     },
     "Spirit Weapon": {
       "name": "Arme spirituelle",
-      "description": "<p>When you have an equipped weapon with a range of Melee or Very Close, it can fly from your hand to attack an adversary within Close range and then return to you. You can <strong>mark a Stress</strong> to target an additional adversary within range with the same attack roll.</p>"
+      "description": "<p>Lorsque vous avez une arme équipée avec une portée de Mêlée ou Très courte, elle peut voler de votre main pour attaquer un adversaire situé à portée Courte, puis revenir vers vous. Vous pouvez <strong>cocher un Stress</strong> pour cibler un adversaire supplémentaire dans la même portée avec le même jet d’attaque.</p>"
     },
     "Call Of The Brave": {
       "name": "L'appel des braves",
       "description": "<p>Jouez l'appel des braves si vous souhaitez utiliser la puissance de vos ennemis pour alimenter votre propre force.</p>"
     },
     "Rousing Speech": {
-      "name": "Rousing Speech",
-      "description": "<p><strong>Once per long rest</strong>, you can give a heartfelt, inspiring speech. <strong>All allies</strong> within <strong>Far</strong> range <strong>clear 2 Stress</strong>.</p>"
+      "name": "Discours enflammé",
+      "description": "<p><strong>Une fois par repos long</strong>, vous pouvez prononcer un discours inspirant et sincère. <strong>Tous les alliés</strong> à <strong>portée Longue</strong> <strong>effacent 2 Stress</strong>.</p>"
     },
     "Reliable Backup": {
-      "name": "Reliable Backup",
-      "description": "<p>You can use your “Contacts Everywhere” feature three times per session. The following options are added to the list of benefits you can choose from when you use that feature: </p><ul><li><p>When you mark 1 or more Hit Points, they can rush out to shield you, reducing the Hit Points marked by 1.</p></li><li><p>When you make a Presence Roll in conversation, they back you up. You can roll a d20 as your Hope Die.</p></li></ul>"
+      "name": "Soutien fiable",
+      "description": "<p>Vous pouvez utiliser votre capacité « Contacts partout » trois fois par session. Les options suivantes sont ajoutées à la liste des bénéfices que vous pouvez choisir lorsque vous utilisez cette capacité : </p><ul><li><p>Lorsque vous cochez 1 point de Vie ou plus, ils peuvent se précipiter pour vous protéger, réduisant les points de Vie cochés de 1.</p></li><li><p>Lorsque vous effectuez un jet de Présence dans une conversation, ils vous soutiennent. Vous pouvez lancer un d20 comme votre dé d’Espoir.</p></li></ul>"
     },
     "Ruthless Predator": {
       "name": "Prédateur impitoyable",
@@ -177,155 +177,155 @@
     },
     "Vengeance": {
       "name": "Vengeance",
-      "description": "<p>You wish to strike down enemies who harm you or your allies.</p>"
+      "description": "<p>Vous souhaitez terrasser les ennemis qui vous nuisent ou nuisent à vos alliés.</p>"
     },
     "Beastbound": {
-      "name": "Beastbound",
-      "description": "<p>You wish to form a deep bond with an animal ally.</p>"
+      "name": "Lien animal",
+      "description": "<p>Vous souhaitez nouer un lien profond avec un allié animal.</p>"
     },
     "Natural Evasion": {
-      "name": "Natural Evasion",
-      "description": "<p>You can call forth your element to protect you from harm. When an attack roll against you succeeds, you can <strong>mark a Stress</strong> and describe how you use your element to defend you. When you do, roll a <strong>d6</strong> and add its result to your Evasion against the attack.</p>"
+      "name": "Esquive naturelle",
+      "description": "<p>Vous pouvez invoquer votre élément pour vous protéger des attaques. Lorsqu’un jet d’attaque contre vous réussit, vous pouvez <strong>cocher un Stress</strong> et décrire comment vous utilisez votre élément pour vous défendre. Dans ce cas, lancez un <strong>d6</strong> et ajoutez son résultat à votre Esquive contre cette attaque.</p>"
     },
     "Manipulate Magic": {
       "name": "Manipulez la magie",
       "description": "<p>Votre origine primordiale vous permet de modifier l’essence de la magie elle-même. Après avoir lancé un sort ou effectué une attaque à l’aide d’une arme qui inflige des dégâts magiques, vous pouvez cochez un Stress pour effectuer l’une des actions suivantes :</p><ul><li><p>Augmenter la portée du sort ou de l’attaque d’un cran</p></li><li><p>Gagner un bonus de +2 au résultat du jet d’action</p></li><li><p>Doubler un dé de dégâts de votre choix</p></li><li><p>Toucher une cible supplémentaire à portée</p></li></ul>"
     },
     "Warden of the Elements": {
-      "name": "Warden of the Elements",
-      "description": "<p>You wish to embody the natural elements of the wild.</p>"
+      "name": "Gardien des éléments",
+      "description": "<p>Vous souhaitez incarner les éléments naturels de la nature sauvage.</p>"
     },
     "Unwavering": {
       "name": "Inébranlable",
       "description": "<p>Vous bénéficiez d’un bonus permanent de +1 à vos seuils de dégâts.</p>"
     },
     "Wordsmith": {
-      "name": "Wordsmith",
-      "description": "<p>You wish to use clever wordplay and captivate crowds.</p>"
+      "name": "Artisan des mots",
+      "description": "<p>Vous souhaitez utiliser des jeux de mots habiles et captiver les foules.</p>"
     },
     "Battlemage": {
-      "name": "Battlemage",
-      "description": "<p>You’ve focused your studies on becoming an unconquerable force on the battlefield. Gain an additional Hit Point slot.</p>"
+      "name": "Mage de bataille",
+      "description": "<p>Vous avez concentré vos études pour devenir une force invincible sur le champ de bataille. Gagnez un emplacement de Point de Vie supplémentaire.</p>"
     },
     "Prepared": {
       "name": "Préparé",
       "description": "<p>Prenez une carte de domaine supplémentaire de votre niveau ou inférieur, provenant d’un domaine auquel vous avez accès.</p>"
     },
     "Power of the Gods": {
-      "name": "Power of the Gods",
-      "description": "<p>While flying, you deal an extra 1d12 damage instead of 1d8 from your “Wings of Light” feature.</p>"
+      "name": "Pouvoir des dieux",
+      "description": "<p>Lorsque vous volez, vous infligez 1d12 dégâts supplémentaires au lieu de 1d8 grâce à votre spécificité « Ailes de Lumière ».</p>"
     },
     "Maestro": {
       "name": "Maestro",
-      "description": "<p>Your rallying songs steel the courage of those who listen. When you give a <strong>Rally Die</strong> to an ally, they can <strong>gain a Hope</strong> or <strong>clear a Stress</strong>.</p>"
+      "description": "<p>Vos chants galvanisants renforcent le courage de ceux qui les écoutent. Lorsque vous donnez un <strong>dé de Ralliement</strong> à un allié, il peut <strong>gagner un Espoir</strong> ou <strong>supprimer un Stress</strong>.</p>"
     },
     "Call Of The Slayer": {
-      "name": "Call Of The Slayer",
-      "description": "<p>Play the Call of the Slayer if you want to strike down adversaries with immense force.</p>"
+      "name": "Appel du tueur",
+      "description": "<p>Choisissez Appel du Tueur si vous souhaitez abattre vos adversaires avec une force immense.</p>"
     },
     "Contacts Everywhere": {
-      "name": "Contacts Everywhere",
-      "description": "<p>Once per session, you can briefly call on a shady contact. Choose one of the following benefits and describe what brought them here to help you in this moment: </p><ul><li><p>They provide 1 handful of gold, a unique tool, or a mundane object that the situation requires.</p></li><li><p>On your next action roll, their help provides a +3 bonus to the result of your Hope or Fear Die. </p></li><li><p>The next time you deal damage, they snipe from the shadows, adding 2d8 to your damage roll.</p></li></ul>"
+      "name": "Contacts partout",
+      "description": "<p>Une fois par session, vous pouvez faire appel brièvement à un contact peu recommandable. Choisissez l’un des bénéfices suivants et décrivez ce qui l’a amené à vous aider à ce moment : </p><ul><li><p>Il fournit une poignée d’or, un outil unique ou un objet ordinaire dont la situation a besoin.</p></li><li><p>Lors de votre prochain jet d’action, son aide apporte un bonus de +3 au résultat de votre dé d’Espoir ou de Peur.</p></li><li><p>La prochaine fois que vous infligez des dégâts, il tire depuis l’ombre, ajoutant 2d8 à votre jet de dégâts.</p></li></ul>"
     },
     "Comaraderie": {
-      "name": "Comaraderie",
-      "description": "<p>Your unwavering bravery is a rallying point for your allies. You can initiate a Tag Team Roll one additional time per session. Additionally, when an ally initiates a Tag Team Roll with you, they only need to spend 2 Hope to do so.</p>"
+      "name": "Camaraderie",
+      "description": "<p>Votre bravoure inébranlable constitue un point de ralliement pour vos alliés. Vous pouvez initier un jet d’équipe une fois supplémentaire par session. De plus, lorsqu’un allié initie un jet d’équipe avec vous, il n’a besoin de dépenser que 2 Espoirs pour le faire.</p>"
     },
     "Martial Preparation": {
-      "name": "Martial Preparation",
-      "description": "<p>You’re an inspirational warrior to all who travel with you. Your party gains access to the Martial Preparation downtime move. To use this move during a rest, describe how you instruct and train with your party. You and each ally who chooses this downtime move gain a <strong>d6</strong> Slayer Die. A PC with a Slayer Die can spend it to roll the die and add the result to an attack or damage roll of their choice.</p>"
+      "name": "Préparation martiale",
+      "description": "<p>Vous êtes un guerrier inspirant pour tous ceux qui voyagent avec vous. Votre groupe peut utiliser le mouvement de repos Préparation Martiale. Pour utiliser ce mouvement durant un repos, décrivez comment vous instruisez et entraînez votre groupe. Vous et chaque allié qui choisit ce mouvement de repos gagne un <strong>d6</strong> Dé du Tueur. Un personnage disposant d’un Dé du Tueur peut le dépenser pour le lancer et ajouter le résultat à un jet d’attaque ou de dégâts de son choix.</p>"
     },
     "Elementalist": {
-      "name": "Elementalist",
-      "description": "<p>Choose one of the following elements at character creation: air, earth, fire, lightning, water.</p><p>You can shape this element into harmless effects. Additionally, <strong>spend a Hope</strong> and describe how your control over this element helps an action roll you’re about to make, then either gain a +2 bonus to the roll or a +3 bonus to the roll’s damage.</p>"
+      "name": "Élémentaliste",
+      "description": "<p>Choisissez l’un des éléments suivants à la création du personnage : air, terre, feu, foudre, eau.</p><p>Vous pouvez façonner cet élément en effets inoffensifs. De plus, <strong>dépensez un Espoir</strong> et décrivez comment votre maîtrise de cet élément aide un jet d’action que vous vous apprêtez à effectuer, puis obtenez soit un bonus de +2 au jet, soit un bonus de +3 aux dégâts de ce jet.</p>"
     },
     "Rise to the Challenge": {
-      "name": "Rise to the Challenge",
-      "description": "<p>You are vigilant in the face of mounting danger. While you have 2 or fewer Hit Points unmarked, you can roll a <strong>d20</strong> as your Hope Die.</p>"
+      "name": "Se dresser face au danger",
+      "description": "<p>Vous êtes vigilant face au danger croissant. Tant que vous avez 2 Points de Vie ou moins non cochés, vous pouvez lancer un <strong>d20</strong> comme votre dé d’Espoir.</p>"
     },
     "Epic Poetry": {
-      "name": "Epic Poetry",
-      "description": "<p>Your Rally Die increases to a d10. Additionally, when you Help an Ally, you can narrate the moment as if you were writing the tale of their heroism in a memoir. When you do, roll a d10 as your advantage die.</p>"
+      "name": "Poésie épique",
+      "description": "<p>Votre dé de Ralliement passe à un d10. De plus, lorsque vous aidez un allié, vous pouvez narrer le moment comme si vous écriviez le récit de son héroïsme dans un mémoire. Lorsque vous le faites, lancez un d10 comme dé d'avantage.</p>"
     },
     "Clarity of Nature": {
-      "name": "Clarity of Nature",
-      "description": "<p>Once per long rest, you can create a space of natural serenity within Close range. When you spend a few minutes resting within the space, clear Stress equal to your Instinct, distributed as you choose between you and your allies.</p>"
+      "name": "Clarté de la nature",
+      "description": "<p>Une fois par repos long, vous pouvez créer un espace de sérénité naturelle à portée Courte. Lorsque vous restez quelques minutes à vous reposer dans cet espace, vous pouvez éliminez un nombre de Stress égal à votre score d’Instinct, que vous répartissez librement entre vous et vos alliés.</p>"
     },
     "Elemental Incarnation": {
-      "name": "Elemental Incarnation",
-      "description": "<p>Mark a Stress to Channel one of the following elements until you take Severe damage or until your next rest:</p><ul><li><p><strong>Fire</strong>: When an adversary within Melee range deals damage to you, they take 1d10 magic damage.</p></li><li><p><strong>Earth</strong>: Gain a bonus to your damage thresholds equal to your Proficiency.</p></li><li><p><strong>Wate</strong>r: When you deal damage to an adversary within Melee range, all other adversaries within Very Close range must mark a Stress. </p></li><li><p><strong>Air</strong>: You can hover, gaining advantage on Agility Rolls.</p></li></ul>"
+      "name": "Incarnation élémentaire",
+      "description": "<p>Cochez un Stress pour Canaliser l’un des éléments suivants jusqu’à ce que vous subissiez des dégâts graves ou jusqu’à votre prochain repos :</p><ul><li><p><strong>Feu</strong> : Lorsqu’un adversaire à portée de Mêlée vous inflige des dégâts, il subit 1d10 de dégâts magiques.</p></li><li><p><strong>Terre</strong> : Gagnez un bonus à vos seuils de dégâts égal à votre Maîtrise.</p></li><li><p><strong>Eau</strong> : Lorsque vous infligez des dégâts à un adversaire à portée de Mêlée, tous les autres adversaires à portée Très courte doivent cocher un Stress.</p></li><li><p><strong>Air</strong> : Vous pouvez planer, bénéficiant d’un avantage sur les jets d’Agilité.</p></li></ul>"
     },
     "Ascendant": {
       "name": "Ascendant",
-      "description": "<p>Gain a permanent +4 bonus to your Severe damage threshold.</p>"
+      "description": "<p>Gagnez un bonus permanent de +4 à votre seuil de dégâts graves.</p>"
     },
     "Dark Cloud": {
-      "name": "Dark Cloud",
-      "description": "<p>Make <strong>a Spellcast Roll (15)</strong>. On a success, create a temporary dark cloud that covers any area within Close range. Anyone in this cloud can’t see outside of it, and anyone outside of it can’t see in. You’re considered Cloaked from any adversary for whom the cloud blocks line of sight.</p><p>@Template[type:emanation|range:c]</p>"
+      "name": "Nuage sombre",
+      "description": "<p>Effectuez <strong>un jet d’Incantation (15)</strong>. En cas de réussite, créez un nuage sombre temporaire couvrant une zone à portée Courte. Toute personne dans ce nuage ne peut rien voir à l’extérieur, et toute personne à l’extérieur ne peut rien voir à l’intérieur. Vous êtes considéré comme Masqué pour tout adversaire pour lequel le nuage bloque la ligne de vue.</p><p>@Template[type:emanation|range:c]</p>"
     },
     "Nightwalker": {
       "name": "Marchenuit",
       "description": "<p>Vous souhaitez manipuler les ombres pour vous faufiler dans le décor.</p>"
     },
-    "Shadow Stepper": {
+    "Shadow Step": {
       "name": "Pas de l'ombre",
-      "description": "<p>Vous pouvez vous déplacer d’une ombre à l’autre. Lorsque vous vous déplacez dans une zone d’obscurité ou une ombre projetée par une autre créature ou un objet, vous pouvez cocher un Stress pour disparaître de l’endroit où vous vous trouvez et réapparaître à l’intérieur d’une autre ombre à Longue portée. Lorsque vous réapparaissez, vous êtes Camouflé.</p>"
+      "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone d’obscurité ou dans l’ombre projetée par une créature ou un objet, vous pouvez cocher un Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. Lorsque vous réapparaîtrez, vous serez Masqué.</p>"
     },
     "Fueled by Fear": {
-      "name": "Fueled by Fear",
-      "description": "<p>The extra magic damage from your “Face Your Fear” feature increases to <strong>2d10</strong>.</p>"
+      "name": "Poussé par la peur",
+      "description": "<p>Les dégâts magiques supplémentaires de votre spécificité « Affrontez votre peur » passent à <strong>2d10</strong>.</p>"
     },
     "Battle-Bonded": {
-      "name": "Battle-Bonded",
-      "description": "<p>When an adversary attacks you while they’re within your companion’s Melee range, you gain a +2 bonus to your Evasion against the attack.</p>"
+      "name": "Lien de bataille",
+      "description": "<p>Lorsqu’un adversaire vous attaque alors qu’il se trouve à la portée de Mêlée de votre compagnon, vous gagnez un bonus de +2 à votre Esquive contre cette attaque.</p>"
     },
     "Loyal Protector": {
-      "name": "Loyal Protector",
-      "description": "<p>When an ally within Close range has 2 or fewer Hit Points and would take damage, you can <strong>mark a Stress</strong> to sprint to their side and take the damage instead.</p>"
+      "name": "Protecteur loyal",
+      "description": "<p>Lorsqu’un allié à portée Courte a 2 Points de Vie ou moins et subirait des dégâts, vous pouvez <strong>cocher un Stress</strong> pour courir à ses côtés et subir les dégâts à sa place.</p>"
     },
     "Expert Training": {
-      "name": "Expert Training",
-      "description": "<p>Choose an additional level-up option for your companion.</p>"
+      "name": "Entraînement expert",
+      "description": "<p>Choisissez une option de montée de niveau supplémentaire pour votre compagnon.</p>"
     },
     "Vanishing Act": {
-      "name": "Vanishing Act",
-      "description": "<p><strong>Mark a Stress</strong> to become Cloaked at any time. When Cloaked from this feature, you automatically clear the Restrained condition if you have it. You remain Cloaked in this way until you roll with Fear or until your next rest.</p>"
+      "name": "Disparition",
+      "description": "<p><strong>Cochez un Stress</strong> pour devenir Masqué à tout moment. Lorsque vous êtes Masqué grâce à cette spécificité, vous effacez automatiquement l’état Entravé si vous le subissez. Vous restez Masqué de cette manière jusqu’à ce que vous lanciez un jet de Peur ou jusqu’à votre prochain repos.</p>"
     },
     "Act of Reprisal": {
-      "name": "Act of Reprisal",
-      "description": "<p>When an adversary damages an ally within Melee range, you gain a +1 bonus to your Proficiency for the next successful attack you make against that adversary.</p>"
+      "name": "Acte de représailles",
+      "description": "<p>Lorsqu’un adversaire blesse un allié à portée de Mêlée, vous gagnez un bonus de +1 à votre Maîtrise pour la prochaine attaque réussie que vous effectuez contre cet adversaire.</p>"
     },
     "Virtuoso": {
-      "name": "Virtuoso",
-      "description": "<p>You are among the greatest of your craft and your skill is boundless. You can perform each of your <strong>\"Gifted Performer\"</strong> feature’s songs <strong>twice per long rest.</strong></p>"
+      "name": "Virtuose",
+      "description": "<p>Vous comptez parmi les plus grands maîtres de votre art et votre talent est sans limites. Vous pouvez exécuter chacune des chansons de votre spécificité <strong>« Interprète talentueux »</strong> <strong>deux fois par repos long.</strong></p>"
     },
     "Troubadour": {
       "name": "Troubadour",
-      "description": "<p>You wish to play music to bolster your allies.</p>"
+      "description": "<p>Vous souhaitez jouer de la musique pour encourager vos alliés.</p>"
     },
     "Apex Predator": {
-      "name": "Apex Predator",
-      "description": "<p>Before you make an attack roll against your Focus, you can spend a Hope. On a successful attack, you remove a Fear from the GM’s Fear pool.</p>"
+      "name": "Prédateur suprême",
+      "description": "<p>Avant d’effectuer un jet d’attaque contre votre Cible, vous pouvez dépenser un Espoir. En cas d’attaque réussie, vous retirez une Peur de la réserve de Peur du MJ.</p>"
     },
-    "Courage": {
-      "name": "Courage",
-      "description": "<p>Lorsque vous ratez un jet avec Peur, vous gagnez un Espoir.</p>"
-    },
+        "Courage": {
+          "name": "Courage",
+          "description": "<p>Lorsque vous ratez un jet avec Peur, vous gagnez un Espoir.</p>"
+        },
     "Regenerative Reach": {
-      "name": "Regenerative Reach",
-      "description": "<p>You can target creatures within Very Close range with your “Regeneration” feature.</p>"
+      "name": "Portée régénératric",
+      "description": "<p>Vous pouvez cibler des créatures à portée Très courte avec votre spécificité « Régénération ».</p>"
     },
     "Revenge": {
-      "name": "Revenge",
-      "description": "<p>When an adversary within Melee range succeeds on an attack against you, you can mark 2 Stress to force the attacker to mark a Hit Point.</p>"
+      "name": "Vengeance",
+      "description": "<p>Lorsqu’un adversaire à portée de Mêlée réussit une attaque contre vous, vous pouvez cocher 2 Stress pour forcer l’attaquant à cocher un Point de Vie.</p>"
     },
     "Conjure Shield": {
-      "name": "Conjure Shield",
-      "description": "<p>You can maintain a protective barrier of magic. While you have at least 2 Hope, you add your Proficiency to your Evasion. </p>"
+      "name": "Conjuration de bouclier",
+      "description": "<p>Vous pouvez maintenir une barrière protectrice de magie. Tant que vous avez au moins 2 Espoirs, vous ajoutez votre Maîtrise à votre Esquive.</p>"
     },
     "School Of Knowledge": {
-      "name": "School Of Knowledge",
-      "description": "<p><em>Play the School of Knowledge if you want a keen understanding of the world around you.</em></p>"
+      "name": "École du savoir",
+      "description": "<p><em>Jouez l’École du savoir si vous souhaitez développer une compréhension aiguisée du monde qui vous entoure.</em></p>"
     },
     "Battle Ritual": {
       "name": "Rituel de combat",
@@ -336,60 +336,60 @@
       "description": "<p>Vous souhaitez encaisser des coups violents et continuer à vous battre.</p>"
     },
     "Transcendence": {
-      "name": "Transcendence",
-      "description": "<p>Once per long rest, you can transform into a physical manifestation of your element. When you do, describe your transformation and choose two of the following benefits to gain until your next rest:</p><ul><li><p>+4 bonus to your Severe threshold</p></li><li><p>+1 bonus to a character trait of your choice</p></li><li><p>+1 bonus to your Proficiency</p></li><li><p>+2 bonus to your Evasion</p></li></ul>"
+      "name": "Transcendance",
+      "description": "<p>Une fois par repos long, vous pouvez vous transformer en une manifestation physique de votre élément. Lorsque vous le faites, décrivez votre transformation et choisissez deux des avantages suivants à conserver jusqu’à votre prochain repos :</p><ul><li><p>Un bonus de +4 à votre seuil de Dégâts graves</p></li><li><p>Un bonus de +1 à un trait de caractère de votre choix</p></li><li><p>Un bonus de +1 à votre Maîtrise</p></li><li><p>Un bonus de +2 à votre Esquive</p></li></ul>"
     },
     "Ethereal Visage": {
-      "name": "Ethereal Visage",
-      "description": "<p>Your supernatural visage strikes awe and fear. While flying, you have advantage on Presence Rolls. When you succeed with Hope on a Presence Roll, you can remove a Fear from the GM’s Fear pool instead of gaining Hope.</p>"
+      "name": "Visage éthéré",
+      "description": "<p>Votre apparence surnaturelle inspire à la fois crainte et respect. Lorsque vous volez, vous avez l’avantage aux Jets de Présence. Lorsque vous réussissez un Jet de Présence grâce à un Espoir, vous pouvez retirer une Peur de la réserve de Peur du MJ au lieu de gagner un Espoir.</p>"
     },
     "Adrenaline": {
-      "name": "Adrenaline",
-      "description": "<p>While you're Vulnerable, add your level to your damage rolls.</p>"
+      "name": "Adrénaline",
+      "description": "<p>Lorsque vous êtes Vulnérable, ajoutez votre niveau à vos jets de dégâts.</p>"
     },
     "Advanced Training": {
-      "name": "Advanced Training",
-      "description": "<p>Choose two additional level-up options for your companion.</p>"
+      "name": "Entraînement avancé",
+      "description": "<p>Choisissez deux options de montée de niveau supplémentaires pour votre Compagnon.</p>"
     },
     "Path Forward": {
       "name": "Itinéraire direct",
       "description": "<p>Lorsque vous vous rendez à un endroit que vous avez déjà visité ou bien un endroit où se trouvait un objet actuellement en votre possession, vous identifiez le chemin le plus court et le plus direct vers votre destination.</p>"
     },
     "Adept": {
-      "name": "Adept",
-      "description": "<p>When you Utilize an Experience, you can <strong>mark a Stress</strong> instead of spending a Hope. If you do, double your Experience modifier for that roll.</p>"
+      "name": "Adepte",
+      "description": "<p>Lorsque vous utilisez une Expérience, vous pouvez <strong>cocher un Stress</strong> au lieu de dépenser un Espoir. Si vous le faites, doublez votre modificateur d’Expérience pour ce jet.</p>"
     },
     "Honed Expertise": {
-      "name": "Honed Expertise",
-      "description": "<p>When you use an Experience, roll a <strong>d6</strong>. On a result of 5 or higher, you can use it without spending Hope.</p>"
+      "name": "Expertise affinée",
+      "description": "<p>Lorsque vous utilisez une Expérience, lancez un <strong>d6</strong>. Sur un résultat de 5 ou plus, vous pouvez l’utiliser sans dépenser d’Espoir.</p>"
     },
     "Elemental Origin": {
-      "name": "Elemental Origin",
-      "description": "<p>Play the Elemental Origin if you want to channel raw magic to</p><p>take the shape of a particular element</p>"
+      "name": "Origine élémentaire",
+      "description": "<p>Jouez l’Origine élémentaire si vous souhaitez canaliser la magie brute pour</p><p>prendre la forme d’un élément particulier.</p>"
     },
     "At Ease": {
-      "name": "At Ease",
-      "description": "<p>Gain an additional Stress slot.</p>"
+      "name": "À l’aise",
+      "description": "<p>Gagnez un emplacement de Stress supplémentaire.</p>"
     },
     "Loyal Friend": {
-      "name": "Loyal Friend",
-      "description": "<p>Once per long rest, when the damage from an attack would mark your companion’s last Stress or your last Hit Point and you’re within Close range of each other, you or your companion can rush to the other’s side and take that damage instead.</p>"
+      "name": "Ami loyal",
+      "description": "<p>Une fois par repos long, lorsque les dégâts d’une attaque devraient cocher le dernier Stress de votre Compagnon ou votre dernier Point de Vie et que vous êtes à portée Courte l’un de l’autre, vous ou votre Compagnon pouvez vous précipiter aux côtés de l’autre et subir ces dégâts à sa place.</p>"
     },
     "Warden of Renewal": {
-      "name": "Warden of Renewal",
-      "description": "<p>You wish to use powerful magic to heal your party.</p>"
+      "name": "Gardien du renouveau",
+      "description": "<p>Vous souhaitez utiliser une magie puissante pour soigner votre groupe.</p>"
     },
     "Winged Sentinel": {
-      "name": "Winged Sentinel",
-      "description": "<p>Play the Winged Sentinel if you want to take flight and strike crushing blows from the sky.</p>"
+      "name": "Sentinelle ailée",
+      "description": "<p>Jouez la Sentinelle ailée si vous souhaitez prendre votre envol et asséner des coups écrasants depuis le ciel.</p>"
     },
     "Arcane Charge": {
-      "name": "Arcane Charge",
-      "description": "<p>You can gather magical energy to enhance your capabilities. When you take magic damage, you become Charged. Alternatively, you can spend 2 Hope to become Charged. When you successfully make an attack that deals magic damage while Charged, you can clear your Charge to either gain a +10 bonus to the damage roll or gain a +3 bonus to the Difficulty of a reaction roll the spell causes the target to make. You stop being Charged at your next long rest.</p>"
+      "name": "Charge arcanique",
+      "description": "<p>Vous pouvez canaliser l’énergie magique pour renforcer vos capacités. Lorsque vous subissez des dégâts magiques, vous devenez Chargé. Vous pouvez aussi dépenser 2 Espoirs pour devenir Chargé. Lorsque vous réussissez une attaque qui inflige des dégâts magiques alors que vous êtes Chargé, vous pouvez dissiper votre Charge pour soit obtenir un bonus de +10 à votre jet de dégâts, soit obtenir un bonus de +3 à la Difficulté d’un jet de réaction que le sort impose à la cible. Vous cessez d’être Chargé lors de votre prochain repos long.</p>"
     },
     "Wayfinder": {
       "name": "Explorateur",
-      "description": "<p>Vous souhaitez traquer votre proie et frapper avec une force mortelle.</p>"
+      "description": "<p>Vous souhaitez traquer votre proie et frapper avec une force meurtrière.</p>"
     }
   }
 }
