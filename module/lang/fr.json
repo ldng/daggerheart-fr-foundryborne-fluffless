@@ -364,7 +364,7 @@
                 },
                 "shortRest": {
                     "title": "Repos court",
-                    "moves": "Manœuvres de repos court ({current}/{max})",
+                    "moves": "Actes de repos long ({current}/{max})",
                     "tendToWounds": {
                         "name": "Soigner les blessures",
                         "description": "Décrivez comment vous vous soignez à la hâte, puis effacez un nombre de PV égales à 1d4 + votre rang. Vous pouvez le faire pour un allié."
@@ -2282,7 +2282,7 @@
                     "currentTarget": "Cible actuelle"
                 },
                 "deathMove": {
-                    "title": "Acte de mort"
+                    "title": "Acte de Mort"
                 },
                 "dicePool": {
                     "title": "Réserve de dés"
@@ -2384,7 +2384,7 @@
                 "unequip": "Déséquiper",
                 "sendToVault": "Envoyer dans le Caveau",
                 "sendToLoadout": "Envoyer dans la Main",
-                "makeDeathMove": "Faire un Acte de mort",
+                "makeDeathMove": "Faire un Acte de Mort",
                 "rangeAndTarget": "Portée et cible",
                 "dragApplyEffect": "Glissez l'effet pour l'appliquer au PNJ",
                 "appliedEvenIfSuccessful": "Appliqué même si la sauvegarde est réussie",

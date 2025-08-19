@@ -12,390 +12,390 @@
   },
   "entries": {
     "Castle Siege": {
-      "name": "Castle Siege",
-      "tokenName": "Castle Siege",
+      "name": "Siège de château",
+      "tokenName": "Siège de château",
       "items": {
         "Secret Entrance": {
-          "name": "Secret Entrance"
+          "name": "Entrée secrète"
         },
         "Siege Weapons (Environment Change)": {
-          "name": "Siege Weapons (Environment Change)"
+          "name": "Armes de siège (Changement d’environnement)"
         },
         "Reinforcements!": {
-          "name": "Reinforcements!"
+          "name": "Renforts !"
         },
         "Collateral Damage": {
-          "name": "Collateral Damage"
+          "name": "Dégâts collatéraux"
         }
       },
-      "description": "<p>An active siege with an attacking force fighting to gain entry to a fortified castle.</p>",
-      "impulses": "Bleed out the will to fi ght, breach the walls, build tension"
+      "description": "<p>Un siège en cours, avec une armée attaquante qui tente de percer les défenses d’un château fortifié.</p>",
+      "impulses": "Briser la volonté de combattre, enfoncer les murs, faire monter la tension"
     },
     "Chaos Realm": {
-      "name": "Chaos Realm",
-      "tokenName": "Chaos Realm",
+      "name": "Royaume du chaos",
+      "tokenName": "Royaume du chaos",
       "items": {
         "Impossible Architecture": {
-          "name": "Impossible Architecture"
+          "name": "Architecture impossible"
         },
         "Everything You Are This Place Will Take from You": {
-          "name": "Everything You Are This Place Will Take from You"
+          "name": "Ce lieu vous arrachera tout ce que vous êtes"
         },
         "Unmaking": {
-          "name": "Unmaking"
+          "name": "Dissolution"
         },
         "Outer Realms Predators": {
-          "name": "Outer Realms Predators"
+          "name": "Prédateurs des royaumes extérieurs"
         },
         "Disorientating Reality": {
-          "name": "Disorientating Reality"
+          "name": "Réalité déstabilisante"
         }
       },
-      "description": "<p>An otherworldly space where the laws of reality are unstable and dangerous.</p>",
-      "impulses": "Annihilate certainty, consume power, defy logic"
+      "description": "<p>Un espace surnaturel où les lois de la réalité sont instables et dangereuses.</p>",
+      "impulses": "Anéantir toute certitude, dévorer la puissance, défier la logique"
     },
     "Divine Usurpation": {
-      "name": "Divine Usurpation",
-      "tokenName": "Divine Usurpation",
+      "name": "Usurpation divine",
+      "tokenName": "Usurpation divine",
       "items": {
         "Final Preparations": {
-          "name": "Final Preparations"
+          "name": "Préparatifs finaux"
         },
         "Divine Blessing": {
-          "name": "Divine Blessing"
+          "name": "Bénédiction divine"
         },
         "Difilers Abound": {
-          "name": "Difilers Abound"
+          "name": "Les profanateurs pullulent"
         },
         "Godslayer": {
-          "name": "Godslayer"
+          "name": "Tueur de dieux"
         },
         "Beginning of the End": {
-          "name": "Beginning of the End"
+          "name": "Commencement de la fin"
         },
         "Ritual Nexus": {
-          "name": "Ritual Nexus"
+          "name": "Nexus rituel"
         }
       },
-      "description": "<p>A massive ritual designed to breach the gates of the Hallows Above and unseat the New Gods themselves.</p>",
-      "impulses": "Collect power, overawe, silence dissent"
+      "description": "<p>Un rituel titanesque destiné à forcer les portes du royaume céleste et à renverser les Nouveaux Dieux eux-mêmes.</p>",
+      "impulses": "Amasser la puissance, écraser par la grandeur, réduire les dissidents au silence"
     },
     "Pitched Battle": {
-      "name": "Pitched Battle",
-      "tokenName": "Pitched Battle",
+      "name": "Bataille rangée",
+      "tokenName": "Bataille rangée",
       "items": {
         "Pitched Battle": {
-          "name": "Pitched Battle"
+          "name": "Bataille rangée"
         },
         "Raze and Pillage": {
-          "name": "Raze and Pillage"
+          "name": "Raser et piller"
         },
         "War Magic": {
-          "name": "War Magic"
+          "name": "Magie de guerre"
         },
         "Reinforcements": {
-          "name": "Reinforcements"
+          "name": "Renforts"
         }
       },
-      "description": "<p>A massive combat between two large groups of armed combatants.</p>",
-      "impulses": "Seize people, land, and wealth, spill blood for greed and glory"
+      "description": "<p>Un combat titanesque opposant deux grandes forces armées.</p>",
+      "impulses": "S’emparer d’âmes, de terres et de butins, verser le sang par cupidité et pour la gloire"
     },
     "Bustling Marketplace": {
-      "name": "Bustling Marketplace",
-      "tokenName": "Bustling Marketplace",
+      "name": "Marché animé",
+      "tokenName": "Marché animé",
       "items": {
         "Tip the Scales": {
-          "name": "Tip the Scales"
+          "name": "Faire pencher la balance"
         },
         "Unexpected Find": {
-          "name": "Unexpected Find"
+          "name": "Découverte inattendue"
         },
         "Sticky Fingers": {
-          "name": "Sticky Fingers"
+          "name": "Doigts agiles"
         },
         "Crowd Closes In": {
-          "name": "Crowd Closes In"
+          "name": "La foule se resserre"
         }
       },
-      "description": "<p>The economic heart of the settlement, with local artisans, traveling merchants, and patrons across social classes.</p>",
-      "impulses": "Buy low, and sell high, tempt and tantalize with wares from near and far"
+      "description": "<p>Le cœur économique de la communauté, animé par les artisans locaux, les marchands itinérants et des clients de toutes conditions.</p>",
+      "impulses": "Marchander au plus bas, écouler au prix fort, fasciner avec des marchandises venues de près ou de loin"
     },
     "Cliffside Ascent": {
-      "name": "Cliffside Ascent",
-      "tokenName": "Cliffside Ascent",
+      "name": "Ascension de falaise",
+      "tokenName": "Ascension de falaise",
       "items": {
         "The Climb": {
-          "name": "The Climb"
+          "name": "L’ascension"
         },
         "Pitons Left Behind": {
-          "name": "Pitons Left Behind"
+          "name": "Pitons abandonnés"
         },
         "Fall": {
-          "name": "Fall"
+          "name": "Chute"
         }
       },
-      "description": "<p>A steep, rocky cliffside tall enough to make traversal dangerous.</p>",
-      "impulses": "Cast the unready down to a rocky doom, draw people in with promise of what lies at the top"
+      "description": "<p>Une falaise abrupte et rocheuse, si haute que sa traversée devient périlleuse.</p>",
+      "impulses": "Précipiter les imprudents vers une mort rocheuse, attirer par la promesse de ce qui se trouve au sommet"
     },
     "Haunted City": {
-      "name": "Haunted City",
-      "tokenName": "Haunted City",
+      "name": "Cité hantée",
+      "tokenName": "Cité hantée",
       "items": {
         "Buried Knowledge": {
-          "name": "Buried Knowledge"
+          "name": "Savoirs enfouis"
         },
         "Ghostly Form": {
-          "name": "Ghostly Form"
+          "name": "Forme spectrale"
         },
         "Dead Ends": {
-          "name": "Dead Ends"
+          "name": "Impasses"
         },
         "Apocalypse Then": {
-          "name": "Apocalypse Then"
+          "name": "Apocalypse passée"
         }
       },
-      "description": "<p>An abandoned city populated by the restless spirits of eras past.</p>",
-      "impulses": "Misdirect and disorient, replay apocalypses both public and personal"
+      "description": "<p>Une cité abandonnée, hantée par les esprits agités des époques révolues.</p>",
+      "impulses": "Égarer et désorienter, rejouer des apocalypses publiques comme intimes"
     },
     "Cult Ritual": {
-      "name": "Cult Ritual",
-      "tokenName": "Cult Ritual",
+      "name": "Rituel de culte",
+      "tokenName": "Rituel de culte",
       "items": {
         "Desecrated Ground": {
-          "name": "Desecrated Ground"
+          "name": "Terre profanée"
         },
         "Blashemous Might": {
-          "name": "Blashemous Might"
+          "name": "Puissance blasphématoire"
         },
         "The Summoning": {
-          "name": "The Summoning"
+          "name": "L’invocation"
         },
         "Complete the Ritual": {
-          "name": "Complete the Ritual"
+          "name": "Achever le rituel"
         }
       },
-      "description": "<p>A Fallen cult assembles around a sigil of the defeated gods and a bonfire that burns a sickly shade of green.</p>",
-      "impulses": "Profane the land, unite the Mortal Realm with the Circles Below"
+      "description": "<p>Un culte déchu rassemblé autour d’un ancien sigil des dieux vaincus et d’un brasier qui brûle d’une lueur maladive, teintée de vert.</p>",
+      "impulses": "Souiller la terre, unir le royaume mortel aux cercles inférieurs"
     },
     "Outpost Town": {
-      "name": "Outpost Town",
-      "tokenName": "Outpost Town",
+      "name": "Ville avant-poste",
+      "tokenName": "Ville avant-poste",
       "items": {
         "Rumors Abound": {
-          "name": "Rumors Abound"
+          "name": "Rumeurs persistantes"
         },
         "Society of the Broken Compass": {
-          "name": "Society of the Broken Compass"
+          "name": "Société de la boussole brisée"
         },
         "Rival Party": {
-          "name": "Rival Party"
+          "name": "Groupe rival"
         },
         "It'd Be a Shame If Something Happened to Your Store": {
-          "name": "It'd Be a Shame If Something Happened to Your Store"
+          "name": "Quel dommage si quelque chose arrivait à votre boutique"
         },
         "Wrong Place, Wrong Time": {
-          "name": "Wrong Place, Wrong Time"
+          "name": "Mauvais endroit, mauvais moment"
         }
       },
-      "description": "<p>A small town on the outskirts of a nation or region, close to a dungeon, tombs, or other adventuring destinations.</p>",
-      "impulses": "Drive the desperate to certain doom, profi t off  of ragged hope"
+      "description": "<p>Une petite ville en lisière d’une nation ou d’une région, proche d’un donjon, de tombeaux ou d’autres lieux d’aventure.</p>",
+      "impulses": "Pousser les désespérés à une mort certaine, tirer profit d’un espoir fragile"
     },
     "Mountain Pass": {
-      "name": "Mountain Pass",
-      "tokenName": "Mountain Pass",
+      "name": "Col de montagne",
+      "tokenName": "Col de montagne",
       "items": {
         "Engraved Sigils": {
-          "name": "Engraved Sigils"
+          "name": "Sigils gravés"
         },
         "Avalance": {
-          "name": "Avalance"
+          "name": "Avalanche"
         },
         "Raptor Nest": {
-          "name": "Raptor Nest"
+          "name": "Nid de rapaces"
         },
         "Icy Winds": {
-          "name": "Icy Winds"
+          "name": "Vents glacés"
         }
       },
-      "description": "<p>Stony peaks that pierce the clouds, with a twisting path winding its way up and over through many switchbacks.</p>",
-      "impulses": "Exact a chilling toll in supplies and stamina, reveal magical tampering, slow down travel"
+      "description": "<p>Des sommets pierreux qui transpercent les nuages, traversés par un sentier sinueux aux innombrables lacets.</p>",
+      "impulses": "Exiger un tribut glacé en vivres et en endurance, révéler une influence magique, ralentir la progression"
     },
     "Local Tavern": {
-      "name": "Local Tavern",
-      "tokenName": "Local Tavern",
+      "name": "Taverne locale",
+      "tokenName": "Taverne locale",
       "items": {
         "What's the Talk of the Town?": {
-          "name": "What's the Talk of the Town?"
+          "name": "Quelle est la rumeur du moment ?"
         },
         "Sing For Your Supper": {
-          "name": "Sing For Your Supper"
+          "name": "Chanter pour son repas"
         },
         "Mysterious Stranger": {
-          "name": "Mysterious Stranger"
+          "name": "Étranger mystérieux"
         },
         "Someone Comes to Town": {
-          "name": "Someone Comes to Town"
+          "name": "Quelqu’un arrive en ville"
         },
         "Bar Fight": {
-          "name": "Bar Fight"
+          "name": "Combat de taverne"
         }
       },
-      "description": "<p>A lively tavern that serves as the social hub for its town.</p>",
-      "impulses": "Provide opportunities for adventurers, nurture community"
+      "description": "<p>Une taverne animée, véritable cœur social de la ville.</p>",
+      "impulses": "Offrir des opportunités aux aventuriers, nourrir l’esprit de communauté"
     },
     "Hallowed Temple": {
-      "name": "Hallowed Temple",
-      "tokenName": "Hallowed Temple",
+      "name": "Temple sacré",
+      "tokenName": "Temple sacré",
       "items": {
         "A Place of Healing": {
-          "name": "A Place of Healing"
+          "name": "Un lieu de guérison"
         },
         "Divine Guidance": {
-          "name": "Divine Guidance"
+          "name": "Guidance divine"
         },
         "Relentless Hope": {
-          "name": "Relentless Hope"
+          "name": "Espoir inébranlable"
         },
         "Divine Censure": {
-          "name": "Divine Censure"
+          "name": "Censure divine"
         }
       },
-      "description": "<p>A bustling but well-kept temple that provides healing and hosts regular services, overseen by a priest or seraph.</p>",
-      "impulses": "Connect the Mortal Realm with the Hallows Above, display the power of the divine, provide aid and succor to the faithful"
+      "description": "<p>Un temple animé mais soigneusement entretenu, offrant soins et offices réguliers, dirigé par un prêtre ou un séraphin.</p>",
+      "impulses": "Relier le royaume mortel au royaume céleste, manifester la puissance divine, apporter aide et réconfort aux fidèles"
     },
     "Necromancer’s Ossuary": {
-      "name": "Necromancer’s Ossuary",
-      "tokenName": "Necromancer’s Ossuary",
+      "name": "Ossuaire du nécromancien",
+      "tokenName": "Ossuaire du nécromancien",
       "items": {
         "No Place for the Living": {
-          "name": "No Place for the Living"
+          "name": "Nulle place pour les vivants"
         },
         "Centuries of Knowledge": {
-          "name": "Centuries of Knowledge"
+          "name": "Siècles de savoir"
         },
         "Skeletal Burst": {
-          "name": "Skeletal Burst"
+          "name": "Explosion squelettique"
         },
         "Aura of Death": {
-          "name": "Aura of Death"
+          "name": "Aura de mort"
         },
         "They Just Keep Coming!": {
-          "name": "They Just Keep Coming!"
+          "name": "Ils reviennent sans fin !"
         }
       },
-      "description": "<p>A dusty crypt with a library, twisting corridors, and abundant sarcophagi, spattered with the blood of ill-fated invaders.</p>",
-      "impulses": "Confound intruders, delve into secrets best left buried, manifest unlife, unleash a tide of undead"
+      "description": "<p>Une crypte poussiéreuse renfermant une bibliothèque, des couloirs tortueux et d’innombrables sarcophages, maculée du sang des envahisseurs malchanceux.</p>",
+      "impulses": "Dérouter les intrus, exhumer des secrets qui devraient rester enfouis, incarner la non-vie, déchaîner une marée de morts-vivants"
     },
     "Imperial Court": {
-      "name": "Imperial Court",
-      "tokenName": "Imperial Court",
+      "name": "Cour impériale",
+      "tokenName": "Cour impériale",
       "items": {
         "All Roads Lead Here": {
-          "name": "All Roads Lead Here"
+          "name": "Toutes les routes mènent ici"
         },
         "Rival Vassals": {
-          "name": "Rival Vassals"
+          "name": "Vassaux rivaux"
         },
         "The Gravity of Empire": {
-          "name": "The Gravity of Empire"
+          "name": "La gravité de l’empire"
         },
         "Imperial Decree": {
-          "name": "Imperial Decree"
+          "name": "Décret impérial"
         },
         "Eyes Everywhere": {
-          "name": "Eyes Everywhere"
+          "name": "Des yeux partout"
         }
       },
-      "description": "<p>The majestic domain of a powerful empire, lavishly appointed with stolen treasures.</p>",
-      "impulses": "Justify and perpetuate imperial rule, seduce rivals with promises of power and comfort"
+      "description": "<p>Le domaine majestueux d’un puissant empire, orné avec faste de trésors volés.</p>",
+      "impulses": "Justifier et perpétuer la domination impériale, séduire les rivaux par des promesses de pouvoir et de confort"
     },
     "Burning Heart of the Woods": {
-      "name": "Burning Heart of the Woods",
-      "tokenName": "Burning Heart of the Woods",
+      "name": "Cœur embrasé de la forêt",
+      "tokenName": "Cœur embrasé de la forêt",
       "items": {
         "Chaos Magic Locus": {
-          "name": "Chaos Magic Locus"
+          "name": "Focal de magie chaotique"
         },
         "The Indigo Flame": {
-          "name": "The Indigo Flame"
+          "name": "La flamme indigo"
         },
         "Grasping Vines": {
-          "name": "Grasping Vines"
+          "name": "Lianes saisissantes"
         },
         "Charcoal Constructs": {
-          "name": "Charcoal Constructs"
+          "name": "Créatures de charbon"
         },
         "Choking Ash": {
-          "name": "Choking Ash"
+          "name": "Cendres étouffantes"
         }
       },
-      "description": "<p>Thick indigo ash fills the air around a towering moss-covered tree that burns eternally with flames a sickly shade of blue.</p>",
-      "impulses": "Beat out an uncanny rhythm for all to follow, corrupt the woods"
+      "description": "<p>Une épaisse cendre indigo emplit l’air autour d’un arbre gigantesque couvert de mousse, consumé éternellement par des flammes maladives d’un bleu spectral.</p>",
+      "impulses": "Imposer un rythme surnaturel que nul ne peut ignorer, corrompre la forêt"
     },
     "Abandoned Grove": {
-      "name": "Abandoned Grove",
-      "tokenName": "Abandoned Grove",
+      "name": "Bosquet abandonné",
+      "tokenName": "Bosquet abandonné",
       "items": {
         "Overgrown Battlefield": {
-          "name": "Overgrown Battlefield"
+          "name": "Champ de bataille envahi"
         },
         "Barbed Vines": {
-          "name": "Barbed Vines"
+          "name": "Lianes barbelées"
         },
         "You Are Not Welcome Here": {
-          "name": "You Are Not Welcome Here"
+          "name": "Vous n’êtes pas les bienvenus ici"
         },
         "Defiler": {
-          "name": "Defiler"
+          "name": "Profanateur"
         }
       },
-      "description": "<p>A former druidic grove lying fallow and fully reclaimed by nature.</p>",
-      "impulses": "Draw in the curious, echo the past"
+      "description": "<p>Un ancien bosquet druidique laissé à l’abandon, reconquis par une nature sauvage et implacable.</p>",
+      "impulses": "Attirer les curieux, faire résonner les échos du passé"
     },
     "Raging River": {
-      "name": "Raging River",
-      "tokenName": "Raging River",
+      "name": "Rivière déchaînée",
+      "tokenName": "Rivière déchaînée",
       "items": {
         "Dangerous Crossing": {
-          "name": "Dangerous Crossing"
+          "name": "Traversée périlleuse"
         },
         "Undertow": {
-          "name": "Undertow"
+          "name": "Courant traître"
         },
         "Patient Hunter": {
-          "name": "Patient Hunter"
+          "name": "Chasseur patient"
         }
       },
-      "description": "<p>A swift-moving river without a bridge crossing, deep enough to sweep away most people.</p>",
-      "impulses": "Bar crossing, carry away the unready, divide the land"
+      "description": "<p>Une rivière au courant impétueux, sans pont pour la franchir, assez profonde pour emporter quiconque s’y risque.</p>",
+      "impulses": "Bloquer le passage, emporter les imprudents, séparer les terres"
     },
     "Ambushed": {
-      "name": "Ambushed",
-      "tokenName": "Ambushed",
+      "name": "Pris en embuscade",
+      "tokenName": "Pris en embuscade",
       "items": {
         "Relative Strength": {
-          "name": "Relative Strength"
+          "name": "Force relative"
         },
         "Surprise": {
           "name": "Surprise"
         }
       },
-      "description": "<p>An ambush is set to catch an unsuspecting party off-guard.</p>",
-      "impulses": "Overwhelm, scatter, surround"
+      "description": "<p>Une embuscade tendue pour prendre un groupe imprudent au dépourvu.</p>",
+      "impulses": "Submerger, disperser, encercler"
     },
     "Ambushers": {
-      "name": "Ambushers",
-      "tokenName": "Ambushers",
+      "name": "Tendre une embuscade",
+      "tokenName": "Tendre une embuscade",
       "items": {
         "Ambushers": {
-          "name": "Ambushers"
+          "name": "Assaillants embusqués"
         },
         "Where Did They Come From?": {
-          "name": "Where Did They Come From?"
+          "name": "D’où surgissent-ils ?"
         }
       },
-      "description": "<p>An ambush is set by the PCs to catch unsuspecting adversaries off-guard.</p>",
-      "impulses": "Escape, group up, protect the most vulnerable"
+      "description": "<p>Une embuscade tendue par les PJ pour prendre leurs adversaires au dépourvu.</p>",
+      "impulses": "S’échapper, se regrouper, protéger les plus vulnérables"
     }
   }
 }

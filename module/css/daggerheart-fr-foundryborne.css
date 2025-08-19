@@ -19,7 +19,7 @@
   }
 }
 #pause > img {
-    content: url("../assets/logo/bbe-logo.webp");
+    content: url("../assets/logo/dh-logo.webp");
     animation: pulsate-light 3s infinite ease-in-out;
 }
 

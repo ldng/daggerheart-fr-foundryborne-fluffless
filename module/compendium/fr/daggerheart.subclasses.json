@@ -57,7 +57,7 @@
     },
     "Eloquent": {
       "name": "Éloquent",
-      "description": "<p>Vos paroles inspirantes remontent le moral. Une fois par session, lorsque vous encouragez un allié, vous pouvez effectuer l'une des actions suivantes :</p><ul><li><p>Permettez-leur de trouver un objet ou un outil usuel dont ils ont besoin.</p></li><li><p>Aidez un allié sans dépenser d’Espoir.</p></li><li><p>Donnez-leur une manœuvre supplémentaire pendant leur prochain repos.</p></li></ul>"
+      "description": "<p>Vos paroles inspirantes remontent le moral. Une fois par session, lorsque vous encouragez un allié, vous pouvez effectuer l'une des actions suivantes :</p><ul><li><p>Permettez-leur de trouver un objet ou un outil usuel dont ils ont besoin.</p></li><li><p>Aidez un allié sans dépenser d’Espoir.</p></li><li><p>Donnez-leur un Acte supplémentaire pendant leur prochain repos.</p></li></ul>"
     },
     "Iron Will": {
       "name": "Volonté de fer",
