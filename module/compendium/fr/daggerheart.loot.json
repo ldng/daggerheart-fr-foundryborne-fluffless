@@ -123,7 +123,7 @@
     },
     "Premium Bedroll": {
       "name": "Sac de couchage de qualité",
-      "description": "<p>Pendant un repos, vous effacez automatiquement un Stress.</p>"
+      "description": "<p>Pendant un repos, vous récupérez automatiquement un Stress.</p>"
     },
     "Phoenix Feather": {
       "name": "Plume de phénix",

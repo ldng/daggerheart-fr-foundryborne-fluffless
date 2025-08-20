@@ -1985,7 +1985,7 @@
             "true": "Vrai",
             "type": "Type",
             "unarmed": "À mains nues",
-            "unarmedStrike": "Frappe à mains nues",
+            "unarmedAttack": "Attaque à mains nues",
             "unarmored": "Sans armure",
             "use": "Utiliser",
             "used": "Utilisé",

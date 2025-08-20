@@ -165,7 +165,7 @@
     },
     "Rousing Speech": {
       "name": "Discours enflammé",
-      "description": "<p><strong>Une fois par repos long</strong>, vous pouvez prononcer un discours inspirant et sincère. <strong>Tous les alliés</strong> à <strong>portée Longue</strong> <strong>effacent 2 Stress</strong>.</p>"
+      "description": "<p><strong>Une fois par repos long</strong>, vous pouvez prononcer un discours inspirant et sincère. <strong>Tous les alliés</strong> à <strong>portée Longue</strong> <strong>récupèrent 2 Stress</strong>.</p>"
     },
     "Reliable Backup": {
       "name": "Soutien fiable",
