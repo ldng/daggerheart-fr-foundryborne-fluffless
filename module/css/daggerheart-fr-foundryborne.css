@@ -19,24 +19,24 @@
   }
 }
 #pause > img {
-    content: url("../assets/logo/dh-logo.webp");
-    animation: pulsate-light 3s infinite ease-in-out;
+  content: url("../assets/logo/dh-logo.webp");
+  animation: pulsate-light 3s infinite ease-in-out;
 }
 
 /* Background
 ====================================================== */
 
-body {
-    background-image: url(../assets/artwork/dh-background-4K.webp);
-    background-size: cover;
+#interface {
+  background-image: url("../assets/artwork/dh-background-4K.webp");
+  background-size: cover;
 }
 /* End
 ====================================================== */
 
 .directory .directory-item.document,
 .compendium-sidebar .compendium {
-    height: 49px;
+  height: 49px;
 }
 .compendium-sidebar .compendium .compendium-banner {
-    height: 82%;
+  height: 82%;
 }
