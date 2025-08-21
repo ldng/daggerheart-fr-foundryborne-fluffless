@@ -19,11 +19,14 @@
     }
   ],
   "relationships": {
-    "systems": [
+    "requires": [
       {
         "id": "daggerheart",
-        "type": "system",
-        "compatibility": {}
+        "type": "system"
+      },
+      {
+        "id": "babele",
+        "type": "module"
       }
     ]
   },
@@ -33,16 +36,14 @@
     {
       "lang": "fr",
       "name": "Français",
-      "path": "lang/fr.json",
-      "flags": {}
+      "path": "lang/fr.json"
     }
   ],
   "media": [
     {
       "type": "setup",
       "url": "modules/daggerheart-fr-foundryborne/assets/artwork/dh-fr-thumb.webp",
-      "loop": false,
-      "flags": {}
+      "loop": false
     }
   ],
   "packs": [
@@ -56,8 +57,7 @@
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
-      },
-      "flags": {}
+      }
     }
   ],
   "flags": {

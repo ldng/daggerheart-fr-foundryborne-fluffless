@@ -20,12 +20,12 @@
 }
 
 #pause > img {
-  content: url("../assets/logo/dh-logo.webp");
+  content: url("./assets/logo/dh-logo.webp");
   animation: pulsate-light 3s infinite ease-in-out;
 }
 
 #interface {
-  background-image: url("../assets/artwork/dh-background-4K.webp");
+  background-image: url("./assets/artwork/dh-background-4K.webp");
   background-size: cover;
 }
 
