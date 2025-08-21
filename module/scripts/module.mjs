@@ -9,10 +9,6 @@
 import { MODULE_ID, SETTINGS } from "./constants.mjs";
 import { registerSettings } from "./settings.mjs";
 
-/* -------------------------------------------- */
-/*  Foundry VTT Initialization
-/* -------------------------------------------- */
-
 Hooks.once("init", () => {
   // Register module settings
   registerSettings();
@@ -27,6 +23,39 @@ Hooks.once("init", () => {
       });
     }
   }
+
+  game.babele.registerConverters({
+    "actions": (value) => {
+      console.log("actions")
+      console.log(value)
+      // TODO Treat the actions using the translatedItems
+      return value
+    },
+    "effects": (value) => {
+      console.log("effects")
+      console.log(value)
+      // TODO Treat the effects using the translatedEffects
+      return value
+    },
+    "experiences": (value) => {
+      console.log("experiences")
+      console.log(value)
+      // TODO Treat the experiences using the translatedExperiences
+      return value
+    },
+    "environmentItems": (value) => {
+      console.log("environmentItems")
+      console.log(value)
+      // TODO Treat the environmentItems using the translatedEnvironmentItems
+      return value
+    },
+    "beastformAdvantagesOn": (value) => {
+      console.log("beastformAdvantagesOn")
+      console.log(value)
+      // TODO Treat the advantagesOn using the translatedAdvantagesOn
+      return value
+    }
+  });
 });
 
 /* -------------------------------------------- */
