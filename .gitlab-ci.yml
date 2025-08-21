@@ -1,96 +1,83 @@
 # Module Release Pipeline for GitLab CI/CD
 
-# Global variables
 variables:
   LATEST_MANIFEST_URL: "${CI_PROJECT_URL}/-/releases/permalink/latest/downloads/module.json"
   RELEASE_DOWNLOAD_URL: "${CI_PROJECT_URL}/-/releases/${CI_COMMIT_TAG}/downloads/module.zip"
 
-# Pipeline triggered only when creating a release
 workflow:
   rules:
     - if: $CI_COMMIT_TAG
 
-# Pipeline stages
 stages:
+  - build
+  - manifest
+  - upload
   - release
 
-# Release job
-release_build:
-  stage: release
+# Stage 1: Build module
+build_module:
+  stage: build
   image: ubuntu:latest
-
-  # Install Bun, jq and sponge
   before_script:
-    # Install necessary tools + Bun
-    - apt-get update -qq && apt-get install -y -qq zip unzip curl jq moreutils
+    - apt-get update -qq && apt-get install -y -qq zip unzip curl
     - curl -fsSL https://bun.sh/install | bash
     - export PATH="$HOME/.bun/bin:$PATH"
-
   script:
-    # Install projet dependencies and build
     - bun install
     - bun run prod
+    - zip --recurse-paths ./module.zip \
+      LICENSE \
+      module/module.json \
+      module/daggerheart-fr-foundryborne.mjs \
+      module/daggerheart-fr-foundryborne.css \
+      module/assets/ \
+      module/compendium/ \
+      module/lang/
+  artifacts:
+    paths:
+      - module.zip
+      - module/module.json
 
-    # Modify manifest with release-specific values
-    - |
-      jq --arg version "$CI_COMMIT_TAG" \
-         --arg manifest "$LATEST_MANIFEST_URL" \
-         --arg download "$RELEASE_DOWNLOAD_URL" \
-         '.version = $version | .manifest = $manifest | .download = $download' \
-         module/module.json | sponge module/module.json
+# Stage 2: Update manifest
+update_manifest:
+  stage: manifest
+  image: ubuntu:latest
+  dependencies:
+    - build_module
+  before_script:
+    - apt-get update -qq && apt-get install -y -qq jq moreutils
+  script:
+    - jq --arg version "$CI_COMMIT_TAG" \
+      --arg manifest "$LATEST_MANIFEST_URL" \
+      --arg download "$RELEASE_DOWNLOAD_URL" \
+      '.version = $version | .manifest = $manifest | .download = $download' \
+      module/module.json | sponge module/module.json
+  artifacts:
+    paths:
+      - module/module.json
 
-    # Create module.zip archive
-    - |
-      zip --recurse-paths ./module.zip \
-        LICENSE \
-        module/module.json \
-        module/daggerheart-fr-foundryborne.mjs \
-        module/daggerheart-fr-foundryborne.css \
-        module/assets/ \
-        module/compendium/ \
-        module/lang/
+# Stage 3: Upload files to Package Registry
+upload_to_registry:
+  stage: upload
+  image: ubuntu:latest
+  dependencies:
+    - build_module
+    - update_manifest
+  script:
+    - curl --header "JOB-TOKEN: $CI_JOB_TOKEN" \
+        --upload-file module/module.json \
+        "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.json"
+    - curl --header "JOB-TOKEN: $CI_JOB_TOKEN" \
+        --upload-file module.zip \
+        "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.zip"
 
-    # Upload files to the release
-    - |
-      echo "=== Debug: variables ==="
-      echo "CI_API_V4_URL: $CI_API_V4_URL"
-      echo "CI_PROJECT_ID: $CI_PROJECT_ID"
-      echo "CI_COMMIT_TAG: $CI_COMMIT_TAG"
-      echo "Upload URL module.json: ${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.json"
-      echo "Upload URL module.zip: ${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.zip"
-
-      echo "=== Vérification fichiers ==="
-      ls -la module/module.json
-      ls -la module.zip
-
-      echo "=== Upload module.json ==="
-      curl -v --fail --show-error \
-            --header "JOB-TOKEN: $CI_JOB_TOKEN" \
-            --upload-file module/module.json \
-            "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.json"
-
-      echo "=== Upload module.zip ==="
-      curl -v --fail --show-error \
-            --header "JOB-TOKEN: $CI_JOB_TOKEN" \
-            --upload-file module.zip \
-            "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.zip"
-
-      curl --request POST \
-            --header "Authorization: Bearer $CI_JOB_TOKEN" \
-            --header "Content-Type: application/json" \
-            --data '{
-              "name": "module.json",
-              "url": "'${CI_PROJECT_URL}'/-/packages/generic/release/'${CI_COMMIT_TAG}'/module.json",
-              "link_type": "other"
-            }' \
-            "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/releases/${CI_COMMIT_TAG}/assets/links"
-
-      curl --request POST \
-            --header "Authorization: Bearer $CI_JOB_TOKEN" \
-            --header "Content-Type: application/json" \
-            --data '{
-              "name": "module.zip",
-              "url": "'${CI_PROJECT_URL}'/-/packages/generic/release/'${CI_COMMIT_TAG}'/module.zip",
-              "link_type": "package"
-            }' \
-            "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/releases/${CI_COMMIT_TAG}/assets/links"
+# Stage 4: Update existing release
+update_release:
+  stage: release
+  image: registry.gitlab.com/gitlab-org/release-cli:latest
+  dependencies:
+    - upload_to_registry
+  script:
+    - release-cli update --tag-name $CI_COMMIT_TAG \
+      --assets-link "{\"name\":\"module.zip\",\"url\":\"${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.zip\",\"filepath\":\"/module.zip\",\"link_type\":\"package\"}" \
+      --assets-link "{\"name\":\"module.json\",\"url\":\"${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.json\",\"filepath\":\"/module.json\",\"link_type\":\"other\"}"
