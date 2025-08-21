@@ -13,199 +13,199 @@
   },
   "entries": {
     "Cult Adept": {
-      "name": "Cult Adept",
-      "tokenName": "Cult Adept",
+      "name": "Cultiste",
+      "tokenName": "Cultiste",
       "items": {
         "Enervating Blast": {
-          "name": "Enervating Blast"
+          "name": "Décharge affaiblissante"
         },
         "Shroud of the Fallen": {
-          "name": "Shroud of the Fallen"
+          "name": "Voile des Déchus"
         },
         "Shadow Shackles": {
-          "name": "Shadow Shackles"
+          "name": "Chaînes d’ombre"
         },
         "Fear Is Fuel": {
-          "name": "Fear Is Fuel"
+          "name": "La peur est mon carburant"
         }
       },
-      "description": "<p>An experienced mage wielding shadow and fear.</p>",
-      "motivesAndTactics": "Curry favor, hinder foes, uncover knowledge",
-      "atkName": "Rune-Covered Rod"
+      "description": "<p>Un mage aguerri maniant l’ombre et la peur.</p>",
+      "motivesAndTactics": "S’attirer les faveurs, entraver les ennemis, révéler des savoirs",
+      "atkName": "Bâton runique"
     },
     "Archer Squadron": {
-      "name": "Archer Squadron",
-      "tokenName": "Archer Squadron",
+      "name": "Escouade d'archers",
+      "tokenName": "Escouade d'archers",
       "items": {
         "Horde (1d6+3)": {
           "name": "Horde (1d6+3)"
         },
         "Focused Volley": {
-          "name": "Focused Volley"
+          "name": "Volée ciblée"
         },
         "Supressing Fire": {
-          "name": "Supressing Fire"
+          "name": "Tir de suppression"
         }
       },
-      "description": "<p>A group of trained archers bearing massive bows.</p>",
-      "motivesAndTactics": "Stick together, survive, volley fire",
-      "atkName": "Longbow"
+      "description": "<p>Une troupe d’archers aguerris armés d'énormes arcs.</p>",
+      "motivesAndTactics": "Restez groupés, survie, salve de tir",
+      "atkName": "Arc long"
     },
     "Skeleton Warrior": {
-      "name": "Skeleton Warrior",
-      "tokenName": "Skeleton Warrior",
+      "name": "Guerrier squelette",
+      "tokenName": "Guerrier squelette",
       "items": {
         "Only Bones": {
-          "name": "Only Bones"
+          "name": "Juste des os"
         },
         "Won't Stay Dead": {
-          "name": "Won't Stay Dead"
+          "name": "Refuse de rester mort"
         }
       },
-      "description": "<p>A dirt-covered skeleton armed with a rusted blade.</p>",
-      "motivesAndTactics": "Feign death, gang up, steal skin",
-      "atkName": "Sword"
+      "description": "<p>Un squelette couvert de terre, armé d’une lame rouillée.</p>",
+      "motivesAndTactics": "Feindre la mort, se regrouper, voleur de peau",
+      "atkName": "Epée"
     },
     "Tiny Red Ooze": {
-      "name": "Tiny Red Ooze",
-      "tokenName": "Tiny Red Ooze",
+      "name": "Petit slime rouge",
+      "tokenName": "Petit slime rouge",
       "items": {
         "Burning": {
-          "name": "Burning"
+          "name": "Brûlant"
         }
       },
-      "description": "<p>A small moving mound of translucent flaming red slime</p>",
-      "motivesAndTactics": "Blaze, camouflage",
-      "atkName": "Ooze Appendage"
+      "description": "<p>Une petite masse mouvante de gelée translucide rouge flamboyante</p>",
+      "motivesAndTactics": "Incendie, camouflage",
+      "atkName": "Tentacule de gelée"
     },
     "Jagged Knife Sniper": {
-      "name": "Jagged Knife Sniper",
-      "tokenName": "Jagged Knife Sniper",
+      "name": "Tireur au couteau dentelé",
+      "tokenName": "Tireur au couteau dentelé",
       "items": {
         "Unseen Strike": {
-          "name": "Unseen Strike"
+          "name": "Frappe furtive"
         }
       },
-      "description": "<p>A lanky bandit striking from cover with a shortbow.</p>",
-      "motivesAndTactics": "Ambush, hide, profi t, reposition",
-      "atkName": "Shortbow"
+      "description": "<p>Un bandit élancé attaquant à couvert avec un arc court.</p>",
+      "motivesAndTactics": "Embuscade, dissimulation, profit, repositionnement",
+      "atkName": "Arc court"
     },
     "Brawny Zombie": {
-      "name": "Brawny Zombie",
-      "tokenName": "Brawny Zombie",
+      "name": "Zombie robuste",
+      "tokenName": "Zombie robuste",
       "items": {
         "Slow": {
-          "name": "Slow"
+          "name": "Lent"
         },
         "Rend Asunder": {
-          "name": "Rend Asunder"
+          "name": "Déchirer en morceaux"
         },
         "Rip and Tear": {
-          "name": "Rip and Tear"
+          "name": "Déchirer et lacérer"
         }
       },
-      "description": "<p>A large corpse, decay-bloated and angry.</p>",
-      "motivesAndTactics": "Crush, destroy, hail debris, slam",
-      "atkName": "Slam"
+      "description": "<p>Un cadavre massif, bouffi par la décomposition et furieux.</p>",
+      "motivesAndTactics": "Écraser, détruire, lancer des débris, frapper",
+      "atkName": "Frapper"
     },
     "Demon of Hubris": {
-      "name": "Demon of Hubris",
-      "tokenName": "Demon of Hubris",
+      "name": "Démon d'Hubris",
+      "tokenName": "Démon d'Hubris",
       "items": {
         "Terrifying": {
-          "name": "Terrifying"
+          "name": "Terrifiant"
         },
         "Double or Nothing": {
-          "name": "Double or Nothing"
+          "name": "Double ou rien"
         },
         "Unparalleled Skill": {
-          "name": "Unparalleled Skill"
+          "name": "Talent sans égal"
         },
         "The Root of Villainy": {
-          "name": "The Root of Villainy"
+          "name": "La racine du mal"
         },
         "You Pale in Comparison": {
-          "name": "You Pale in Comparison"
+          "name": "Tu es pâle à côté"
         }
       },
-      "description": "<p>A perfectly beautiful and infinitely cruel demon with a gleaming spear and elegant robes.</p>",
-      "motivesAndTactics": "Condescend, declare premature victory, prove superiority",
-      "atkName": "Perfect Spear"
+      "description": "<p>Un démon d’une beauté parfaite et d’une cruauté infinie, portant une lance étincelante et des robes élégantes.</p>",
+      "motivesAndTactics": "Arrogance, victoire prématurée, montrer sa supériorité",
+      "atkName": "Lance parfaite"
     },
     "Shambling Zombie": {
-      "name": "Shambling Zombie",
-      "tokenName": "Shambling Zombie",
+      "name": "Zombie titubant",
+      "tokenName": "Zombie titubant",
       "items": {
         "Too Many to Handle": {
-          "name": "Too Many to Handle"
+          "name": "Impossible à contenir"
         },
         "Horrifying": {
-          "name": "Horrifying"
+          "name": "Terrifiant"
         }
       },
-      "description": "<p>An animated corpse that moves shakily, driven only by hunger.</p>",
-      "motivesAndTactics": "Devour, hungry, mob enemy, shred flesh",
-      "atkName": "Bite"
+      "description": "<p>Un cadavre animé, titubant, poussé uniquement par la faim.</p>",
+      "motivesAndTactics": "Dévorer, affamé, submerger l’ennemi, lacérer la chair",
+      "atkName": "Morsure"
     },
     "Stonewraith": {
-      "name": "Stonewraith",
-      "tokenName": "Stonewraith",
+      "name": "Spectre de pierre",
+      "tokenName": "Spectre de pierre",
       "items": {
         "Stonestrider": {
-          "name": "Stonestrider"
+          "name": "Marche-pierre"
         },
         "Rocky Ambush": {
-          "name": "Rocky Ambush"
+          "name": "Embuscade rocheuse"
         },
         "Avalance Roar": {
-          "name": "Avalance Roar"
+          "name": "Rugissement de la montagne"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>A prowling hunter, like a slinking mountain lion, with a slate-gray stone body.</p>",
-      "motivesAndTactics": "Defend territory, isolate prey, stalk",
-      "atkName": "Bite and Claws"
+      "description": "<p>Un chasseur rôdeur, tel un lion de montagne rampant, avec un corps de pierre gris ardoise.</p>",
+      "motivesAndTactics": "Défendre le territoire, isoler ses proies, traquer",
+      "atkName": "Griffes et morsure"
     },
     "Minor Demon": {
-      "name": "Minor Demon",
-      "tokenName": "Minor Demon",
+      "name": "Démon mineur",
+      "tokenName": "Démon mineur",
       "items": {
         "Relentless (2)": {
           "name": "Implacable (2)"
         },
         "All Must fall": {
-          "name": "All Must fall"
+          "name": "Tous tomberont"
         },
         "Hellfire": {
-          "name": "Hellfire"
+          "name": "Feu de l'enfer"
         },
         "Reaper": {
-          "name": "Reaper"
+          "name": "Faucheur"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>A crimson-hued creature from the Circles Below, consumed by rage against all mortals.</p>",
-      "motivesAndTactics": "Act erratically, corral targets, relish pain, torment",
+      "description": "<p>Une créature d’un rouge profond, issue des Cercles Inférieurs, dévorée par la colère envers tous les mortels.</p>",
+      "motivesAndTactics": "Comportement erratique, regrouper les cibles, se délecter de la douleur, tourmenter",
       "atkName": "Griffes"
     },
     "Giant Rat": {
-      "name": "Giant Rat",
-      "tokenName": "Giant Rat",
+      "name": "Rat géant",
+      "tokenName": "Rat géant",
       "items": {
         "Minion (3)": {
-          "name": "Minion (3)"
+          "name": "Sbire (3)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
-      "description": "<p>A cat-sized rodent skilled at scavenging and survival.</p>",
-      "motivesAndTactics": "Burrow, hunger, scavenge, wear down",
-      "atkName": "Griffes"
+      "description": "<p>Un rongeur de taille féline, doué pour le pillage et la survie.</p>",
+      "motivesAndTactics": "Creuser, affamé, fouiller, épuiser",
+      "atkName": "Griffes et morsure"
     },
     "Kraken": {
       "name": "Kraken",
@@ -215,213 +215,213 @@
           "name": "Implacable (3)"
         },
         "Many Tentacles": {
-          "name": "Many Tentacles"
+          "name": "Multiples tentacules"
         },
         "Grapple and Drown": {
-          "name": "Grapple and Drown"
+          "name": "Étreindre et noyer"
         },
         "Boiling Blast": {
-          "name": "Boiling Blast"
+          "name": "Jet bouillant"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>A legendary beast of the sea, bigger than the largest galleon, with sucker-laden tentacles and a terrifying maw.</p>",
-      "motivesAndTactics": "Consume, crush, drown, grapple",
-      "atkName": "Tentacles"
+      "description": "<p>Une bête légendaire des mers, plus grande que le plus imposant des galions, aux tentacules couverts de ventouses et à la gueule terrifiante.</p>",
+      "motivesAndTactics": "Dévorer, broyer, noyer, agripper",
+      "atkName": "Tentacules"
     },
     "Jagged Knife Bandit": {
-      "name": "Jagged Knife Bandit",
-      "tokenName": "Jagged Knife Bandit",
+      "name": "Bandit au couteau dentelé",
+      "tokenName": "Bandit au couteau dentelé",
       "items": {
         "Climber": {
-          "name": "Climber"
+          "name": "Grimpeur"
         },
         "From Above": {
-          "name": "From Above"
+          "name": "Du dessus"
         }
       },
-      "description": "<p>A cunning criminal in a cloak bearing one of the gang’s iconic knives.</p>",
-      "motivesAndTactics": "Escape, profi t, steal, throw smoke",
-      "atkName": "Daggers"
+      "description": "<p>Un criminel rusé, vêtu d’une cape, portant l’un des couteaux emblématiques du gang.</p>",
+      "motivesAndTactics": "Fuir, profit, voler, masquer sa fuite",
+      "atkName": "Dagues"
     },
     "Pirate Raiders": {
-      "name": "Pirate Raiders",
-      "tokenName": "Pirate Raiders",
+      "name": "Pirates maraudeurs",
+      "tokenName": "Pirates maraudeurs",
       "items": {
         "Horde (1d4+1)": {
           "name": "Horde (1d4+1)"
         },
         "Swashbuckler": {
-          "name": "Swashbuckler"
+          "name": "Bretteur"
         }
       },
-      "description": "<p>Seafaring scoundrels moving in a ravaging pack.</p>",
-      "motivesAndTactics": "Gang up, plunder, raid",
+      "description": "<p>Des forbans des mers avançant en meute destructrice.</p>",
+      "motivesAndTactics": "Se regrouper, piller, raid",
       "atkName": "Cutlass"
     },
     "Demon of Wrath": {
-      "name": "Demon of Wrath",
-      "tokenName": "Demon of Wrath",
+      "name": "Démon de la Colère",
+      "tokenName": "Démon de la Colère",
       "items": {
         "Anger Unrelenting": {
-          "name": "Anger Unrelenting"
+          "name": "Colère implacable"
         },
         "Battle Lust": {
-          "name": "Battle Lust"
+          "name": "Soif de combat"
         },
         "Retalliation": {
-          "name": "Retalliation"
+          "name": "Riposte"
         },
         "Blood and Souls": {
-          "name": "Blood and Souls"
+          "name": "Du sang et des Âmes"
         }
       },
-      "description": "<p>A hulking demon with boulder-sized fists, driven by endless rage.</p>",
-      "motivesAndTactics": "Fuel anger, impress rivals, wreak havoc",
-      "atkName": "Fists"
+      "description": "<p>Un démon massif aux poings gros comme des rochers, animé par une rage sans fin.</p>",
+      "motivesAndTactics": "Attiser la colère, impressionner ses rivaux, semer le chaos",
+      "atkName": "Poings"
     },
     "Giant Recruit": {
-      "name": "Giant Recruit",
-      "tokenName": "Giant Recruit",
+      "name": "Novice géant",
+      "tokenName": "Novice géant",
       "items": {
         "Minion (7)": {
-          "name": "Minion (7)"
+          "name": "Sbire (7)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
-      "description": "<p>A giant fighter wearing borrowed armor.</p>",
-      "motivesAndTactics": "Batter, make a living, overwhelm, terrify",
-      "atkName": "Warhammer"
+      "description": "<p>Un géant combattant dans une armure qui n’est pas la sienne.</p>",
+      "motivesAndTactics": "Frapper, gagner sa vie, submerger, terrifier",
+      "atkName": "Marteau de guerre"
     },
     "Spectral Archer": {
-      "name": "Spectral Archer",
-      "tokenName": "Spectral Archer",
+      "name": "Archer Spectral",
+      "tokenName": "Archer Spectral",
       "items": {
         "Ghost": {
-          "name": "Ghost"
+          "name": "Fantôme"
         },
         "Pick Your Target": {
-          "name": "Pick Your Target"
+          "name": "Choisis ta cible"
         }
       },
-      "description": "<p>A ghostly fighter with an ethereal bow, unable to move on while their charge is vulnerable.</p>",
-      "motivesAndTactics": "Move through solid objects, stay out of the fray, rehash old battles",
-      "atkName": "Longbow"
+      "description": "<p>Un guerrier fantomatique avec un arc éthéré, figé tant que sa proie est à sa merci.</p>",
+      "motivesAndTactics": "Passer à travers les murs, rester en retrait, revivre d’anciens combats",
+      "atkName": "Arc long"
     },
     "Spectral Captain": {
-      "name": "Spectral Captain",
-      "tokenName": "Spectral Captain",
+      "name": "Capitaine Spectral",
+      "tokenName": "Capitaine Spectral",
       "items": {
         "Ghost": {
-          "name": "Ghost"
+          "name": "Fantôme"
         },
         "Unending Battle": {
-          "name": "Unending Battle"
+          "name": "Bataille sans fin"
         },
         "Hold Fast": {
-          "name": "Hold Fast"
+          "name": "Tenez bon"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>A ghostly commander leading their troops beyond death.</p>",
-      "motivesAndTactics": "Move through solid objects, rally troops, rehash old battles",
-      "atkName": "Longbow"
+      "description": "<p>Un commandant spectral menant ses troupes au-delà de la mort.</p>",
+      "motivesAndTactics": "Passer à travers les murs, rallier les troupes, revivre d’anciens combats",
+      "atkName": "Arc long"
     },
     "Huge Green Ooze": {
-      "name": "Huge Green Ooze",
-      "tokenName": "Huge Green Ooze",
+      "name": "Énorme Slime Vert",
+      "tokenName": "Énorme Slime Vert",
       "items": {
         "Slow": {
-          "name": "Slow"
+          "name": "Lent"
         },
         "Acidic Form": {
-          "name": "Acidic Form"
+          "name": "Corps acide"
         },
         "Envelop": {
-          "name": "Envelop"
+          "name": "Envelopper"
         },
         "Split": {
-          "name": "Split"
+          "name": "Se séparer"
         }
       },
-      "description": "<p>A translucent green mound of acid taller than most humans.</p>",
-      "motivesAndTactics": "Camouflage, creep up, envelop, multiply",
-      "atkName": "Ooze Appendage"
+      "description": "<p>Une masse d’acide vert translucide, dépassant la taille de la plupart des humains.</p>",
+      "motivesAndTactics": "Camouflage, se faufiler, envelopper, se multiplier",
+      "atkName": "Tentacule visqueux"
     },
     "Skeleton Dredge": {
-      "name": "Skeleton Dredge",
-      "tokenName": "Skeleton Dredge",
+      "name": "Squelette Fouilleur",
+      "tokenName": "Squelette Fouilleur",
       "items": {
         "Minion (4)": {
-          "name": "Minion (4)"
+          "name": "Sbire (4)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
-      "description": "<p>A clattering pile of bones.</p>",
-      "motivesAndTactics": "Fall apart, overwhelm, play dead, steal skin",
-      "atkName": "Bone Claws"
+      "description": "<p>Un tas d’os qui s’entrechoquent.</p>",
+      "motivesAndTactics": "Se désagréger, submerger, faire le mort, voleur de peau",
+      "atkName": "Griffes d’os"
     },
     "Bear": {
-      "name": "Bear",
-      "tokenName": "Bear",
+      "name": "Ours",
+      "tokenName": "Ours",
       "items": {
         "Overwhelming Force": {
-          "name": "Overwhelming Force"
+          "name": "Force écrasante"
         },
         "Bite": {
-          "name": "Bite"
+          "name": "Morsure"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>A large bear with thick fur and powerful claws.</p>",
-      "motivesAndTactics": "Climb, defend territory, pummel, track",
+      "description": "<p>Un gros ours à la fourrure épaisse et aux puissantes griffes.</p>",
+      "motivesAndTactics": "Grimper, défendre son territoire, assommer, traquer",
       "atkName": "Griffes"
     },
     "Skeleton Archer": {
-      "name": "Skeleton Archer",
-      "tokenName": "Skeleton Archer",
+      "name": "Archer Squelette",
+      "tokenName": "Archer Squelette",
       "items": {
         "Opportunist": {
-          "name": "Opportunist"
+          "name": "Opportuniste"
         },
         "Deadly Shot": {
-          "name": "Deadly Shot"
+          "name": "Tir mortel"
         }
       },
-      "description": "<p>A fragile skeleton with a shortbow and arrows.</p>",
-      "motivesAndTactics": "Perforate distracted targets, play dead, steal skin",
-      "atkName": "Shortbow"
+      "description": "<p>Un squelette fragile, équipé d’un arc court et de flèches.</p>",
+      "motivesAndTactics": "Perforer les cibles distraites, faire le mort, voleur de peau",
+      "atkName": "Arc court"
     },
     "Knight of the Realm": {
-      "name": "Knight of the Realm",
-      "tokenName": "Knight of the Realm",
+      "name": "Chevalier de la Couronne",
+      "tokenName": "Chevalier de la Couronne",
       "items": {
         "Chevalier": {
           "name": "Chevalier"
         },
         "Heavily Armored": {
-          "name": "Heavily Armored"
+          "name": "Armure lourde"
         },
         "Cavalry Charge": {
-          "name": "Cavalry Charge"
+          "name": "Charge de cavalerie"
         },
         "For the Realm!": {
-          "name": "For the Realm!"
+          "name": "Pour la Couronne !"
         }
       },
-      "description": "<p>A decorated soldier with heavy armor and a powerful steed.</p>",
-      "motivesAndTactics": "Run down, seek glory, show dominance",
-      "atkName": "Longsword"
+      "description": "<p>Un guerrier décoré portant une armure lourde et monté sur un puissant destrier.</p>",
+      "motivesAndTactics": "Poursuivre, chercher la gloire, montrer sa domination",
+      "atkName": "Épée longue"
     },
     "Acid Burrower": {
       "name": "Fouisseur acide",
@@ -442,65 +442,65 @@
         }
       },
       "description": "<p>Un insecte de la taille d'un cheval, doté de griffes pour creuser et d'un sang acide.</p>",
-      "motivesAndTactics": "Creuser, traîner, nourrir, repositionner",
+      "motivesAndTactics": "Creuser, traîner, se nourrir, repositionner",
       "atkName": "Griffes"
     },
     "Glass Snake": {
-      "name": "Glass Snake",
-      "tokenName": "Glass Snake",
+      "name": "Serpent de verre",
+      "tokenName": "Serpent de verre",
       "items": {
         "Armor-Shredding Shards": {
-          "name": "Armor-Shredding Shards"
+          "name": "Éclats déchiqueteurs d’armure"
         },
         "Spinning Serpent": {
-          "name": "Spinning Serpent"
+          "name": "Serpent tournoyant"
         },
         "Spitter": {
-          "name": "Spitter"
+          "name": "Crache‑venin"
         }
       },
-      "description": "<p>A clear serpent with a massive head that leaves behind a glass shard trail wherever they go.</p>",
-      "motivesAndTactics": "Climb, feed, keep distance, scare",
-      "atkName": "Glass Fangs"
+      "description": "<p>Un serpent transparent à tête énorme, qui trace un sillage d’éclats de verre à chacun de ses déplacements.</p>",
+      "motivesAndTactics": "Grimper, se nourrir, garder ses distances, effrayer",
+      "atkName": "Crocs de verre"
     },
     "Giant Beastmaster": {
-      "name": "Giant Beastmaster",
-      "tokenName": "Giant Beastmaster",
+      "name": "Maître des bêtes géant",
+      "tokenName": "Maître des bêtes géant",
       "items": {
         "Two as One": {
-          "name": "Two as One"
+          "name": "Deux en un"
         },
         "Pinning Strike": {
-          "name": "Pinning Strike"
+          "name": "Frappe immobilisante"
         },
         "Deadly Companion": {
-          "name": "Deadly Companion"
+          "name": "Compagnon mortel"
         }
       },
-      "description": "<p>A leather-clad warrior bearing a whip and massive bow.</p>",
-      "motivesAndTactics": "Command, make a living, maneuver, pin down, protect companion animals",
-      "atkName": "Longbow"
+      "description": "<p>Un guerrier vêtu de cuir, portant un fouet et un arc gigantesque.</p>",
+      "motivesAndTactics": "Commander, gagner sa vie, manipuler, immobiliser, protéger les compagnons animaux",
+      "atkName": "Arc long"
     },
     "Cave Ogre": {
-      "name": "Cave Ogre",
-      "tokenName": "Cave Ogre",
+      "name": "Ogre des cavernes",
+      "tokenName": "Ogre des cavernes",
       "items": {
         "Ramp Up": {
-          "name": "Ramp Up"
+          "name": "Monter en puissance"
         },
         "Bone Breaker": {
-          "name": "Bone Breaker"
+          "name": "Briseur d’os"
         },
         "Hail of Boulders": {
-          "name": "Hail of Boulders"
+          "name": "Pluie de rochers"
         },
         "Rampaging Fury": {
-          "name": "Rampaging Fury"
+          "name": "Fureur dévastatrice"
         }
       },
-      "description": "<p>A massive humanoid who sees all sapient life as food.</p>",
-      "motivesAndTactics": "Bite off  heads, feast, rip limbs, stomp, throw enemies",
-      "atkName": "Club"
+      "description": "<p>Un géant humanoïde pour qui toute vie intelligente n’est qu’un festin.</p>",
+      "motivesAndTactics": "Arracher des têtes d’un coup de dents, festoyer, déchirer des membres, piétiner, lancer des ennemis",
+      "atkName": "Massue"
     },
     "Gorgon": {
       "name": "Gorgon",
@@ -510,256 +510,256 @@
           "name": "Implacable (2)"
         },
         "Sunsear Arrows": {
-          "name": "Sunsear Arrows"
+          "name": "Flèches du soleil ardent"
         },
         "Crown of Serpents": {
-          "name": "Crown of Serpents"
+          "name": "Couronne de serpents"
         },
         "Petrifying Gaze": {
-          "name": "Petrifying Gaze"
+          "name": "Regard pétrifiant"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>A snake-headed, scaled humanoid with a gilded bow, enraged that their peace has been disturbed.</p>",
-      "motivesAndTactics": "Corner, hit-and-run, petrify, seek vengeance",
-      "atkName": "Sunsear Shortbow"
+      "description": "<p>Un humanoïde écailleux à tête de serpent, portant un arc doré, furieux que son repos ait été perturbé.</p>",
+      "motivesAndTactics": "Coincer, frapper et fuir, pétrifier, se venger",
+      "atkName": "Arc court du soleil ardent"
     },
     "Young Dryad": {
-      "name": "Young Dryad",
-      "tokenName": "Young Dryad",
+      "name": "Jeune Dryad",
+      "tokenName": "Jeune Dryad",
       "items": {
         "Voice of the Forest": {
-          "name": "Voice of the Forest"
+          "name": "Voix de la forêt"
         },
         "Thorny Cage": {
-          "name": "Thorny Cage"
+          "name": "Cage de ronces"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>An imperious tree-person leading their forest’s defenses.</p>",
-      "motivesAndTactics": "Command, nurture, prune the unwelcome",
+      "description": "<p>Un être-arbre impérial, à la tête des défenses de sa forêt.</p>",
+      "motivesAndTactics": "Commander, nourrir, élaguer les indésirables",
       "atkName": "Scythe"
     },
     "Spy": {
-      "name": "Spy",
-      "tokenName": "Spy",
+      "name": "Espion",
+      "tokenName": "Espion",
       "items": {
         "Gathering Secrets": {
-          "name": "Gathering Secrets"
+          "name": "Reccueillir des secrets"
         },
         "Fly on the Wall": {
-          "name": "Fly on the Wall"
+          "name": "Observateur discret"
         }
       },
-      "description": "<p>A skilled espionage agent with a knack for being in the right place to overhear secrets.</p>",
-      "motivesAndTactics": "Cut and run, disguise appearance, eavesdrop",
-      "atkName": "Dagger"
+      "description": "<p>Un espion aguerri, toujours au bon endroit pour glaner des secret.</p>",
+      "motivesAndTactics": "Frapper et fuir, changer d’apparence, écouter aux portes",
+      "atkName": "Dague"
     },
     "Conscript": {
-      "name": "Conscript",
-      "tokenName": "Conscript",
+      "name": "Conscrit",
+      "tokenName": "Conscrit",
       "items": {
         "Minion (6)": {
-          "name": "Minion (6)"
+          "name": "Sbire (6)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
-      "description": "<p>A poorly trained civilian pressed into war.</p>",
-      "motivesAndTactics": "Follow orders, gang up, survive",
-      "atkName": "Spears"
+      "description": "<p>Un civil mal entraîné, enrôlé de force dans la guerre.</p>",
+      "motivesAndTactics": "Suivre les ordres, se regrouper, survivre",
+      "atkName": "Lances"
     },
     "Red Ooze": {
-      "name": "Red Ooze",
-      "tokenName": "Red Ooze",
+      "name": "Slime rouge",
+      "tokenName": "Slime rouge",
       "items": {
         "Creeping Fire": {
-          "name": "Creeping Fire"
+          "name": "Feu rampant"
         },
         "Ignite": {
-          "name": "Ignite"
+          "name": "Enflammer"
         },
         "Split": {
-          "name": "Split"
+          "name": "Se séparer"
         }
       },
-      "description": "<p>A moving mound of translucent flaming red slime.</p>",
-      "motivesAndTactics": "Camouflage, consume and multiply, ignite, start fires",
-      "atkName": "Ooze Appendage"
+      "description": "<p>Un monticule mouvant de slime rouge translucide en flammes.</p>",
+      "motivesAndTactics": "Camouflage, dévorer et se multiplier, enflammer, déclencher des incendies",
+      "atkName": "Tentacule visqueux"
     },
     "Deeproot Defender": {
-      "name": "Deeproot Defender",
-      "tokenName": "Deeproot Defender",
+      "name": "Protecteur des racines",
+      "tokenName": "Protecteur des racines",
       "items": {
         "Ground Slam": {
-          "name": "Ground Slam"
+          "name": "Frappe au sol"
         },
         "Grab and Drag": {
-          "name": "Grab and Drag"
+          "name": "Saisir et traîner"
         }
       },
       "description": "<p>A burly vegetable-person with grasping vines.</p>",
-      "motivesAndTactics": "Ambush, grab, protect, pummel",
-      "atkName": "Vines"
+      "motivesAndTactics": "Embuscade, saisir, protéger, assommer",
+      "atkName": "Vignes"
     },
     "Outer Realms Abomination": {
-      "name": "Outer Realms Abomination",
-      "tokenName": "Outer Realms Abomination",
+      "name": "Abomination des Royaumes Extérieurs",
+      "tokenName": "Abomination des Royaumes Extérieurs",
       "items": {
         "Chaotic Form": {
-          "name": "Chaotic Form"
+          "name": "Forme chaotique"
         },
         "Disorienting Presence": {
-          "name": "Disorienting Presence"
+          "name": "Aura déstabilisante"
         },
         "Reality Quake": {
-          "name": "Reality Quake"
+          "name": "Tremblement de réalité"
         },
         "Unreal Form": {
-          "name": "Unreal Form"
+          "name": "Forme irréelle"
         }
       },
-      "description": "<p>A chaotic mockery of life, constantly in flux.</p>",
-      "motivesAndTactics": "Demolish, devour, undermine",
-      "atkName": "Massive Pseudopod"
+      "description": "<p>Une parodie chaotique de la vie, toujours changeante.</p>",
+      "motivesAndTactics": "Demolir, dévorer, saper",
+      "atkName": "Pseudopode massif"
     },
     "Merchant": {
-      "name": "Merchant",
-      "tokenName": "Merchant",
+      "name": "Marchand",
+      "tokenName": "Marchand",
       "items": {
         "Preferential Treatment": {
-          "name": "Preferential Treatment"
+          "name": "Favoritisme"
         },
         "The Runaround": {
-          "name": "The Runaround"
+          "name": "Le tourbillon"
         }
       },
-      "description": "<p>A finely dressed trader with a keen eye for financial gain.</p>",
-      "motivesAndTactics": "Buy low and sell high, create demand, inflate prices, seek profit",
-      "atkName": "Club"
+      "description": "<p>Un marchand raffiné, toujours à l’affût du profit.</p>",
+      "motivesAndTactics": "Acheter bas et vendre haut, créer de la demande, gonfler les prix, chercher le profit",
+      "atkName": "Gourdin"
     },
     "Bladed Guard": {
-      "name": "Bladed Guard",
-      "tokenName": "Bladed Guard",
+      "name": "Garde armé",
+      "tokenName": "Garde armé",
       "items": {
         "Shield Wall": {
-          "name": "Shield Wall"
+          "name": "Mur de bouclier"
         },
         "Detain": {
-          "name": "Detain"
+          "name": "Détenir"
         }
       },
-      "description": "<p>An armored guard bearing a sword and shield painted in the settlement’s colors.</p>",
-      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
-      "atkName": "Longsword"
+      "description": "<p>Un garde en armure, portant une épée et un bouclier aux couleurs de la colonie.</p>",
+      "motivesAndTactics": "Arrêter, fermer les portes, survivre à la journée, immobiliser",
+      "atkName": "Épée longue"
     },
     "Siren": {
-      "name": "Siren",
-      "tokenName": "Siren",
+      "name": "Sirène",
+      "tokenName": "Sirène",
       "items": {
         "Captive Audience": {
-          "name": "Captive Audience"
+          "name": "Audience captivée"
         },
         "Enchanting Song": {
-          "name": "Enchanting Song"
+          "name": "Chanson envoûtante"
         }
       },
-      "description": "<p>A half-fish person with shimmering scales and an irresistible voice.</p>",
-      "motivesAndTactics": "Consume, lure prey, subdue with song",
-      "atkName": "Distended Jaw Bite"
+      "description": "<p>Un être mi-humain, mi‑poisson, aux écailles scintillantes et à la voix irrésistible.</p>",
+      "motivesAndTactics": "Dévorer, attirer les proies, subjuguer par le chant",
+      "atkName": "Morsure d’une mâchoire déformée"
     },
     "Jagged Knife Lackey": {
-      "name": "Jagged Knife Lackey",
-      "tokenName": "Jagged Knife Lackey",
+      "name": "Sbire au couteau dentelé",
+      "tokenName": "Sbire au couteau dentelé",
       "items": {
         "Minion (3)": {
-          "name": "Minion (3)"
+          "name": "Sbire (3)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
-      "description": "<p>A thief with simple clothes and small daggers, eager to prove themselves.</p>",
-      "motivesAndTactics": "Escape, profit, throw smoke",
-      "atkName": "Daggers"
+      "description": "<p>Un voleur vêtu simplement, armé de petits poignards, désireux de faire ses preuves.</p>",
+      "motivesAndTactics": "Fuir, profit, masquer sa fuite",
+      "atkName": "Dagues"
     },
     "Courtier": {
       "name": "Courtier",
       "tokenName": "Courtier",
       "items": {
         "Mockery": {
-          "name": "Mockery"
+          "name": "Moquerie"
         },
         "Scapegoat": {
-          "name": "Scapegoat"
+          "name": "Bouc émissaire"
         }
       },
-      "description": "<p>An ambitious and ostentatiously dressed socialite.</p>",
-      "motivesAndTactics": "Discredit, gain favor, maneuver, scheme",
-      "atkName": "Daggers"
+      "description": "<p>Une mondaine ambitieuse et richement vêtue.</p>",
+      "motivesAndTactics": "Discrediter, se faire bien voir, manipuler, stratagème",
+      "atkName": "Dagues"
     },
     "Jagged Knife Kneebreaker": {
-      "name": "Jagged Knife Kneebreaker",
-      "tokenName": "Jagged Knife Kneebreaker",
+      "name": "Briseur de genoux au couteau dentelé",
+      "tokenName": "Briseur de genoux au couteau dentelé",
       "items": {
         "I've Got 'Em": {
-          "name": "I've Got 'Em"
+          "name": "J'les ai"
         },
         "Hold Them Down": {
-          "name": "Hold Them Down"
+          "name": "Maintenez les au sol"
         }
       },
-      "description": "<p>An imposing brawler carrying a large club.</p>",
-      "motivesAndTactics": "Grapple, intimidate, profit, steal",
-      "atkName": "Club"
+      "description": "<p>Un brute imposante, brandissant une lourde massue.</p>",
+      "motivesAndTactics": "Aggriper, intimider, profit, voler",
+      "atkName": "Massue"
     },
     "Perfected Zombie": {
-      "name": "Perfected Zombie",
-      "tokenName": "Perfected Zombie",
+      "name": "Zombie Perfectionné",
+      "tokenName": "Zombie Perfectionné",
       "items": {
         "Terrifying": {
-          "name": "Terrifying"
+          "name": "Terrifiant"
         },
         "Fearsome Presence": {
-          "name": "Fearsome Presence"
+          "name": "Présence effrayante"
         },
         "Perfect Strike": {
-          "name": "Perfect Strike"
+          "name": "Coup parfait"
         },
         "Skilled Opportunist": {
-          "name": "Skilled Opportunist"
+          "name": "Opportuniste habile"
         }
       },
-      "description": "<p>A towering, muscular zombie with magically infused strength and skill.</p>",
-      "motivesAndTactics": "Consume, hound, maim, terrify",
-      "atkName": "Greataxe"
+      "description": "<p>Un zombie gigantesque et musclé, doté d’une force et d’une habileté infusées par la magie.</p>",
+      "motivesAndTactics": "Dévorer, traquer, mutiler, terrifier",
+      "atkName": "Grande hâche"
     },
     "Failed Experiment": {
-      "name": "Failed Experiment",
-      "tokenName": "Failed Experiment",
+      "name": "Expérience ratée",
+      "tokenName": "Expérience ratée",
       "items": {
         "Warped Fortitude": {
-          "name": "Warped Fortitude"
+          "name": "Robustesse pervertie"
         },
         "Overwhelm": {
-          "name": "Overwhelm"
+          "name": "Submerger"
         },
         "Lurching Lunge": {
-          "name": "Lurching Lunge"
+          "name": "Ruée chancelante"
         }
       },
-      "description": "<p>A magical necromantic experiment gone wrong, leaving them warped and ungainly.</p>",
-      "motivesAndTactics": "Devour, hunt, track",
-      "atkName": "Bite and Claw"
+      "description": "<p>Une expérience nécromantique ratée, laissant la créature difforme et gauche.</p>",
+      "motivesAndTactics": "Dévorer, chasser, traquer",
+      "atkName": " Griffes et morsure"
     },
     "Minor Fire Elemental": {
-      "name": "Minor Fire Elemental",
-      "tokenName": "Minor Fire Elemental",
+      "name": "Élementaire de feu mineur",
+      "tokenName": "Élementaire de feu mineur",
       "items": {
         "Relentless (2)": {
           "name": "Implacable (2)"
@@ -771,94 +771,94 @@
           "name": "Explosion"
         },
         "Consume Kindling": {
-          "name": "Consume Kindling"
+          "name": "Consumer le petit bois"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>A living flame the size of a large bonfire.</p>",
-      "motivesAndTactics": "Encircle enemies, grow in size, intimidate, start fires",
-      "atkName": "Elemental Blast"
+      "description": "<p>Une flamme vivante de la taille d’un grand feu de joie.</p>",
+      "motivesAndTactics": "Encercler les ennemis, grandir, intimider, provoquer des incendies",
+      "atkName": "Explosion élémentaire"
     },
     "Patchwork Zombie Hulk": {
-      "name": "Patchwork Zombie Hulk",
-      "tokenName": "Patchwork Zombie Hulk",
+      "name": "Zombie géant en morceaux",
+      "tokenName": "Zombie géant en morceaux",
       "items": {
         "Destructible": {
           "name": "Destructible"
         },
         "Flailing Limbs": {
-          "name": "Flailing Limbs"
+          "name": "Membres qui s’agitent"
         },
         "Another for the Pile": {
-          "name": "Another for the Pile"
+          "name": "Un de plus pour le tas"
         },
         "Tormented Screams": {
-          "name": "Tormented Screams"
+          "name": "Cris tourmentés"
         }
       },
-      "description": "<p>A towering gestalt of corpses moving as one, with torso-sized limbs and fists as large as a grown halfling.</p>",
-      "motivesAndTactics": "Absorb corpses, flail, hunger, terrify",
-      "atkName": "Too Many Arms"
+      "description": "<p>Une masse titanesque de corps animés, avec des bras de la taille d’un torse et des poings gigantesques.</p>",
+      "motivesAndTactics": "Absorber des cadavres, frapper de manière désordonnée, affamé, terrifier",
+      "atkName": "Des bras"
     },
     "Royal Advisor": {
-      "name": "Royal Advisor",
-      "tokenName": "Royal Advisor",
+      "name": "Conseiller royal",
+      "tokenName": "Conseiller royal",
       "items": {
         "Devastating Retort": {
-          "name": "Devastating Retort"
+          "name": "Riposte dévastatrice"
         },
         "Bend Ears": {
-          "name": "Bend Ears"
+          "name": "Faire la conversation"
         },
         "Scapegoat": {
-          "name": "Scapegoat"
+          "name": "Bouc émissaire"
         }
       },
-      "description": "<p>A high-ranking courtier with the ear of the local nobility.</p>",
-      "motivesAndTactics": "Curry favor, manufacture evidence, scheme",
-      "atkName": "Wand"
+      "description": "<p>Un courtisan de haut rang bénéficiant de l’attention de la noblesse locale.</p>",
+      "motivesAndTactics": "Chercher à se faire bien voir, falsifier des preuves, stratagème",
+      "atkName": "Bâton"
     },
     "Vault Guardian Sentinel": {
-      "name": "Vault Guardian Sentinel",
-      "tokenName": "Vault Guardian Sentinel",
+      "name": "Sentinelle Gardien du Coffre",
+      "tokenName": "Sentinelle Gardien du Coffre",
       "items": {
         "Kinetic Slam": {
-          "name": "Kinetic Slam"
+          "name": "Frappe cinétique"
         },
         "Box In": {
-          "name": "Box In"
+          "name": "Coincer"
         },
         "Mana Bolt": {
-          "name": "Mana Bolt"
+          "name": "Éclair de mana"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>A dust-covered golden construct with boxy limbs and a huge mace for a hand.</p>",
-      "motivesAndTactics": "Destroy at any cost, expunge, protect",
-      "atkName": "Charged Mace"
+      "description": "<p>Un automate doré couvert de poussière, aux membres carrés et doté d’une énorme masse en guise de main.</p>",
+      "motivesAndTactics": "Détruire à tout prix, anéantir, protéger",
+      "atkName": "Masse magique"
     },
     "Minor Treant": {
-      "name": "Minor Treant",
-      "tokenName": "Minor Treant",
+      "name": "Jeune treant",
+      "tokenName": "Jeune treant",
       "items": {
         "Minion (5)": {
-          "name": "Minion (5)"
+          "name": "Sbire (5)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
-      "description": "<p>An ambulatory sapling rising up to defend their forest.</p>",
-      "motivesAndTactics": "Crush, overwhelm, protect",
-      "atkName": "Clawed Branch"
+      "description": "<p>Un jeune arbre ambulant se dressant pour défendre sa forêt.</p>",
+      "motivesAndTactics": "Écraser, submerger, protéger",
+      "atkName": "Branche griffue"
     },
     "Adult Flickerfly": {
-      "name": "Adult Flickerfly",
-      "tokenName": "Adult Flickerfly",
+      "name": "Papillon étincelant adulte",
+      "tokenName": "Papillon étincelant adulte",
       "items": {
         "Relentless (4)": {
           "name": "Implacable (4)"
@@ -867,91 +867,91 @@
           "name": "Never Misses"
         },
         "Whirlwind": {
-          "name": "Whirlwind"
+          "name": "Tourbillon"
         },
         "Mind Dance": {
-          "name": "Mind Dance"
+          "name": "Tourbillon de l’esprit"
         },
         "Hallucinatory Breath": {
-          "name": "Hallucinatory Breath"
+          "name": "Souffle hallucinatoire"
         },
         "Uncanny Reflexes": {
-          "name": "Uncanny Reflexes"
+          "name": "Réflexes surnaturels"
         }
       },
-      "description": "<p>A winged insect the size of a large house with iridescent scales and wings that move too fast to track.</p>",
-      "motivesAndTactics": "Collect shiny things, hunt, nest, swoop",
-      "atkName": "Wing Slash"
+      "description": "<p>Un insecte géant aux ailes et aux écailles scintillantes, se mouvant plus vite que l’œil ne peut suivre.</p>",
+      "motivesAndTactics": "Ramasser des objets brillants, chasser, nicher, fondre sur les proies",
+      "atkName": "Coup d’aile"
     },
     "Giant Mosquitoes": {
-      "name": "Giant Mosquitoes",
-      "tokenName": "Giant Mosquitoes",
+      "name": "Moustique géant",
+      "tokenName": "Moustique géant",
       "items": {
         "Horde (1d4+1)": {
           "name": "Horde (1d4+1)"
         },
         "Flying": {
-          "name": "Flying"
+          "name": "Volant"
         },
         "Bloodsucker": {
-          "name": "Bloodsucker"
+          "name": "Suceur de sang"
         }
       },
-      "description": "<p>Dozens of fist-sized mosquitoes, flying together for protection.</p>",
-      "motivesAndTactics": "Fly away, harass, steal blood",
+      "description": "<p>Des dizaines de moustiques de la taille d’un poing, formant un essaim protecteur.</p>",
+      "motivesAndTactics": "S'envoler, harceler, voler du sang",
       "atkName": "Proboscis"
     },
     "Archer Guard": {
-      "name": "Archer Guard",
-      "tokenName": "Archer Guard",
+      "name": "Garde Archer",
+      "tokenName": "Garde Archer",
       "items": {
         "Hobbling Shot": {
-          "name": "Hobbling Shot"
+          "name": "Tir entravant"
         }
       },
-      "description": "<p>A tall guard bearing a longbow and quiver with arrows fletched in the settlement’s colors.</p>",
-      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
-      "atkName": "Longbow"
+      "description": "<p>Un grand garde portant un arc long et un carquois d’où dépassent des flèches aux couleurs de la colonie.</p>",
+      "motivesAndTactics": "Arrêter, fermer les portes, survivre à la journée, immobiliser",
+      "atkName": "Arc long"
     },
     "Vault Guardian Gaoler": {
-      "name": "Vault Guardian Gaoler",
-      "tokenName": "Vault Guardian Gaoler",
+      "name": "Geôlier Gardien du Coffre",
+      "tokenName": "Geôlier Gardien du Coffre",
       "items": {
         "Blocking Shield": {
-          "name": "Blocking Shield"
+          "name": "Bouclier protecteur"
         },
         "Lock Up": {
-          "name": "Lock Up"
+          "name": "Enfermer"
         }
       },
-      "description": "<p>A boxy, dust-covered construct with thick metallic swinging doors on their torso.</p>",
-      "motivesAndTactics": "Carry away, entrap, protect, pummel",
-      "atkName": "Body Bash"
+      "description": "<p>Un automate carré, couvert de poussière, avec de lourdes portes métalliques battantes sur le torse.</p>",
+      "motivesAndTactics": "Emporter, piéger, protéger, assommer",
+      "atkName": "Coup de corps"
     },
     "Stag Knight": {
-      "name": "Stag Knight",
-      "tokenName": "Stag Knight",
+      "name": "Chevalier-Cerf",
+      "tokenName": "Chevalier-Cerf",
       "items": {
         "From Above": {
-          "name": "From Above"
+          "name": "Du dessus"
         },
         "Blade of the Forest": {
-          "name": "Blade of the Forest"
+          "name": "Épée de la forêt"
         },
         "Thorny Armor": {
-          "name": "Thorny Armor"
+          "name": "Armure de Ronces"
         }
       },
-      "description": "<p>A knight with huge, majestic antlers wearing armor made of dangerous thorns.</p>",
-      "motivesAndTactics": "Isolate, maneuver, protect the forest, weed the unwelcome",
-      "atkName": "Bramble Sword"
+      "description": "<p>Un chevalier aux immenses bois majestueux, portant une armure faite de ronces acérées.</p>",
+      "motivesAndTactics": "Isoler, manipuler, protéger la forêt, éliminer les indésirables",
+      "atkName": "Épée de ronces"
     },
     "Hydra": {
-      "name": "Hydra",
-      "tokenName": "Hydra",
+      "name": "Hydre",
+      "tokenName": "Hydre",
       "items": {
         "Many-Headed Menace": {
-          "name": "Many-Headed Menace"
+          "name": "Menace aux nombreuses têtes"
         },
         "Relentless (X)": {
           "name": "Implacable (X)"
@@ -960,288 +960,288 @@
           "name": "Regeneration"
         },
         "Terrifying Chorus": {
-          "name": "Terrifying Chorus"
+          "name": "Chœur terrifiant"
         },
         "Magical Weakness": {
-          "name": "Magical Weakness"
+          "name": "Vulnérable à la magie"
         }
       },
-      "description": "<p>A quadrupedal scaled beast with multiple long-necked heads, each filled with menacing fangs.</p>",
-      "motivesAndTactics": "Devour, regenerate, terrify",
-      "atkName": "Bite"
+      "description": "<p>Une bête écailleuse, quadrupède, aux multiples têtes au long cou, chacune garnie de crocs menaçants.</p>",
+      "motivesAndTactics": "Dévorer, se régénérer, terrifier",
+      "atkName": "Morsure"
     },
     "Juvenile Flickerfly": {
-      "name": "Juvenile Flickerfly",
-      "tokenName": "Juvenile Flickerfly",
+      "name": "Jeune Papillon étincelant",
+      "tokenName": "Jeune Papillon étincelant",
       "items": {
         "Relentless (3)": {
           "name": "Implacable (3)"
         },
         "Peerless Accuracy": {
-          "name": "Peerless Accuracy"
+          "name": "Précision Inégalée"
         },
         "Mind Dance": {
-          "name": "Mind Dance"
+          "name": "Tourbillon de l’esprit"
         },
         "Hallucinatory Breath": {
-          "name": "Hallucinatory Breath"
+          "name": "Souffle hallucinatoire"
         }
       },
-      "description": "<p>A horse-sized insect with iridescent scales and crystalline wings moving faster than the eye can see.</p>",
-      "motivesAndTactics": "Collect shiny things, hunt, swoop",
-      "atkName": "Wing Slash"
+      "description": "<p>Un insecte de la taille d'un cheval aux ailes et aux écailles scintillantes, se mouvant plus vite que l’œil ne peut suivre.</p>",
+      "motivesAndTactics": "Ramasser des objets brillants, chasser, fondre sur les proies",
+      "atkName": "Coup d’aile"
     },
     "Jagged Knife Hexer": {
-      "name": "Jagged Knife Hexer",
-      "tokenName": "Jagged Knife Hexer",
+      "name": "Ensorceleur au Couteau Dentelé",
+      "tokenName": "Ensorceleur au Couteau Dentelé",
       "items": {
         "Curse": {
-          "name": "Curse"
+          "name": "Malédiction"
         },
         "Chaotic Flux": {
-          "name": "Chaotic Flux"
+          "name": "Flux Chaotique"
         }
       },
-      "description": "<p>A staff-wielding bandit in a cloak adorned with magical paraphernalia, using curses to vex their foes.</p>",
-      "motivesAndTactics": "Command, hex, profit",
-      "atkName": "Staff"
+      "description": "<p>Un bandit portant un bâton et une cape ornée d’artefacts magiques, utilisant des malédictions pour tourmenter ses ennemis.</p>",
+      "motivesAndTactics": "Commander, jeter un sort, profit",
+      "atkName": "Bâton"
     },
     "Zombie Pack": {
-      "name": "Zombie Pack",
-      "tokenName": "Zombie Pack",
+      "name": "Meute de Zombie",
+      "tokenName": "Meute de Zombie",
       "items": {
         "Horde (1d4+2)": {
           "name": "Horde (1d4+2)"
         },
         "Overwhelm": {
-          "name": "Overwhelm"
+          "name": "Submerger"
         }
       },
-      "description": "<p>A group of shambling corpses instinctively moving together.</p>",
-      "motivesAndTactics": "Consume flesh, hunger, maul",
-      "atkName": "Bite"
+      "description": "<p>Un groupe de cadavres titubants se déplaçant instinctivement ensemble.</p>",
+      "motivesAndTactics": "Dévorer la chair, affamé, mutiler",
+      "atkName": "Morsure"
     },
     "Demonic Hound Pack": {
-      "name": "Demonic Hound Pack",
-      "tokenName": "Demonic Hound Pack",
+      "name": "Meute de Chiens Démoniaques",
+      "tokenName": "Meute de Chiens Démoniaques",
       "items": {
         "Horde (2d4+1)": {
           "name": "Horde (2d4+1)"
         },
         "Dreadhowl": {
-          "name": "Dreadhowl"
+          "name": "Hurlement de Terreur"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>Unnatural hounds lit from within by hellfire.</p>",
-      "motivesAndTactics": "Cause fear, consume fl esh, please masters",
-      "atkName": "Claws and Fangs"
+      "description": "<p>Des chiens démoniaques, irradiant un feu infernal.</p>",
+      "motivesAndTactics": "Effrayer, dévorer la chair, satisafaire ses maitres",
+      "atkName": "Griffes et crocs"
     },
     "Giant Eagle": {
-      "name": "Giant Eagle",
-      "tokenName": "Giant Eagle",
+      "name": "Aigle géant",
+      "tokenName": "Aigle géant",
       "items": {
         "Flight": {
-          "name": "Flight"
+          "name": "Vol"
         },
         "Deadly Dive": {
-          "name": "Deadly Dive"
+          "name": "Piqué Mortel"
         },
         "Take Off": {
-          "name": "Take Off"
+          "name": "Décollage"
         },
         "Deadly Drop": {
-          "name": "Deadly Drop"
+          "name": "Lâcher mortel"
         }
       },
-      "description": "<p>A giant bird of prey with blood-stained talons.</p>",
-      "motivesAndTactics": "Hunt prey, stay mobile, strike decisively",
-      "atkName": "Claws and Beak"
+      "description": "<p>Un rapace gigantesque aux serres couvertes de sang.</p>",
+      "motivesAndTactics": "Chasser sa proie, rester mobile, frapper avec précision",
+      "atkName": "Griffes et bec"
     },
     "Pirate Captain": {
-      "name": "Pirate Captain",
-      "tokenName": "Pirate Captain",
+      "name": "Capitaine Pirate",
+      "tokenName": "Capitaine Pirate",
       "items": {
         "Swashbuckler": {
-          "name": "Swashbuckler"
+          "name": "Bretteur"
         },
         "Reinforcements": {
-          "name": "Reinforcements"
+          "name": "Renforts"
         },
         "No Quarter": {
-          "name": "No Quarter"
+          "name": "Pas de quartiers"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
-      "description": "<p>A charismatic sea dog with an impressive hat, eager to raid and plunder.</p>",
-      "motivesAndTactics": "Command, make ’em walk the plank, plunder, raid",
-      "atkName": "Cutlass"
+      "description": "<p>Un pirate charismatique arborant un chapeau imposant, avide de pillages et de razzias.</p>",
+      "motivesAndTactics": "Commander, make ’em walk the plank, piller, raid",
+      "atkName": "Coutelas"
     },
     "Fallen Shock Troop": {
-      "name": "Fallen Shock Troop",
-      "tokenName": "Fallen Shock Troop",
+      "name": "Soldats d’Elite Déchus",
+      "tokenName": "Soldats d’Elite Déchus",
       "items": {
         "Minion (12)": {
-          "name": "Minion (12)"
+          "name": "Sbire (12)"
         },
         "Aura of Doom": {
-          "name": "Aura of Doom"
+          "name": "Aura Funeste"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
-      "description": "<p>A cursed soul bound to the Fallen’s will.</p>",
-      "motivesAndTactics": "Crush, dominate, earn relief, punish",
-      "atkName": "Cursed Axe"
+      "description": "<p>Une âme maudite liée à la volonté des Déchus.</p>",
+      "motivesAndTactics": "Écraser, dominer, mériter un répit, punir",
+      "atkName": "Hâche maudite"
     },
     "Elemental Spark": {
-      "name": "Elemental Spark",
-      "tokenName": "Elemental Spark",
+      "name": "Étincelle Élémentaire",
+      "tokenName": "Étincelle Élémentaire",
       "items": {
         "Minion (9)": {
-          "name": "Minion (9)"
+          "name": "Sbire (9)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
-      "description": "<p>A blazing mote of elemental fire.</p>",
-      "motivesAndTactics": "Blast, consume, gain mass",
-      "atkName": "Bursts of Fire"
+      "description": "<p>Une petite flamme élémentaire flamboyante.</p>",
+      "motivesAndTactics": "Projeter, dévorer, grossir",
+      "atkName": "Rafale de feu"
     },
     "Fallen Sorcerer": {
-      "name": "Fallen Sorcerer",
-      "tokenName": "Fallen Sorcerer",
+      "name": "Sorcier déchu",
+      "tokenName": "Sorcier déchu",
       "items": {
         "Conflagration": {
           "name": "Conflagration"
         },
         "Nightmare Tableau": {
-          "name": "Nightmare Tableau"
+          "name": "Tableau cauchemardesque"
         },
         "Slippery": {
-          "name": "Slippery"
+          "name": "Insaisissable"
         },
         "Shackles of Guilt": {
-          "name": "Shackles of Guilt"
+          "name": "Chaînes de la culpabilité"
         }
       },
-      "description": "<p>A powerful mage bound by the bargains they made in life.</p>",
-      "motivesAndTactics": "Acquire, dishearten, dominate, torment",
-      "atkName": "Corrupted Staff"
+      "description": "<p>Un puissant mage lié par les pactes qu’il a conclus de son vivant.</p>",
+      "motivesAndTactics": "Acquérir, décourager, dominer, tourmenter",
+      "atkName": "Bâton corrompu"
     },
     "Tangle Bramble Swarm": {
-      "name": "Tangle Bramble Swarm",
-      "tokenName": "Tangle Bramble Swarm",
+      "name": "Essaim de Ronces Enchevêtrantes",
+      "tokenName": "Essaim de Ronces Enchevêtrantes",
       "items": {
         "Horde (1d4+2)": {
           "name": "Horde (1d4+2)"
         },
         "Crush": {
-          "name": "Crush"
+          "name": "Écraser"
         },
         "Encumber": {
-          "name": "Encumber"
+          "name": "Encombrer"
         }
       },
-      "description": "<p>A cluster of animate, blood-drinking tumbleweeds, each the size of a large gourd.</p>",
-      "motivesAndTactics": "Digest, entangle, immobilize",
-      "atkName": "Thorns"
+      "description": "<p>Un amas de chardons roulants animés et suceurs de sang, chacun gros comme une grosse courge.</p>",
+      "motivesAndTactics": "Digérer, enchevêtrer, immobiliser",
+      "atkName": "Épines"
     },
     "Skeleton Knight": {
-      "name": "Skeleton Knight",
-      "tokenName": "Skeleton Knight",
+      "name": "Chevalier squelette",
+      "tokenName": "Chevalier squelette",
       "items": {
         "Terrifying": {
-          "name": "Terrifying"
+          "name": "Terrifiant"
         },
         "Cut to the Bone": {
-          "name": "Cut to the Bone"
+          "name": "Trancher jusqu’à l’os"
         },
         "Dig Two Graves": {
-          "name": "Dig Two Graves"
+          "name": "Creuser deux tombes"
         }
       },
-      "description": "<p>A large armored skeleton with a huge blade.</p>",
-      "motivesAndTactics": "Cut down the living, steal skin, wreak havoc",
-      "atkName": "Rusty Greatsword"
+      "description": "<p>Un grand squelette en armure avec une énorme épée.</p>",
+      "motivesAndTactics": "Abattre les vivants, voleur de peau, semer le chaos",
+      "atkName": "Grande épée rouillée"
     },
     "Fallen Warlord: Undefeated Champion": {
-      "name": "Fallen Warlord: Undefeated Champion",
-      "tokenName": "Fallen Warlord: Undefeated Champion",
+      "name": "Seigneur de Guerre Déchu : Champion Invaincu",
+      "tokenName": "Seigneur de Guerre Déchu : Champion Invaincu",
       "items": {
         "Relentless (3)": {
           "name": "Implacable (3)"
         },
         "Faltering Armor": {
-          "name": "Faltering Armor"
+          "name": "Armure Faiblissante"
         },
         "Shattering Strike": {
-          "name": "Shattering Strike"
+          "name": "Coup Fracassant"
         },
         "Endless Legions": {
-          "name": "Endless Legions"
+          "name": "Légions sans fin"
         },
         "Circle of Defilement": {
-          "name": "Circle of Defilement"
+          "name": "Cercle de Souillure"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         },
         "Doombringer": {
-          "name": "Doombringer"
+          "name": "Porteur de Ruine"
         }
       },
-      "description": "<p><em>That which only the most feared have a chance to fear.</em></p>",
-      "motivesAndTactics": "Dispatch merciless death, punish the defi ant, secure victory at any cost",
-      "atkName": "Heart-Shattering Sword"
+      "description": "<p><em>Celui que seuls les plus redoutés ont une chance de craindre.</em></p>",
+      "motivesAndTactics": "Distribuer une mort impitoyable, punir les défiants, assurer la victoire à tout prix",
+      "atkName": "Épée Brise-cœur"
     },
     "Green Ooze": {
-      "name": "Green Ooze",
-      "tokenName": "Green Ooze",
+      "name": "Slime vert",
+      "tokenName": "Slime vert",
       "items": {
         "Slow": {
-          "name": "Slow"
+          "name": "Lent"
         },
         "Acidic Form": {
-          "name": "Acidic Form"
+          "name": "Corps acide"
         },
         "Envelop": {
-          "name": "Envelop"
+          "name": "Envelopper"
         },
         "Split": {
-          "name": "Split"
+          "name": "Se séparer"
         }
       },
-      "description": "<p>A moving mound of translucent green slime.</p>",
-      "motivesAndTactics": "Camouflage, consume and multiply, creep up, envelop",
-      "atkName": "Ooze Appendage"
+      "description": "<p>Une masse mouvante de slime vert translucide.</p>",
+      "motivesAndTactics": "Camouflage, dévorer et se multiplier, se faufiler, envelopper",
+      "atkName": "Tentacule visqueux"
     },
     "Demon of Jealousy": {
-      "name": "Demon of Jealousy",
-      "tokenName": "Demon of Jealousy",
+      "name": "Démon de la Jalousie",
+      "tokenName": "Démon de la Jalousie",
       "items": {
         "Unprotected Mind": {
-          "name": "Unprotected Mind"
+          "name": "Esprit sans protection"
         },
         "My Turn": {
-          "name": "My Turn"
+          "name": "Mon tour"
         },
         "Rivalry": {
           "name": "Rivalry"
         },
         "What's Yours Is Mine": {
-          "name": "What's Yours Is Mine"
+          "name": "Ce qui est à toi est à moi"
         }
       },
-      "description": "<p>fickle creature of spindly limbs and insatiable desires.</p>",
-      "motivesAndTactics": "Join in on others’ success, take what belongs to others, hold grudges",
-      "atkName": "Psychic Assault"
+      "description": "<p>Créature capricieuse aux membres frêles et aux désirs insatiables.</p>",
+      "motivesAndTactics": "S’associer au succès des autres, s’approprier ce qui appartient à autrui, garder rancune",
+      "atkName": "Assaut psychique"
     },
     "Electric Eels": {
       "name": "Electric Eels",
@@ -1263,15 +1263,15 @@
       "tokenName": "Spectral Guardian",
       "items": {
         "Ghost": {
-          "name": "Ghost"
+          "name": "Fantôme"
         },
         "Ghost Blade": {
           "name": "Ghost Blade"
         }
       },
       "description": "<p>A ghostly fighter with spears and swords, anchored by duty.</p>",
-      "motivesAndTactics": "Move through solid objects, protect treasure, rehash old battles",
-      "atkName": "Spear"
+      "motivesAndTactics": "Passer à travers les murs, protéger le trésor, revivre d’anciens combats",
+      "atkName": "Lance"
     },
     "Young Ice Dragon": {
       "name": "Young Ice Dragon",
@@ -1296,29 +1296,29 @@
           "name": "Frozen Scales"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A glacier-blue dragon with four powerful limbs and frost-tinged wings.</p>",
-      "motivesAndTactics": "Avalanche, defend lair, fly, freeze, defend what is mine, maul",
-      "atkName": "Bite and Claws"
+      "motivesAndTactics": "Avalanche, defend lair, voler, freeze, defend what is mine, mutiler",
+      "atkName": "Griffes et morsure"
     },
     "Hallowed Soldier": {
       "name": "Hallowed Soldier",
       "tokenName": "Hallowed Soldier",
       "items": {
         "Minion (13)": {
-          "name": "Minion (13)"
+          "name": "Sbire (13)"
         },
         "Divine Flight": {
           "name": "Divine Flight"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
       "description": "<p>Souls of the faithful, lifted up with divine weaponry.</p>",
-      "motivesAndTactics": "Obey, outmaneuver, punish, swarm",
+      "motivesAndTactics": "Obéir, outmaneuver, punir, déferler",
       "atkName": "Sword and Shield"
     },
     "Sylvan Soldier": {
@@ -1336,7 +1336,7 @@
         }
       },
       "description": "<p>A faerie warrior adorned in armor made of leaves and bark.</p>",
-      "motivesAndTactics": "Ambush, hide, overwhelm, protect, trail",
+      "motivesAndTactics": "Embuscade, se cacher, submerger, protéger, trail",
       "atkName": "Scythe"
     },
     "Merchant Baron": {
@@ -1375,7 +1375,7 @@
         }
       },
       "description": "<p>A decaying mage adorned in dark, tattered robes.</p>",
-      "motivesAndTactics": "Corrupt, decay, flee to fight another day, resurrect",
+      "motivesAndTactics": "Corrompre, decay, flee to fight another day, resurrect",
       "atkName": "Necrotic Blast"
     },
     "Vampire": {
@@ -1390,7 +1390,7 @@
         }
       },
       "description": "<p>An intelligent undead with blood-stained lips and a predator’s smile.</p>",
-      "motivesAndTactics": "Bite, charm, deceive, feed, intimidate",
+      "motivesAndTactics": "Morsure, charmer, deceive, se nourrir, intimider",
       "atkName": "Rapier"
     },
     "Jagged Knife Shadow": {
@@ -1405,8 +1405,8 @@
         }
       },
       "description": "<p>A nimble scoundrel bearing a wicked knife and utilizing shadow magic to isolate targets.</p>",
-      "motivesAndTactics": "Ambush, conceal, divide, profit",
-      "atkName": "Daggers"
+      "motivesAndTactics": "Embuscade, conceal, divide, profit",
+      "atkName": "Dagues"
     },
     "Oak Treant": {
       "name": "Oak Treant",
@@ -1419,10 +1419,10 @@
       "tokenName": "Tangle Bramble",
       "items": {
         "Minion (4)": {
-          "name": "Minion (4)"
+          "name": "Sbire (4)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         },
         "Drain and Multiply": {
           "name": "Drain and Multiply"
@@ -1446,11 +1446,11 @@
           "name": "Implacable (2)"
         },
         "Overwhelm": {
-          "name": "Overwhelm"
+          "name": "Submerger"
         }
       },
       "description": "<p>A large pack of undead, still powerful despite their rotting flesh.</p>",
-      "motivesAndTactics": "Consume brain, shred fl esh, surround",
+      "motivesAndTactics": "Dévorer le cerveau, shred flesh, encercler",
       "atkName": "Tentacles"
     },
     "Shark": {
@@ -1458,7 +1458,7 @@
       "tokenName": "Shark",
       "items": {
         "Terrifying": {
-          "name": "Terrifying"
+          "name": "Terrifiant"
         },
         "Rending Bite": {
           "name": "Rending Bite"
@@ -1468,7 +1468,7 @@
         }
       },
       "description": "<p>A large aquatic predator, always on the move.</p>",
-      "motivesAndTactics": "Find the blood, isolate prey, target the weak",
+      "motivesAndTactics": "Find the blood, isoler ses proies, target the weak",
       "atkName": "Toothy Maw"
     },
     "Giant Brawler": {
@@ -1482,12 +1482,12 @@
           "name": "Bloody Reprisal"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>An especially muscular giant wielding a warhammer larger than a human.</p>",
-      "motivesAndTactics": "Make a living, overwhelm, slam, topple",
-      "atkName": "Warhammer"
+      "motivesAndTactics": "Gagner sa vie, submerger, slam, topple",
+      "atkName": "Marteau de guerre"
     },
     "Weaponmaster": {
       "name": "Weaponmaster",
@@ -1500,11 +1500,11 @@
           "name": "Adrenaline Burst"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A master-at-arms wielding a sword twice their size.</p>",
-      "motivesAndTactics": "Act fi rst, aim for the weakest, intimidate",
+      "motivesAndTactics": "Act first, aim for the weakest, intimider",
       "atkName": "Claymore"
     },
     "Courtesan": {
@@ -1516,7 +1516,7 @@
         }
       },
       "description": "<p>An accomplished manipulator and master of the social arts.</p>",
-      "motivesAndTactics": "Entice, maneuver, secure patrons",
+      "motivesAndTactics": "Entice, manipuler, secure patrons",
       "atkName": "Dagger"
     },
     "Tiny Green Ooze": {
@@ -1524,12 +1524,12 @@
       "tokenName": "Tiny Green Ooze",
       "items": {
         "Acidic Form": {
-          "name": "Acidic Form"
+          "name": "Corps acide"
         }
       },
       "description": "<p>A small moving mound of translucent green slime.</p>",
-      "motivesAndTactics": "Camouflage, creep up",
-      "atkName": "Ooze Appendage"
+      "motivesAndTactics": "Camouflage, se faufiler",
+      "atkName": "Tentacule visqueux"
     },
     "Jagged Knife Lieutenant": {
       "name": "Jagged Knife Lieutenant",
@@ -1545,11 +1545,11 @@
           "name": "Coup de Grace"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A seasoned bandit in quality leathers with a strong voice and cunning eyes.</p>",
-      "motivesAndTactics": "Bully, command, profit, reinforce",
+      "motivesAndTactics": "Bully, commander, profit, reinforce",
       "atkName": "Javelin"
     },
     "Oracle of Doom": {
@@ -1557,7 +1557,7 @@
       "tokenName": "Oracle of Doom",
       "items": {
         "Terrifying": {
-          "name": "Terrifying"
+          "name": "Terrifiant"
         },
         "Walls Closing In": {
           "name": "Walls Closing In"
@@ -1592,21 +1592,21 @@
       },
       "description": "<p>An armored squire or experienced commoner looking to advance.</p>",
       "motivesAndTactics": "Gain glory, keep order, make alliances",
-      "atkName": "Spear"
+      "atkName": "Lance"
     },
     "Sellsword": {
       "name": "Sellsword",
       "tokenName": "Sellsword",
       "items": {
         "Minion (4)": {
-          "name": "Minion (4)"
+          "name": "Sbire (4)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
       "description": "<p>An armed mercenary testing their luck.</p>",
-      "motivesAndTactics": "Charge, lacerate, overwhelm, profit",
+      "motivesAndTactics": "Charge, lacerate, submerger, profit",
       "atkName": "Longsword"
     },
     "Vault Guardian Turret": {
@@ -1627,7 +1627,7 @@
         }
       },
       "description": "<p>A massive living turret with reinforced armor and twelve piston-driven mechanical legs.</p>",
-      "motivesAndTactics": "Concentrate fire, lock down, mark, protect",
+      "motivesAndTactics": "Concentrate fire, lock down, mark, protéger",
       "atkName": "Magitech Cannon"
     },
     "Master Assassin": {
@@ -1644,11 +1644,11 @@
           "name": "The Subtle Blade"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A seasoned killer with a threatening voice and a deadly blade.</p>",
-      "motivesAndTactics": "Ambush, get out alive, kill, prepare for all scenarios",
+      "motivesAndTactics": "Embuscade, get out alive, tuer, prepare for all scenarios",
       "atkName": "Serrated Dagger"
     },
     "Battle Box": {
@@ -1695,7 +1695,7 @@
       "tokenName": "Greater Earth Elemental",
       "items": {
         "Slow": {
-          "name": "Slow"
+          "name": "Lent"
         },
         "Crushing Blows": {
           "name": "Crushing Blows"
@@ -1707,11 +1707,11 @@
           "name": "Rockslide"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A living landslide of boulders and dust, as large as a house.</p>",
-      "motivesAndTactics": "Avalanche, knock over, pummel",
+      "motivesAndTactics": "Avalanche, knock over, assommer",
       "atkName": "Boulder Fist"
     },
     "Volcanic Dragon: Molten Scourge": {
@@ -1755,11 +1755,11 @@
           "name": "Venomous Stinger"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A human-sized insect with tearing claws and a stinging tail.</p>",
-      "motivesAndTactics": "Ambush, feed, grapple, poison",
+      "motivesAndTactics": "Embuscade, se nourrir, aggriper, poison",
       "atkName": "Pincers"
     },
     "Rotted Zombie": {
@@ -1767,15 +1767,15 @@
       "tokenName": "Rotted Zombie",
       "items": {
         "Minion (3)": {
-          "name": "Minion (3)"
+          "name": "Sbire (3)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
       "description": "<p>A decaying corpse ambling toward their prey.</p>",
-      "motivesAndTactics": "Eat flesh, hunger, maul, surround",
-      "atkName": "Bite"
+      "motivesAndTactics": "Eat flesh, affamé, mutiler, encercler",
+      "atkName": "Morsure"
     },
     "Assassin Poisoner": {
       "name": "Assassin Poisoner",
@@ -1792,7 +1792,7 @@
         }
       },
       "description": "<p>A cunning scoundrel skilled in both poisons and ambushing.</p>",
-      "motivesAndTactics": "Anticipate, get paid, kill, taint food and water",
+      "motivesAndTactics": "Anticipate, get paid, tuer, taint food and water",
       "atkName": "Poisoned Throwing Dagger"
     },
     "Fallen Warlord: Realm Breaker": {
@@ -1819,7 +1819,7 @@
         }
       },
       "description": "<p><em>A Fallen God, wreathed in rage and resentment, bearing millennia of experience in breaking heroes’ spirits.</em></p>",
-      "motivesAndTactics": "Corrupt, dominate, punish, break the weak",
+      "motivesAndTactics": "Corrompre, dominer, punir, break the weak",
       "atkName": "Barbed Whip"
     },
     "Head Vampire": {
@@ -1827,7 +1827,7 @@
       "tokenName": "Head Vampire",
       "items": {
         "Terrifying": {
-          "name": "Terrifying"
+          "name": "Terrifiant"
         },
         "Look into My Eyes": {
           "name": "Look into My Eyes"
@@ -1843,7 +1843,7 @@
         }
       },
       "description": "<p>A captivating undead dressed in aristocratic finery.</p>",
-      "motivesAndTactics": "Create thralls, charm, command, fly, intimidate",
+      "motivesAndTactics": "Create thralls, charmer, commander, voler, intimider",
       "atkName": "Rapier"
     },
     "Chaos Skull": {
@@ -1864,7 +1864,7 @@
         }
       },
       "description": "<p>A floating humanoid skull animated by scintillating magic.</p>",
-      "motivesAndTactics": "Cackle, consume magic, serve creator",
+      "motivesAndTactics": "Cackle, dévorer la magie, serve creator",
       "atkName": "Energy Blast"
     },
     "Demon of Despair": {
@@ -1881,7 +1881,7 @@
           "name": "Your Friends Will Fail You"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A cloaked demon-creature with long limbs, seeping shadows.</p>",
@@ -1900,8 +1900,8 @@
         }
       },
       "description": "<p>Spirit soldiers with sanctified bows.</p>",
-      "motivesAndTactics": "Focus fire, obey, reposition, volley",
-      "atkName": "Sanctified Longbow"
+      "motivesAndTactics": "Focus fire, obéir, reposition, volley",
+      "atkName": "Arc long sacré"
     },
     "Volcanic Dragon: Obsidian Predator": {
       "name": "Volcanic Dragon: Obsidian Predator",
@@ -1911,7 +1911,7 @@
           "name": "Implacable (2)"
         },
         "Flying": {
-          "name": "Flying"
+          "name": "Volant"
         },
         "Obsidian Scales": {
           "name": "Obsidian Scales"
@@ -1920,14 +1920,14 @@
           "name": "Avalanche Tail"
         },
         "Dive-Bomb": {
-          "name": "Dive-Bomb"
+          "name": "attaque en piquée"
         },
         "Erupting Rage": {
           "name": "Erupting Rage"
         }
       },
       "description": "<p><em>A massive winged creature with obsidian scales and impossibly sharp claws.</em></p>",
-      "motivesAndTactics": "Defend lair, dive-bomb, fly, hunt, intimidate",
+      "motivesAndTactics": "Defend lair, attaque en piquée, voler, chasser, intimider",
       "atkName": "Obsidian Claws"
     },
     "Spellblade": {
@@ -1944,11 +1944,11 @@
           "name": "Move as a Unit"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A mercenary combining swordplay and magic to deadly effect.</p>",
-      "motivesAndTactics": "Blast, command, endure",
+      "motivesAndTactics": "Projeter, commander, endure",
       "atkName": "Empowered Longsword"
     },
     "Head Guard": {
@@ -1962,11 +1962,11 @@
           "name": "On My Signal"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A seasoned guard with a mace, a whistle, and a bellowing voice.</p>",
-      "motivesAndTactics": "Arrest, close gates, pin down, seek glory",
+      "motivesAndTactics": "Arrêter, fermer les portes, immobiliser, chercher la gloire",
       "atkName": "Mace"
     },
     "Mortal Hunter": {
@@ -1974,7 +1974,7 @@
       "tokenName": "Mortal Hunter",
       "items": {
         "Terrifying": {
-          "name": "Terrifying"
+          "name": "Terrifiant"
         },
         "Deathlock": {
           "name": "Deathlock"
@@ -1987,7 +1987,7 @@
         }
       },
       "description": "<p>An undead figure wearing a heavy leather coat, with searching eyes and a casually cruel demeanor.</p>",
-      "motivesAndTactics": "Devour, hunt, track",
+      "motivesAndTactics": "Dévorer, chasser, traquer",
       "atkName": "Tear at Flesh"
     },
     "Pirate Tough": {
@@ -1995,14 +1995,14 @@
       "tokenName": "Pirate Tough",
       "items": {
         "Swashbuckler": {
-          "name": "Swashbuckler"
+          "name": "Bretteur"
         },
         "Clear the Decks": {
           "name": "Clear the Decks"
         }
       },
       "description": "<p>A thickly muscled and tattooed pirate with melon-sized fists.</p>",
-      "motivesAndTactics": "Plunder, raid, smash, terrorize",
+      "motivesAndTactics": "Piller, raid, smash, terroriser",
       "atkName": "Massive Fists"
     },
     "Outer Realms Thrall": {
@@ -2010,14 +2010,14 @@
       "tokenName": "Outer Realms Thrall",
       "items": {
         "Minion (13)": {
-          "name": "Minion (13)"
+          "name": "Sbire (13)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
       "description": "<p>A vaguely humanoid form stripped of memory and identity.</p>",
-      "motivesAndTactics": "Destroy, disgust, disorient, intimidate",
+      "motivesAndTactics": "Détruire, disgust, disorient, intimider",
       "atkName": "Claws and Teeth"
     },
     "Outer Realms Corrupter": {
@@ -2032,7 +2032,7 @@
         }
       },
       "description": "<p>A shifting, formless mass seemingly made of chromatic light.</p>",
-      "motivesAndTactics": "Confuse, distract, overwhelm",
+      "motivesAndTactics": "Confuse, distract, submerger",
       "atkName": "Corroding Pseudopod"
     },
     "Masked Thief": {
@@ -2047,7 +2047,7 @@
         }
       },
       "description": "<p>A cunning thief with acrobatic skill and a flair for the dramatic.</p>",
-      "motivesAndTactics": "Evade, hide, pilfer, profit",
+      "motivesAndTactics": "Evade, se cacher, pilfer, profit",
       "atkName": "Backsword"
     },
     "War Wizard": {
@@ -2072,21 +2072,21 @@
       },
       "description": "<p>A battle-hardened mage trained in destructive magic.</p>",
       "motivesAndTactics": "Develop new spells, seek power, shatter formations",
-      "atkName": "Staff"
+      "atkName": "Bâton"
     },
     "Treant Sapling": {
       "name": "Treant Sapling",
       "tokenName": "Treant Sapling",
       "items": {
         "Minion (6)": {
-          "name": "Minion (6)"
+          "name": "Sbire (6)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
       "description": "<p>A small, sentient tree sapling.</p>",
-      "motivesAndTactics": "Blend in, preserve the forest, pummel, surround",
+      "motivesAndTactics": "Blend in, preserve the forest, assommer, encercler",
       "atkName": "Branches"
     },
     "Volcanic Dragon: Ashen Tyrant": {
@@ -2116,7 +2116,7 @@
         }
       },
       "description": "<p><em>No enemy has ever had the insolence to wound the dragon so. As the lava settles, it’s ground to ash like the dragon’s past foes.</em></p>",
-      "motivesAndTactics": "Choke, fly, intimidate, kill or be killed",
+      "motivesAndTactics": "Étouffer, voler, intimider, tuer ou être tué",
       "atkName": "Claws and Teeth"
     },
     "Demon of Avarice": {
@@ -2134,7 +2134,7 @@
         }
       },
       "description": "<p>A regal cloaked monstrosity with circular horns adorned with treasure.</p>",
-      "motivesAndTactics": "Consume, fuel greed, sow dissent",
+      "motivesAndTactics": "Dévorer, fuel greed, sow dissent",
       "atkName": "Hungry Maw"
     },
     "Swarm of Rats": {
@@ -2149,7 +2149,7 @@
         }
       },
       "description": "<p>A skittering mass of ordinary rodents moving as one like a ravenous wave.</p>",
-      "motivesAndTactics": "Consume, obscure, swarm",
+      "motivesAndTactics": "Dévorer, obscure, déferler",
       "atkName": "Griffes"
     },
     "High Seraph": {
@@ -2173,7 +2173,7 @@
         }
       },
       "description": "<p>A divine champion, head of a hallowed host of warriors who enforce their god’s will.</p>",
-      "motivesAndTactics": "Enforce dogma, fl y, pronounce judgment, smite",
+      "motivesAndTactics": "Enforce dogma, voler, pronounce judgment, smite",
       "atkName": "Holy Sword"
     },
     "Minotaur Wrecker": {
@@ -2191,7 +2191,7 @@
         }
       },
       "description": "<p>A massive bull-headed firbolg with a quick temper.</p>",
-      "motivesAndTactics": "Consume, gore, navigate, overpower, pursue",
+      "motivesAndTactics": "Dévorer, gore, navigate, overpower, pursue",
       "atkName": "Battleaxe"
     },
     "Secret-Keeper": {
@@ -2232,7 +2232,7 @@
           "name": "Magical Reflection"
         },
         "Momentum": {
-          "name": "Momentum"
+          "name": "Élan"
         }
       },
       "description": "<p>A coruscating mass of uncontrollable magic.</p>",
@@ -2244,7 +2244,7 @@
       "tokenName": "Dire Bat",
       "items": {
         "Flying": {
-          "name": "Flying"
+          "name": "Volant"
         },
         "Screech": {
           "name": "Screech"
@@ -2254,7 +2254,7 @@
         }
       },
       "description": "<p>A wide-winged pet endlessly loyal to their vampire owner.</p>",
-      "motivesAndTactics": "Dive-bomb, hide, protect leader",
+      "motivesAndTactics": "attaque en piquée, se cacher, protéger le chef",
       "atkName": "Claws and Teeth"
     },
     "Cult Fang": {
@@ -2269,7 +2269,7 @@
         }
       },
       "description": "<p>A professional killer-turned-cultist.</p>",
-      "motivesAndTactics": "Capture sacrifices, isolate prey, rise in the ranks",
+      "motivesAndTactics": "Capture sacrifices, isoler ses proies, rise in the ranks",
       "atkName": "Long Knife"
     },
     "Construct": {
@@ -2316,14 +2316,14 @@
       "tokenName": "Apprentice Assassin",
       "items": {
         "Minion (6)": {
-          "name": "Minion (6)"
+          "name": "Sbire (6)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
       "description": "<p>A young trainee eager to prove themselves.</p>",
-      "motivesAndTactics": "Act reckless, kill, prove their worth, show off",
+      "motivesAndTactics": "Act reckless, tuer, prove their worth, show off",
       "atkName": "Thrown Dagger"
     },
     "Dire Wolf": {
@@ -2338,7 +2338,7 @@
         }
       },
       "description": "<p>A large wolf with menacing teeth, seldom encountered alone.</p>",
-      "motivesAndTactics": "Defend territory, harry, protect pack, surround, trail",
+      "motivesAndTactics": "Défendre son territoire, harry, protéger le groupe, encercler, trail",
       "atkName": "Griffes"
     },
     "Dryad": {
@@ -2356,7 +2356,7 @@
         }
       },
       "description": "<p>A nature spirit in the form of a humanoid tree.</p>",
-      "motivesAndTactics": "Command, cultivate, drive out, preserve the forest",
+      "motivesAndTactics": "Commander, cultivate, drive out, preserve the forest",
       "atkName": "Deadfall Shortbow"
     },
     "Petty Noble": {
@@ -2411,21 +2411,21 @@
       },
       "description": "<p>The sovereign ruler of a nation, wreathed in the privilege of tradition and wielding unmatched power in their domain.</p>",
       "motivesAndTactics": "Control vassals, destroy rivals, forge a legacy",
-      "atkName": "Warhammer"
+      "atkName": "Marteau de guerre"
     },
     "Cult Initiate": {
       "name": "Cult Initiate",
       "tokenName": "Cult Initiate",
       "items": {
         "Minion (6)": {
-          "name": "Minion (6)"
+          "name": "Sbire (6)"
         },
         "Group Attack": {
-          "name": "Group Attack"
+          "name": "Attaque de groupe"
         }
       },
       "description": "<p>A low-ranking cultist in simple robes, eager to gain power.</p>",
-      "motivesAndTactics": "Follow orders, gain power, seek forbidden knowledge",
+      "motivesAndTactics": "Suivre les ordres, gain power, seek forbidden knowledge",
       "atkName": "Ritual Dagger"
     }
   }
