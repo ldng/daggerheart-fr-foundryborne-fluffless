@@ -28,14 +28,7 @@ build_module:
   script:
     - bun install
     - bun run prod
-    - zip --recurse-paths ./module.zip \
-      LICENSE \
-      module/module.json \
-      module/daggerheart-fr-foundryborne.mjs \
-      module/daggerheart-fr-foundryborne.css \
-      module/assets/ \
-      module/compendium/ \
-      module/lang/
+    - zip -r module.zip LICENSE module/module.json module/daggerheart-fr-foundryborne.mjs module/daggerheart-fr-foundryborne.css module/assets/ module/compendium/ module/lang/
   artifacts:
     paths:
       - module.zip
@@ -50,11 +43,7 @@ update_manifest:
   before_script:
     - apt-get update -qq && apt-get install -y -qq jq moreutils
   script:
-    - jq --arg version "$CI_COMMIT_TAG" \
-      --arg manifest "$LATEST_MANIFEST_URL" \
-      --arg download "$RELEASE_DOWNLOAD_URL" \
-      '.version = $version | .manifest = $manifest | .download = $download' \
-      module/module.json | sponge module/module.json
+    - jq --arg version "$CI_COMMIT_TAG" --arg manifest "$LATEST_MANIFEST_URL" --arg download "$RELEASE_DOWNLOAD_URL" '.version = $version | .manifest = $manifest | .download = $download' module/module.json | sponge module/module.json
   artifacts:
     paths:
       - module/module.json
@@ -78,6 +67,4 @@ update_release:
   dependencies:
     - upload_to_registry
   script:
-    - release-cli update --tag-name $CI_COMMIT_TAG \
-      --assets-link "{\"name\":\"module.zip\",\"url\":\"${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.zip\",\"filepath\":\"/module.zip\",\"link_type\":\"package\"}" \
-      --assets-link "{\"name\":\"module.json\",\"url\":\"${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.json\",\"filepath\":\"/module.json\",\"link_type\":\"other\"}"
+    - release-cli update --tag-name $CI_COMMIT_TAG --assets-link "{\"name\":\"module.zip\",\"url\":\"${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.zip\",\"filepath\":\"/module.zip\",\"link_type\":\"package\"}" --assets-link "{\"name\":\"module.json\",\"url\":\"${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.json\",\"filepath\":\"/module.json\",\"link_type\":\"other\"}"
