@@ -33,25 +33,6 @@ release_build:
 
     # Modify manifest with release-specific values
     - |
-      jq --arg version "$CI_COMMIT_TAG" \
-         --arg manifest "$LATEST_MANIFEST_URL" \
-         --arg download "$RELEASE_DOWNLOAD_URL" \
-         '.version = $version | .manifest = $manifest | .download = $download' \
-         module/module.json | sponge module/module.json
-
-    # Create module.zip archive
-    - |
-      zip --recurse-paths ./module.zip \
-        LICENSE \
-        module/module.json \
-        module/daggerheart-fr-foundryborne.mjs \
-        module/daggerheart-fr-foundryborne.css \
-        module/assets/ \
-        module/compendium/ \
-        module/lang/
-
-    # Upload files to the release
-    - |
       curl --header "JOB-TOKEN: $CI_JOB_TOKEN" \
            --upload-file module/module.json \
            "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/module-release/${CI_COMMIT_TAG}/module.json"
@@ -60,28 +41,22 @@ release_build:
            --upload-file module.zip \
            "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/module-release/${CI_COMMIT_TAG}/module.zip"
 
-      - |
-        cat > release_payload.json << EOF
-        {
-          "assets": {
-            "links": [
-              {
-                "name": "module.json",
-                "url": "${CI_PROJECT_URL}/-/packages/generic/module-release/${CI_COMMIT_TAG}/module.json",
-                "link_type": "other"
-              },
-              {
-                "name": "module.zip",
-                "url": "${CI_PROJECT_URL}/-/packages/generic/module-release/${CI_COMMIT_TAG}/module.zip",
-                "link_type": "package"
-              }
-            ]
-          }
-        }
-        EOF
+      curl --request POST \
+           --header "Authorization: Bearer $CI_JOB_TOKEN" \
+           --header "Content-Type: application/json" \
+           --data '{
+             "name": "module.json",
+             "url": "'${CI_PROJECT_URL}'/-/packages/generic/module-release/'${CI_COMMIT_TAG}'/module.json",
+             "link_type": "other"
+           }' \
+           "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/releases/${CI_COMMIT_TAG}/assets/links"
 
-        curl --header "Authorization: Bearer $CI_JOB_TOKEN" \
-             --header "Content-Type: application/json" \
-             --request PUT \
-             --data @release_payload.json \
-             "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/releases/${CI_COMMIT_TAG}"
+      curl --request POST \
+           --header "Authorization: Bearer $CI_JOB_TOKEN" \
+           --header "Content-Type: application/json" \
+           --data '{
+             "name": "module.zip",
+             "url": "'${CI_PROJECT_URL}'/-/packages/generic/module-release/'${CI_COMMIT_TAG}'/module.zip",
+             "link_type": "package"
+           }' \
+           "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/releases/${CI_COMMIT_TAG}/assets/links"
