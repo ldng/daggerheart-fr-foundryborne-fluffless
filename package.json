@@ -1,0 +1,27 @@
+{
+  "name": "daggerheart-fr-foundryborne",
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "@homer0/prettier-plugin-jsdoc": "^10.0.0",
+    "bun": "^1.2.20",
+    "concurrently": "^9.2.0",
+    "eslint": "^9.33.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-jsdoc": "^54.1.1",
+    "globals": "^16.3.0",
+    "prettier": "^3.6.2"
+  },
+  "engines": {
+    "bun": "1.2.x"
+  },
+  "scripts": {
+    "dev:js": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne.mjs --sourcemap=linked --watch ./module/scripts/module.mjs",
+    "dev:css": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne.css --watch ./module/css/module.css",
+    "dev": "concurrently -k -n 'MJS,CSS' -c 'yellow,blue' 'bun run dev:js' 'bun run dev:css'",
+    "prod:js": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne.mjs ./module/scripts/module.mjs",
+    "prod:css": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne.css ./module/css/module.css",
+    "prod": "bun run prod:js && bun run prod:css"
+  },
+  "type": "module",
+  "private": true
+}

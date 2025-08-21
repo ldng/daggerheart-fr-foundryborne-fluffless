@@ -1,7 +1,7 @@
-2025/08/21-18:11:15.854108 74c9df7fe640 Recovering log #241
-2025/08/21-18:11:15.873563 74c9df7fe640 Delete type=3 #239
-2025/08/21-18:11:15.873628 74c9df7fe640 Delete type=0 #241
-2025/08/21-18:11:41.932958 74c9ddffb640 Level-0 table #246: started
-2025/08/21-18:11:41.932994 74c9ddffb640 Level-0 table #246: 0 bytes OK
-2025/08/21-18:11:41.941633 74c9ddffb640 Delete type=0 #244
-2025/08/21-18:11:41.967779 74c9ddffb640 Manual compaction at level-0 from '!adventures!O9bGc5JIIrJeHOqY' @ 72057594037927935 : 1 .. '!adventures!O9bGc5JIIrJeHOqY' @ 0 : 0; will stop at (end)
+2025/08/21-18:43:29.772255 74fe42fbe640 Recovering log #250
+2025/08/21-18:43:29.790023 74fe42fbe640 Delete type=3 #249
+2025/08/21-18:43:29.790078 74fe42fbe640 Delete type=0 #250
+2025/08/21-18:43:33.308515 74fe413ff640 Level-0 table #254: started
+2025/08/21-18:43:33.308567 74fe413ff640 Level-0 table #254: 0 bytes OK
+2025/08/21-18:43:33.316716 74fe413ff640 Delete type=0 #252
+2025/08/21-18:43:33.331498 74fe413ff640 Manual compaction at level-0 from '!adventures!O9bGc5JIIrJeHOqY' @ 72057594037927935 : 1 .. '!adventures!O9bGc5JIIrJeHOqY' @ 0 : 0; will stop at (end)

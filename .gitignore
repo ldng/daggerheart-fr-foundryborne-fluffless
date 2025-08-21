@@ -1,0 +1,18 @@
+# Project related
+# module/daggerheart-fr-foundryborne.mjs
+# module/daggerheart-fr-foundryborne.mjs.map
+# module/daggerheart-fr-foundryborne.css
+
+# Node Modules
+node_modules/
+yarn.lock
+
+# Lock files
+package-lock.json
+
+# IDE
+.idea/
+.vs/
+
+# Finder (MacOS) folder config
+.DS_Store
