@@ -1,13 +1,16 @@
 # Module Release Pipeline for GitLab CI/CD
 
+# Global variables variables:
 variables:
   LATEST_MANIFEST_URL: "${CI_PROJECT_URL}/-/releases/permalink/latest/downloads/module.json"
   RELEASE_DOWNLOAD_URL: "${CI_PROJECT_URL}/-/releases/${CI_COMMIT_TAG}/downloads/module.zip"
 
+# Pipeline triggered only when creating a release
 workflow:
   rules:
     - if: $CI_COMMIT_TAG
 
+# Pipeline stages
 stages:
   - build
   - manifest
@@ -61,15 +64,12 @@ upload_to_registry:
   stage: upload
   image: ubuntu:latest
   dependencies:
-    - build_module
     - update_manifest
+  before_script:
+    - apt-get update -qq && apt-get install -y -qq curl
   script:
-    - curl --header "JOB-TOKEN: $CI_JOB_TOKEN" \
-        --upload-file module/module.json \
-        "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.json"
-    - curl --header "JOB-TOKEN: $CI_JOB_TOKEN" \
-        --upload-file module.zip \
-        "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.zip"
+    - curl --header "JOB-TOKEN: $CI_JOB_TOKEN" --upload-file module/module.json "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.json"
+    - curl --header "JOB-TOKEN: $CI_JOB_TOKEN" --upload-file module.zip "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release/${CI_COMMIT_TAG}/module.zip"
 
 # Stage 4: Update existing release
 update_release:
