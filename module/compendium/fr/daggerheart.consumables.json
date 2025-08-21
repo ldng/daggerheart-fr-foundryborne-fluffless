@@ -6,244 +6,244 @@
   "folders": {},
   "entries": {
     "Major Control Potion": {
-      "name": "Major Control Potion",
-      "description": "<p>You gain a +1 bonus to your Finesse until your next rest.</p>"
+      "name": "Potion de contrôle majeure",
+      "description": "<p>Vous gagnez un bonus de +1 à votre Finesse jusqu’à votre prochain repos.</p>"
     },
     "Grindletooth Venom": {
-      "name": "Grindletooth Venom",
-      "description": "<p>You can apply this venom to a weapon that deals physical damage to add a d6 to your next damage roll with that weapon.</p>"
+      "name": "Venin de dent-grinçante",
+      "description": "<p>Vous pouvez appliquer ce venin à une arme qui inflige des dégâts physiques pour ajouter 1d6 à votre prochain jet de dégâts avec cette arme.</p>"
     },
     "Major Arcane Shard": {
-      "name": "Major Arcane Shard",
-      "description": "<p>You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 4d20 magic damage.</p>"
+      "name": "Éclat arcanique majeur",
+      "description": "<p>Vous pouvez effectuer un Jet de Finesse pour lancer cet éclat sur un groupe d’adversaires à portée Longue. Les cibles contre lesquelles vous réussissez subissent 4d20 dégâts magiques.</p>"
     },
     "Health Potion": {
-      "name": "Health Potion",
-      "description": "<p>Clear 1d4+1 HP.</p>"
+      "name": "Potion de soin",
+      "description": "<p>Récupérez 1d4+1 Points de Vie.</p>"
     },
     "Improved Grindletooth Venom": {
-      "name": "Improved Grindletooth Venom",
-      "description": "<p>You can apply this venom to a weapon that deals physical damage to add a d8 to your next damage roll with that weapon.</p>"
+      "name": "Venin de dent-grinçante amélioré",
+      "description": "<p>Vous pouvez appliquer ce venin à une arme qui inflige des dégâts physiques pour ajouter 1d8 à votre prochain jet de dégâts avec cette arme.</p>"
     },
     "Major Attune Potion": {
-      "name": "Major Attune Potion",
-      "description": "<p>You gain a +1 bonus to your Instinct until your next rest.</p>"
+      "name": "Potion d’harmonisation majeure",
+      "description": "<p>Vous gagnez un bonus de +1 à votre Instinct jusqu’à votre prochain repos.</p>"
     },
     "Charm Potion": {
-      "name": "Charm Potion",
-      "description": "<p>You gain a +1 bonus to your next Presence Roll.</p>"
+      "name": "Potion de charme",
+      "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet de Présence.</p>"
     },
     "Featherbone": {
-      "name": "Featherbone",
-      "description": "<p>You can use this bone to control your falling speed for a number of minutes equal to your level.</p>"
+      "name": "Os-plume",
+      "description": "<p>Vous pouvez utiliser cet os pour contrôler votre vitesse de chute pendant un nombre de minutes égal à votre niveau.</p>"
     },
     "Hopehold Flare": {
-      "name": "Hopehold Flare",
-      "description": "<p>When you use this flare, allies within Close range roll a d6 when they spend a Hope. On a result of 6, they gain the effect of that Hope without spending it. The flare lasts until the end of the scene.</p><p>@Template[type:emanation|range:c]</p>"
+      "name": "Fusée de l’Espoir",
+      "description": "<p>Lorsque vous utilisez cette fusée, les alliés à portée Courte lancent 1d6 lorsqu’ils dépensent un Espoir. Sur un résultat de 6, ils gagnent l’effet de cet Espoir sans le dépenser. La fusée dure jusqu’à la fin de la scène.</p><p>@Template[type:emanation|range:c]</p>"
     },
     "Bolster Potion": {
-      "name": "Bolster Potion",
-      "description": "<p>You gain a +1 bonus to your next Strength Roll.</p>"
+      "name": "Potion de renforcement",
+      "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet de Force.</p>"
     },
     "Sweet Moss": {
-      "name": "Sweet Moss",
-      "description": "<p>You can consume this moss during a rest to clear 1d10 HP or 1d10 Stress.</p>"
+      "name": "Mousse sucrée",
+      "description": "<p>Vous pouvez consommer cette mousse pendant un repos pour récupérer 1d10 Points de Vie ou 1d10 Stress.</p>"
     },
     "Shrinking Potion": {
-      "name": "Shrinking Potion",
-      "description": "<p>You can drink this potion to halve your size until you choose to drop this form or your next rest. While in this form, you have a +2 bonus to Agility and a −1 penalty to your Proficiency.</p>"
+      "name": "Potion de rapetissement",
+      "description": "<p>Vous pouvez boire cette potion pour réduire votre taille de moitié jusqu’à ce que vous choisissiez d’abandonner cette forme ou jusqu’à votre prochain repos. Sous cette forme, vous gagnez un bonus de +2 en Agilité et subissez un malus de −1 à votre Maîtrise.</p>"
     },
     "Major Stamina Potion": {
-      "name": "Major Stamina Potion",
-      "description": "<p>Clear 1d4+2 Stress.</p>"
+      "name": "Potion d’endurance majeure",
+      "description": "<p>Récupérez 1d4+2 Stress.</p>"
     },
     "Major Charm Potion": {
-      "name": "Major Charm Potion",
-      "description": "<p>You gain a +1 bonus to your Presence until your next rest.</p>"
+      "name": "Potion de charme majeure",
+      "description": "<p>Vous gagnez un bonus de +1 à votre Présence jusqu’à votre prochain repos.</p>"
     },
     "Channelstone": {
-      "name": "Channelstone",
-      "description": "<p>You can use this stone to take a spell or grimoire from your vault, use it once, and return it to your vault.</p>"
+      "name": "Pierre de canalisation",
+      "description": "<p>Vous pouvez utiliser cette pierre pour prendre un sort ou un grimoire de votre Caveau, l’utiliser une fois, puis le remettre dans votre Caveau.</p>"
     },
     "Attune Potion": {
-      "name": "Attune Potion",
-      "description": "<p>You gain a +1 bonus to your next Instinct Roll.</p>"
+      "name": "Potion d’harmonisation",
+      "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet d’Instinct.</p>"
     },
     "Gill Salve": {
-      "name": "Gill Salve",
-      "description": "<p>You can apply this salve to your neck to breathe underwater for a number of minutes equal to your level.</p>"
+      "name": "Baume branchial",
+      "description": "<p>Vous pouvez appliquer ce baume sur votre cou afin de respirer sous l’eau pendant un nombre de minutes égal à votre niveau.</p>"
     },
     "Vial of Darksmoke": {
-      "name": "Vial of Darksmoke",
-      "description": "<p>When an adversary attacks you, use  this vial and roll a number of d6s equal to your Agility. Add the highest result to your Evasion against the attack.</p>"
+      "name": "Fiole de fumée noire",
+      "description": "<p>Lorsqu’un adversaire vous attaque, utilisez cette fiole et lancez un nombre de d6 égal à votre Agilité. Ajoutez le résultat le plus élevé à votre Évasion contre cette attaque.</p>"
     },
     "Bonding Honey": {
-      "name": "Bonding Honey",
-      "description": "<p>This honey can be used to glue two objects together permanently.</p>"
+      "name": "Miel liant",
+      "description": "<p>Ce miel peut être utilisé pour coller deux objets ensemble de manière permanente.</p>"
     },
     "Bridge Seed": {
-      "name": "Bridge Seed",
-      "description": "<p>Thick vines grow from your location to a point of your choice within Far range, allowing you to climb up or across them. The vines dissipate on your next short rest.</p>"
+      "name": "Graine-pont",
+      "description": "<p>De grosses lianes poussent depuis votre position jusqu’à un point de votre choix à portée Longue, vous permettant de grimper ou de traverser. Les lianes se dissipent à votre prochain repos court.</p>"
     },
     "Major Enlighten Potion": {
-      "name": "Major Enlighten Potion",
-      "description": "<p>You gain a +1 bonus to your Knowledge until your next rest.</p>"
+      "name": "Potion de sagesse majeure",
+      "description": "<p>Vous gagnez un bonus de +1 à votre Connaissance jusqu’à votre prochain repos.</p>"
     },
     "Mirror of Marigold": {
-      "name": "Mirror of Marigold",
-      "description": "<p>When you take damage, you can spend a Hope to negate that damage, after which the mirror shatters.</p>"
+      "name": "Miroir de Marigold",
+      "description": "<p>Lorsque vous subissez des dégâts, vous pouvez dépenser un Espoir pour annuler ces dégâts, après quoi le miroir se brise.</p>"
     },
     "Homet’s Secret Potion": {
-      "name": "Homet’s Secret Potion",
-      "description": "<p>After drinking this potion, the next successful attack you make critically succeeds.</p>"
+      "name": "Potion secrète de Homet",
+      "description": "<p>Après avoir bu cette potion, la prochaine attaque réussie que vous portez est un coup critique automatique.</p>"
     },
     "Armor Stitcher": {
-      "name": "Armor Stitcher",
-      "description": "<p>You can use this stitcher to spend any number of Hope and clear that many Armor Slots.</p>"
+      "name": "Ravaudage d’armure",
+      "description": "<p>Vous pouvez utiliser ce ravaudage pour dépenser autant d’Espoirs que vous le souhaitez et récupérer autant d’emplacements d’armure.</p>"
     },
     "Vial of Moondrip": {
-      "name": "Vial of Moondrip",
-      "description": "<p>When you drink the contents of this vial, you can see in total darkness until your next rest.</p>"
+      "name": "Fiole de larmes de lune",
+      "description": "<p>Lorsque vous buvez le contenu de cette fiole, vous pouvez voir dans l’obscurité totale jusqu’à votre prochain repos.</p>"
     },
     "Sleeping Sap": {
-      "name": "Sleeping Sap",
-      "description": "<p>You can drink this potion to fall asleep for a full night’s rest. You clear all Stress upon waking.</p>"
+      "name": "Sève soporifique",
+      "description": "<p>Vous pouvez boire cette potion pour vous endormir comme pour un repos nocturne complet. Vous récupérez tout votre Stress à votre réveil.</p>"
     },
     "Mythic Dust": {
-      "name": "Mythic Dust",
-      "description": "<p>You can apply this dust to a weapon that deals magic damage to add a d12 to your next damage roll with that weapon.</p>"
+      "name": "Poussière mythique",
+      "description": "<p>Vous pouvez appliquer cette poussière à une arme qui inflige des dégâts magiques pour ajouter 1d12 à votre prochain jet de dégâts avec cette arme.</p>"
     },
     "Enlighten Potion": {
-      "name": "Enlighten Potion",
-      "description": "<p>You gain a +1 bonus to your next Knowledge Roll.</p>"
+      "name": "Potion de sagesse",
+      "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet de Connaissance.</p>"
     },
     "Feast of Xuria": {
-      "name": "Feast of Xuria",
-      "description": "<p>You can eat this meal to clear all HP and Stress and gain 1d4 Hope.</p>"
+      "name": "Festin de Xuria",
+      "description": "<p>Vous pouvez manger ce repas pour récupérer tous vos Points de Vie et tout votre Stress, et gagner 1d4 Espoirs.</p>"
     },
     "Minor Stamina Potion": {
       "name": "Potion d’endurance mineure",
-      "description": "<p>Enlève 1d4 Stress.</p>"
+      "description": "<p>Récupérez 1d4 Stress.</p>"
     },
     "Jumping Root": {
-      "name": "Jumping Root",
-      "description": "<p>Eat this root to leap up to Far range once without needing to roll.</p>"
+      "name": "Racine bondissante",
+      "description": "<p>Mangez cette racine pour bondir jusqu’à portée Longue une fois sans avoir à lancer de dé.</p>"
     },
     "Major Health Potion": {
-      "name": "Major Health Potion",
-      "description": "<p>Clear 1d4+2 HP.</p>"
+      "name": "Potion de soin majeure",
+      "description": "<p>Récupérez 1d4+2 Points de Vie.</p>"
     },
     "Acidpaste": {
-      "name": "Acidpaste",
-      "description": "<p>This paste eats away walls and other surfaces in bright flashes.</p>"
+      "name": "Pâte acide",
+      "description": "<p>Cette pâte ronge les murs et autres surfaces en émettant des éclairs lumineux.</p>"
     },
     "Snap Powder": {
-      "name": "Snap Powder",
-      "description": "<p>Mark a Stress and clear a HP.</p>"
+      "name": "Poudre claquante",
+      "description": "<p>Cochez un Stress et récupérez 1 Point de Vie.</p>"
     },
     "Potion of Stability": {
-      "name": "Potion of Stability",
-      "description": "<p>You can drink this potion to choose one additional downtime move.</p>"
+      "name": "Potion de stabilité",
+      "description": "<p>Vous pouvez boire cette potion pour choisir un Acte de repos supplémentaire.</p>"
     },
     "Blinding Orb": {
-      "name": "Blinding Orb",
-      "description": "<p>You can activate this orb to create a flash of bright light. All targets within Close range become Vulnerable until they mark HP.</p><p>@Template[type:emanation|range:c]</p>"
+      "name": "Orbe aveuglant",
+      "description": "<p>Vous pouvez activer cet orbe pour créer un éclair de lumière vive. Toutes les cibles à portée Courte deviennent Vulnérables jusqu’à ce qu’elles cochent des Points de Vie.</p><p>@Template[type:emanation|range:c]</p>"
     },
     "Dripfang Poison": {
-      "name": "Dripfang Poison",
-      "description": "<p>A creature who consumes this poison takes 8d10 direct magic damage.</p>"
+      "name": "Poison de croc-goutte",
+      "description": "<p>Une créature qui consomme ce poison subit 8d10 dégâts magiques directs.</p>"
     },
     "Control Potion": {
-      "name": "Control Potion",
-      "description": "<p>You gain a +1 bonus to your next Finesse Roll.</p>"
+      "name": "Potion de contrôle",
+      "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet de Finesse.</p>"
     },
     "Circle of the Void": {
-      "name": "Circle of the Void",
-      "description": "<p>Mark a Stress to create a void that extends up to Far range. No magic can be cast inside the void, and creatures within the void are immune to magic damage.</p>"
+      "name": "Cercle du Vide",
+      "description": "<p>Cochez un Stress pour créer un vide qui s’étend jusqu’à portée Longue. Aucune magie ne peut être lancée à l’intérieur et les créatures qui s’y trouvent sont immunisées contre les dégâts magiques.</p>"
     },
     "Morphing Clay": {
-      "name": "Morphing Clay",
-      "description": "<p>You can spend a Hope to use this clay, altering your face enough to make you unrecognizable until your next rest.</p>"
+      "name": "Argile métamorphe",
+      "description": "<p>Vous pouvez dépenser un Espoir pour utiliser cette argile, modifiant votre visage au point de devenir méconnaissable jusqu’à votre prochain repos.</p>"
     },
     "Growing Potion": {
-      "name": "Growing Potion",
-      "description": "<p>You can drink this potion to double your size until you choose to drop this form or your next rest. While in this form, you have a +2 bonus to Strength and a +1 bonus to your Proficiency.</p>"
+      "name": "Potion de croissance",
+      "description": "<p>Vous pouvez boire cette potion pour doubler votre taille jusqu’à ce que vous choisissiez d’abandonner cette forme ou jusqu’à votre prochain repos. Sous cette forme, vous gagnez un bonus de +2 en Force et un bonus de +1 à votre Maîtrise.</p>"
     },
     "Stamina Potion": {
-      "name": "Stamina Potion",
-      "description": "<p>Clear 1d4+1 Stress.</p>"
+      "name": "Potion d’endurance",
+      "description": "<p>Récupérez 1d4+1 Stress.</p>"
     },
     "Varik Leaves": {
-      "name": "Varik Leaves",
-      "description": "<p>You can eat these paired leaves to immediately gain 2 Hope.</p>"
+      "name": "Feuilles de Varik",
+      "description": "<p>Vous pouvez manger ces feuilles jumelles pour gagner immédiatement 2 Espoirs.</p>"
     },
     "Sun Tree Sap": {
-      "name": "Sun Tree Sap",
-      "description": "<p>Consume this sap to roll a [[/r d6]]. On a result of 5–6, clear 2 HP. On a result of 2–4, clear 3 Stress. On a result of 1, see through the veil of death and return changed, gaining one scar.</p>"
+      "name": "Sève de l’Arbre-Soleil",
+      "description": "<p>Consommez cette sève et lancez [[/r d6]]. Sur un résultat de 5–6, récupérez 2 Points de Vie. Sur 2–4, récupérez 3 Stress. Sur 1, vous percevez le voile de la mort et revenez changé, gagnant une cicatrice.</p>"
     },
     "Stride Potion": {
-      "name": "Stride Potion",
-      "description": "<p>You gain a +1 bonus to your next Agility Roll.</p>"
+      "name": "Potion de foulée",
+      "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet d’Agilité.</p>"
     },
     "Unstable Arcane Shard": {
-      "name": "Unstable Arcane Shard",
-      "description": "<p>You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 1d20 magic damage.</p>"
+      "name": "Éclat arcanique instable",
+      "description": "<p>Vous pouvez effectuer un Jet de Finesse pour lancer cet éclat sur un groupe d’adversaires à portée Longue. Les cibles contre lesquelles vous réussissez subissent 1d20 dégâts magiques.</p>"
     },
     "Major Bolster Potion": {
-      "name": "Major Bolster Potion",
-      "description": "<p>You gain a +1 bonus to your Strength until your next rest.</p>"
+      "name": "Potion de renforcement majeure",
+      "description": "<p>Vous gagnez un bonus de +1 à votre Force jusqu’à votre prochain repos.</p>"
     },
     "Wingsprout": {
-      "name": "Wingsprout",
-      "description": "<p>You gain magic wings that allow you to fly for a number of minutes equal to your level.</p>"
+      "name": "Pousse-ailes",
+      "description": "<p>Vous gagnez des ailes magiques qui vous permettent de voler pendant un nombre de minutes égal à votre niveau.</p>"
     },
     "Knowledge Stone": {
-      "name": "Knowledge Stone",
-      "description": "<p>If you die while holding this stone, an ally can take a card from your loadout to place in their loadout or vault. After they take this knowledge, the stone crumbles.</p>"
+      "name": "Pierre de savoir",
+      "description": "<p>Si vous mourez en tenant cette pierre, un allié peut prendre une carte de votre Main pour la placer dans sa Main ou dans son Caveau. Après cela, la pierre se réduit en poussière.</p>"
     },
     "Improved Arcane Shard": {
-      "name": "Improved Arcane Shard",
-      "description": "<p>You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 2d20 magic damage.</p>"
+      "name": "Éclat arcanique amélioré",
+      "description": "<p>Vous pouvez effectuer un Jet de Finesse pour lancer cet éclat sur un groupe d’adversaires à portée Longue. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts magiques.</p>"
     },
     "Blood of the Yorgi": {
-      "name": "Blood of the Yorgi",
-      "description": "<p>You can drink this blood to disappear from where you are and immediately reappear at a point you can see within Very Far range.</p>"
+      "name": "Sang du Yorgi",
+      "description": "<p>Vous pouvez boire ce sang pour disparaître à l’endroit où vous êtes et réapparaître immédiatement à un point que vous voyez à portée Très longue.</p>"
     },
     "Ogre Musk": {
-      "name": "Ogre Musk",
-      "description": "<p>You can use this musk to prevent anyone from tracking you by mundane or magical means until your next rest.</p>"
+      "name": "Musc d’ogre",
+      "description": "<p>Vous pouvez utiliser ce musc pour empêcher quiconque de vous traquer par des moyens ordinaires ou magiques jusqu’à votre prochain repos.</p>"
     },
     "Redthorn Saliva": {
-      "name": "Redthorn Saliva",
-      "description": "<p>You can apply this saliva to a weapon that deals physical damage to add a d12 to your next damage roll with that weapon.</p>"
+      "name": "Salive d’épine-rouge",
+      "description": "<p>Vous pouvez appliquer cette salive à une arme qui inflige des dégâts physiques pour ajouter 1d12 à votre prochain jet de dégâts avec cette arme.</p>"
     },
     "Minor Health Potion": {
       "name": "Potion de santé mineure",
-      "description": "<p>Rend 1d4 PV.</p>"
+      "description": "<p>Récupérez 1d4 Points de Vie.</p>"
     },
     "Dragonbloom Tea": {
-      "name": "Dragonbloom Tea",
-      "description": "<p>You can drink this tea to unleash a fiery breath attack. Make an Instinct Roll against all adversaries in front of you within Close range. Targets you succeed against take d20 physical damage using your Proficiency.</p>"
+      "name": "Thé de fleur-dragon",
+      "description": "<p>Vous pouvez boire ce thé pour libérer une attaque de souffle enflammé. Effectuez un Jet d’Instinct contre tous les adversaires devant vous à portée Courte. Les cibles contre lesquelles vous réussissez subissent 1d20 dégâts physiques en utilisant votre Maîtrise.</p>"
     },
     "Death Tea": {
-      "name": "Death Tea",
-      "description": "<p>After you drink this tea, you instantly kill your target when you critically succeed on an attack. If you don’t critically succeed on an attack before your next long rest, you die.</p>"
+      "name": "Thé mortel",
+      "description": "<p>Après avoir bu ce thé, vous tuez instantanément votre cible lorsque vous obtenez un coup critique sur une attaque. Si vous n’obtenez aucun coup critique avant votre prochain repos long, vous mourez.</p>"
     },
     "Stardrop": {
-      "name": "Stardrop",
-      "description": "<p>You can use this stardrop to summon a hailstorm of comets that deals 8d20 physical damage to all targets within Very Far range.</p><p>@Template[type:emanation|range:vf]</p>"
+      "name": "Goutte d’étoile",
+      "description": "<p>Vous pouvez utiliser cette goutte d’étoile pour invoquer une pluie de comètes infligeant 8d20 dégâts physiques à toutes les cibles à portée Très longue.</p><p>@Template[type:emanation|range:vf]</p>"
     },
     "Replication Parchment": {
-      "name": "Replication Parchment",
-      "description": "<p>By touching this piece of parchment to another, you can perfectly copy the second parchment’s contents. Once used, this parchment becomes mundane paper.</p>"
+      "name": "Parchemin de réplication",
+      "description": "<p>En touchant ce parchemin avec un autre, vous pouvez copier parfaitement son contenu. Une fois utilisé, ce parchemin devient un papier ordinaire.</p>"
     },
     "Major Stride Potion": {
-      "name": "Major Stride Potion",
-      "description": "<p>You gain a +1 bonus to your Agility until your next rest.</p>"
+      "name": "Potion de foulée majeure",
+      "description": "<p>Vous gagnez un bonus de +1 à votre Agilité jusqu’à votre prochain repos.</p>"
     },
     "Jar of Lost Voices": {
-      "name": "Jar of Lost Voices",
-      "description": "<p>You can open this jar to release a deafening echo of voices for a number of minutes equal to your Instinct. Creatures within Far range unprepared for the sound take 6d8 magic damage.</p><p>@Template[type:emanation|range:f]</p>"
+      "name": "Jarres des voix perdues",
+      "description": "<p>Vous pouvez ouvrir cette jarre pour libérer un écho assourdissant pendant un nombre de minutes égal à votre Instinct. Les créatures à portée Longue non préparées au son subissent 6d8 dégâts magiques.</p><p>@Template[type:emanation|range:f]</p>"
     }
   }
 }

@@ -97,19 +97,3 @@ Hooks.on('ready', async () => {
     game.settings.set('daggerheart-fr-foundryborne', 'startup', true);
   }
 });
-/*
-* TOKEN SHAPE
-
-Hooks.once("init", () => {
-  Token.prototype.getShape = function () {
-    const { width, height } = this.document.getSize();
-    if (width === height) {
-      const radius = width / 2;
-      return new PIXI.Circle(radius, radius, radius);
-    }
-    const radiusX = width / 2;
-    const radiusY = height / 2;
-    return new PIXI.Ellipse(radiusX, radiusY, radiusX, radiusY);
-  };
-});
-*/

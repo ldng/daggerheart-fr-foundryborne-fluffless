@@ -32,7 +32,7 @@
       "description": ""
     },
     "Bare Bones": {
-    "name": "Sans Armure",
+    "name": "Sans armure",
       "description": "<p></p><p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d'armure, vous disposez d'un score d'armure de base de 3 + votre force et utilisez les seuils de dégâts de base suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>"
     },
     "Improved Chainmail Armor": {
