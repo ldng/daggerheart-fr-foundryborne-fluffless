@@ -60,7 +60,7 @@ release_build:
            --upload-file module.zip \
            "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/module-release/${CI_COMMIT_TAG}/module.zip"
 
-      curl --header "PRIVATE-TOKEN: $CI_JOB_TOKEN" \
+      curl --header "Authorization: Bearer $CI_JOB_TOKEN" \
            --header "Content-Type: application/json" \
            --request PUT \
            --data '{
