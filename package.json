@@ -14,14 +14,15 @@
   "engines": {
     "bun": "1.2.x"
   },
+  "license": "AGPL-3.0",
+  "private": true,
   "scripts": {
     "dev:js": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne.mjs --sourcemap=linked --watch ./module/scripts/module.mjs",
-    "dev:css": "bun build --outdir=./module --external=* --entry-naming=daggerheart-fr-foundryborne.css --watch ./module/css/module.css",
+    "dev:css": "bun build --outdir=./module --external=./assets/* --entry-naming=daggerheart-fr-foundryborne.css --watch ./module/css/module.css",
     "dev": "concurrently -k -n 'MJS,CSS' -c 'yellow,blue' 'bun run dev:js' 'bun run dev:css'",
     "prod:js": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne.mjs ./module/scripts/module.mjs",
     "prod:css": "bun build --outdir=./module --external=* --entry-naming=daggerheart-fr-foundryborne.css ./module/css/module.css",
     "prod": "bun run prod:js && bun run prod:css"
   },
-  "type": "module",
-  "private": true
+  "type": "module"
 }

@@ -1,0 +1,14 @@
+/* -------------------------------------------- */
+/*  Foundry Sidebar
+/* -------------------------------------------- */
+
+/*  Directories  */
+.directory .directory-item.document,
+.compendium-sidebar .compendium {
+  height: 49px;
+}
+
+/*  Compendiums  */
+.compendium-sidebar .compendium .compendium-banner {
+  height: 82%;
+}

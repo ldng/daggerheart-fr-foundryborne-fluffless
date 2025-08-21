@@ -1,22 +1,61 @@
-image: python:3-alpine
+# Module Release Pipeline for GitLab CI/CD
 
-before_script:
-  - apk update
-  - apk add zip
+# Global variables
+variables:
+  LATEST_MANIFEST_URL: "${CI_PROJECT_URL}/-/releases/permalink/latest/downloads/module.json"
+  RELEASE_DOWNLOAD_URL: "${CI_PROJECT_URL}/-/releases/${CI_COMMIT_TAG}/downloads/module.zip"
 
+# Pipeline triggered only when creating a release
+workflow:
+  rules:
+    - if: $CI_COMMIT_TAG
+
+# Pipeline stages
 stages:
-  - build
+  - release
 
-build:
-  stage: build
+# Release job
+release_build:
+  stage: release
+  image: ubuntu:latest
+
+  # Install Bun, jq and sponge
+  before_script:
+    # Install necessary tools + Bun
+    - apt-get update -qq && apt-get install -y -qq jq moreutils
+    - curl -fsSL https://bun.sh/install | bash
+    - export PATH="$HOME/.bun/bin:$PATH"
+
   script:
-    - zip daggerheart-fr-foundryborne.zip -r module -x ".*"
-  artifacts:
-    expire_in: never
-    name: daggerheart-fr-foundryborne
-    when: on_success
-    paths:
-      - daggerheart-fr-foundryborne.zip
-  when: on_success
-  only:
-    - tags
+    # Install projet dependencies and build
+    - bun install
+    - bun run prod
+
+    # Modify manifest with release-specific values
+    - |
+      jq --arg version "$CI_COMMIT_TAG" \
+         --arg manifest "$LATEST_MANIFEST_URL" \
+         --arg download "$RELEASE_DOWNLOAD_URL" \
+         '.version = $version | .manifest = $manifest | .download = $download' \
+         module.json | sponge module.json
+
+    # Create module.zip archive
+    - |
+      zip --recurse-paths ./module.zip \
+        LICENSE \
+        module/module.json \
+        module/daggerheart-fr-foundryborne.mjs \
+        module/daggerheart-fr-foundryborne.css \
+        module/assets/ \
+        module/compendium/ \
+        module/lang/
+
+    # Upload files to the release
+    - |
+      curl --header "JOB-TOKEN: $CI_JOB_TOKEN" \
+           --upload-file module.json \
+           "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/module-release/${CI_COMMIT_TAG}/module.json"
+
+      curl --header "JOB-TOKEN: $CI_JOB_TOKEN" \
+           --upload-file module.zip \
+           "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/module-release/${CI_COMMIT_TAG}/module.zip"

@@ -1,3 +1,11 @@
+/* ------------------------------------------------------ */
+/* Daggerheart DRS - Français - non officiel
+/* Author: Sasmira
+/* Discord: sasmira
+/* Software License: AGPL-3.0
+/* Repository: https://gitlab.com/sasmira/daggerheart-fr-foundryborne
+/* ------------------------------------------------------ */
+
 import { MODULE_ID, SETTINGS } from "./constants.mjs";
 import { registerSettings } from "./settings.mjs";
 

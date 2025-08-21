@@ -1,7 +1,7 @@
 # Project related
-# module/daggerheart-fr-foundryborne.mjs
-# module/daggerheart-fr-foundryborne.mjs.map
-# module/daggerheart-fr-foundryborne.css
+module/daggerheart-fr-foundryborne.css
+module/daggerheart-fr-foundryborne.mjs.map
+module/daggerheart-fr-foundryborne.css
 
 # Node Modules
 node_modules/
