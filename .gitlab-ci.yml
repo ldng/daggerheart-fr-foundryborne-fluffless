@@ -66,12 +66,14 @@ release_build:
       echo "=== Upload module.json ==="
       curl -v --fail --show-error \
             --header "JOB-TOKEN: $CI_JOB_TOKEN" \
+            --header "Content-Type: application/json" \
             --upload-file module/module.json \
             "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release-${CI_COMMIT_TAG}/module.json"
 
       echo "=== Upload module.zip ==="
       curl -v --fail --show-error \
             --header "JOB-TOKEN: $CI_JOB_TOKEN" \
+            --header "Content-Type: application/zip" \
             --upload-file module.zip \
             "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/release-${CI_COMMIT_TAG}/module.zip"
 
