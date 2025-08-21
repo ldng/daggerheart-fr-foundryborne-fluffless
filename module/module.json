@@ -46,20 +46,6 @@
       "loop": false
     }
   ],
-  "packs": [
-    {
-      "name": "foundryborne-daggerheart",
-      "label": "Kit de démarrage",
-      "banner": "./modules/daggerheart-fr-foundryborne/assets/artwork/dh-compendium-banner.webp",
-      "path": "packs/foundryborne-daggerheart",
-      "type": "Adventure",
-      "system": "daggerheart",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    }
-  ],
   "flags": {
     "hotReload": {
       "extensions": ["css", "json"],
