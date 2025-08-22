@@ -74,7 +74,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "49cIxZRFiAM6jDva": {
-    "name": "Hallucinatory Breath",
+    "name": "Souffle hallucinatoire",
     "description": "<p>Countdown (Loop 1d6). When the Flickerfly takes damage for the first time, activate the countdown. When it triggers, the Flickerfly breathes hallucinatory gas on all targets in front of them up to Far range. Targets must make an Instinct Reaction Roll or be tormented by fearful hallucinations. Targets whose fears are known to the Flickerfl y have disadvantage on this roll. Targets who fail lose 2 Hope and take <strong>3d8+3</strong> direct magic damage.</p><p>@Template[type:inFront|range:f]</p>",
     "actions": {
       "YOyKyKGTUEWkMmJe": {
@@ -94,12 +94,12 @@ export const translatedEnvironmentItems = {
     }
   },
   "2yREz60uPY80tAa4": {
-    "name": "Minion (6)",
+    "name": "Sbire (6)",
     "description": "<p>The Assassin is defeated when they take any damage. For every 6 damage a PC deals to the Assassin, defeat an additional Minion within range the attack would succeed against.</p>",
     "actions": {}
   },
   "4wT7CmM1DJEPcraF": {
-    "name": "Group Attack",
+    "name": "Attaque de groupe",
     "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Apprentice Assassins within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 4 physical damage each. Combine this damage.</p>",
     "actions": {
       "vgguNWz8vG8aoLXR": {
@@ -119,7 +119,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "4EECsXzHFG0RoIg0": {
-    "name": "Beam Of Decay",
+    "name": "Rayon de décrépitude",
     "description": "<p><strong>Mark 2 Stress</strong> to cause all targets within Far range to make a Strength Reaction Roll. Targets who fail take <strong>2d20+12</strong> magic damage and you gain a Fear. Targets who succeed take half damage. A target who marks 2 or more HP must also <strong>mark 2 Stress</strong> and becomes <em>Vulnerable</em> until they roll with Hope.</p><p>@Template[type:emanation|range:f]</p>",
     "actions": {
       "vaXLESD4sRkQ3Ahn": {
@@ -272,7 +272,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "3bPURmuwQs06fThQ": {
-    "name": "Shocking Gas",
+    "name": "Gaz foudroyant",
     "description": "<p>The Box sprays out a silver gas sparking with lightning. All targets within Close range must succeed on a Finesse Reaction Roll or mark 3 Stress. </p><p>@Template[type:emanation|range:c]</p>",
     "actions": {
       "ky4OMl558J5wCbDp": {
@@ -322,7 +322,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "2fXzhh2qil8dw3vw": {
-    "name": "Overwhelming Force",
+    "name": "Force écrasante",
     "description": "<p>Targets who mark HP from the Bear’s standard attack are knocked back to Very Close range.</p>",
     "actions": {}
   },
@@ -337,7 +337,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "4hJbq9WCwJn78frt": {
-    "name": "Momentum",
+    "name": "Élan",
     "description": "<p>When the Bear makes a successful attack against a PC, you gain a Fear.</p>",
     "actions": {}
   },
@@ -352,7 +352,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "9gizFt9ovKL05DXu": {
-    "name": "Detain",
+    "name": "Détenir",
     "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>mark a Stress</strong> to Restrain the target until they break free with a successful attack, Finesse Roll, or Strength Roll.</p>",
     "actions": {
       "TK5R00afB1RIA6gp": {
@@ -377,7 +377,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "69reUZ5tv3splqyO": {
-    "name": "Rip and Tear",
+    "name": "Déchirer et lacérer",
     "description": "<p>When the Zombies makes a successful standard attack, you can <strong>mark a Stress</strong> to temporarily Restrain the target and force them to mark 2 Stress.</p>",
     "actions": {
       "xV1z3dk9c7jIkk7v": {
@@ -481,7 +481,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "93m085bEaKFzvEWT": {
-    "name": "Trample",
+    "name": "Piétinement",
     "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets in the Construct’s path when they move. Targets the Construct succeeds against take <strong>1d8</strong> physical damage.</p>",
     "actions": {
       "OswphW4Z1B5oa4ts": {
@@ -616,7 +616,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "0DSCzAFXy0hV4afJ": {
-    "name": "Ground Slam",
+    "name": "Coup écrasant au sol",
     "description": "<p>Slam the ground, knocking all targets within Very Close range back to Far range. Each target knocked back this way must mark a Stress.</p><p>@Template[type:emanation|range:vc]</p>",
     "actions": {
       "55hCZsJQhJNcZ0lX": {
@@ -651,7 +651,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "2ESeh4tPhr6DI5ty": {
-    "name": "Depths of Despair",
+    "name": "Profondeurs du désespoir",
     "description": "<p>The Demon deals double damage to PCs with 0 Hope.</p>",
     "actions": {}
   },
@@ -676,7 +676,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "7qjx1c4C1fUfvXnu": {
-    "name": "Momentum",
+    "name": "Élan",
     "description": "<p>When the Demon makes a successful attack against a PC, you gain a Fear.</p>",
     "actions": {}
   },
@@ -711,7 +711,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "6BKWOTuxQWJd5RP5": {
-    "name": "The Root of Villainy",
+    "name": "Racine de la vilenie",
     "description": "<p><strong>Spend a Fear</strong> to spotlight two other Demons within Far range.</p>",
     "actions": {
       "ozGST8UY2MJnrd3w": {
@@ -751,7 +751,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "589tCxFc8KZ3rdzP": {
-    "name": "What's Yours Is Mine",
+    "name": "Ce qui est à vous est à moi",
     "description": "<p>When a PC takes Severe damage within Very Close range of the Demon, you can <strong>spend a Fear</strong> to cause the target to make a Finesse Reaction Roll. On a failure, the Demon seizes one item or consumable of their choice from the target’s inventory.</p><p>@Template[type:emanation|range:vc]</p>",
     "actions": {
       "3cGZ2CofM9HUlELH": {
@@ -786,7 +786,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "2F75BO0xEU8Zlj7T": {
-    "name": "Blood and Souls",
+    "name": "Sang et âmes",
     "description": "<p>Countdown (Loop 6). Activate the first time an attack is made within sight of the Demon. It ticks down when a PC takes a violent action. When it triggers, summon [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Minor Demons}, who appear at Close range.</p>",
     "actions": {}
   },
@@ -806,7 +806,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "3mOBJE5c3cP2cGP1": {
-    "name": "Momentum",
+    "name": "Élan",
     "description": "<p>When the Pack makes a successful attack against a PC, you gain a Fear.</p>",
     "actions": {}
   },
@@ -846,7 +846,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "85XrqDvLP30YOO43": {
-    "name": "Hobbling Strike",
+    "name": "Frappe handicapante",
     "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Melee range. On a success, deal <strong>3d4+10</strong> direct physical damage and make them <em>Vulnerable</em> until they clear at least 1 HP.</p>",
     "actions": {
       "Tvizq1jEfG8FyfNc": {
@@ -910,7 +910,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "13OraSLq2YjpZqbm": {
-    "name": "Group Attack",
+    "name": "Attaque de groupe",
     "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Elemental Sparks within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 5 physical damage each. Combine this damage.</p>",
     "actions": {
       "vXHZVb0Y7Hqu3uso": {
@@ -945,7 +945,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "1fE6xo8yIOmZkGNE": {
-    "name": "Overwhelm",
+    "name": "Débordement",
     "description": "<p>When a target the Experiment attacks has other adversaries within Very Close range, the Experiment deals double damage.</p>",
     "actions": {}
   },
@@ -1049,7 +1049,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "48tIwFQr64IQ5LaY": {
-    "name": "All-Consuming Rage",
+    "name": "Rage dévorante",
     "description": "<p>Countdown (Decreasing 8). When the Realm-Breaker is in the spotlight for the first time, activate the countdown.</p><p>When it triggers, create a torrent of incarnate rage that rends flesh from bone. All targets within Far range must make a Presence Reaction Roll. Targets who fail take <strong>2d6+10</strong> direct magic damage. Targets who succeed take half damage. For each HP marked from this damage, summon a @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Fallen Shock Troop} within Very Close range of the target who marked that HP. If the countdown ever decreases its maximum value to 0, the Realm-Breaker marks their remaining HP and all targets within Far range must mark all remaining HP and make a death move.</p><p>@Template[type:emanation|range:f]</p>",
     "actions": {
       "58JxEuvnjaAlgs3E": {
@@ -1113,7 +1113,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "55P7ZijSbQeVHCw4": {
-    "name": "Circle of Defilement",
+    "name": "Cercle de profanation",
     "description": "<p>Countdown (1d8). When the Undefeated Champion is in the spotlight for the fi rst time, activate the countdown. When it triggers, activate a magical circle covering an area within Far range of the Champion. A target within that area is Vulnerable until they leave the circle. The circle can be removed by dealing Severe damage to the Undefeated Champion.</p>",
     "actions": {
       "oRenRHpOIjRqYNUG": {
@@ -1147,7 +1147,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "6ZrDjgnWufJohkp1": {
-    "name": "Pinning Strike",
+    "name": "Frappe d'immobilisation",
     "description": "<p>Make a standard attack against a target. On a success, you can <strong>mark a Stress</strong> to pin them to a nearby surface. The pinned target is <em>Restrained</em> until they break free with a successful Finesse or Strength Roll.</p>",
     "actions": {
       "ErwQgU4dwBcmZIBX": {
@@ -1277,7 +1277,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "4ct6XEXiTBFQKvXW": {
-    "name": "Double Strike",
+    "name": "Frappe double",
     "description": "<p><strong>Mark a Stress</strong> to make a standard attack against two targets within Melee range.</p>",
     "actions": {
       "PJbZ4ibLPle9BBRv": {
@@ -1355,7 +1355,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "9SO2ov36lFH2YV0S": {
-    "name": "Crown of Serpents",
+    "name": "Couronne de serpents",
     "description": "<p>Make an attack roll against a target within Melee range using the Gorgon’s protective snakes. On a success, mark a Stress to deal <strong>2d10+4</strong> physical damage and the target must mark a Stress.</p>",
     "actions": {
       "ryfj8eiYYNGJPtBg": {
@@ -1365,7 +1365,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "047o6OtNlUwLG1H1": {
-    "name": "Petrifying Gaze",
+    "name": "Regard pétrifiant",
     "description": "<p>When the Gorgon takes damage from an attack within Close range, you can <strong>spend a Fear</strong> to force the attacker to make an Instinct Reaction Roll. On a failure, they begin to turn to stone, marking a HP and starting a Petrification Countdown (4). This countdown ticks down when the Gorgon is attacked. When it triggers, the target must make a death move. If the Gorgon is defeated, all petrification countdowns end.</p>",
     "actions": {
       "ySkX0wOpEFqtgeD9": {
@@ -1495,12 +1495,12 @@ export const translatedEnvironmentItems = {
     }
   },
   "3QmaqgI6imRUvb7M": {
-    "name": "Minion (13)",
+    "name": "Sbire (13)",
     "description": "<p>The Soldier is defeated when they take any damage. For every 13 damage a PC deals to the Soldier, defeat an additional Minion within range the attack would succeed against.</p>",
     "actions": {}
   },
   "6CvDtMEazJ35y2AA": {
-    "name": "Divine Flight",
+    "name": "Vol divin",
     "description": "<p>While the Soldier is flying, <strong>spend a Fear</strong> to move up to Far range instead of Close range before taking an action.</p>",
     "actions": {
       "aCRmnQ5n7FrbQykj": {
@@ -1565,7 +1565,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "1RfqKn7gYbWbSl0A": {
-    "name": "Look into My Eyes",
+    "name": "Regardez-moi dans les yeux",
     "description": "<p>A creature who moves into Melee range of the Vampire must make an Instinct Reaction Roll. On a failure, you gain <strong>[[/r 1d4]]</strong> Fear.</p>",
     "actions": {
       "lOgkZTR1hybc6bnJ": {
@@ -1595,7 +1595,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "6FsQf339qGHnz3ZF": {
-    "name": "Lifesuck",
+    "name": "Aspiration vitale",
     "description": "<p>When the Vampire is spotlighted, roll a <strong>d8</strong>. On a result of 6 or higher, all targets within Very Close range must mark a HP.</p><p>@Template[type:emanation|range:vc]</p>",
     "actions": {
       "DA8qT2omBcG4oryX": {
@@ -1610,7 +1610,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "2AB3ouMpy2wWnGQm": {
-    "name": "Divine Flight",
+    "name": "Vol divin",
     "description": "<p>While the Seraph is flying, <strong>spend a Fear</strong> to move up to Far range instead of Close range before taking an action.</p>",
     "actions": {
       "ZgspQLiGhuKURA1T": {
@@ -1640,7 +1640,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "9LpLXpQBfQryJA60": {
-    "name": "We Are One",
+    "name": "Nous ne faisons qu’un",
     "description": "<p>Once per scene, <strong>spend a Fear</strong> to spotlight all other adversaries within Far range. Attacks they make while spotlighted in this way deal half damage.</p>",
     "actions": {
       "j6DmU9dtob5QStxY": {
@@ -1725,7 +1725,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "5VPb3OJDv6Q5150r": {
-    "name": "Climber",
+    "name": "Grimpeur",
     "description": "<p>The Bandit climbs just as easily as they run.</p>",
     "actions": {}
   },
@@ -1780,7 +1780,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "1k5TmQIAunM7Bv32": {
-    "name": "Group Attack",
+    "name": "Attaque de groupe",
     "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Jagged Knife Lackeys within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 2 physical damage each. Combine this damage.</p>",
     "actions": {
       "aoQDb2m32NDxE6ZP": {
@@ -1850,7 +1850,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "6SnqNCeSEY7Q2tSI": {
-    "name": "Relentless (3)",
+    "name": "Implacable (3)",
     "description": "<p>The Flickerfly can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
     "actions": {}
   },
@@ -1915,7 +1915,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "1YxbPc8C0X64w1JN": {
-    "name": "Relentless (3)",
+    "name": "Implacable (3)",
     "description": "<p>The Kraken can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
     "actions": {}
   },
@@ -2000,7 +2000,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "3Fwj28UxUcdMifoi": {
-    "name": "Preferential Treatment",
+    "name": "Traitement préférentiel",
     "description": "<p>A PC who succeeds on a Presence Roll against the Merchant gains a discount on purchases. A PC who fails on a Presence Roll against the Merchant must pay more and has disadvantage on future Presence Rolls against the Merchant.</p>",
     "actions": {}
   },
@@ -2015,7 +2015,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "7dxToUpxOyISXXde": {
-    "name": "Everyone Has a Price",
+    "name": "Chacun a son prix",
     "description": "<p><strong>Spend a Fear</strong> to offer a target a dangerous bargain for something they want or need. If used on a PC, they must make a Presence Reaction Roll (17). On a failure, they must mark 2 Stress or take the deal.</p>",
     "actions": {
       "T7N9rDCaB5VOm6AY": {
@@ -2035,7 +2035,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "4Rw5KC5klRseiLvn": {
-    "name": "Arcane Form",
+    "name": "Forme arcanique",
     "description": "<p>The Elemental is resistant to magic damage.</p>",
     "actions": {}
   },
@@ -2070,7 +2070,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "4xoydX3YwsLujuaI": {
-    "name": "Relentless (2)",
+    "name": "Implacable (2)",
     "description": "<p>The Demon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
     "actions": {}
   },
@@ -2115,7 +2115,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "7AXE86WNd68OySkD": {
-    "name": "Scorched Earth",
+    "name": "Terre brûlée",
     "description": "<p><strong>Mark a Stress</strong> to choose a point within Far range. The ground within Very Close range of that point immediately bursts into fl ames. All creatures within this area must make an Agility Reaction Roll. Targets who fail take <strong>2d8</strong> magic damage from the fl ames. Targets who succeed take half damage.</p><p>@Template[type:circle|range:vc]</p>",
     "actions": {
       "x1VCkfcSYiPyg8fk": {
@@ -2135,7 +2135,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "3u6wvKPJAS2v5nWV": {
-    "name": "Consume Kindling",
+    "name": "Consumer le petit bois",
     "description": "<p>Three times per scene, when the Elemental moves onto objects that are highly flammable, consume them to clear a HP or a Stress.</p>",
     "actions": {
       "CTWSVVisdgJgF7pd": {
@@ -2208,7 +2208,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "9K7C1PR4Q6QrUjjb": {
-    "name": "Crownsguard",
+    "name": "Garde royale",
     "description": "<p>Once per scene, <strong>mark a Stress</strong> to summon six Tier 3 Minions, who appear at Close range to enforce the Monarch’s will.</p>",
     "actions": {
       "OJyqqCi0npye34y2": {
@@ -2248,7 +2248,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "5AQTqW1GDidHfU3a": {
-    "name": "Inevitable Death",
+    "name": "Mort inévitable",
     "description": "<p><strong>Mark a Stress</strong> to spotlight <strong>1d4</strong> allies. Attacks they make while spotlighted in this way deal half damage.</p>",
     "actions": {
       "wxOfNoEogH1EU0Jb": {
@@ -2282,7 +2282,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "8xbzF3kIC6vPF9ya": {
-    "name": "Walls Closing In",
+    "name": "Murs qui se referment",
     "description": "<p>When a creature rolls a failure while within Very Far range of the Oracle, they must mark a Stress.</p>",
     "actions": {
       "u9iEsvV5ktvOxNp5": {
@@ -2382,12 +2382,12 @@ export const translatedEnvironmentItems = {
     }
   },
   "1jaA64hZ2OMdSPYK": {
-    "name": "Minion (13)",
+    "name": "Sbire (13)",
     "description": "<p>The Thrall is defeated when they take any damage. For every 13 damage a PC deals to the Thrall, defeat an additional Minion within range the attack would succeed against.</p>",
     "actions": {}
   },
   "7DWNmxZvp1Fm3aq3": {
-    "name": "Group Attack",
+    "name": "Attaque de groupe",
     "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Outer Realm Thralls within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 11 physical damage each. Combine this damage.</p>",
     "actions": {
       "tvQetauskZoHDR5y": {
@@ -2402,7 +2402,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "0fn7rVLwBnyCyvTA": {
-    "name": "Flailing Limbs",
+    "name": "Membres agités",
     "description": "<p>When the Zombie makes a standard attack, they can attack all targets within Very Close range.</p><p>@Template[type:emanation|range:vc]</p>",
     "actions": {}
   },
@@ -2437,7 +2437,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "0viJMAsPBNLq2azj": {
-    "name": "Fearsome Presence",
+    "name": "Présence redoutable",
     "description": "<p>PCs can’t spend Hope to use features against the Zombie.</p>",
     "actions": {}
   },
@@ -2651,7 +2651,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "4L7aM9NDLbjvuwI3": {
-    "name": "Summoning Ritual",
+    "name": "Rituel d’invocation",
     "description": "<p>Countdown (6). When the Secret-Keeper is in the spotlight for the first time, activate the countdown. When they mark HP, tick down this countdown by the number of HP marked. When it triggers, summon a @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Minor Demon} who appears at Close range.</p>",
     "actions": {
       "PrShdg9N3MfeZaJc": {
@@ -2755,12 +2755,12 @@ export const translatedEnvironmentItems = {
     }
   },
   "6mL2FQ9pQdfoDNzG": {
-    "name": "Opportunist",
+    "name": "Opportuniste",
     "description": "<p>When two or more adversaries are within Very Close range of a creature, all damage the Archer deals to that creature is doubled.</p>",
     "actions": {}
   },
   "4w20xpEo6L1fgro3": {
-    "name": "Deadly Shot",
+    "name": "Tir mortel",
     "description": "<p>Make an attack against a Vulnerable target within Far range. On a success, <strong>mark a Stress</strong> to deal <strong>3d4+8</strong> physical damage.</p>",
     "actions": {
       "nKmxl3D7g4p7Zcub": {
@@ -2840,7 +2840,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "0h4IVmCgWXyQngAw": {
-    "name": "Pick Your Target",
+    "name": "Choisissez votre cible",
     "description": "<p><strong>Spend a Fear</strong> to make an attack within Far range against a PC who is within Very Close range of at least two other PCs. On a success, the target takes <strong>2d8+12</strong> physical damage.</p>",
     "actions": {
       "KahJnM94QQfy6oMK": {
@@ -2860,7 +2860,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "7YVe4DfEWMNLXNvu": {
-    "name": "Unending Battle",
+    "name": "Bataille sans fin",
     "description": "<p><strong>Spend 2 Fear</strong> to return up to [[/r 1d4+1]] defeated Spectral allies to the battle at the points where they first appeared (with no marked HP or Stress).</p>",
     "actions": {
       "eHmbN4aPLUuEoDQt": {
@@ -2959,7 +2959,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "3Na2mDfKFB5Hqbqu": {
-    "name": "From Above",
+    "name": "Depuis les hauteurs",
     "description": "<p>When the Knight succeeds on a standard attack from above a target, they deal <strong>3d12+3</strong> physical damage instead of their standard damage.</p>",
     "actions": {
       "PZNJgyomR7MK2xUP": {
@@ -2979,7 +2979,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "1LHHdn4ToSwSznuP": {
-    "name": "Thorny Armor",
+    "name": "Armure épineuse",
     "description": "<p>When the Knight takes damage from an attack within Melee range, you can <strong>mark a Stress</strong> to deal <strong>1d10+5</strong> physical damage to the attacker.</p>",
     "actions": {
       "b5KO7xpWspZS0swK": {
@@ -3004,7 +3004,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "9Z0i0uURfBMVIapJ": {
-    "name": "Avalance Roar",
+    "name": "Rugissement d’avalanche",
     "description": "<p><strong>Spend a Fear</strong> to roar while within a cave and cause a cave-in. All targets within Close range must succeed on an Agility Reaction Roll (14) or take <strong>2d10</strong> physical damage. The rubble can be cleared with a Progress Countdown (8).</p><p>@Template[type:emanation|range:c]</p>",
     "actions": {
       "4UGEEuK9XY8leCBV": {
@@ -3024,7 +3024,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "0O6ckwZE34RBnjpB": {
-    "name": "In Your Face",
+    "name": "En pleine face",
     "description": "<p>All targets within Melee range have disadvantage on attacks against targets other than the Swarm.</p>",
     "actions": {}
   },
@@ -3049,7 +3049,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "1dmKoSnV82sLc8xZ": {
-    "name": "Blend In",
+    "name": "Se fondre dans le décor",
     "description": "<p>When the Soldier makes a successful attack, you can <strong>mark a Stress</strong> to become Hidden until the Soldier’s next attack or a PC succeeds on an Instinct Roll (14) to find them.</p>",
     "actions": {
       "l32BjO9J0jFvD0Zy": {
@@ -3064,7 +3064,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "2HlelvCZA00izcQa": {
-    "name": "Crush",
+    "name": "Écraser",
     "description": "<p><strong>Mark a Stress</strong> to deal <strong>2d6+8</strong> direct physical damage to a target with 3 or more bramble tokens.</p>",
     "actions": {
       "CiA4K6py0eW6eihU": {
@@ -3244,7 +3244,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "8d4bCyFvNq3NymUK": {
-    "name": "Cornered",
+    "name": "Acculé",
     "description": "<p><strong>Mark a Stress</strong> instead of spending a Fear to spotlight the Ashen Tyrant.</p>",
     "actions": {
       "nIBoqkOFWx0vpbnj": {
@@ -3333,7 +3333,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "2mK8kxfp2WBUeBri": {
-    "name": "Volcanic Breath",
+    "name": "Souffle volcanique",
     "description": "<p>When the Molten Scourge takes Major damage, roll a <strong>d10</strong>. On a result of 8 or higher, the Molten Scourge breathes a flow of lava in front of them within Far range. All targets in that area must make an Agility Reaction Roll. Targets who fail take <strong>2d10+4</strong> physical damage, mark <strong>1d4</strong> Stress, and are Vulnerable until they clear a Stress. Targets who succeed take half damage and must mark a Stress.</p><p>@Template[type:inFront|range:f]</p>",
     "actions": {
       "OhrssSQhmciZt1Rm": {
@@ -3347,7 +3347,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "3VdQdUDULZCQPvLZ": {
-    "name": "Lava Splash",
+    "name": "Jaillissement de lave",
     "description": "<p>When the Molten Scourge takes Severe damage from an attack within Very Close range, molten blood gushes from the wound and deals <strong>2d10+4</strong> direct physical damage to the attacker.</p>",
     "actions": {
       "WtrAv8peQ71OBoO1": {
@@ -3377,7 +3377,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "8bMOItTuL7PfAYcJ": {
-    "name": "Avalanche Tail",
+    "name": "Queue d’avalanche",
     "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Close range. Targets the Obsidian Predator succeeds against take <strong>4d6+4</strong> physical damage and are knocked.</p><p>@Template[type:emanation|range:c]</p>",
     "actions": {
       "23y0BoufIgNq62j9": {
@@ -3387,7 +3387,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "5wLxyaWJuUhkx1EX": {
-    "name": "Dive-Bomb",
+    "name": "Piqué foudroyant",
     "description": "<p>If the Obsidian Predator is flying, mark a <strong>Stress</strong> to choose a point within Far range. Move to that point and make an attack against all targets within Very Close range. Targets the Obsidian Predator succeeds against take <strong>2d10+6</strong> physical damage and must mark a Stress and lose a Hope.</p><p>@Template[type:emanation|range:vc]</p>",
     "actions": {
       "OpAT9nxlbgvnhdBg": {
@@ -3397,7 +3397,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "5llfnRwO7mfzDFgT": {
-    "name": "Erupting Rage",
+    "name": "Rage éruptive",
     "description": "<p>When the Obsidian Predator marks their last HP, replace them with the @UUID[Compendium.daggerheart.adversaries.Actor.eArAPuB38CNR0ZIM]{Molten Scourge} and immediately spotlight them.</p>",
     "actions": {}
   },
@@ -3442,7 +3442,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "9cPigHRcUfJC9gD8": {
-    "name": "Warding Sphere",
+    "name": "Sphère protectrice",
     "description": "<p>When the Wizard takes damage from an attack within Close range, deal <strong>2d6</strong> magic damage to the attacker. This reaction can’t be used again until the Wizard refreshes it with their “Refresh Warding Sphere” action.</p>",
     "actions": {
       "2fHrpaZW9toi6nin": {
@@ -3497,7 +3497,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "4f79icB7Dd1xLEZQ": {
-    "name": "Momentum",
+    "name": "Élan",
     "description": "<p>When the Dryad makes a successful attack against a PC, you gain a Fear.</p>",
     "actions": {}
   },
@@ -3617,7 +3617,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "3kkkbnWEvXk5TPK8": {
-    "name": "Defiler",
+    "name": "Profanateur",
     "description": "<p><strong>Spend a Fear</strong> to summon a @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{Minor Chaos Elemental} drawn to the echoes of violence and discord. They appear within Far range of a chosen PC and immediately take the spotlight.</p><section id=\"secret-ChOafrgiTeYqsqoe\" class=\"secret\"><p><em>What color does the grass turn as the elemental appears? How does the chaos warp insects and small wildlife within the grove?</em></p></section>",
     "actions": {
       "p6V4k4yMwJ1UPZMz": {
@@ -3667,7 +3667,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "1aOeMMX0XuDtZbbB": {
-    "name": "Grasping Vines",
+    "name": "Lianes saisissantes",
     "description": "<p>Animate vines bristling with thorns whip out from the underbrush to ensnare the PCs. A target must succeed on an Agility Reaction Roll or become Restrained and Vulnerable until they break free, clearing both conditions, with a successful Finesse or Strength Roll or by dealing 10 damage to the vines. When the target makes a roll to escape, they take <strong>1d8+4</strong> physical damage and lose a Hope. </p><section id=\"secret-ysaK5Lw0DGsZsgxO\" class=\"secret\"><p><em>What painful memories do the vines bring to the surface as they pierce flesh?</em></p></section>",
     "actions": {
       "SfUlV5CL2kWJvXQX": {
@@ -3706,12 +3706,12 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "60uDqt9omFifZ7xd": {
-    "name": "Unexpected Find",
+    "name": "Découverte inattendue",
     "description": "<p>Reveal to the PCs that one of the merchants has something they want or need, such as food from their home, a rare book, magical components, a dubious treasure map, or a magical key. </p><section id=\"secret-vuqosTt63aXllb93\" class=\"secret\"><p><em>What cost beyond gold will the merchant ask for in exchange for this rarity?</em></p></section>",
     "actions": {}
   },
   "56qjiKMoN6S9riI6": {
-    "name": "Sticky Fingers",
+    "name": "Doigts collants",
     "description": "<p>A thief tries to steal something from a PC. The PC must succeed on an Instinct Roll to notice the thief or lose an item of the GM’s choice as the thief escapes to a Close distance. To retrieve the stolen item, the PCs must complete a Progress Countdown (6) to chase down the thief before the thief completes a Consequence Countdown (4) and escapes to their hideout.</p><section id=\"secret-UHBqg2AqmIAxgB15\" class=\"secret\"><p><em>What drove this person to pickpocketing? Where is the thief’s hideout and how has it avoided notice?</em></p></section>",
     "actions": {
       "GMy6OcMQnNJDDmtV": {
@@ -3730,7 +3730,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "2qUw5c3e22eywSwg": {
-    "name": "Secret Entrance",
+    "name": "Entrée secrète",
     "description": "<p>A PC can find or recall a secret way into the castle with a successful Instinct or Knowledge Roll. </p><section id=\"secret-6U0wYxm3kM3G7mAX\" class=\"secret\"><p><em>How do they get in without revealing the pathway to the attackers? Are any of the defenders monitoring this path?</em></p></section>",
     "actions": {}
   },
@@ -3774,7 +3774,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "0OYHJZqT0DlVz5be": {
-    "name": "Everything You Are This Place Will Take from You",
+    "name": "Ce lieu prendra tout ce que vous êtes",
     "description": "<p>Countdown (Loop 1d4). Activate the countdown. When it triggers, all PCs must succeed on a Presence Reaction Roll or their highest trait is temporarily reduced by [[/r 1d4]] unless they mark a number of Stress equal to its value. Any lost trait points are regained if the PC critically succeeds or escapes the Chaos Realm. </p><section id=\"secret-uG9quQrfVqBYix6p\" class=\"secret\"><p><em>How does this place try to steal from you that which makes you legendary? What does it feel like to have this power taken from you?</em></p></section>",
     "actions": {
       "IexEUqnefrcD0VCz": {
@@ -3865,7 +3865,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "0Rgqw1kUPeJ11ldd": {
-    "name": "Blashemous Might",
+    "name": "Puissance blasphématoire",
     "description": "<p>A portion of the ritual’s power is diverted into a cult member to fight off interlopers. Choose one adversary to become Imbued with terrible magic until the scene ends or they’re defeated. An Imbued adversary immediately takes the spotlight and gains one of the following benefits, or all three if you <strong>spend a Fear</strong>:</p><ul><li><p>They gain advantage on all attacks.</p></li><li><p>They deal an extra <strong>1d10</strong> damage on a successful attack.</p></li><li><p>They gain the following feature: <strong>Relentless (2) - Passive</strong>. This adversary can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p></li></ul><section class=\"secret\" id=\"secret-600LhfEy1uNSxWdJ\"><p><em>How does the enemy change in appearance? What fears do their blows bring to the surface?</em></p></section>",
     "actions": {
       "EATw4ZkcuGeDfgLZ": {
@@ -3973,7 +3973,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "8tGAuFRyM4onvQ2o": {
-    "name": "Divine Censure",
+    "name": "Censure divine",
     "description": "<p>When the PCs have trespassed, blasphemed, or offended the clergy, you can <strong>spend a Fear</strong> to summon a @UUID[Compendium.daggerheart.adversaries.Actor.r1mbfSSwKWdcFdAU]{High Seraph} and [[/r 1d4]] @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy]{Bladed Guard} within Close range of the senior priest to reinforce their will.</p><section class=\"secret\" id=\"secret-bJG5Vk2KPgau6rQB\"><p><em>What symbols or icons do they bear that signal they are anointed agents of the divinity? Who leads the group and what led them to this calling?</em></p></section>",
     "actions": {
       "pJVipg7CbA9CB0Um": {
@@ -4053,7 +4053,7 @@ export const translatedEnvironmentItems = {
     }
   },
   "7to5Zu0lNycExCQi": {
-    "name": "What's the Talk of the Town?",
+    "name": "Quel est le sujet de la ville ?",
     "description": "<p>A PC can ask the bartender, staff , or patrons about local events, rumors, and potential work with a Presence Roll. On a success, they can pick two of the below details to learn—or three if they critically succeed. On a failure, they can pick one and mark a Stress as the local carries on about something irrelevant. </p><ul><li><p>A fascinating rumor with a connection to a PC’s background</p></li><li><p>A promising job for the party involving a nearby threat or situation </p></li><li><p>Local folklore that relates to something they’ve seen</p></li><li><p>Town gossip that hints at a community problem</p></li></ul><section id=\"secret-x6IPMS6Z4MFBE65u\" class=\"secret\"><p><em>Who has what kind of information? What gossip do the locals start spreading about the PCs?</em></p></section>",
     "actions": {}
   },
@@ -4182,7 +4182,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "21tdueq5Wgvj3vG4": {
-    "name": "Wrong Place, Wrong Time",
+    "name": "Mauvais endroit, mauvais moment",
     "description": "<p>At night, or when the party is alone in a back alley, you can <strong>spend a Fear</strong> to introduce a group of thieves who try to rob them. The thieves appear at Close range of a chosen PC and include a @UUID[Compendium.daggerheart.adversaries.Actor.CBKixLH3yhivZZuL]{Jagged Knife Kneebreaker}, as many @UUID[Compendium.daggerheart.adversaries.Actor.C0OMQqV7pN6t7ouR]{Lackeys} as there are PCs, and a @UUID[Compendium.daggerheart.adversaries.Actor.aTljstqteGoLpCBq]{Lieutenant}. For a larger party, add a @UUID[Compendium.daggerheart.adversaries.Actor.MbBPIOxaxXYNApXz]{Hexer} or @UUID[Compendium.daggerheart.adversaries.Actor.1zuyof1XuIfi3aMG]{Jagged Knife Sniper}.</p><section class=\"secret\" id=\"secret-5MEuvRtxMnpLEwAA\"><p><em>What details show the party that these people are desperate former adventurers?</em></p></section>",
     "actions": {
       "UBHQzK5D6Dn5QuPc": {
@@ -4217,7 +4217,7 @@ export const translatedEnvironmentItems = {
     "actions": {}
   },
   "4ILX7BCinmsGqrJM": {
-    "name": "Dangerous Crossing",
+    "name": "Traversée dangereuse",
     "description": "<p>Crossing the river requires the party to complete a Progress Countdown (4).</p><section class=\"secret\" id=\"secret-l7tHfgFFOGdvlnll\"><p>A PC who rolls a failure with Fear is immediately targeted by the “Undertow” action without requiring a Fear to be spent on the feature.</p></section><p></p><section id=\"secret-VF0r7nXxQlmuwMpj\" class=\"secret\"><p><em>Have any of the PCs forded rivers like this before? Are any of them afraid of drowning?</em></p></section>",
     "actions": {
       "miodf3TMFrGRCvj6": {
