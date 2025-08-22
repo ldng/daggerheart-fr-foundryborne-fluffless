@@ -193,7 +193,10 @@
                 "companionLevelup": {
                     "confirmTitle": "Montée de niveau du Compagnon",
                     "confirmText": "Voulez-vous faire gagner {levelChange} niveaux à {name} ? (Vous pouvez le faire manuellement plus tard)"
-                }
+                },
+                "InvalidOldCharacterImportTitle": "Importation d’ancien personnage",
+                "InvalidOldCharacterImportText": "Les données d'un personnage exportées avant la version 1.1 du système ne permettront pas de générer un personnage complet. Voulez-vous continuer ?"
+
             },
             "Companion": {
                 "FIELDS": {
@@ -2396,7 +2399,7 @@
                 "rulesOff": "Règles inactives",
                 "remainingUses": "Usages rafraîchis à {type}",
                 "rightClickExtand": "Clic droit pour développer",
-                "companionPartnerLevelBlock": "Le compagnon a besoin qu'on lui assigne un partenaire pour pouvoir monter de niveau."            
+                "companionPartnerLevelBlock": "Le compagnon a besoin qu'on lui assigne un partenaire pour pouvoir monter de niveau."
             }
         }
     }
