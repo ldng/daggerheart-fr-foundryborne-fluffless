@@ -2,4 +2,8 @@
 
 ## 0.0.1
 
-- Workflow release
+- Gitlab Workflow
+
+## 0.0.0
+
+- Initial release
