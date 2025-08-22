@@ -1,4 +1,4 @@
-var translatedExperiences ={
+export const translatedExperiences ={
   "pe7OIoJsqlpMXEvs": {
     "name": "Tremor Sense"
   },

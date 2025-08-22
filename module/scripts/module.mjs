@@ -1,3 +1,9 @@
+import "./fr-actions.mjs";
+import "./fr-beastformAdvantagesOn.mjs";
+import "./fr-effects.mjs";
+import "./fr-environmentItems.mjs";
+import "./fr-experiences.mjs";
+
 /* ------------------------------------------------------ */
 /* Daggerheart DRS - Français - non officiel
 /* Author: Sasmira
@@ -26,64 +32,75 @@ Hooks.once("init", () => {
 
   game.babele.registerConverters({
     "actions": (value) => {
-      console.log("actions")
-      console.log(value)
-      // TODO Treat the actions using the translatedItems
+      Object.keys(value).forEach(actionKey => {
+        value[actionKey].name = translatedActions[actionKey].name
+        value[actionKey].description = translatedActions[actionKey].description
+      })
       return value
     },
     "effects": (value) => {
-      console.log("effects")
-      console.log(value)
-      // TODO Treat the effects using the translatedEffects
+      value.map(effect => {
+        effect.name = translatedEffects[effect._id].name
+        effect.description = translatedEffects[effect._id].description
+      })
       return value
     },
     "experiences": (value) => {
-      console.log("experiences")
-      console.log(value)
-      // TODO Treat the experiences using the translatedExperiences
+      Object.keys(value).forEach(experienceKey => {
+        value[experienceKey].name = translatedExperiences[experienceKey].name
+        if(translatedExperiences[experienceKey].description){
+          value[experienceKey].description = translatedExperiences[experienceKey].description
+        }
+      })
       return value
     },
     "environmentItems": (value) => {
+      // TODO : This exist, but I can not find it in game. Is it a broken feature ?
+      // Exemple : https://github.com/Foundryborne/daggerheart/blob/main/src/packs/environments/environment_Bustling_Marketplace_HZKA7hkej7JJY503.json
       console.log("environmentItems")
       console.log(value)
-      // TODO Treat the environmentItems using the translatedEnvironmentItems
       return value
     },
-    "beastformAdvantagesOn": (value) => {
-      console.log("beastformAdvantagesOn")
-      console.log(value)
-      // TODO Treat the advantagesOn using the translatedAdvantagesOn
+    "advantageOn": (value) => {
+      Object.keys(value).forEach(advantageKey => {
+        value[advantageKey].value = translatedAdvantagesOn[advantageKey].value
+      });
+      return value
+    },
+    "potentialAdversaries": (value) => {
+      Object.keys(value).forEach(potentialAdversariesKey => {
+        value[potentialAdversariesKey].name = translatedPotentialAdversaries[potentialAdversariesKey].name
+      })
       return value
     }
   });
-});
 
-/* -------------------------------------------- */
-/*  Foundry VTT Ready
-/* -------------------------------------------- */
+  /* -------------------------------------------- */
+  /*  Foundry VTT Ready
+  /* -------------------------------------------- */
 
-Hooks.once("ready", async () => {
-  // Apply a new splashscreen configuration to the world
-  // This gets executed only once
-  if (game.settings.get(MODULE_ID, SETTINGS.FIRST_STARTUP)) {
-    const worldData = {
-      action: "editWorld",
-      id: game.world.id,
-      description: `
+  Hooks.once("ready", async () => {
+    // Apply a new splashscreen configuration to the world
+    // This gets executed only once
+    if (game.settings.get(MODULE_ID, SETTINGS.FIRST_STARTUP)) {
+      const worldData = {
+        action: "editWorld",
+        id: game.world.id,
+        description: `
         <p></p>
         <div style="text-align: center;">
           <audio loop="" controls="" autoplay="" src="modules/daggerheart-fr-foundryborne/assets/music/age-of-umbra-opening-titles.ogg"></audio>
         </div>
       `,
-      background: "modules/daggerheart-fr-foundryborne/assets/artwork/dh-background-4K.webp",
-    };
+        background: "modules/daggerheart-fr-foundryborne/assets/artwork/dh-background-4K.webp",
+      };
 
-    await fetchJsonWithTimeout(foundry.utils.getRoute("setup"), {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(worldData),
-    });
+      await fetchJsonWithTimeout(foundry.utils.getRoute("setup"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(worldData),
+      });
 
-    await game.settings.set(MODULE_ID, SETTINGS.FIRST_STARTUP, false);
-  }
-});
+      await game.settings.set(MODULE_ID, SETTINGS.FIRST_STARTUP, false);
+    }
+  });

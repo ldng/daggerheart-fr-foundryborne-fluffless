@@ -1,4 +1,4 @@
-var translatedAdvantagesOn ={
+export const translatedAdvantagesOn ={
   "mtep5GS5Ruj6ZXk1": {
     "value": "Deceive"
   },

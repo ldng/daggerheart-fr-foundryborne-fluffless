@@ -1,4 +1,4 @@
-var translatedEffects = {
+export const translatedEffects = {
   "bq8hTzQoCXmA3xad": {
     "name": "Horde",
     "description": ""
@@ -782,6 +782,542 @@ var translatedEffects = {
   "DGp7TSriFWotAvP6": {
     "name": "Words of Discord",
     "description": "<p><span class=\"Body-Foundation\" style=\"box-sizing:border-box;margin:0px;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);font-family:Montserrat, sans-serif;color:rgb(239, 230, 216);font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">The target must make an attack against another adversary instead of against you or your allies. Once this attack is over, the target realizes what happened. The next time you cast Words of Discord on them, gain a −5 penalty to the Spellcast Roll.</span></p>"
+  },
+  "qlzHOAnpBYzosQxK": {
+    "name": "Heavy",
+    "description": "-1 to Evasion"
+  },
+  "awdHgEaM54G3emOU": {
+    "name": "Very Heavy",
+    "description": "-2 to Evasion; -1 to Agility"
+  },
+  "Fq9Q93IHCchhfSss": {
+    "name": "Flexible",
+    "description": "+1 to Evasion"
+  },
+  "8ze88zUwdkQSKKJq": {
+    "name": "Bare Bones",
+    "description": "<p></p><p class=\"Body-Foundation\">When you choose not to equip armor, you have a base Armor Score of 3 + your Strength and use the following as your base damage thresholds:</p><ul><li class=\"vertical-card-list-found\"><em><strong>Tier 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Tier 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Tier 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Tier 4:</strong></em> 15/38</li></ul>"
+  },
+  "Hy0sNtFS1JAXxgwC": {
+    "name": "Gilded",
+    "description": "+1 to Presence"
+  },
+  "s8KtTIngTjnOlaTP": {
+    "name": "Physical",
+    "description": "You can't mark an Armor Slot to reduce magic damage."
+  },
+  "ZfO5NjpqEIzZVlPq": {
+    "name": "Heavy",
+    "description": "-1 to Evasion"
+  },
+  "8bwf1Ri3jYkjphEv": {
+    "name": "Channeling",
+    "description": "+1 to Spellcast Rolls"
+  },
+  "xGxqTCO8MjNq5Cw6": {
+    "name": "Warded",
+    "description": "You reduce incoming magic damage by your Armor Score before applying it to your damage thresholds."
+  },
+  "QIefVb73cm9gYju8": {
+    "name": "Fortified",
+    "description": "When you mark an Armor Slot, you reduce the severity of an attack by two thresholds instead of one."
+  },
+  "mfKMW9SX3Mnos1nY": {
+    "name": "Very Heavy",
+    "description": "-2 to Evasion; -1 to Agility"
+  },
+  "v1FNEsypRF5W6vVc": {
+    "name": "Flexible",
+    "description": "+1 to Evasion"
+  },
+  "JHupzYULxdQzFzuj": {
+    "name": "Heavy",
+    "description": "-1 to Evasion"
+  },
+  "wstJ1aKKtmXgCwxB": {
+    "name": "Very Heavy",
+    "description": "-2 to Evasion; -1 to Agility"
+  },
+  "BFwU3ErPaajUSMUz": {
+    "name": "Flexible",
+    "description": "+1 to Evasion"
+  },
+  "P3aCN8PQgPXP4C9M": {
+    "name": "Reinforced",
+    "description": "<p>When you mark your last Armor Slot, increase your damage thresholds by +2 until you clear at least 1 Armor Slot.</p>"
+  },
+  "8Oa6Y375X8UpcPph": {
+    "name": "Heavy",
+    "description": "-1 to Evasion"
+  },
+  "zvzkRX2Uevemmbz4": {
+    "name": "Very Heavy",
+    "description": "-2 to Evasion; -1 to Agility"
+  },
+  "3AUNxBoj7mp1ziJQ": {
+    "name": "Flexible",
+    "description": "+1 to Evasion"
+  },
+  "3n4O7PyAWMEFdr5p": {
+    "name": "Magical",
+    "description": "You can't mark an Armor Slot to reduce physical damage."
+  },
+  "rkrqlwqtR9REgRx7": {
+    "name": "Difficult",
+    "description": "-1 to all character traits and Evasion"
+  },
+  "V8CcTcVAIxHq8KNd": {
+    "name": "Sharp",
+    "description": "On a successful attack against a target within Melee range, add a d4 to the damage roll."
+  },
+  "I5vgALTNDVApxy9d": {
+    "name": "Attune Potion",
+    "description": ""
+  },
+  "nryJhrF26hyFQUxH": {
+    "name": "Blinding Orb",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You are Vulnerable until you mark a Hit Point.</span></p>"
+  },
+  "HVCJp9Tkhr1i4Oc1": {
+    "name": "Bolster Potion",
+    "description": ""
+  },
+  "COrKb7gBin4Ro6r6": {
+    "name": "Charm Potion",
+    "description": ""
+  },
+  "1VAQYZ1YYc9ew9UR": {
+    "name": "Control Potion",
+    "description": ""
+  },
+  "IqlpqsgurXsUEQhs": {
+    "name": "Death Tea",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">After you drink this tea, you instantly kill your target when you critically succeed on an attack. If you don’t critically succeed on an attack before your next long rest, you die.</span></p>"
+  },
+  "QNzVrDW73jF1d5wE": {
+    "name": "Enlighten Potion",
+    "description": ""
+  },
+  "yx4ZkXeuXgw2KvV4": {
+    "name": "Grindletooth Venom",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You deal 1d6 additional physical damage on your next damage roll with the weapon the venom was applied to.</span></p>"
+  },
+  "YEGd74Lssj7rCmpF": {
+    "name": "Growing Potion",
+    "description": ""
+  },
+  "QyzXAnvho7lVQQtP": {
+    "name": "Homet’s Secret Potion",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">The next successful attack you make critically succeeds.</span></p>"
+  },
+  "P7tbNjq58bQ9R1Cc": {
+    "name": "Improved Grindletooth Venom",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You deal 1d8 additional physical damage on your next damage roll with the weapon the venom was applied to.</span></p>"
+  },
+  "v2EXGXbJaewaMxFC": {
+    "name": "Major Attune Potion",
+    "description": ""
+  },
+  "3PfXBJy0ZjLBDAIn": {
+    "name": "Major Bolster Potion",
+    "description": ""
+  },
+  "3iXv9QiuLGOfDCi2": {
+    "name": "Major Charm Potion",
+    "description": ""
+  },
+  "YOgojNdjARXUUrky": {
+    "name": "Major Control Potion",
+    "description": ""
+  },
+  "Ul5brgnx88npVGNj": {
+    "name": "Major Enlighten Potion",
+    "description": ""
+  },
+  "L9dAw8pws1o02XkE": {
+    "name": "Major Stride Potion",
+    "description": ""
+  },
+  "rMno0zO5Cbwlu4zn": {
+    "name": "Morphing Clay",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Your face is unrecognizable until your next rest.</span></p>"
+  },
+  "L68lFhuWdS3ppDxR": {
+    "name": "Mythic Dust",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You deal 1d12 additional magical damage on your next damage roll with the weapon the venom was applied to.</span></p>"
+  },
+  "n73d0J4oMCBIPWHN": {
+    "name": "Ogre Musk",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You cannot be tracked by mundane or magical means until your next rest.</span></p>"
+  },
+  "PjjGC4TpzjSz9z8s": {
+    "name": "Potion of Stability",
+    "description": ""
+  },
+  "tWf00ezdpxQQLuZ1": {
+    "name": "Redthorn Saliva",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You deal 1d12 additional physical damage on your next damage roll with the weapon the saliva was applied to.</span></p>"
+  },
+  "yaRLd7eHWYm2MHRM": {
+    "name": "Shrinking Potion",
+    "description": ""
+  },
+  "xQ0xPDxskzZH4jeK": {
+    "name": "Stride Potion",
+    "description": ""
+  },
+  "548KAUPcSbQLsivh": {
+    "name": "Vial of Moondrip",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You can see in total darkness until your next rest.</span></p>"
+  },
+  "80F8gAn7ejhhNL7R": {
+    "name": "Wingsprout",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain magic wings that allow you to fly for a number of minutes equal to your level.</span></p>"
+  },
+  "Ee3Z0PnyERiNFgjU": {
+    "name": "Arcane Prism",
+    "description": ""
+  },
+  "KmoJVnCQJUGyrZIk": {
+    "name": "Attune Relic",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Instinct.</span></p>"
+  },
+  "Ouq3xWzj5rf6olVs": {
+    "name": "Bag of Ficklesand",
+    "description": ""
+  },
+  "ByYXvJNr5YbXqn8I": {
+    "name": "Bolster Relic",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Strength.</span></p>"
+  },
+  "0zebbOsyjkm9IqE6": {
+    "name": "Charging Quiver",
+    "description": ""
+  },
+  "2yr8Ps6wvaG3b1qy": {
+    "name": "Charm Relic",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Presence.</span></p>"
+  },
+  "OwjK2TqOizTiRGxD": {
+    "name": "Control Relic",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Finesse.</span></p>"
+  },
+  "YBkYjxU0Vn5JEsMK": {
+    "name": "Elusive Amulet",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You are Hidden until you move. While Hidden in this way, you remain unseen even if an adversary moves to where they would normally see you.</span></p>"
+  },
+  "aWOGlmqC9l86GlFV": {
+    "name": "Enlighten Relic",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Knowledge.</span></p>"
+  },
+  "lRfqfbwlfxzPbE6U": {
+    "name": "Piercing Arrows",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Add your Proficiency to the damage roll of this attack.</span></p>"
+  },
+  "aCt3QjdeTREZAlEa": {
+    "name": "Ring of Silence",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Your footsteps are silent until your next rest.</span></p>"
+  },
+  "7lHIbMyCDonSxSZf": {
+    "name": "Stride Relic",
+    "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Agility.</span></p>"
+  },
+  "KjAianGutrQuJNs3": {
+    "name": "Woven Net",
+    "description": ""
+  },
+  "nY2UFMPZdoSUr6Ps": {
+    "name": "Woven Net",
+    "description": ""
+  },
+  "nRNnU57i7RMJoklC": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "VnV5X9MBMabhz47b": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "wu2AmDvgeWI3hmRQ": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "sGVVxSM68Fmr1sSM": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "E0PjC15OP55vIype": {
+    "name": "Massive",
+    "description": "-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "pdRt0nO1ooGPO3cm": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "1godgiqdDADyR0Tw": {
+    "name": "Heavy",
+    "description": "-1 to Evasion"
+  },
+  "CUpkNgCUE6CWAXc3": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "i5HfkF5aKQuUCTEG": {
+    "name": "Protective",
+    "description": "Add your character's Tier to your Armor Score"
+  },
+  "zQMaG3JcUWJR9k2L": {
+    "name": "Paired",
+    "description": "Add this Secondary Weapon's tier + 1 to your primary weapon against targets within Melee range"
+  },
+  "6tJmTBsumbPmEwkY": {
+    "name": "Paired",
+    "description": "Add this Secondary Weapon's tier + 1 to your primary weapon against targets within Melee range"
+  },
+  "hl0S2LrBY5Mg69q6": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "87gedjJZGdFY81Mt": {
+    "name": "Barrier",
+    "description": "Gain Weapon Tier + 1 to Armor Score; -1 to Evasion"
+  },
+  "S6jedo3xSQhFBQH0": {
+    "name": "Heavy",
+    "description": "-1 to Evasion"
+  },
+  "dXHsy9qr5FWZqsVq": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "lLM5uyDAGk3zVxoa": {
+    "name": "Brave",
+    "description": "-1 to Evasion; + Weapon Tier to Severe damage threshold"
+  },
+  "mqcpj2cFAprf2AmY": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "Anbxt99bL9IWnlGh": {
+    "name": "Deflecting",
+    "description": "Gain a bonus to your Evasion equal to your Armor Score against the attack"
+  },
+  "X3a0PAJ9Tk4zVyxz": {
+    "name": "Serrated",
+    "description": "When you roll a 1 on a damage die, it deals 8 damage instead."
+  },
+  "DCie5eR1dZH2Qvln": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "sZ1XotFlGdkPPDG4": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "7bvIKGGQvmSGeg4O": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "jMIrOhpPUncn7dWg": {
+    "name": "Sharpwing",
+    "description": "Gain a bonus to your damage rolls equal to your Agility."
+  },
+  "T831j6kZiMnpMNmv": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "7ltP049dqxCaedyX": {
+    "name": "Weapon Bond",
+    "description": "Gain a bonus to your damage rolls equal to your level."
+  },
+  "zoWZsD4ogzfPSPi7": {
+    "name": "Self Correcting",
+    "description": "When you roll a 1 on a damage die, it deals 6 damage instead."
+  },
+  "ir4iKLIQ4CH1Qckn": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "K4VgrDjVj1U1m9Ie": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "904orawScurM9GjG": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "cffkpiwGpEGhjiUC": {
+    "name": "Massive",
+    "description": "-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "YxaGOWcQEesO9zPR": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "1f6fFhOLwZrmA6e5": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "228lcQpohdJ3Bbga": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "hnayB09P25ZW3gVY": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "2nl35v8sPAudiOIb": {
+    "name": "Massive",
+    "description": "-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "POQepSxCro9T9OYT": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "TC4yGDrnOisOpDQu": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "cXWSV50apzaNQkdA": {
+    "name": "Protective",
+    "description": "Add your character's Tier to your Armor Score"
+  },
+  "UW2fqbhBqvnK1coG": {
+    "name": "Paired",
+    "description": "Add this Secondary Weapon's tier + 1 to your primary weapon against targets within Melee range"
+  },
+  "PMXG4l85UkXRf41E": {
+    "name": "Paired",
+    "description": "Add this Secondary Weapon's tier + 1 to your primary weapon against targets within Melee range"
+  },
+  "8twXPJELZpvFWA5K": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "tkNEA1PO3jEFhKCa": {
+    "name": "Barrier",
+    "description": "Gain Weapon Tier + 1 to Armor Score; -1 to Evasion"
+  },
+  "KvdwqkM3ErLxMzDq": {
+    "name": "Heavy",
+    "description": "-1 to Evasion"
+  },
+  "LvxPAfrKuRfgubGV": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "qTxADRsQnKiYfOiQ": {
+    "name": "Protective",
+    "description": "Add your character's Tier to your Armor Score"
+  },
+  "TvsoAiqHCwgtYat1": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "ujb6VAqjyXmfnnjy": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "OV1Ly7vX4owBUgLQ": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "oRCiXSElN5xufUfn": {
+    "name": "Massive",
+    "description": "-1 to Evasion; on a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "MmVRlnSLFWBfNJlB": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "004BkCQeQzuMVGS3": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "Z2p00q5h6x6seXys": {
+    "name": "Protective",
+    "description": "Add your character's Tier to your Armor Score"
+  },
+  "ebloMf4gItx38xkZ": {
+    "name": "Paired",
+    "description": "Add this Secondary Weapon's tier + 1 to your primary weapon against targets within Melee range"
+  },
+  "WAqE3sZFkTefglDq": {
+    "name": "Paired",
+    "description": "Add this Secondary Weapon's tier + 1 to your primary weapon against targets within Melee range"
+  },
+  "f44KWDgCQeKYfccr": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "lBJMzxdGO2nJdTQS": {
+    "name": "Barrier",
+    "description": "Gain Weapon Tier + 1 to Armor Score; -1 to Evasion"
+  },
+  "hKvwLqCltaPV1C7n": {
+    "name": "Heavy",
+    "description": "-1 to Evasion"
+  },
+  "9gKDF96uId07289w": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "2J6vzNUel78JFypp": {
+    "name": "Powerful",
+    "description": "On a successful attack, roll an additional damage die and discard the lowest result."
+  },
+  "1C5o1D5JYgLdt2eU": {
+    "name": "Greed",
+    "description": "Spend a handful of gold to gain a +1 bonus to your Proficiency on a damage roll."
+  },
+  "n5EB7pI0kv2Zx35G": {
+    "name": "Charged",
+    "description": "Mark a Stress to gain a +1 bonus to your Proficiency on a primary weapon attack."
+  },
+  "M70a81e0Mg66jHRL": {
+    "name": "Protective",
+    "description": "Add your character's Tier to your Armor Score"
+  },
+  "djNtNpasgNDRP8Dd": {
+    "name": "Paired",
+    "description": "<p>Add this Secondary Weapon's tier + 1 to your primary weapon against targets within Melee range</p>"
+  },
+  "dhhIibfRBwCGZ6Ab": {
+    "name": "Destructive",
+    "description": "DAGGERHEART.CONFIG.WeaponFeature.destructive.effects.agility"
+  },
+  "HKh73AHxImdgxgTg": {
+    "name": "Paired",
+    "description": "Add this Secondary Weapon's tier + 1 to your primary weapon against targets within Melee range"
+  },
+  "Z5MnVI8EOOgzRdXC": {
+    "name": "Cumbersome",
+    "description": "-1 to Finesse"
+  },
+  "d3TJtlpoHBCztbom": {
+    "name": "Double Duty",
+    "description": "+1 to Armor Score; +1 to primary weapon damage within Melee range"
+  },
+  "G9mMGxBSexwjWTYV": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "8r0TcKWXboFV0eqS": {
+    "name": "Barrier",
+    "description": "Gain Weapon Tier + 1 to Armor Score; -1 to Evasion"
+  },
+  "hrJJzzepVs2BPYf5": {
+    "name": "Persuasive",
+    "description": "Gain a +2 bonus to the Presence roll"
+  },
+  "cOYeI9TxHXpDwszu": {
+    "name": "Reliable",
+    "description": "+1 to attack rolls"
+  },
+  "HT0SAlTBGKwolAOp": {
+    "name": "Heavy",
+    "description": "-1 to Evasion"
   },
   "9Uo0yOYGn3vandPp": {
     "name": "Act of Reprisal",

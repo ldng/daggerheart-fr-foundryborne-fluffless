@@ -1,7 +1,15 @@
 {
   "label": "Formes animales",
   "mapping": {
-    "description": "system.description"
+    "description": "system.description",
+    "effects": {
+      "path" : "effects",
+      "converter" : "effects"
+    },
+    "advantageOn": {
+      "path" : "system.advantageOn",
+      "converter" : "advantageOn"
+    }
   },
   "folders": {
     "Tier 3": "Rang 3",

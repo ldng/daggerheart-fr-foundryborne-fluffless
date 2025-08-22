@@ -1,4 +1,4 @@
-var translatedEnvironmentItems = {
+export const translatedEnvironmentItems = {
   "MFmGN6Tbf5GYxrQ9": {
     "name": "Relentless (3)"
   },

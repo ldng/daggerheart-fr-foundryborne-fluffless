@@ -1,4 +1,4 @@
-var translatedActions = {
+export const translatedActions = {
   "D7EE2L2Y96nfrfTW": {
     "name": "Mark Stress",
     "description": ""
@@ -1254,6 +1254,638 @@ var translatedActions = {
   "U4faKrfbdN797zJm": {
     "name": "Cast",
     "description": "<p>Make a <strong>Spellcast Roll (16)</strong>. Once per long rest on a success, choose a point within Far range and create a visible zone of protection there for all allies within Very Close range of that point. When you do, place a <strong>d6</strong> on this card with the 1 value facing up. When an ally in this zone takes damage, they reduce it by the die’s value. You then increase the die’s value by one. When the die’s value would exceed 6, this effect ends.</p>"
+  },
+  "J1MCpcfXByKaSSgx": {
+    "name": "Impenetrable",
+    "description": "Once per short rest, when you would mark your last Hit Point, you can instead mark a Stress."
+  },
+  "8PD5JQuS05IA6HJT": {
+    "name": "Slow Time",
+    "description": "Mark an Armor Slot to roll a d4 and add its result as a bonus to your Evasion against an incoming attack."
+  },
+  "L8mHf4A8SylyxsMH": {
+    "name": "Burn",
+    "description": "When an adversary attacks you within Melee range, they mark a Stress."
+  },
+  "IzM88FIxQ35P5VB2": {
+    "name": "Resilient",
+    "description": "Before you mark your last Armor Slot, roll a d6. On a result of 6, reduce the severity by one threshold without marking an Armor Slot."
+  },
+  "QRTnCYxJfuJHdnyV": {
+    "name": "Hope",
+    "description": "When you would spend a Hope, you can mark an Armor Slot instead."
+  },
+  "37KLF2bim9nRdPTU": {
+    "name": "Pain",
+    "description": "Each time you mark an Armor Slot, you must mark a Stress."
+  },
+  "Nn33zCIcWe6LQMDH": {
+    "name": "Shift",
+    "description": "When you are targeted for an attack, you can mark an Armor Slot to give the attack roll against you disadvantage."
+  },
+  "Ch6IhuPewBeseGez": {
+    "name": "Quiet",
+    "description": "You gain a +2 bonus to rolls you make to move silently."
+  },
+  "sY3W5JYspN5Du5ag": {
+    "name": "Truthseeking",
+    "description": "This armor glows when another creature within Close range tells a lie."
+  },
+  "FQ2Ty0pP3z6JrBr6": {
+    "name": "Use",
+    "description": "<p>This paste eats away walls and other surfaces in bright flashes.</p>"
+  },
+  "htoGx8qrv8trds81": {
+    "name": "Stitch",
+    "description": "<p>You can use this stitcher to spend any number of Hope and clear that many Armor Slots.</p>"
+  },
+  "aiyNOQZbVpTDagXy": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your next Instinct Roll.</p>"
+  },
+  "vk4dE0C8bjNdTwAF": {
+    "name": "Activate",
+    "description": "<p>You can activate this orb to create a flash of bright light. All targets within Close range become Vulnerable until they mark HP.</p><p>@Template[type:emanation|range:c]</p>"
+  },
+  "6QGfkGkFqqzuVOOY": {
+    "name": "Drink",
+    "description": "<p>You can drink this blood to disappear from where you are and immediately reappear at a point you can see within Very Far range.</p>"
+  },
+  "YqbQKTgblItoZOm8": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your next Strength Roll.</p>"
+  },
+  "SWrgUGHIWCXpED1b": {
+    "name": "Use",
+    "description": "<p>This honey can be used to glue two objects together permanently.</p>"
+  },
+  "dk7fhkfA4m5lqNWB": {
+    "name": "Plant",
+    "description": "<p>Thick vines grow from your location to a point of your choice within Far range, allowing you to climb up or across them. The vines dissipate on your next short rest.</p>"
+  },
+  "X4KtBG5Uve09hRoj": {
+    "name": "Use",
+    "description": "<p>You can use this stone to take a spell or grimoire from your vault, use it once, and return it to your vault.</p>"
+  },
+  "2trd3JYIb527LIrn": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your next Presence Roll.</p>"
+  },
+  "ovR11FWCpXaFMPVx": {
+    "name": "Use",
+    "description": "<p>Mark a Stress to create a void that extends up to Far range. No magic can be cast inside the void, and creatures within the void are immune to magic damage.</p>"
+  },
+  "l5dx5uYsH0btLDJq": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your next Finesse Roll.</p>"
+  },
+  "U7da5R4pgVkEQJVj": {
+    "name": "Drink",
+    "description": "<p>After you drink this tea, you instantly kill your target when you critically succeed on an attack. If you don’t critically succeed on an attack before your next long rest, you die.</p>"
+  },
+  "rcHEz3ImUDwo6lPC": {
+    "name": "Drink",
+    "description": ""
+  },
+  "F8CUhhCuZMnXVCrw": {
+    "name": "Consume",
+    "description": "<p>A creature who consumes this poison takes 8d10 direct magic damage.</p>"
+  },
+  "F3K719gxEwQH697e": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your next Knowledge Roll.</p>"
+  },
+  "TL1fJitAJmDzrnHT": {
+    "name": "Eat",
+    "description": "<p>You can eat this meal to clear all HP and Stress and gain 1d4 Hope.</p>"
+  },
+  "MC0EA6TDZpEHMz11": {
+    "name": "Use",
+    "description": "<p>You can use this bone to control your falling speed for a number of minutes equal to your level.</p>"
+  },
+  "57IIcyhEs2ByoENx": {
+    "name": "Apply",
+    "description": "<p>You can apply this salve to your neck to breathe underwater for a number of minutes equal to your level.</p>"
+  },
+  "BuzdaD4vLsbBS2gy": {
+    "name": "Apply",
+    "description": "<p>You can apply this venom to a weapon that deals physical damage to add a d6 to your next damage roll with that weapon.</p>"
+  },
+  "A8wHvMnKnewQ2J3m": {
+    "name": "Drink",
+    "description": "<p>You can drink this potion to double your size until you choose to drop this form or your next rest. While in this form, you have a +2 bonus to Strength and a +1 bonus to your Proficiency.</p>"
+  },
+  "O5MYyHpkiEz9uf6A": {
+    "name": "Drink",
+    "description": "<p>Clear 1d4+1 HP.</p>"
+  },
+  "NCcqIcPhEsUnFh7S": {
+    "name": "Drink",
+    "description": "<p>After drinking this potion, the next successful attack you make critically succeeds.</p>"
+  },
+  "hTF2K4uWcrUypLbs": {
+    "name": "Use",
+    "description": "<p>When you use this flare, allies within Close range roll a d6 when they spend a Hope. On a result of 6, they gain the effect of that Hope without spending it. The flare lasts until the end of the scene.</p><p>@Template[type:emanation|range:c]</p>"
+  },
+  "g3sQoxS6sL3mut3u": {
+    "name": "Throw",
+    "description": "<p>You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 2d20 magic damage.</p>"
+  },
+  "KhZ4WVT9cLA1a1y8": {
+    "name": "Apply",
+    "description": "<p>You can apply this venom to a weapon that deals physical damage to add a d8 to your next damage roll with that weapon.</p>"
+  },
+  "QEk4TaJeN9FX8cZN": {
+    "name": "Open",
+    "description": "<p>You can open this jar to release a deafening echo of voices for a number of minutes equal to your Instinct. Creatures within Far range unprepared for the sound take 6d8 magic damage.</p><p>@Template[type:emanation|range:f]</p>"
+  },
+  "TT4jzve7o2ykPcQO": {
+    "name": "Eat",
+    "description": "<p>Eat this root to leap up to Far range once without needing to roll.</p>"
+  },
+  "We38aIuxBrv8zhfr": {
+    "name": "Use",
+    "description": "<p>If you die while holding this stone, an ally can take a card from your loadout to place in their loadout or vault. After they take this knowledge, the stone crumbles.</p>"
+  },
+  "8JHqtEYD0uOGwHdd": {
+    "name": "Throw",
+    "description": "<p>You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 4d20 magic damage.</p>"
+  },
+  "zerWKpcBvtiaUfaw": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your Instinct until your next rest.</p>"
+  },
+  "Z7ehTbRegQvq74tl": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your Strength until your next rest.</p>"
+  },
+  "Bz6oZUN317mLvQSk": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your Presence until your next rest.</p>"
+  },
+  "fk272mE2zHIHq8qR": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your Finesse until your next rest.</p>"
+  },
+  "cZL1A3hNXHbjfwi3": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your Knowledge until your next rest.</p>"
+  },
+  "Xm2ldAlmUQY4jlLb": {
+    "name": "Drink",
+    "description": "<p>Clear 1d4+2 HP.</p>"
+  },
+  "3duuNVqCeQaUUKTo": {
+    "name": "Drink",
+    "description": "<p>Clear 1d4+2 Stress.</p>"
+  },
+  "UIVnvI726LJnlK86": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your Agility until your next rest.</p>"
+  },
+  "9HVL2MPFX9VGiSsV": {
+    "name": "Drink",
+    "description": "<p>Clear 1d4 HP.</p>"
+  },
+  "fdjpkjhzHQOrZPm0": {
+    "name": "Drink",
+    "description": "<p>Clear 1d4 Stress.</p>"
+  },
+  "EPN43cQmNC97cCw9": {
+    "name": "Use",
+    "description": "<p>When you take damage, you can spend a Hope to negate that damage, after which the mirror shatters.</p>"
+  },
+  "S4wEG1RzfLNtvcg7": {
+    "name": "Use",
+    "description": "<p>You can spend a Hope to use this clay, altering your face enough to make you unrecognizable until your next rest.</p>"
+  },
+  "oHph7e6VrOwPetbE": {
+    "name": "Use",
+    "description": "<p>You can apply this dust to a weapon that deals magic damage to add a d12 to your next damage roll with that weapon.</p>"
+  },
+  "t0vgSnAuIcj7IevQ": {
+    "name": "Use",
+    "description": "<p>You can use this musk to prevent anyone from tracking you by mundane or magical means until your next rest.</p>"
+  },
+  "ifj42z5FhfMVyyd1": {
+    "name": "Drink",
+    "description": "<p>You can drink this potion to choose one additional downtime move.</p>"
+  },
+  "kOU2DpAIHvQsFY5A": {
+    "name": "Apply",
+    "description": "<p>You can apply this saliva to a weapon that deals physical damage to add a d12 to your next damage roll with that weapon.</p>"
+  },
+  "j5gIVHXvcGu7PEZZ": {
+    "name": "Use",
+    "description": "<p>By touching this piece of parchment to another, you can perfectly copy the second parchment’s contents. Once used, this parchment becomes mundane paper.</p>"
+  },
+  "F9vKFVwtJfR4Q8Kh": {
+    "name": "Drink",
+    "description": "<p>You can drink this potion to halve your size until you choose to drop this form or your next rest. While in this form, you have a +2 bonus to Agility and a −1 penalty to your Proficiency.</p>"
+  },
+  "0cqzI66ChzO6x8WF": {
+    "name": "Wake",
+    "description": "<p>You can drink this potion to fall asleep for a full night’s rest. You clear all Stress upon waking.</p>"
+  },
+  "FVn1NAbzHHyX2lsM": {
+    "name": "Imbibe",
+    "description": "<p>Mark a Stress and clear a HP.</p>"
+  },
+  "BnYXCo5zr50Sw8gj": {
+    "name": "Drink",
+    "description": "<p>Clear 1d4+1 Stress.</p>"
+  },
+  "pt5U6hlyx4T7MUOa": {
+    "name": "Use",
+    "description": "<p>You can use this stardrop to summon a hailstorm of comets that deals 8d20 physical damage to all targets within Very Far range.</p><p>@Template[type:emanation|range:vf]</p>"
+  },
+  "GwQgdB3E1HogFKvD": {
+    "name": "Drink",
+    "description": "<p>You gain a +1 bonus to your next Agility Roll.</p>"
+  },
+  "Fh7OR8ZmiLNvRPHa": {
+    "name": "Consume",
+    "description": "<p>Consume this sap to roll a [[/r d6]]. On a result of 5–6, clear 2 HP. On a result of 2–4, clear 3 Stress. On a result of 1, see through the veil of death and return changed, gaining one scar.</p>"
+  },
+  "Sft4HkhlqsYH5qKI": {
+    "name": "Clear Hit Points",
+    "description": "<p>You can consume this moss during a rest to clear 1d10 HP.</p>"
+  },
+  "IolxVguij8PjHSVt": {
+    "name": "Clear Stress",
+    "description": "<p>You can consume this moss during a rest to clear 1d10 Stress.</p>"
+  },
+  "D7BTCUV5DOXmqC0l": {
+    "name": "Throw",
+    "description": "<p>You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 1d20 magic damage.</p>"
+  },
+  "9e4l2Yiy8uV26SQF": {
+    "name": "Eat",
+    "description": "<p>You can eat these paired leaves to immediately gain 2 Hope.</p>"
+  },
+  "4nFnAoyH5dENizsx": {
+    "name": "Use",
+    "description": "<p>When an adversary attacks you, use this vial and roll a number of d6s equal to your Agility. Add the highest result to your Evasion against the attack.</p>"
+  },
+  "6Ny75zR1b8I8Ycsb": {
+    "name": "Drink",
+    "description": "<p>When you drink the contents of this vial, you can see in total darkness until your next rest.</p>"
+  },
+  "HopgGHn12CHiDNuk": {
+    "name": "Use",
+    "description": "<p>You gain magic wings that allow you to fly for a number of minutes equal to your level.</p>"
+  },
+  "nlAfmdgfHTmsOdPb": {
+    "name": "Activate",
+    "description": ""
+  },
+  "QgBDJh0laEvOB94w": {
+    "name": "Activate",
+    "description": ""
+  },
+  "vPXp3uifPTpZxcvt": {
+    "name": "Blow Sand",
+    "description": ""
+  },
+  "SuaYNEUO9U9TIZWb": {
+    "name": "Use",
+    "description": ""
+  },
+  "lt1iEma1OVUNZ77o": {
+    "name": "Open",
+    "description": ""
+  },
+  "wIlkGuUddWSUp4nN": {
+    "name": "Use",
+    "description": ""
+  },
+  "saCkJzt1fb9GnEre": {
+    "name": "Listen",
+    "description": ""
+  },
+  "vitnEzfU3gCzsRem": {
+    "name": "Activate",
+    "description": ""
+  },
+  "nzXMuxD8DpT1dMXF": {
+    "name": "Pour",
+    "description": ""
+  },
+  "ATQgH12mufTOQLKs": {
+    "name": "Create Illusion",
+    "description": ""
+  },
+  "Adz50oihGEMJxbyA": {
+    "name": "Mark Stress",
+    "description": ""
+  },
+  "iwDm6P1ABr7vojGr": {
+    "name": "Imbue",
+    "description": ""
+  },
+  "xof31iSNIfxhbZH9": {
+    "name": "Use",
+    "description": ""
+  },
+  "esnUuqMcvyOvI6PV": {
+    "name": "Use",
+    "description": ""
+  },
+  "DW5AqEM0F8XaUqpn": {
+    "name": "Use",
+    "description": ""
+  },
+  "Xe0zhVbSzZLgX1nC": {
+    "name": "Take a nap",
+    "description": ""
+  },
+  "4swwe8SZeh2KyPtl": {
+    "name": "Activate",
+    "description": ""
+  },
+  "Y4mvuJ4tncrKhyjY": {
+    "name": "Activate",
+    "description": ""
+  },
+  "R92d0DSVEwmqNJhM": {
+    "name": "Use",
+    "description": ""
+  },
+  "YNRybKQC51muVHYH": {
+    "name": "Use",
+    "description": ""
+  },
+  "lV6W9M1CX6N8jSpt": {
+    "name": "Use Key",
+    "description": ""
+  },
+  "yv0l43uUDB2gWFd1": {
+    "name": "Throw",
+    "description": ""
+  },
+  "vpm0kyd1SFRuBaak": {
+    "name": "Hook",
+    "description": "On a successful attack, you can pull the target into Melee range."
+  },
+  "V1GupKWIUExrfrf9": {
+    "name": "Quick",
+    "description": "When you make an attack, you can mark a Stress to target another creature within range."
+  },
+  "bx2JFFD7JglAsVG6": {
+    "name": "Quick",
+    "description": "When you make an attack, you can mark a Stress to target another creature within range."
+  },
+  "guRvZkjZnWrpH6HT": {
+    "name": "Return",
+    "description": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+  },
+  "4w1WlA4yZzUcRMXA": {
+    "name": "Versatile Attack",
+    "description": ""
+  },
+  "9x82us4KqCFp2ds0": {
+    "name": "Startle",
+    "description": "Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range."
+  },
+  "AtVHF6Y00zLo8W5G": {
+    "name": "Luck",
+    "description": "On a failed attack, you can mark a Stress to reroll your attack."
+  },
+  "8BHprlLTXO0C71ps": {
+    "name": "Reload",
+    "description": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+  },
+  "ss8Qu3f33HCTMwXB": {
+    "name": "Quick",
+    "description": "When you make an attack, you can mark a Stress to target another creature within range."
+  },
+  "o18UvqLPWLe1A8XJ": {
+    "name": "Heal",
+    "description": "During downtime, automatically clear a Hit Point."
+  },
+  "Unom5L1XimxLcXSp": {
+    "name": "Pain",
+    "description": "Each time you make a successful attack, you must mark a Stress."
+  },
+  "ah3BGmVtSTNNPZto": {
+    "name": "Reload",
+    "description": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+  },
+  "Ctsyr3xDVCsDYbZ3": {
+    "name": "Shelter",
+    "description": "When you mark an Armor Slot, it reduces damage for you and all allies within Melee range of you who took the same damage."
+  },
+  "BspGQXodaANPEQcl": {
+    "name": "Deflect",
+    "description": "When you are attacked, you can mark an Armor Slot to gain a bonus to your Evasion equal to your Armor Score against the attack."
+  },
+  "jMGBWGhvcxDgVH86": {
+    "name": "Versatile Attack",
+    "description": ""
+  },
+  "TKFadp8ZfOmB8PF8": {
+    "name": "Scare",
+    "description": "On a successful attack, the target must mark a Stress."
+  },
+  "MCgtEP3nlCk86cGl": {
+    "name": "Quick",
+    "description": "When you make an attack, you can mark a Stress to target another creature within range."
+  },
+  "5etzGd1Hp6LxkrJX": {
+    "name": "Pompous",
+    "description": "You must have a Presence of 0 or lower to use this weapon."
+  },
+  "NzpJeAJKyd4SItjH": {
+    "name": "Long",
+    "description": "This weapon's attack targets all adversaries in a line within range."
+  },
+  "9j81Lxp3sDskHFDS": {
+    "name": "Burn",
+    "description": "When you roll a 6 on a damage die, the target must mark a Stress."
+  },
+  "PaIPWLldOnp89Mfk": {
+    "name": "Hook",
+    "description": "On a successful attack, you can pull the target into Melee range."
+  },
+  "yrqmcBPVjCKmx1fp": {
+    "name": "Erupt",
+    "description": "On a successful attack against a target within Melee range, all other adversaries within Very Close range must succeed on a reaction roll (14) or take half damage."
+  },
+  "nTogna9Phzw7VjPr": {
+    "name": "Devastate",
+    "description": "Before you make an attack roll, you can mark a Stress to use a d20 as your damage die."
+  },
+  "fZ4lxZ9eXeCSVKrT": {
+    "name": "Reload",
+    "description": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+  },
+  "GgtsuUCtxGX9e4Kg": {
+    "name": "Versatile Attack",
+    "description": ""
+  },
+  "BaU47zTo2F4PwjVT": {
+    "name": "Reload",
+    "description": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+  },
+  "wh1Op9x5dVDpwXyd": {
+    "name": "Concuss",
+    "description": "On a successful attack, you can spend a Hope to knock the target back to Far range."
+  },
+  "HzrHPd2DgvhdCHkL": {
+    "name": "Hook",
+    "description": "On a successful attack, you can pull the target into Melee range."
+  },
+  "zXJzLttPMezUzh49": {
+    "name": "Quick",
+    "description": "When you make an attack, you can mark a Stress to target another creature within range."
+  },
+  "6nWKaQBWwjztIzCr": {
+    "name": "Return",
+    "description": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+  },
+  "1g3dZUkJPaGCfYN6": {
+    "name": "Versatile Attack",
+    "description": ""
+  },
+  "itHKcDEckRlitu2z": {
+    "name": "Startle",
+    "description": "Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range."
+  },
+  "oTuCXX7dCQYmabzi": {
+    "name": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.name",
+    "description": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.description"
+  },
+  "B0uT1D1WRidiHxyh": {
+    "name": "Double Up",
+    "description": "When you make an attack with your primary weapon, you can deal damage to another target within Melee range."
+  },
+  "swNMa4gW6guA8GaH": {
+    "name": "Hook",
+    "description": "On a successful attack, you can pull the target into Melee range."
+  },
+  "AwoesSV7Nt5W0lbf": {
+    "name": "Quick",
+    "description": "When you make an attack, you can mark a Stress to target another creature within range."
+  },
+  "ZbZIFYeEfo0cpOEO": {
+    "name": "Return",
+    "description": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+  },
+  "h6UfUEGdR11jD6g4": {
+    "name": "Versatile Attack",
+    "description": ""
+  },
+  "0kcm7huG68hS7sRz": {
+    "name": "Startle",
+    "description": "Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range."
+  },
+  "242ZR9HyiRtJqhqG": {
+    "name": "Reload",
+    "description": "After you make an attack, roll a d6. On a result of 1, you must mark a Stress to reload this weapon before you can fire it again."
+  },
+  "KcmlvkOW0EbdCxTz": {
+    "name": "Duel",
+    "description": "When there are no other creatures within Close range of the target, gain advantage on your attack roll against them."
+  },
+  "kKEAq1C1fz0WZmlZ": {
+    "name": "Greedy",
+    "description": "Spend a handful of gold to gain a +1 bonus to your Proficiency on a damage roll."
+  },
+  "zcYv4uYbkMS4OLdc": {
+    "name": "Parry",
+    "description": "When you are attacked, roll this weapon's damage dice. If any of the attacker's damage dice rolled the same value as your dice, the matching results are discarded from the attacker's damage dice before the damage you take is totaled."
+  },
+  "GlA0PwKQSq5vwh7D": {
+    "name": "Charge",
+    "description": "Mark a Stress to gain a +1 bonus to your Proficiency on a primary weapon attack."
+  },
+  "dNN2KOfUxGzQ2yjY": {
+    "name": "Lock On",
+    "description": "On a successful attack, your next attack against the same target with your primary weapon automatically succeeds."
+  },
+  "ojcL8L3CFPDGaki6": {
+    "name": "Quick",
+    "description": "When you make an attack, you can mark a Stress to target another creature within range."
+  },
+  "u5thk5lEvDuHXAHq": {
+    "name": "Retract",
+    "description": "The blade can be hidden in the hilt to avoid detection."
+  },
+  "IjEUAtr4mOIfXPAU": {
+    "name": "Return",
+    "description": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+  },
+  "N6KlXpv5ug8Gk5Hl": {
+    "name": "Return",
+    "description": "When this weapon is thrown within its range, it appears in your hand immediately after the attack."
+  },
+  "x9cz8u1utQ6DtoKA": {
+    "name": "Bounce",
+    "description": "Mark 1 or more Stress to hit that many targets in range of the attack."
+  },
+  "pmnGErMlUT1lJFDL": {
+    "name": "Pain",
+    "description": "Each time you make a successful attack, you must mark a Stress."
+  },
+  "c7McXmzSWTNGOdHL": {
+    "name": "Versatile Attack",
+    "description": ""
+  },
+  "LI0LkywSh5xjkWrf": {
+    "name": "Invigorate",
+    "description": "On a successful attack, roll a d4. On a result of 4, clear a Stress."
+  },
+  "JdOTTVL4daHd7iGp": {
+    "name": "Lifesteal",
+    "description": "On a successful attack, roll a d6. On a result of 6, clear a Hit Point or clear a Stress."
+  },
+  "0qVTvNMfapVST3sQ": {
+    "name": "Destruction",
+    "description": "DAGGERHEART.CONFIG.WeaponFeature.destructive.actions.attack.descriptive"
+  },
+  "WqhixEUWiKK4gwuG": {
+    "name": "Versatile Attack",
+    "description": ""
+  },
+  "XJS4UHwz3j41g9Fc": {
+    "name": "Scare",
+    "description": "On a successful attack, the target must mark a Stress."
+  },
+  "VDbthRuLKgowyruc": {
+    "name": "Grapple",
+    "description": "On a successful attack, you can spend a Hope to Restrain the target or pull them into Melee range with you."
+  },
+  "KRjyYdwb8WgPhDVt": {
+    "name": "Hot",
+    "description": "This weapon cuts through solid material."
+  },
+  "G7pAyfTwQ8uteLsP": {
+    "name": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.name",
+    "description": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.description"
+  },
+  "mig52M2Mp3JDmH2p": {
+    "name": "Deadly",
+    "description": "When you deal Severe damage, the target must mark an additional HP."
+  },
+  "vqTZBX2RHTG1h6hz": {
+    "name": "Persuade",
+    "description": "Before you make a Presence Roll, you can mark a Stress to gain a +2 bonus to the result."
+  },
+  "TzNsQcYm4OVNFQyD": {
+    "name": "Bend Time",
+    "description": "DAGGERHEART.CONFIG.WeaponFeature.timebending.actions.bendTime.description"
+  },
+  "N0CCc4o6N1HseQTn": {
+    "name": "Startle",
+    "description": "Mark a Stress to crack the whip and force all adversaries within Melee range back to Close range."
+  },
+  "gQFuVhPeKzNj93p6": {
+    "name": "Bend Time",
+    "description": "DAGGERHEART.CONFIG.WeaponFeature.timebending.actions.bendTime.description"
+  },
+  "cLBfHGpuGzOatf5i": {
+    "name": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.name",
+    "description": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.description"
   },
   "yalzg4VRmZvakshJ": {
     "name": "Mark Adversary",
