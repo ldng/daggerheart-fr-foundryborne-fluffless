@@ -2,7 +2,15 @@
   "label": "Environnements",
   "mapping": {
     "description": "system.description",
-    "impulses": "system.impulses"
+    "impulses": "system.impulses",
+    "items": {
+      "path" : "items",
+      "converter" : "items"
+    },
+    "potentialAdversaries": {
+      "path" : "system.potentialAdversaries",
+      "converter" : "potentialAdversaries"
+    }
   },
   "folders": {
     "Tier 1": "Rang 1",

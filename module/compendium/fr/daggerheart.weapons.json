@@ -2,7 +2,11 @@
   "label": "Armes",
   "mapping": {
     "description": "system.description",
-    "atkName": "system.attack.name"
+    "atkName": "system.attack.name",
+    "effects": {
+      "path" : "effects",
+      "converter" : "effects"
+    }
   },
   "folders": {
     "Tier 1": "Rang 1",

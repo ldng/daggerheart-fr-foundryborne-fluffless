@@ -3,7 +3,11 @@
   "mapping": {
     "description": "system.description",
     "motivesAndTactics": "system.motivesAndTactics",
-    "atkName": "system.attack.name"
+    "atkName": "system.attack.name",
+    "experiences": {
+      "path" : "system.experiences",
+      "converter" : "experiences"
+    }
   },
   "folders": {
     "Tier 4": "Rang 4",

@@ -1,7 +1,12 @@
 {
   "label": "Domaines",
   "mapping": {
-    "description": "system.description"
+    "description": "system.description",
+    "actions": {
+      "path" : "system.actions",
+      "converter" : "actions"
+    }
+
   },
   "folders": {
     "Level 1": "Niveau 1",

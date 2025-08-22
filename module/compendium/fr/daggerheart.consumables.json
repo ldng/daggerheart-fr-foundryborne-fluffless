@@ -1,7 +1,11 @@
 {
   "label": "Consommables",
   "mapping": {
-    "description": "system.description"
+    "description": "system.description",
+    "effects": {
+      "path" : "effects",
+      "converter" : "effects"
+    }
   },
   "folders": {},
   "entries": {

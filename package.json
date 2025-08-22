@@ -17,6 +17,7 @@
   "license": "AGPL-3.0",
   "private": true,
   "scripts": {
+    "generate-translation": "bun ./scripts/extract-actions.mjs",
     "dev:js": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne.mjs --sourcemap=linked --watch ./module/scripts/module.mjs",
     "dev:css": "bun build --outdir=./module --external='./assets/*' --entry-naming=daggerheart-fr-foundryborne.css --watch ./module/css/module.css",
     "dev": "concurrently -k -n 'MJS,CSS' -c 'yellow,blue' 'bun run dev:js' 'bun run dev:css'",

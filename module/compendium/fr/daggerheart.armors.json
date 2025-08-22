@@ -1,7 +1,11 @@
 {
   "label": "Armures",
   "mapping": {
-    "description": "system.description"
+    "description": "system.description",
+    "effects": {
+      "path" : "effects",
+      "converter" : "effects"
+    }
   },
   "folders": {
     "Tier 4": "Rang 4",

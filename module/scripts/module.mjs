@@ -8,53 +8,104 @@
 
 import { MODULE_ID, SETTINGS } from "./constants.mjs";
 import { registerSettings } from "./settings.mjs";
+import { translatedActions } from "./translations/fr-actions.mjs";
+import { translatedAdvantagesOn } from "./translations/fr-beastformAdvantagesOn.mjs";
+import { translatedEffects } from "./translations/fr-effects.mjs";
+import { translatedEnvironmentItems } from "./translations/fr-environmentItems.mjs";
+import { translatedExperiences } from "./translations/fr-experiences.mjs";
+import { translatedPotentialAdversaries } from "./translations/fr-potentialAdversaries.mjs";
 
-/* -------------------------------------------- */
-/*  Foundry VTT Initialization
-/* -------------------------------------------- */
+  /* -------------------------------------------- */
+  /*  Foundry VTT Initialization
+  /* -------------------------------------------- */
 
-Hooks.once("init", () => {
-  // Register module settings
-  registerSettings();
+  Hooks.once("init", () => {
+    // Register module settings
+    registerSettings();
 
-  // Apply auto translations
-  if (game.settings.get(MODULE_ID, SETTINGS.AUTO_REGISTER_BABELE)) {
-    if (game.modules.get("babele")?.active) {
-      game.babele.register({
-        module: MODULE_ID,
-        lang: "fr",
-        dir: "compendium/fr",
-      });
+    // Apply auto translations
+    if (game.settings.get(MODULE_ID, SETTINGS.AUTO_REGISTER_BABELE)) {
+      if (game.modules.get("babele")?.active) {
+        game.babele.register({
+          module: MODULE_ID,
+          lang: "fr",
+          dir: "compendium/fr",
+        });
+      }
     }
-  }
-});
 
-/* -------------------------------------------- */
-/*  Foundry VTT Ready
-/* -------------------------------------------- */
+    game.babele.registerConverters({
+      "actions": (value) => {
+        Object.keys(value).forEach(actionKey => {
+          value[actionKey].name = translatedActions[actionKey].name
+          value[actionKey].description = translatedActions[actionKey].description
+        })
+        return value
+      },
+      "effects": (value) => {
+        value.map(effect => {
+          effect.name = translatedEffects[effect._id].name
+          effect.description = translatedEffects[effect._id].description
+        })
+        return value
+      },
+      "experiences": (value) => {
+        Object.keys(value).forEach(experienceKey => {
+          value[experienceKey].name = translatedExperiences[experienceKey].name
+          if(translatedExperiences[experienceKey].description){
+            value[experienceKey].description = translatedExperiences[experienceKey].description
+          }
+        })
+        return value
+      },
+      "environmentItems": (value) => {
+        // TODO : This exist, but I can not find it in game. Is it a broken feature ?
+        // Exemple : https://github.com/Foundryborne/daggerheart/blob/main/src/packs/environments/environment_Bustling_Marketplace_HZKA7hkej7JJY503.json
+        console.log("environmentItems")
+        console.log(value)
+        return value
+      },
+      "advantageOn": (value) => {
+        Object.keys(value).forEach(advantageKey => {
+          value[advantageKey].value = translatedAdvantagesOn[advantageKey].value
+        });
+        return value
+      },
+      "potentialAdversaries": (value) => {
+        Object.keys(value).forEach(potentialAdversariesKey => {
+          value[potentialAdversariesKey].name = translatedPotentialAdversaries[potentialAdversariesKey].name
+        })
+        return value
+      }
+    });
+  });
 
-Hooks.once("ready", async () => {
-  // Apply a new splashscreen configuration to the world
-  // This gets executed only once
-  if (game.settings.get(MODULE_ID, SETTINGS.FIRST_STARTUP)) {
-    const worldData = {
-      action: "editWorld",
-      id: game.world.id,
-      description: `
+  /* -------------------------------------------- */
+  /*  Foundry VTT Ready
+  /* -------------------------------------------- */
+
+  Hooks.once("ready", async () => {
+    // Apply a new splashscreen configuration to the world
+    // This gets executed only once
+    if (game.settings.get(MODULE_ID, SETTINGS.FIRST_STARTUP)) {
+      const worldData = {
+        action: "editWorld",
+        id: game.world.id,
+        description: `
         <p></p>
         <div style="text-align: center;">
           <audio loop="" controls="" autoplay="" src="modules/daggerheart-fr-foundryborne/assets/music/age-of-umbra-opening-titles.ogg"></audio>
         </div>
       `,
-      background: "modules/daggerheart-fr-foundryborne/assets/artwork/dh-background-4K.webp",
-    };
+        background: "modules/daggerheart-fr-foundryborne/assets/artwork/dh-background-4K.webp",
+      };
 
-    await fetchJsonWithTimeout(foundry.utils.getRoute("setup"), {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(worldData),
-    });
+      await fetchJsonWithTimeout(foundry.utils.getRoute("setup"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(worldData),
+      });
 
-    await game.settings.set(MODULE_ID, SETTINGS.FIRST_STARTUP, false);
-  }
-});
+      await game.settings.set(MODULE_ID, SETTINGS.FIRST_STARTUP, false);
+    }
+  });
