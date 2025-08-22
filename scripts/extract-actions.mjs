@@ -63,9 +63,19 @@ function exctractDataFrom(data) {
   // Extract the items (of an environment), it's an array
   if (data.items) {
     data.items.forEach(items => {
+      var actions = {}
+      if (items.system?.actions) {
+        Object.values(items.system.actions).forEach(action => {
+          actions[action._id] = {
+            name: action.name,
+            description: action.description
+          };
+        });
+      }
       result.items[items._id] = {
         name: items.name,
-        description: items.description
+        description: items.system.description, // For this object only, the description is in the system while the name is not
+        actions: actions
       };
     });
   }
