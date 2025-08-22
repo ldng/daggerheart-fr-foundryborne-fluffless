@@ -58,11 +58,19 @@ import { translatedPotentialAdversaries } from "./translations/fr-potentialAdver
         })
         return value
       },
-      "environmentItems": (value) => {
-        // TODO : This exist, but I can not find it in game. Is it a broken feature ?
-        // Exemple : https://github.com/Foundryborne/daggerheart/blob/main/src/packs/environments/environment_Bustling_Marketplace_HZKA7hkej7JJY503.json
+      "items": (value) => {
         console.log("environmentItems")
         console.log(value)
+        value.map(item => {
+          item.name = translatedEnvironmentItems[item._id].name
+          item.system.name = translatedEnvironmentItems[item._id].description
+
+          // The power of objects in objects in objects 🔥
+          Object.keys(item.system.actions).forEach(actionKey => {
+            item.system.actions[actionKey].name = translatedEnvironmentItems[item._id].actions[actionKey].name
+            item.system.actions[actionKey].description = translatedEnvironmentItems[item._id].actions[actionKey].description
+          });
+        });
         return value
       },
       "advantageOn": (value) => {
