@@ -3,8 +3,8 @@
   "mapping": {
     "description": "system.description",
     "effects": {
-      "path" : "effects",
-      "converter" : "effects"
+      "path": "effects",
+      "converter": "effects"
     }
   },
   "folders": {},
@@ -42,7 +42,7 @@
       "description": "<p>Vous pouvez utiliser cet os pour contrôler votre vitesse de chute pendant un nombre de minutes égal à votre niveau.</p>"
     },
     "Hopehold Flare": {
-      "name": "Fusée de l’Espoir",
+      "name": "Fusée de l’espoir",
       "description": "<p>Lorsque vous utilisez cette fusée, les alliés à portée Courte lancent 1d6 lorsqu’ils dépensent un Espoir. Sur un résultat de 6, ils gagnent l’effet de cet Espoir sans le dépenser. La fusée dure jusqu’à la fin de la scène.</p><p>@Template[type:emanation|range:c]</p>"
     },
     "Bolster Potion": {
@@ -94,11 +94,11 @@
       "description": "<p>Vous gagnez un bonus de +1 à votre Connaissance jusqu’à votre prochain repos.</p>"
     },
     "Mirror of Marigold": {
-      "name": "Miroir de Marigold",
+      "name": "Miroir de marigold",
       "description": "<p>Lorsque vous subissez des dégâts, vous pouvez dépenser un Espoir pour annuler ces dégâts, après quoi le miroir se brise.</p>"
     },
     "Homet’s Secret Potion": {
-      "name": "Potion secrète de Homet",
+      "name": "Potion secrète de homet",
       "description": "<p>Après avoir bu cette potion, la prochaine attaque réussie que vous portez est un coup critique automatique.</p>"
     },
     "Armor Stitcher": {
@@ -122,7 +122,7 @@
       "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet de Connaissance.</p>"
     },
     "Feast of Xuria": {
-      "name": "Festin de Xuria",
+      "name": "Festin de xuria",
       "description": "<p>Vous pouvez manger ce repas pour récupérer tous vos Points de Vie et tout votre Stress, et gagner 1d4 Espoirs.</p>"
     },
     "Minor Stamina Potion": {
@@ -162,7 +162,7 @@
       "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet de Finesse.</p>"
     },
     "Circle of the Void": {
-      "name": "Cercle du Vide",
+      "name": "Cercle du vide",
       "description": "<p>Cochez un Stress pour créer un vide qui s’étend jusqu’à portée Longue. Aucune magie ne peut être lancée à l’intérieur et les créatures qui s’y trouvent sont immunisées contre les dégâts magiques.</p>"
     },
     "Morphing Clay": {
@@ -178,11 +178,11 @@
       "description": "<p>Récupérez 1d4+1 Stress.</p>"
     },
     "Varik Leaves": {
-      "name": "Feuilles de Varik",
+      "name": "Feuilles de varik",
       "description": "<p>Vous pouvez manger ces feuilles jumelles pour gagner immédiatement 2 Espoirs.</p>"
     },
     "Sun Tree Sap": {
-      "name": "Sève de l’Arbre-Soleil",
+      "name": "Sève de l’arbre-soleil",
       "description": "<p>Consommez cette sève et lancez [[/r d6]]. Sur un résultat de 5–6, récupérez 2 Points de Vie. Sur 2–4, récupérez 3 Stress. Sur 1, vous percevez le voile de la mort et revenez changé, gagnant une cicatrice.</p>"
     },
     "Stride Potion": {
@@ -210,7 +210,7 @@
       "description": "<p>Vous pouvez effectuer un Jet de Finesse pour lancer cet éclat sur un groupe d’adversaires à portée Longue. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts magiques.</p>"
     },
     "Blood of the Yorgi": {
-      "name": "Sang du Yorgi",
+      "name": "Sang du yorgi",
       "description": "<p>Vous pouvez boire ce sang pour disparaître à l’endroit où vous êtes et réapparaître immédiatement à un point que vous voyez à portée Très longue.</p>"
     },
     "Ogre Musk": {

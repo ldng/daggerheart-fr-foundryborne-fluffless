@@ -1,86 +1,86 @@
-export const translatedPotentialAdversaries ={
-  "VbbsqTQkmScgraqy": {
-    "label": "Beasts"
+export const translatedPotentialAdversaries = {
+  VbbsqTQkmScgraqy: {
+    label: "Bêtes",
   },
-  "oKq6LhpXvSWnmqyS": {
-    "label": "Grove Guardians"
+  oKq6LhpXvSWnmqyS: {
+    label: "Gardiens du bosquet",
   },
-  "x0uI3WUhqmIcqimN": {
-    "label": "Beasts"
+  x0uI3WUhqmIcqimN: {
+    label: "Bêtes",
   },
-  "ndk8FXXrRjHiPN0R": {
-    "label": "Elementals"
+  ndk8FXXrRjHiPN0R: {
+    label: "Élémentaires",
   },
-  "XD3YccQrTKsxtlSZ": {
-    "label": "Verdant Defenders"
+  XD3YccQrTKsxtlSZ: {
+    label: "Défenseurs verdoyants",
   },
   "4rGNjVN6eT9xjsAa": {
-    "label": "Guards"
+    label: "Gardes",
   },
-  "ucd2xJvPBS43bybO": {
-    "label": "Other"
+  ucd2xJvPBS43bybO: {
+    label: "Autres",
   },
-  "yNuW3h5S2tsbgLm4": {
-    "label": "Mercenaries"
+  yNuW3h5S2tsbgLm4: {
+    label: "Mercenaires",
   },
-  "djL6ySNZ1A0skdMT": {
-    "label": "Noble Forces"
+  djL6ySNZ1A0skdMT: {
+    label: "Forces nobles",
   },
   "2E8iPHwHt7srzJRS": {
-    "label": "Outer Realm Monstrosities"
+    label: "Monstruosités des Royaumes extérieurs",
   },
-  "hWhlWzJ8nNKAMmXx": {
-    "label": "Other"
+  hWhlWzJ8nNKAMmXx: {
+    label: "Autres",
   },
-  "hNREaghvi4LqHQ06": {
-    "label": "Cult of the Fallen"
+  hNREaghvi4LqHQ06: {
+    label: "Culte des Déchus",
   },
-  "IMQDBXkxdUIUSjsm": {
-    "label": "Other"
+  IMQDBXkxdUIUSjsm: {
+    label: "Autres",
   },
   "4oKNnCRPuWEFni6D": {
-    "label": "Guards"
+    label: "Gardes",
   },
-  "h07vZopQbVt6dlY6": {
-    "label": "Ghosts"
+  h07vZopQbVt6dlY6: {
+    label: "Fantômes",
   },
-  "JTuzman711Fqs3u1": {
-    "label": "Other"
+  JTuzman711Fqs3u1: {
+    label: "Autres",
   },
-  "H53IurNOv7hOTz88": {
-    "label": "Guards"
+  H53IurNOv7hOTz88: {
+    label: "Gardes",
   },
   "2g6jJtdA8WiA0ihA": {
-    "label": "Mercenaries"
+    label: "Mercenaires",
   },
-  "TzAxfdQKMVRRx5z5": {
-    "label": "Other"
+  TzAxfdQKMVRRx5z5: {
+    label: "Autres",
   },
-  "f08TnNkCjPIzmQHh": {
-    "label": "Beasts"
+  f08TnNkCjPIzmQHh: {
+    label: "Bêtes",
   },
   "8aqHp1uxtxvnuNSU": {
-    "label": "Other"
+    label: "Autres",
   },
-  "eYaDM6WMAmdzysKZ": {
-    "label": "Arch-Necromancer's Host"
+  eYaDM6WMAmdzysKZ: {
+    label: "Horde de l’archi-nécromancien",
   },
-  "yZr3dTicergVkU0d": {
-    "label": "Jagged Knife Bandits"
+  yZr3dTicergVkU0d: {
+    label: "Bandits du Couteau dentelé",
   },
-  "KZSZadT58Pd1kaDH": {
-    "label": "Other"
+  KZSZadT58Pd1kaDH: {
+    label: "Autres",
   },
-  "tGf8mFL6DiGaOzxS": {
-    "label": "Mercenaries"
+  tGf8mFL6DiGaOzxS: {
+    label: "Mercenaires",
   },
-  "E13BxwBg4sKl01IR": {
-    "label": "Noble Forces"
+  E13BxwBg4sKl01IR: {
+    label: "Forces nobles",
   },
-  "UUdCj6oiRrJ4QWWD": {
-    "label": "Beasts"
+  UUdCj6oiRrJ4QWWD: {
+    label: "Bêtes",
   },
-  "IOPWkNbGuLvPgnSy": {
-    "label": "Jagged Knife Bandits"
-  }
-}
+  IOPWkNbGuLvPgnSy: {
+    label: "Bandits du Couteau dentelé",
+  },
+};

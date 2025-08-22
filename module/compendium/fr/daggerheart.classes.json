@@ -95,7 +95,7 @@
       "description": ""
     },
     "Make a Scene": {
-      "name": "Mise en Scène",
+      "name": "Mise en scène",
       "description": "<p><strong>Dépensez 3 Espoirs</strong> pour <strong>Distraire temporairement une cible</strong> à portée <strong>Courte</strong>, lui infligeant une <strong>pénalité de -2</strong> à sa difficulté.</p>"
     },
     "Channel Raw Power": {
@@ -119,7 +119,7 @@
       "description": "<p>Vous pouvez créer des effets magiques subtils et inoffensifs à volonté. Par exemple, vous pouvez changer la couleur d'un objet, créer une odeur, allumer une bougie, faire flotter un petit objet, éclairer une pièce ou réparer de petits objets.</p>"
     },
     "Rally (Level 5)": {
-      "name": "Ralliement (Niveau 5)",
+      "name": "Ralliement (niveau 5)",
       "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou récupérer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de Ralliement non utilisés. Au niveau 5, votre dé de Ralliement passe à un d8.</p>"
     },
     "Tiny Elemental Pet": {
@@ -211,7 +211,7 @@
       "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +1 à vos jets d’attaque jusqu’à votre prochain repos.</p>"
     },
     "Sigil of Your God": {
-      "name": "Sceau de votre Dieu",
+      "name": "Sceau de votre dieu",
       "description": ""
     },
     "Small Bag (Rocks & Bones)": {

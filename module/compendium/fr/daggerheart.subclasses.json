@@ -307,12 +307,12 @@
       "name": "Prédateur suprême",
       "description": "<p>Avant d’effectuer un jet d’attaque contre votre Cible, vous pouvez dépenser un Espoir. En cas d’attaque réussie, vous retirez une Peur de la réserve de Peur du MJ.</p>"
     },
-        "Courage": {
-          "name": "Courage",
-          "description": "<p>Lorsque vous ratez un jet avec Peur, vous gagnez un Espoir.</p>"
-        },
+    "Courage": {
+      "name": "Courage",
+      "description": "<p>Lorsque vous ratez un jet avec Peur, vous gagnez un Espoir.</p>"
+    },
     "Regenerative Reach": {
-      "name": "Portée régénératric",
+      "name": "Portée régénératrice",
       "description": "<p>Vous pouvez cibler des créatures à portée Très courte avec votre spécificité « Régénération ».</p>"
     },
     "Revenge": {

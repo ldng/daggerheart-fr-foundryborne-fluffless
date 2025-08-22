@@ -48,7 +48,7 @@
       "description": "<p>Vos mouvements sont naturellement silencieux. Vous avez un avantage sur les jets de bouger sans être entendu.</p>"
     },
     "Orderborne": {
-      "name": "Gardienne de l'Ordre",
+      "name": "Gardienne de l'ordre",
       "description": "<p>Faire partie d'une communauté gardienne de l'Ordre signifie que vous appartenez à un collectif axé sur la discipline ou la foi, et que vous défendez un ensemble de principes qui reflètent votre expérience au sein de ce collectif.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"4da738f4-45e3-4bc6-b1f8-aef939b162ca\">Les gardiens de l'Ordre comptent souvent parmi les plus puissants des communautés environnantes. En alignant les membres de leur société autour d'une valeur ou d'un objectif commun, tel qu'un dieu, une doctrine, une éthique ou même une activité commerciale ou artisanale partagée, les instances dirigeantes de ces enclaves sont capables de mobiliser des populations plus importantes avec moins d'efforts. Si les communautés gardienne de l'Ordre prennent des formes diverses, certaines étant même profondément pacifistes, les plus redoutées sont peut-être celles qui s'organisent autour de la puissance militaire. Dans ce cas, il n'est pas rare que les ordonnés fournissent des soldats à louer à d'autres villes ou pays.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"6b261db5-6250-44a9-aebd-000cc9c9bcc5\"><em>Les gardiens de l'Ordre sont souvent ambitieux, bienveillants, réfléchis, prudents, sardoniques et stoïques.</em></p></p>"
     },
     "Ridgeborne": {

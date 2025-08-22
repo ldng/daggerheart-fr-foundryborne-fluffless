@@ -3,10 +3,9 @@
   "mapping": {
     "description": "system.description",
     "actions": {
-      "path" : "system.actions",
-      "converter" : "actions"
+      "path": "system.actions",
+      "converter": "actions"
     }
-
   },
   "folders": {
     "Level 1": "Niveau 1",
@@ -47,7 +46,7 @@
       "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> pour permettre à une créature que vous pouvez toucher de grimper sur les murs et les plafonds aussi aisément que de marcher au sol. Cet effet dure jusqu’à la fin de la scène ou jusqu’à ce que vous lanciez à nouveau Marche arachnéenne.</p>"
     },
     "Book of Tyfar": {
-      "name": "Livre de Tyfar",
+      "name": "Livre de tyfar",
       "description": "<p class=\"Card-Feature\"><em><strong>Flamme sauvage :</strong></em> Effectuez un <strong>Jet d’Incantation</strong> contre jusqu’à trois adversaires à portée de Mêlée. Les cibles affectées subissent <strong>2d6</strong> dégâts magiques et doivent cocher un Stress lorsque des flammes jaillissent de votre main.</p><p class=\"Card-Feature\"><em><strong>Main magique :</strong></em> Vous invoquez une main magique de même taille et force que la vôtre, à portée Longue.</p><p class=\"Card-Feature\"><em><strong>Brume mystérieuse :</strong></em> Effectuez un <strong>Jet d’Incantation (13)</strong> pour créer un épais brouillard temporaire qui se forme dans une zone fixe à portée Très courte. Le brouillard obscurcit fortement la zone et tout ce qui s’y trouve.</p>"
     },
     "Preservation Blast": {
@@ -87,12 +86,12 @@
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation</strong> contre une cible à portée de Mêlée. En cas de réussite, la cible s’embrase instantanément, subit <strong>1d20+3</strong> dégâts magiques et est temporairement <em>en feu</em>.</p><p class=\"Body-Foundation\">Lorsqu’une créature agit alors qu’elle est <em>en feu</em>, elle subit <strong>2d6</strong> dégâts magiques supplémentaires si elle brûle encore à la fin de son action.</p>"
     },
     "Arcana-Touched": {
-      "name": "Imprégné par l’Arcane",
+      "name": "Imprégné par l’arcane",
       "description": "<p class=\"Body-Foundation\">Lorsque 4 cartes ou plus de domaine dans votre Main proviennent du domaine des Arcanes, vous gagnez les bénéfices suivants :</p><ul><li class=\"vertical-card-list-found\"><p>+1 bonus à vos Jets d’Incantation</p></li><li class=\"vertical-card-list-found\"><p>Une fois par repos, vous pouvez échanger les résultats de vos dés d’Espoir et de Peur.</p></li></ul>"
     },
     "Strategic Approach": {
-      "name": "Strategic Approach",
-      "description": "<p class=\"Body-Foundation\">After a long rest, place a number of tokens equal to your Knowledge on this card (minimum 1). The first time you move within Close range of an adversary and make an attack against them, you can spend one token to choose one of the following options:</p><ul><li class=\"vertical-card-list-found\"><p>You make the attack with advantage.</p></li><li class=\"vertical-card-list-found\"><p>You clear a Stress on an ally within Melee range of the adversary.</p></li><li class=\"vertical-card-list-found\"><p>You add a <strong>d8</strong> to your damage roll.</p></li></ul><p class=\"Body-Foundation\">When you take a long rest, clear all unspent tokens.</p>"
+      "name": "Approche stratégique",
+      "description": "<p class=\"Body-Foundation\">Après un repos long, placez un nombre de jetons égal à votre Savoir sur cette carte (minimum 1). La première fois que vous vous déplacez à portée Courte d’un adversaire et que vous effectuez une attaque contre lui, vous pouvez dépenser un jeton pour choisir l’une des options suivantes :</p><ul><li class=\"vertical-card-list-found\"><p>Vous effectuez l’attaque avec avantage.</p></li><li class=\"vertical-card-list-found\"><p>Vous faites récupérer un Stress à un allié à portée de Mêlée de l’adversaire.</p></li><li class=\"vertical-card-list-found\"><p>Vous ajoutez un <strong>d8</strong> à votre jet de dégâts.</p></li></ul><p class=\"Body-Foundation\">Lorsque vous effectuez un repos long, effacez tous les jetons non dépensés.</p>"
     },
     "Scramble": {
       "name": "Se faufiler",
@@ -101,13 +100,13 @@
     "Eclipse": {
       "name": "Éclipse",
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (16)</strong>. Une fois par repos long, en cas de réussite, vous plongez toute la zone à portée Longue dans une obscurité totale. Seuls vos alliés et vous pouvez y voir. Les attaques dirigées contre un allié ou vous dans cette obscurité sont effectuées avec désavantage.</p><p class=\"Body-Foundation\">De plus, lorsqu’un Espoir vous permet, à vous ou à un allié, de réussir contre un adversaire présent dans l’ombre, celui-ci doit cocher un Stress.</p><p class=\"Body-Foundation\">L’effet persiste jusqu’à ce que le MJ dépense une <strong>Peur</strong> à son tour pour le dissiper, ou que vous subissiez des dégâts graves.</p>"
-},
+    },
     "Counterspell": {
       "name": "Contresort",
       "description": "<p class=\"Body-Foundation\">Vous pouvez interrompre un effet magique en cours en effectuant un jet de réaction en utilisant votre trait d’Incantation. En cas de réussite, l’effet s’interrompt et toute conséquence est évitée, puis cette carte est placée dans votre Caveau.</p>"
     },
     "Codex-Touched": {
-      "name": "Imprégné par le Codex",
+      "name": "Imprégné par le codex",
       "description": "<p class=\"Body-Foundation\">Lorsque 4 cartes ou plus de votre <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">Main</tooltip> appartiennent au domaine du Codex, vous gagnez les bénéfices suivants :</p><ul class=\"\"><li class=\"vertical-card-list\">Vous pouvez <strong>cocher un </strong><tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\"><strong>Stress</strong></tooltip> pour ajouter votre <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"proficiency\" nexus=\"daggerheart\">Maîtrise</tooltip> à un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\">Jet d’Incantation</tooltip>.</li><li class=\"vertical-card-list\">Une fois par repos, remplacez cette carte par n’importe quelle carte de votre <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"vault\" nexus=\"daggerheart\">Caveau</tooltip> sans payer son Coût de Rappel.</li></ul></p>"
     },
     "Through Your Eyes": {
@@ -126,7 +125,7 @@
       "name": "Maîtriser",
       "description": "<p class=\"Body-Foundation\">Effectuez un Jet d’Agilité contre toutes les cibles à portée Courte. <strong>Dépensez un Espoir</strong> pour déplacer les cibles que vous réussissez à affecter, ainsi que tout allié consentant à portée Courte, vers un autre point situé à portée Courte.</p><p>@Template[type:emanation|range:c]</p>"
     },
-        "Untouchable": {
+    "Untouchable": {
       "name": "Intouchable",
       "description": "<p class=\"Body-Foundation\">Vous bénéficiez d’un bonus à votre Esquive égal à la moitié de votre Agilité.</p>"
     },
@@ -211,7 +210,7 @@
       "description": "<p class=\"Body-Foundation\">Avant d’effectuer une attaque, vous pouvez <strong>cocher un Stress</strong> pour obtenir un bonus à votre jet de dégâts égal au double de votre Force.</p><p class=\"Body-Foundation\">Vous pouvez utiliser Déchaînement deux fois par attaque.</p>"
     },
     "Blade-Touched": {
-      "name": "Imprégné par la Lame",
+      "name": "Imprégné par la lame",
       "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Lorsque 4 cartes ou plus de votre Main proviennent du domaine de la Lame, vous gagnez les bénéfices suivants :</p><ul><li class=\"vertical-card-list-found\"><p>+2 à vos jets d’attaque</p></li><li class=\"vertical-card-list-found\"><p>+4 à votre seuil de dégâts graves</p></li></ul>"
     },
     "Healing Field": {
@@ -251,11 +250,11 @@
       "description": "<p class=\"Body-Foundation\">Les gens savent qui vous êtes et ce que vous avez accompli, et ils vous traitent différemment pour cela. Lorsque vous exploitez votre renommée pour obtenir ce que vous voulez, vous pouvez <strong>cocher un Stress</strong> avant de lancer les dés afin de gagner un bonus de +10 au résultat. Vos repas et vos boissons sont toujours gratuits où que vous alliez, et tout autre achat coûte un sac d’or de moins (jusqu’à un minimum d’une poignée).</p><p class=\"Body-Foundation\">Cette carte ne compte pas dans la limite de 5 cartes de domaine de votre Main et ne peut pas être placée dans votre Caveau.</p>"
     },
     "Book of Yarrow": {
-      "name": "Livre de Yarrow",
+      "name": "Livre de yarrow",
       "description": "<p class=\"Card-Feature\"><em><strong>Frappe-Temps :</strong></em> Effectuez un <strong>Jet d’Incantation (18)</strong>. En cas de réussite, le temps s’arrête temporairement pour toutes les créatures à portée Longue, sauf pour vous. Il reprend dès que vous effectuez un <strong>Jet d’action</strong> visant une autre créature.</p><p class=\"Card-Feature\"><em><strong>Immunité magique :</strong></em> <strong>Dépensez 5 Espoirs</strong> pour devenir immunisé aux dégâts magiques jusqu’à votre prochain repos.</p>"
     },
     "Splendor-Touched": {
-      "name": "Imprégné par la Splendeur",
+      "name": "Imprégné par la splendeur",
       "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Lorsque 4 cartes ou plus de votre <strong>Main et Caveau</strong> proviennent du domaine de la Splendeur, vous gagnez les avantages suivants :</p><ul><li class=\"vertical-card-list\">+3 à votre seuil de dégâts graves</li><li class=\"vertical-card-list\">Une fois par repos long, lorsque des dégâts entrants vous obligeraient à marquer un certain nombre de Points de Vie, vous pouvez choisir de marquer ce même nombre de Stress ou de dépenser autant d’Espoirs à la place.</li></ul>"
     },
     "Conjured Steeds": {
@@ -283,7 +282,7 @@
       "description": "<p class=\"Body-Foundation\">Une fois par long repos, <strong>dépenser 3 Espoirs</strong> pour interroger les forces de l’au-delà en posant une question fermée (réponse par “oui” ou “non”) concernant un événement, une personne, un lieu ou une situation du futur proche. Un instant, le présent se dissipe et la réponse se révèle à vous.</p>"
     },
     "Grace-Touched": {
-      "name": "Imprégné par la Grâce",
+      "name": "Imprégné par la grâce",
       "description": "<p class=\"Body-Foundation\">Lorsque 4 cartes ou plus de votre Main appartiennent au domaine de la Grâce, vous gagnez les bénéfices suivants :</p><ul><li class=\"vertical-card-list-found\"><p>Vous pouvez <strong>cocher un emplacement d’Armure</strong> au lieu de cocher un Stress.</p></li><li class=\"vertical-card-list-found\"><p>Lorsque vous devriez contraindre une cible à cocher un certain nombre de Points de Vie, vous pouvez choisir à la place de la contraindre à cocher ce nombre de Stress.</p></li></ul>"
     },
     "Invisibility": {
@@ -335,7 +334,7 @@
       "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">En observant une créature, vous pouvez effectuer un <strong>Jet d’Instinct</strong> contre elle. En cas de réussite, <strong>dépenser un Espoir</strong> et demander au MJ un ensemble d’informations sur la cible parmi les options suivantes :</p><ul><li class=\"vertical-card-list-found\"><p>Ses Points de Vie et Stress non cochés.</p></li><li class=\"vertical-card-list-found\"><p>Sa Difficulté et ses seuils de dégâts.</p></li><li class=\"vertical-card-list-found\">Ses tactiques et dés de dégâts d’attaque standards.</li><li class=\"vertical-card-list-found\"><p>Ses spécificités et Expériences.</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">De plus, en cas de réussite, vous pouvez <strong>cocher un Stress</strong> pour retirer une Peur de la réserve de Peur du MJ.</p>"
     },
     "Bone-Touched": {
-      "name": "Imprégné par l’Os",
+      "name": "Imprégné par l’os",
       "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Lorsque 4 cartes ou plus de domaine dans votre Main proviennent du domaine de l’Os, vous gagnez les bénéfices suivants :</p><ul><li class=\"vertical-card-list-found\"><p>+1 bonus à l’Agilité</p></li><li class=\"vertical-card-list-found\"><p>Une fois par repos, vous pouvez <strong>dépenser 3 Espoirs</strong> pour qu’une attaque réussie contre vous échoue à la place.</p></li></ul>"
     },
     "Life Ward": {
@@ -359,7 +358,7 @@
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (12)</strong>. En cas de réussite, <strong>dépensez un Espoir</strong> pour vous téléporter à un autre point visible à portée Longue. Si des créatures consentantes se trouvent à portée Très courte, <strong>dépensez un Espoir supplémentaire</strong> par créature pour les emmener avec vous.</p>"
     },
     "Book of Grynn": {
-      "name": "Livre de Grynn",
+      "name": "Livre de grynn",
       "description": "<p class=\"Card-Feature\"><em><strong>Déviation arcanique :</strong></em> Une fois par repos long, <strong>dépenser un Espoir</strong> pour annuler les dégâts d’une attaque qui vous vise ou qui vise un allié à portée Très courte.</p><p class=\"Card-Feature\"><em><strong>Verrou temporel :</strong></em> Ciblez un objet à portée Longue. Cet objet est figé dans le temps et l’espace jusqu’à votre prochain repos. Si une créature tente de le déplacer, effectuez un <strong>Jet d’Incantation</strong> contre elle pour maintenir le sort.</p><p class=\"Card-Feature\"><em><strong>Mur de flammes :</strong></em> Effectuez un <strong>Jet d’Incantation (15)</strong>. En cas de réussite, créez un mur de flammes magiques entre deux points à portée Longue. Toutes les créatures sur son passage doivent choisir un côté. Toute créature qui traverse ensuite le mur subit <strong>4d10+3</strong> dégâts magiques.</p>"
     },
     "Chokehold": {
@@ -379,7 +378,7 @@
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (12)</strong>. En cas de réussite, toutes les créatures à portée Courte doivent effectuer un <strong>Jet de Réaction</strong>. En cas d’échec, elles cochent 2 Points de Vie. En cas de réussite, elles cochent 1 Stress.</p>"
     },
     "Book of Ronin": {
-      "name": "Livre de Ronin",
+      "name": "Livre de ronin",
       "description": "<p class=\"Card-Feature\"><em><strong>Transformation :</strong></em> Effectuez un <strong>Jet d’Incantation (15)</strong>. En cas de réussite, transformez-vous en un objet inanimé ne dépassant pas deux fois votre taille normale. Vous pouvez rester sous cette forme jusqu’à ce que vous subissiez des dégâts.</p><p class=\"Card-Feature\"><em><strong>Énervation éternelle :</strong></em> Une fois par repos long, effectuez un <strong>Jet d’Incantation</strong> contre une cible à portée Courte. En cas de réussite, elle devient de façon permanente <em>Vulnérable</em>. Elle ne peut lever cette condition par aucun moyen.</p>"
     },
     "Full Surge": {
@@ -419,11 +418,11 @@
       "description": "<p class=\"Body-Foundation\"><strong>Cocher un Stress</strong> pour utiliser un allié consentant à portée Courte comme tremplin. Vous vous propulsez dans les airs et effectuez une attaque aérienne contre une cible à portée Longue. Vous avez l’avantage sur cette attaque, ajoutez un <strong>d10</strong> à votre jet de dégâts, puis terminez votre mouvement à portée de Mêlée de la cible.</p>"
     },
     "Book of Vyola": {
-      "name": "Livre de Vyola",
+      "name": "Livre de vyola",
       "description": "<p class=\"Card-Feature\"><em><strong>Plongée dans la mémoire :</strong></em> Effectuez un <strong>Jet d’Incantation</strong> contre une cible à portée Longue. En cas de réussite, pénétrez dans l’esprit de la cible et posez une question au MJ. Le MJ décrit les souvenirs de la cible en lien avec la réponse.</p><p class=\"Card-Feature\"><em><strong>Clarté partagée :</strong></em> Une fois par repos long, <strong>dépenser un Espoir</strong> pour choisir deux créatures consentantes. Lorsque l’une d’elles devrait cocher un Stress, elles peuvent décider entre elles laquelle le coche. Ce sort dure jusqu’à leur prochain repos.</p>"
     },
     "Sage-Touched": {
-      "name": "Imprégné par la Sagesse",
+      "name": "Imprégné par la sagesse",
       "description": "<p class=\"Body-Foundation\">Lorsque 4 cartes ou plus de domaine dans votre Main proviennent du domaine de la Sagesse, vous gagnez les bénéfices suivants :</p><ul><li class=\"vertical-card-list\"><p>Tant que vous êtes dans un environnement naturel, vous gagnez un bonus de +2 à vos Jets d’Incantation.</p></li><li class=\"vertical-card-list\"><p>Une fois par repos, vous pouvez doubler votre Agilité ou votre Instinct lors d’un jet utilisant ce trait. Vous devez le décider avant de lancer le dé.</p><p></p></li></ul>"
     },
     "Gifted Tracker": {
@@ -443,7 +442,7 @@
       "description": "<p class=\"Body-Foundation\"><strong>Dépenser 2 Espoirs</strong> pour frapper le sol à l’endroit où vous vous trouvez et effectuez un <strong>Jet de Force</strong> contre toutes les cibles à portée Très courte. Les cibles contre lesquelles vous réussissez sont projetées jusqu’à portée Longue et doivent réussir un Jet de Réaction (17). Les cibles qui échouent subissent <strong>4d10+8</strong> dégâts. Les cibles qui réussissent subissent la moitié des dégâts.</p><p>@Template[type:emanation|range:vc]</p>"
     },
     "Book of Norai": {
-      "name": "Livre de Norai",
+      "name": "Livre de norai",
       "description": "<p class=\"Card-Feature\"><em><strong>Lien mystique :</strong></em> Effectuez un <strong>Jet d’Incantation</strong> contre une cible à portée Longue. En cas de réussite, elle est temporairement <em>Entravée</em> et doit cocher un Stress. Si vous ciblez une créature volante, ce sort la fait chuter et l’Entrave temporairement.</p><p class=\"Card-Feature\"><em><strong>Boule de feu :</strong></em> Effectuez un <strong>Jet d’Incantation</strong> contre une cible à portée Très longue. En cas de réussite, lancez une sphère de feu vers elle qui explose à l’impact. La cible et toutes les créatures à portée Très courte d’elle doivent réussir un Jet de Réaction (13). Les cibles qui échouent subissent <strong>d20+5</strong> dégâts magiques utilisant votre Maîtrise. Les cibles qui réussissent subissent la moitié des dégâts.</p>"
     },
     "Tempest": {
@@ -475,11 +474,11 @@
       "description": "<p class=\"Body-Foundation\">Lorsque vous infligez des dégâts à un adversaire, vous pouvez <strong>cocher un Stress</strong> et décrire comment vous encouragez vos alliés. Le prochain PJ à attaquer cet adversaire peut récupérer un Stress ou gagner un Espoir.</p>"
     },
     "Book of Ava": {
-      "name": "Livre d’Ava",
+      "name": "Livre d’ava",
       "description": "<p class=\"Card-Feature\"><em><strong>Poussée de puissance :</strong></em> Effectuez un <strong>Jet d’Incantation</strong> contre une cible à portée de Mêlée. En cas de réussite, elle est repoussée à portée Longue et subit <strong>d10+2</strong> dégâts magiques en utilisant votre Maîtrise.</p><p class=\"Card-Feature\"><em><strong>Armure de Tava :</strong></em> <strong>dépenser un Espoir</strong> pour accorder à une cible que vous touchez un bonus de +1 à son Score d’Armure jusqu’à son prochain repos ou jusqu’à ce que vous lanciez à nouveau Armure de Tava.</p><p class=\"Card-Feature\"><em><strong>Pointe de glace :</strong></em> Effectuez un <strong>Jet d’Incantation (12)</strong> pour invoquer une large pointe de glace à portée Longue. Si vous l’utilisez comme arme, effectuez le Jet d’Incantation contre la Difficulté de la cible à la place. En cas de réussite, infligez <strong>d6</strong> dégâts physiques en utilisant votre Maîtrise.</p>"
     },
     "Cloaking Blast": {
-      "name": "Explosion occultante",
+      "name": "Souffle occultant",
       "description": "<p class=\"Body-Foundation\">Lorsque vous réussissez un <strong>Jet d’Incantation</strong> pour lancer un autre sort, vous pouvez <strong>dépenser un Espoir</strong> pour devenir <em>Caché</em>. Tant que vous êtes <em>Caché</em>, vous restez invisible si vous êtes immobile lorsqu’un adversaire arrive à l’endroit où il devrait normalement vous voir. Dès que vous vous déplacez dans ou à travers la ligne de vue d’un adversaire, ou que vous attaquez, vous cessez d’être <em>Caché</em>.</p>"
     },
     "Words of Discord": {
@@ -503,7 +502,7 @@
       "description": "<p class=\"Body-Foundation\">Vous utilisez toute la force de votre corps lors d’un combat. Lorsqu’une attaque réussie est faite avec une arme à portée de Mêlée, ajoutez un bonus à votre jet de dégâts égal à votre Force.</p>"
     },
     "Book of Vagras": {
-      "name": "Livre de Vagras",
+      "name": "Livre de vagras",
       "description": "<p class=\"Card-Feature\"><em><strong>Sceau runique :</strong></em> Effectuez un <strong>Jet d’Incantation (15)</strong> sur un objet que vous touchez et qui peut se fermer (comme une serrure, un coffre ou une boîte). Une fois par repos, en cas de réussite, vous pouvez verrouiller l’objet de façon à ce qu’il ne puisse être ouvert que par les créatures de votre choix. Une personne ayant accès à la magie et une heure pour étudier le sort peut le briser.</p><p class=\"Card-Feature\"><em><strong>Porte arcanique :</strong></em> Lorsque vous n’avez aucun adversaire à portée de Mêlée, effectuez un <strong>Jet d’Incantation (13)</strong>. En cas de réussite, <strong>dépenser un Espoir</strong> pour créer un portail de votre position jusqu’à un point à portée Longue que vous pouvez voir. Il se referme dès qu’une créature l’a traversé.</p><p class=\"Card-Feature\"><em><strong>Révélation :</strong></em> Effectuez un <strong>Jet d’Incantation</strong>. S’il existe quelque chose de caché magiquement à portée Courte et que le jet réussit, cela est révélé.</p>"
     },
     "Whirlwind": {
@@ -519,7 +518,7 @@
       "description": "<p class=\"Body-Foundation\">Lorsque vous réussissez une attaque avec une arme, ajoutez à votre jet de dégâts un bonus égal à votre Finesse ou à votre Agilité.</p>"
     },
     "Book of Korvax": {
-      "name": "Livre de Korvax",
+      "name": "Livre de korvax",
       "description": "<p class=\"Card-Feature\"><em><strong>Lévitation :</strong></em> Effectuez un <strong>Jet d’Incantation</strong> pour soulever temporairement une cible que vous voyez dans les airs et la déplacer à portée Courte de sa position d’origine.</p><p class=\"Card-Feature\"><em><strong>Renoncement :</strong></em> <strong>dépenser un Espoir</strong> pour contraindre une cible à portée de Mêlée à effectuer un <strong>Jet de Réaction (15)</strong>. En cas d’échec, elle oublie la dernière minute de votre conversation.</p><p class=\"Card-Feature\"><em><strong>Cercle runique :</strong></em> <strong>cocher un Stress</strong> pour créer un cercle magique temporaire au sol à l’endroit où vous vous trouvez. Tous les adversaires à portée de Mêlée, ou entrant à portée de Mêlée, subissent <strong>2d12+4</strong> dégâts magiques et sont repoussés à portée Très courte.</p>"
     },
     "Inspirational Words": {
@@ -543,11 +542,11 @@
       "description": "<p class=\"Body-Foundation\">Une fois par repos, <strong>cocher un Stress</strong> pour sprinter jusqu’à n’importe quel point à portée Longue sans avoir à effectuer un Jet d’Agilité.</p><p class=\"Body-Foundation\">Si vous terminez ce déplacement à portée de Mêlée d’un adversaire et effectuez immédiatement une attaque contre lui, vous gagnez un bonus de +1 à ce jet d’attaque.</p>"
     },
     "Book of Illiat": {
-      "name": "Livre d’Illiat",
+      "name": "Livre d’illiat",
       "description": "<p class=\"Card-Feature\"><em><strong>Sommeil :</strong></em> Effectuez un <strong>Jet d’Incantation</strong> contre une cible à portée Très courte. En cas de réussite, elle tombe <em>endormie</em> jusqu’à ce qu’elle subisse des dégâts ou que le MJ dépense une <strong>Peur</strong> lors de son tour pour mettre fin à cette condition.</p><p class=\"Card-Feature\"><em><strong>Rafale arcanique :</strong></em> Une fois par repos, <strong>dépenser autant d’Espoirs que vous le souhaitez</strong> et projetez des traits magiques sur une cible de votre choix à portée Courte. Lancez autant de <strong>d6</strong> que d’Espoirs dépensés et infligez ce total de dégâts magiques à la cible.</p><p class=\"Card-Feature\"><em><strong>Télépathie :</strong></em> <strong>dépenser un Espoir</strong> pour établir une communication mentale avec une cible que vous voyez. Cette connexion dure jusqu’à votre prochain repos ou jusqu’à ce que vous lanciez à nouveau Télépathie.</p>"
     },
     "Book of Sitil": {
-      "name": "Livre de Sitil",
+      "name": "Livre de sitil",
       "description": "<p class=\"Card-Feature\"><em><strong>Altérer l’apparence :</strong></em> Vous modifiez magiquement votre apparence et vos vêtements pour éviter d’être reconnu.</p><p class=\"Card-Feature\"><em><strong>Parallèle :</strong></em> <strong>Dépenser 2 Espoirs</strong> pour lancer ce sort sur vous-même ou un allié à portée Courte. La prochaine fois que la cible effectue une attaque, elle peut toucher une cible supplémentaire à portée si son jet d’attaque réussirait également contre elle. Vous ne pouvez maintenir ce sort que sur une seule créature à la fois.</p><p class=\"Card-Feature\"><em><strong>Illusion :</strong></em> Effectuez un <strong>Jet d’Incantation (14)</strong>. En cas de réussite, créez une illusion visuelle temporaire, pas plus grande que vous, à portée Courte, qui dure tant que vous la regardez. Elle résiste à tout examen minutieux jusqu’à ce qu’un observateur soit à portée de Mêlée.</p>"
     },
     "Spellcharge": {
@@ -563,7 +562,7 @@
       "description": "<p class=\"Body-Foundation\">Une fois par repos, lorsque vous réussissez une attaque contre un adversaire, vous pouvez récupérer 3 Stress ou 1 Point de Vie. En cas de réussite avec Espoir, vous pouvez aussi faire récupérer 3 Stress ou 1 Point de Vie à un allié à portée Courte de vous.</p>"
     },
     "Book of Homet": {
-      "name": "Livre d’Homet",
+      "name": "Livre d’homet",
       "description": "<p class=\"Card-Feature\"><em><strong>Traversée :</strong></em> Effectuez un <strong>Jet d’Incantation (13)</strong>. Une fois par repos, en cas de réussite, vous et toutes les créatures qui vous touchent pouvez traverser un mur ou une porte à portée Courte. L’effet se termine une fois que tout le monde est de l’autre côté.</p><p class=\"Card-Feature\"><em><strong>Portail planaire :</strong></em> Effectuez un <strong>Jet d’Incantation (14)</strong>. Une fois par repos long, en cas de réussite, ouvrez un portail vers un lieu d’un autre plan ou d’une autre dimension que vous avez déjà visité. Ce portail reste actif jusqu’à votre prochain repos.</p>"
     },
     "Veil of Night": {
@@ -603,7 +602,7 @@
       "description": "<p class=\"Body-Foundation\">Lorsque vous forcez un adversaire à cocher un ou plusieurs Points de Vie, vous pouvez <strong>dépenser 2 Espoirs</strong> pour augmenter votre Esquive d’un montant égal aux Points de Vie qu’il a cochés. Ce bonus dure jusqu’à la fin de la prochaine attaque dirigée contre vous.</p>"
     },
     "Valor-Touched": {
-      "name": "Imprégné par la Vaillance",
+      "name": "Imprégné par la vaillance",
       "description": "<p class=\"Body-Foundation\">Lorsque 4 cartes de domaine ou plus dans votre Main appartiennent au domaine de la Vaillance, vous gagnez les bénéfices suivants :</p><ul><li class=\"vertical-card-list-found\"><p>+1 à votre Score d’Armure</p></li><li class=\"vertical-card-list-found\"><p>Lorsque vous cochez un ou plusieurs Points de Vie sans cocher une case d’Armure, récupérez une case d’Armure.</p></li></ul>"
     },
     "Transcendent Union": {
@@ -667,7 +666,7 @@
       "description": "<p class=\"Body\">Tant que vous portez une armure, vous gagnez un bonus de +2 à vos seuils de dégâts.</p>"
     },
     "Book of Exota": {
-      "name": "Livre d’Exota",
+      "name": "Livre d’exota",
       "description": "<p class=\"Card-Feature\"><em><strong>Répudiation :</strong></em> Vous pouvez interrompre un effet magique en cours. Effectuez un Jet de Réaction en utilisant votre trait d’Incantation. Une fois par repos, en cas de réussite, l’effet s’arrête et toute conséquence est évitée.</p><p class=\"Card-Feature\"><em><strong>Créer un Construct :</strong></em> <strong>dépenser un Espoir</strong> pour choisir un groupe d’objets autour de vous et créer un construct animé qui obéit à des ordres simples. Effectuez un <strong>Jet d’Incantation</strong> pour lui ordonner d’agir. Le cas échéant, il partage votre Esquive et vos traits, et ses attaques infligent <strong>2d10+3</strong> dégâts physiques. Vous ne pouvez maintenir qu’un seul construct à la fois, et il se désagrège dès qu’il subit des dégâts, quel qu’en soit le montant.</p>"
     },
     "Rousing Strike": {
@@ -723,7 +722,7 @@
       "description": "<p class=\"Body-Foundation\">Lorsque vous effectuez un Jet de Présence, vous pouvez <strong>dépenser un Espoir</strong> pour ajouter votre Force au jet.</p><p class=\"Body-Foundation\">De plus, une fois par repos, lorsque vous devriez subir une condition, vous pouvez décrire comment votre présence hardie vous aide dans la situation et éviter de subir cette condition.</p>"
     },
     "Midnight-Touched": {
-      "name": "Imprégné par Minuit",
+      "name": "Imprégné par minuit",
       "description": "<p class=\"Body-Foundation\">Lorsque 4 cartes de domaine ou plus dans votre Main proviennent du domaine de Minuit, vous gagnez les bénéfices suivants :</p><ul><li class=\"vertical-card-list-found\"><p>Une fois par repos, lorsque vous avez 0 Espoir et que le MJ devrait gagner une Peur, vous pouvez gagner un Espoir à la place.</p></li><li class=\"vertical-card-list-found\"><p>Lorsque vous réussissez une attaque, vous pouvez <strong>cocher un Stress</strong> pour ajouter le résultat de votre dé de Peur à votre jet de dégâts.</p></li></ul>"
     },
     "Mass Enrapture": {
