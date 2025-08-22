@@ -63,7 +63,7 @@ import { translatedPotentialAdversaries } from "./translations/fr-potentialAdver
         console.log(value)
         value.map(item => {
           item.name = translatedEnvironmentItems[item._id].name
-          item.system.name = translatedEnvironmentItems[item._id].description
+          item.system.description = translatedEnvironmentItems[item._id].description
 
           // The power of objects in objects in objects 🔥
           Object.keys(item.system.actions).forEach(actionKey => {
