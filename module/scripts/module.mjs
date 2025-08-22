@@ -13,6 +13,8 @@ import { registerSettings } from "./settings.mjs";
 /*  Foundry VTT Initialization
 /* -------------------------------------------- */
 
+console.log("testing");
+
 Hooks.once("init", () => {
   // Register module settings
   registerSettings();
