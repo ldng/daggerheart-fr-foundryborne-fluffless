@@ -11,7 +11,7 @@ Pour l'installer, suivez les instructions suivantes :
 1.  Dans Foundry, sélectionnez l'onglet **Modules/Add-on Modules** et cliquer sur **Installer un module/Install Module**.
 2.  Copier-coller l'URL dans la partie **URL du Manifeste/Manifest URL** :
 
-- manifest: https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/raw/main/module/module.json
+- manifest: https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/releases/permalink/latest/downloads/module.json
 
 3.  Cliquez sur Installer et attendez la fin de l'installation.
 
