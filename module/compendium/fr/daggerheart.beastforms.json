@@ -1,7 +1,8 @@
 {
-  "label": "Formes animales",
+  "label": "Formes bestiales",
   "mapping": {
     "description": "system.description",
+    "examples": "system.examples",
     "effects": {
       "path" : "effects",
       "converter" : "effects"
@@ -11,12 +12,13 @@
       "converter" : "advantageOn"
     }
   },
+
   "folders": {
     "Tier 3": "Rang 3",
     "Tier 2": "Rang 2",
     "Tier 4": "Rang 4",
     "Tier 1": "Rang 1",
-    "Beastform Features": "Spécificités des Formes animales"
+    "Beastform Features": "Spécificités des Formes bestiales"
   },
   "entries": {
     "Takedown": {
@@ -24,20 +26,24 @@
       "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer à portée de Mêlée d’une cible et effectuer un jet d’attaque contre elle. En cas de succès, vous gagnez un bonus de +2 à votre Maîtrise pour cette attaque et la cible doit cocher un Stress.</p>"
     },
     "Striking Serpent": {
-      "name": "Serpent Foudroyant"
+      "name": "Serpent Foudroyant",
+      "examples": "Cobra, Serpent à sonnette, Vipère, etc."
     },
     "Venomous Bite": {
       "name": "Morsure Venimeuse",
       "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, la cible devient temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>"
     },
     "Pouncing Predator": {
-      "name": "Prédateur Bondissant"
+      "name": "Prédateur Bondissant",
+      "examples": "Guépard, Lion, Panthère, etc."
     },
     "Terrible Lizard": {
-      "name": "Lézard Terrifiant"
+      "name": "Lézard Terrifiant",
+      "examples": "Brachiosaure, Tyrannosaure, etc."
     },
     "Armored Sentry": {
-      "name": "Sentinelle Blindée"
+      "name": "Sentinelle Blindée",
+      "examples": "Tatou, Pangolin, Tortue, etc."
     },
     "Hobbling Strike": {
       "name": "Coup Estropiant",
@@ -48,7 +54,8 @@
       "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez lancer un d10 et ajouter le résultat au jet de dégâts. De plus, avant de faire un jet d’attaque, vous pouvez <strong>cocher un Stress</strong> pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>"
     },
     "Mighty Lizard": {
-      "name": "Lézard Puissant"
+      "name": "Lézard Puissant",
+      "examples": "Alligator, Crocodile, Monstre de Gila, etc."
     },
     "Massive Stride": {
       "name": "Foulée Massive",
@@ -59,10 +66,12 @@
       "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer en ligne droite jusqu’à portée Courte et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+1</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p><p>@Template[type:ray|range:close]</p>"
     },
     "Stalking Arachnid": {
-      "name": "Arachnide Traqueur"
+      "name": "Arachnide Traqueur",
+      "examples": "Tarentule, Araignée-loup, etc."
     },
     "Nimble Grazer": {
-      "name": "Brouteur Agile"
+      "name": "Brouteur Agile",
+      "examples": "Cerf, Gazelle, Chèvre, etc."
     },
     "Webslinger": {
       "name": "Tisse-toile",
@@ -89,7 +98,8 @@
       "description": "<p>Lorsque vous infligez des dégâts Graves à une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à cocher un Point de Vie supplémentaire.</p>"
     },
     "Aquatic Predator": {
-      "name": "Prédateur Aquatique"
+      "name": "Prédateur Aquatique",
+      "examples": "Dauphin, Orque, Requin, etc."
     },
     "Snapping Strike": {
       "name": "Frappe Fulgurante",
@@ -101,7 +111,7 @@
     },
     "Fragile": {
       "name": "Fragile",
-      "description": "<p>Lorsque vous subissez des dégâts Majeurs ou Graves, vous sortez de votre Forme animale.</p>"
+      "description": "<p>Lorsque vous subissez des dégâts Majeurs ou Graves, vous sortez de votre Forme bestiale.</p>"
     },
     "Deadly Raptor": {
       "name": "Rapace Mortel",
@@ -112,10 +122,12 @@
       "description": "<p>Vous gagnez un bonus de +3 à vos seuils de dégâts.</p>"
     },
     "Mythic Hybrid": {
-      "name": "Hybride Mythique"
+      "name": "Hybride Mythique",
+      "examples": ""
     },
     "Pack Predator": {
-      "name": "Prédateur de la Meute"
+      "name": "Prédateur de la Meute",
+      "examples": "Coyote, Hyène, Loup, etc."
     },
     "Thick Hide": {
       "name": "Peau Épaisse",
@@ -126,13 +138,16 @@
       "description": "<p>Lorsque qu’un jet d’attaque contre vous réussit, vous pouvez <strong>cocher un Stress</strong> et lancer un <strong>d4</strong>. Ajoutez le résultat à votre Esquive contre cette attaque.</p>"
     },
     "Agile Scout": {
-      "name": "Éclaireur Agile"
+      "name": "Éclaireur Agile",
+      "examples": "Renard, Souris, Belette, etc."
     },
     "Great Predator": {
-      "name": "Grand Prédateur"
+      "name": "Grand Prédateur",
+      "examples": "Loup redoutable, Vélociraptor, Tigre à dents de sabre, etc."
     },
     "Great Winged Beast": {
-      "name": "Grande Bête Ailée"
+      "name": "Grande Bête Ailée",
+      "examples": "Aigle géant, Faucon, etc."
     },
     "Warning Hiss": {
       "name": "Sifflement d’Avertissement",
@@ -143,10 +158,12 @@
       "description": "<p>Lorsque vous réussissez une attaque contre la même cible qu’un allié ayant agi immédiatement avant vous, ajoutez un <strong>d8</strong> à votre jet de dégâts.</p>"
     },
     "Household Friend": {
-      "name": "Ami Domestique"
+      "name": "Ami Domestique",
+      "examples": "Chat, Chien, Lapin, etc."
     },
     "Mythic Aerial Hunter": {
-      "name": "Chasseur Aérien Mythique"
+      "name": "Chasseur Aérien Mythique",
+      "examples": "Dragon, Ptéranodon, Roc, Vouivre, etc."
     },
     "Vicious Maul": {
       "name": "Frappe Vicieuse",
@@ -161,33 +178,40 @@
       "description": "<p><strong>Cochez un Stress</strong> pour permettre à un allié de vous lancer sur un adversaire. L’allié effectue un jet d’attaque utilisant Agilité ou Force (au choix) contre une cible à portée Courte. En cas de succès, la cible subit <strong>d12+2</strong> dégâts physiques selon la Maîtrise du lanceur. Vous pouvez <strong>dépenser un Espoir</strong> pour toucher une deuxième cible à portée Très courte de la première. La deuxième cible subit la moitié des dégâts infligés à la première cible.</p>"
     },
     "Mythic Beast": {
-      "name": "Bête Mythique"
+      "name": "Bête Mythique",
+      "examples": ""
     },
     "Aquatic": {
       "name": "Aquatique",
       "description": "<p>Vous pouvez respirer et vous déplacer naturellement sous l’eau.</p>"
     },
     "Powerful Beast": {
-      "name": "Bête Puissante"
+      "name": "Bête Puissante",
+      "examples": "Ours, Taureau, Élan, etc."
     },
     "Winged Beast": {
-      "name": "Bête Ailée"
+      "name": "Bête Ailée",
+      "examples": "Faucon, Hibou, Corbeau, etc."
     },
     "Legendary Beast": {
-      "name": "Bête Légendaire"
+      "name": "Bête Légendaire",
+      "examples": ""
     },
     "Armored Shell": {
       "name": "Carapace Blindée",
       "description": "<p>Votre carapace durcie vous confère une résistance aux dégâts physiques. De plus, <strong>cochez un emplacement d’armure</strong> pour vous rétracter dans votre carapace. Tant que vous êtes dedans, les dégâts physiques sont réduits d’un montant égal à votre Score d’Armure (après résistance), mais vous ne pouvez effectuer aucune autre action sans sortir de cette forme.</p>"
     },
     "Massive Behemoth": {
-      "name": "Colosse Massif"
+      "name": "Colosse Massif",
+      "examples": "Éléphant, Mammouth, Rhinocéros, etc."
     },
     "Aquatic Scout": {
-      "name": "Éclaireur Aquatique"
+      "name": "Éclaireur Aquatique",
+      "examples": "Anguille, Poisson, Poulpe, etc."
     },
     "Legendary Hybrid": {
-      "name": "Hybride Légendaire"
+      "name": "Hybride Légendaire",
+      "examples": ""
     },
     "Ocean Master": {
       "name": "Maître des Océans",
@@ -202,7 +226,8 @@
       "description": "<p>Lorsque vous devez cocher un emplacement d’armure, lancez un <strong>d6</strong>. Sur un résultat de 5 ou plus, réduisez la gravité d’un seuil sans cocher d’emplacement d’armure.</p>"
     },
     "Epic Aquatic Beast": {
-      "name": "Bête Aquatique Épique"
+      "name": "Bête Aquatique Épique",
+      "examples": "Calmar géant, Baleine, etc."
     },
     "Agile": {
       "name": "Agile",
@@ -213,7 +238,8 @@
       "description": "<p>Vous subissez une pénalité de −2 à vos seuils de dégâts.</p>"
     },
     "Mighty Strider": {
-      "name": "Grande Foulée"
+      "name": "Grande Foulée",
+      "examples": "Chameau, Cheval, Zèbre, etc."
     }
   }
 }

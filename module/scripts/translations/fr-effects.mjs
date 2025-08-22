@@ -92,99 +92,99 @@ export const translatedEffects = {
     "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You to gain a +2 bonus to your Evasion against the Adversary's attack.</span></p>"
   },
   "ehfx2SUKMiM6f5Pd": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "7OTbmhQNtKhRAl59": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "TsXyfEOCk0ma5tp9": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "hd0uVl6ZZeyPJn9O": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "zYUexUr2e3k4kzhw": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "TFzvHClwIAQUFxyP": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "qGSm1QpICpxRZxLn": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "CzMAMg2q5gL15JrZ": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "cL4kH57pf2nGIxaK": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": "<p>Pick a Tier 1 Beastform option and become a larger, more powerful version of that creature. While you’re in this form, you retain all traits and features from the original form and gain the following bonuses:</p><ul><li>A +6 bonus to the damage rolls</li><li>A +1 bonus to the trait used by this form</li><li>A +2 bonus to evasion</li></ul>"
   },
   "RbZKFWATkfLZm67j": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": "<p>To transform into this creature, <strong>mark an additional Stress</strong>. Choose any two Beastform options from Tiers 1–2. Choose a total of four advantages and two features from those options.</p>"
   },
   "RR6ySJU5zaC7ws6A": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "d13EzuP8Co04Jk8K": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "IWg2cWUdvucUOLAL": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "hnKnaOaswWJdaYmf": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "vhwbPQ2YT64qD1t1": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": "<p>Pick a Tier 1 or Tier 2 Beastform option and become a larger, more powerful version of that creature. While you’re in this form, you retain all traits and features from the original form and gain the the following bonuses:</p><ul><li>A +9 bonus to damage rolls</li><li>A +2 bonus to the trait used by this form</li><li>A +3 bonus to Evasion</li><li>Your damage die increases by one size (d6 becomes d8, d8 becomes d10 etc.)</li></ul>"
   },
   "HutJQ9HGtr1Eoibp": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": "<p>To transform into this creature, <strong>mark 2 additional Stress</strong>. Choose any three Beastform options from Tiers 1–3. Choose a total of five advantages and three features from those options.</p>"
   },
   "lIbJFb5XQ98Eaauu": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "amuFS9LlEnzZnaIN": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "GSmW6nJ3kyIoEK2H": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "AZGTvqzFVHa4wS1a": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "YkZX2yc2X0QDFPBG": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "qGhLojWa5430zRd1": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "qPtjZIkRVm68TGHN": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "Ln3atrxiqtPA0Wi6": {
-    "name": "Beastform Transformation",
+    "name": "Transformation en Forme bestiale",
     "description": ""
   },
   "XFmEC0kDQJNrGbtr": {
