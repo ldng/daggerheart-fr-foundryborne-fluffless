@@ -11,10 +11,10 @@
             "loot": "Butin",
             "weapon": "Arme",
             "armor": "Armure",
-            "beastform": "Forme animale"
+            "beastform": "Forme bestiale"
         },
         "ActiveEffect": {
-            "beastform": "Forme animale"
+            "beastform": "Forme bestiale"
         },
         "Actor": {
             "character": "Personnage",
@@ -34,7 +34,7 @@
                     "tooltip": "Action offensive comme une attaque, un sortilège, etc."
                 },
                 "beastform": {
-                    "name": "Forme animale",
+                    "name": "Forme bestiale",
                     "tooltip": "Le personnage se transforme en une autre forme."
                 },
                 "damage": {
@@ -60,9 +60,9 @@
             },
             "Config": {
                 "beastform": {
-                    "exact": "Rang max de la Forme animale",
+                    "exact": "Rang max de la Forme bestiale",
                     "exactHint": "Le Rang du personnage est utilisé si le champ est vide.",
-                    "label": "Forme animale"
+                    "label": "Forme bestiale"
                 },
                 "displayInChat": "Afficher dans le chat"
             },

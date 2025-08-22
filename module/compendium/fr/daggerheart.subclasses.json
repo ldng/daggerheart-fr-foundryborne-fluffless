@@ -137,7 +137,7 @@
     },
     "Defender": {
       "name": "Défenseur",
-      "description": "<p>Votre transformation animale incarne un esprit gardien guérisseur. Lorsque vous êtes en Forme animale et qu’un allié à portée Courte doit cocher 2 Points de Vie ou plus, vous pouvez cocher un Stress pour réduire de 1 le nombre de Points de Vie qu’il coche.</p>"
+      "description": "<p>Votre transformation bestiale incarne un esprit gardien guérisseur. Lorsque vous êtes en Forme bestiale et qu’un allié à portée Courte doit cocher 2 Points de Vie ou plus, vous pouvez cocher un Stress pour réduire de 1 le nombre de Points de Vie qu’il coche.</p>"
     },
     "Regeneration": {
       "name": "Régénération",
@@ -180,7 +180,7 @@
       "description": "<p>Vous souhaitez terrasser les ennemis qui vous nuisent ou nuisent à vos alliés.</p>"
     },
     "Beastbound": {
-      "name": "Lien animal",
+      "name": "Lien bestial",
       "description": "<p>Vous souhaitez nouer un lien profond avec un allié animal.</p>"
     },
     "Natural Evasion": {

@@ -48,7 +48,7 @@
     },
     "Evolution": {
       "name": "Évolution",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour vous transformer en Forme animale sans subir de Stress. Lorsque vous le faites, choisissez un trait à augmenter de +1 jusqu'à ce que vous quittiez cette Forme animale.<br /><br /><strong>Remarque : augmentez manuellement votre trait sur la fiche de personnage si cela est en vigueur.</strong></p>"
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour vous transformer en Forme bestiale sans subir de Stress. Lorsque vous le faites, choisissez un trait à augmenter de +1 jusqu'à ce que vous quittiez cette Forme bestiale.<br /><br /><strong>Remarque : augmentez manuellement votre trait sur la fiche de personnage si cela est en vigueur.</strong></p>"
     },
     "Broken Compass": {
       "name": "Boussole cassée",
@@ -103,8 +103,8 @@
       "description": "<p>Une fois par long repos, vous pouvez placer une carte de domaine de votre main dans votre Caveau et choisir de :</p><ul><li><p>Soit gagner un montant d’Espoir égal au niveau de la carte.</p></li><li><p>Soit améliorez un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal à deux fois le niveau de la carte.</p></li></ul>"
     },
     "Beastform": {
-      "name": "Forme animale",
-      "description": "<p>Cochez un Stress pour vous transformer magiquement en une créature de votre niveau ou d'un niveau inférieur dans la liste des Formes animales. Vous pouvez abandonner cette forme à tout moment. Pendant la transformation, vous ne pouvez pas utiliser d'armes ni lancer de sorts à partir de cartes de domaine, mais vous pouvez toujours utiliser les autres caractéristiques ou spécificités auxquelles vous avez accès. Les sorts que vous lancez avant votre transformation restent actifs et durent pendant leur durée normale, et vous pouvez parler et communiquer normalement. De plus, vous gagnez les caractéristiques de la Forme animale, ajoutez son bonus d'Évasion à votre Évasion et utilisez le trait spécifié dans ses statistiques pour votre attaque. Lorsque vous êtes sous une Forme animale, votre armure fait partie de votre corps et vous cochez les emplacements d'armure comme d'habitude ; lorsque vous quittez une Forme animale, les emplacements d'armure cochés restent cochés. Si vous cochez votre dernier point de vie, vous quittez automatiquement cette forme.</p>"
+      "name": "Forme bestiale",
+      "description": "<p>Cochez un Stress pour vous transformer magiquement en une créature de votre niveau ou d'un niveau inférieur dans la liste des Formes bestiales. Vous pouvez abandonner cette forme à tout moment. Pendant la transformation, vous ne pouvez pas utiliser d'armes ni lancer de sorts à partir de cartes de domaine, mais vous pouvez toujours utiliser les autres caractéristiques ou spécificités auxquelles vous avez accès. Les sorts que vous lancez avant votre transformation restent actifs et durent pendant leur durée normale, et vous pouvez parler et communiquer normalement. De plus, vous gagnez les caractéristiques de la Forme bestiale, ajoutez son bonus d'Évasion à votre Évasion et utilisez le trait spécifié dans ses statistiques pour votre attaque. Lorsque vous êtes sous une Forme bestiale, votre armure fait partie de votre corps et vous cochez les emplacements d'armure comme d'habitude ; lorsque vous quittez une Forme bestiale, les emplacements d'armure cochés restent cochés. Si vous cochez votre dernier point de vie, vous quittez automatiquement cette forme.</p>"
     },
     "Unstoppable": {
       "name": "Inarrêtable",
@@ -148,7 +148,7 @@
     },
     "Druid": {
       "name": "Druide",
-      "description": "<p>Devenir druide est plus qu'un métier, c'est une vocation pour ceux qui souhaitent apprendre de la magie de la nature sauvage et la protéger. Si l'on peut sous-estimer un druide bienveillant qui se consacre à la culture discrète des plantes, les druides qui canalisent les forces indomptées de la nature sont terrifiants à voir. Les druides cultivent leurs capacités en petits groupes, souvent liés par une philosophie ou un lieu spécifique, mais certains choisissent de travailler seuls. Grâce à des années d'étude et de dévouement, les druides peuvent apprendre à se transformer en animales et à façonner la nature elle-même.</p>"
+      "description": "<p>Devenir druide est plus qu'un métier, c'est une vocation pour ceux qui souhaitent apprendre de la magie de la nature sauvage et la protéger. Si l'on peut sous-estimer un druide bienveillant qui se consacre à la culture discrète des plantes, les druides qui canalisent les forces indomptées de la nature sont terrifiants à voir. Les druides cultivent leurs capacités en petits groupes, souvent liés par une philosophie ou un lieu spécifique, mais certains choisissent de travailler seuls. Grâce à des années d'étude et de dévouement, les druides peuvent apprendre à se transformer en bestiales et à façonner la nature elle-même.</p>"
     },
     "Bundle of Offerings": {
       "name": "Un lot d'offrandes",

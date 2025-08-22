@@ -1,194 +1,194 @@
 export const translatedAdvantagesOn ={
   "mtep5GS5Ruj6ZXk1": {
-    "value": "Deceive"
+    "value": "Duper"
   },
   "HtQHzK88eiFGP1sW": {
-    "value": "Locate"
+    "value": "Localiser"
   },
   "pq2OXeTmvgRVWTnM": {
-    "value": "Sneak"
+    "value": "Se faufiler"
   },
   "1AcQrnvX9BKAWb0Y": {
-    "value": "Attack"
+    "value": "Attaquer"
   },
   "BY5ht3SqyKw0dBr1": {
-    "value": "Swim"
+    "value": "Nager"
   },
   "4OW2JewIhcKpwzVE": {
-    "value": "Track"
+    "value": "Pister"
   },
   "OG0TnlIP9lKye1e9": {
-    "value": "Navigate"
+    "value": "Naviguer"
   },
   "q3yvEjEGqK6o4AYw": {
-    "value": "Sneak"
+    "value": "Se faufiler"
   },
   "RWK8rni8s7nYVP7I": {
-    "value": "Swim"
+    "value": "Nager"
   },
   "mX0DbTDuWAIpAGYq": {
-    "value": "Armadillo"
+    "value": "Tatou"
   },
   "0VGGQOhVOoNpZfdJ": {
     "value": "Pangolin"
   },
   "6v6bkfKevJrn3YHf": {
-    "value": "Turtle"
+    "value": "Tortue"
   },
   "DzjyAaegBTZSxhT4": {
-    "value": "Locate"
+    "value": "Localiser"
   },
   "rRDzTGkLNCbStmih": {
-    "value": "Protect"
+    "value": "Protéger"
   },
   "0k26pAQLTjfEfviV": {
-    "value": "Scare"
+    "value": "Effrayer"
   },
   "zkEFnEqpAf4lqy5W": {
-    "value": "Track"
+    "value": "Pister"
   },
   "WvQYbcASMk0IwESy": {
-    "value": "Attack"
+    "value": "Attaquer"
   },
   "Hzr7zL547nyrZyZK": {
-    "value": "Sneak"
+    "value": "Se faufiler"
   },
   "3wDuhdlzs3gOJ9l9": {
-    "value": "Sprint"
+    "value": "Courir"
   },
   "9J8GmsoqjBiXJLKE": {
-    "value": "Deceive"
+    "value": "Duper"
   },
   "MkD8mmiirYPqs0oA": {
-    "value": "Distract"
+    "value": "Distraire"
   },
   "qzud50ZkqNJgYhRH": {
-    "value": "Locate"
+    "value": "Localiser"
   },
   "CXfEZDZ96ajdn5aU": {
-    "value": "Climb"
+    "value": "Grimper"
   },
   "IojJaTrMIkT4xFSN": {
-    "value": "Locate"
+    "value": "Localiser"
   },
   "IwwGzrAig49bAy8y": {
-    "value": "Protect"
+    "value": "Protéger"
   },
   "4dxvlv6F3kjurgJg": {
-    "value": "Locate"
+    "value": "Localiser"
   },
   "WiskYFviMDpdKcR6": {
-    "value": "Protect"
+    "value": "Protéger"
   },
   "AoFiYKVbPxGalK8Y": {
-    "value": "Scare"
+    "value": "Effrayer"
   },
   "TMzWo667tWr355c9": {
-    "value": "Sprint"
+    "value": "Courir"
   },
   "f5tUBKOfwDQKPrYP": {
-    "value": "Attack"
+    "value": "Attaquer"
   },
   "XS1zEu9IJ6ec0mZ0": {
-    "value": "Sneak"
+    "value": "Se faufiler"
   },
   "K0hUzxErOc7t0myx": {
-    "value": "Track"
+    "value": "Pister"
   },
   "Az0LCAgV6NQMddlz": {
-    "value": "Leap"
+    "value": "Bondir"
   },
   "6Povd6wfN4USSgbL": {
-    "value": "Navigate"
+    "value": "Naviguer"
   },
   "wnHlu70U2vvDKNIo": {
-    "value": "Sprint"
+    "value": "Courir"
   },
   "wqIBmWSIbwwJdB07": {
-    "value": "Attack"
+    "value": "Attaquer"
   },
   "wUjIM4ohI1309Qmy": {
-    "value": "Deceive"
+    "value": "Duper"
   },
   "7YTz0VSytRCmpn3Y": {
-    "value": "Locate"
+    "value": "Localiser"
   },
   "YyyzVE5FOevDKvAP": {
-    "value": "Navigate"
+    "value": "Naviguer"
   },
   "pZh7UYwWgdddKX77": {
-    "value": "Leap"
+    "value": "Bondir"
   },
   "MVO36LtrjuSU4cAv": {
-    "value": "Sneak"
+    "value": "Se faufiler"
   },
   "P9W2JIx0FJgQf6b6": {
-    "value": "Sprint"
+    "value": "Courir"
   },
   "WwCjWpa7n6KcP3kY": {
-    "value": "Attack"
+    "value": "Attaquer"
   },
   "oNzBOc2bkcb7CrQk": {
-    "value": "Sprint"
+    "value": "Courir"
   },
   "wtz5CPetdNzXTyBA": {
-    "value": "Track"
+    "value": "Pister"
   },
   "q5bjThxdJ1JAuX2r": {
-    "value": "Attack"
+    "value": "Attaquer"
   },
   "paOxE0DUkqKYVbss": {
-    "value": "Climb"
+    "value": "Grimper"
   },
   "nDnJf1tiImA6ryyy": {
-    "value": "Sneak"
+    "value": "Se faufiler"
   },
   "LhmE20iV5HBExx0A": {
-    "value": "Navigate"
+    "value": "Naviguer"
   },
   "EP4KQJfmXWGomsVC": {
-    "value": "Protect"
+    "value": "Protéger"
   },
   "lMMv1eTry3N6rZCx": {
-    "value": "Scare"
+    "value": "Effrayer"
   },
   "udIR54Etg9sx2XbM": {
-    "value": "Attack"
+    "value": "Attaquer"
   },
   "6On5GDzLxq6bao36": {
-    "value": "Climb"
+    "value": "Grimper"
   },
   "IZjCaeEmcRBzGeDn": {
-    "value": "Sneak"
+    "value": "Se faufiler"
   },
   "5bQks8eptInw0g9i": {
-    "value": "Climb"
+    "value": "Grimper"
   },
   "j0mztP3MfVkA8KVL": {
-    "value": "Deceive"
+    "value": "Duper"
   },
   "yuIbmhAqfJmtzE6x": {
-    "value": "Sprint"
+    "value": "Courir"
   },
   "onvcDZ0vtg88AjUn": {
-    "value": "Attack"
+    "value": "Attaquer"
   },
   "poo5ToKvpeI1Kvr3": {
-    "value": "Deceive"
+    "value": "Duper"
   },
   "oPA8ogGHNDvxrJps": {
-    "value": "Scare"
+    "value": "Effrayer"
   },
   "BIdGziN8wJX0iaHQ": {
-    "value": "Track"
+    "value": "Pister"
   },
   "DgZ77yPVJqNq7rxY": {
-    "value": "Deceive"
+    "value": "Duper"
   },
   "HCH9ogsxcP0r3fU2": {
-    "value": "Locate"
+    "value": "Localiser"
   },
   "WST3bOmxoIeSHYqX": {
-    "value": "Scare"
+    "value": "Effrayer"
   }
 };
