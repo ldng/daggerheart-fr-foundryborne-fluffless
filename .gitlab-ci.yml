@@ -42,15 +42,17 @@ release_build:
 
     # Create module.zip archive
     - |
-      zip --recurse-paths ./module.zip \
+      cp LICENSE ./module
+      cd module
+      zip -r ../module.zip \
         LICENSE \
-        module/module.json \
-        module/daggerheart-fr-foundryborne.mjs \
-        module/daggerheart-fr-foundryborne.css \
-        module/assets/ \
-        module/compendium/ \
-        module/lang/ \
-        -j
+        module.json \
+        daggerheart-fr-foundryborne.mjs \
+        daggerheart-fr-foundryborne.css \
+        assets/ \
+        compendium/ \
+        lang/
+      cd ..
 
     # Upload files to the package registry
     - |
