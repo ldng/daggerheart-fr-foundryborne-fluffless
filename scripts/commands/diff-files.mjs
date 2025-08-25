@@ -1,5 +1,5 @@
 import { readdir, stat, access } from "fs/promises";
-import { join, extname } from "path";
+import { join, extname, resolve, basename } from "path";
 import { constants } from "fs";
 import { file, write } from "bun";
 
@@ -12,8 +12,8 @@ import { file, write } from "bun";
 /* -------------------------------------------- */
 
 // Sources paths
-const sourceCompendiumPath = "scripts/compendium";
-const targetCompendiumPath = "module/compendium/fr";
+const sourceCompendiumPath = resolve(process.cwd(), "scripts/compendium");
+const targetCompendiumPath = resolve(process.cwd(), "module/compendium/fr");
 
 /* -------------------------------------------- */
 
@@ -43,14 +43,14 @@ export const diffFiles = async () => {
   // Merge files
   try {
     for (const filePath of sourceJsonFiles) {
-      const fileName = filePath.split("/").pop();
+      const fileName = basename(filePath);
       const match = targetJsonFiles.find((path) => path.endsWith(fileName));
 
       // Handle missing VF file
       // Just copy the file to the destination
       if (!match) {
         const sourceFile = file(filePath);
-        await write(`${targetCompendiumPath}/${fileName}`, sourceFile);
+        await write(join(targetCompendiumPath, fileName), sourceFile);
         console.log(`➕ File "${fileName}" added.`);
         continue;
       }

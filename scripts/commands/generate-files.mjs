@@ -85,8 +85,8 @@ const urls = {
       },
       items: {
         path: "system.items",
-        converter: "items"
-      }
+        converter: "items",
+      },
     },
   },
   beastforms: {
@@ -121,8 +121,8 @@ const urls = {
       },
       actions: {
         path: "system.actions",
-        converter: "actions"
-      }
+        converter: "actions",
+      },
     },
   },
   environments: {
