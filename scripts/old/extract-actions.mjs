@@ -35,6 +35,7 @@ function exctractDataFrom(data) {
   if (data.system?.actions) {
     Object.values(data.system.actions).forEach(action => {
       result.actions[action._id] = {
+        origin: data.name,
         name: action.name,
         description: action.description
       };
@@ -115,14 +116,14 @@ try {
             const itemContentResponse = await fetch(itemFile.download_url);
             const itemContent = await itemContentResponse.text();
             const data = JSON.parse(itemContent);
-            exctractDataFrom(data);
+            //exctractDataFrom(data);
           }
 
         }else if (file.download_url) {
           const contentResponse = await fetch(file.download_url);
           const content = await contentResponse.text();
           const data = JSON.parse(content);
-          exctractDataFrom(data);
+          //exctractDataFrom(data);
         }
       }
     }
@@ -139,3 +140,4 @@ try {
 } catch (error) {
   console.error('Error:', error);
 }
+

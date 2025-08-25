@@ -5,155 +5,350 @@
     "effects": {
       "path": "effects",
       "converter": "effects"
+    },
+    "actions": {
+      "path": "system.actions",
+      "converter": "actions"
     }
   },
   "folders": {
-    "Tier 4": "Rang 4",
+    "Special": "Spéciale",
     "Tier 1": "Rang 1",
     "Tier 2": "Rang 2",
     "Tier 3": "Rang 3",
-    "Special": "Spéciale"
+    "Tier 4": "Rang 4"
   },
   "entries": {
-    "Full Fortified Armor": {
-      "name": "Armure entièrement renforcée",
-      "description": "Renforcée : Lorsque vous marquez un emplacement d’armure, vous réduisez la gravité d’une attaque de deux seuils au lieu d’un seul."
-    },
-    "Savior Chainmail": {
-      "name": "Cotte de mailles du sauveur",
-      "description": "Difficile : −1 à tous les traits de personnage et à l’Esquive."
-    },
-    "Improved Full Plate Armor": {
-      "name": "Harnois améliorée",
-      "description": "Très lourde : −2 à l'Esquive ; −1 à l'Agilité"
-    },
-    "Monett's Cloak": {
-      "name": "Cape de monett",
-      "description": "Magique : vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts physiques."
-    },
-    "Legendary Chainmail Armor": {
-      "name": "Cotte de mailles légendaire",
-      "description": ""
-    },
-    "Bare Bones": {
-      "name": "Sans armure",
-      "description": "<p></p><p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d'armure, vous disposez d'un score d'armure de base de 3 + votre force et utilisez les seuils de dégâts de base suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>"
-    },
-    "Improved Chainmail Armor": {
-      "name": "Cotte de mailles améliorée",
-      "description": ""
-    },
     "Advanced Chainmail Armor": {
       "name": "Cotte de mailles avancée",
-      "description": ""
-    },
-    "Veritas Opal Armor": {
-      "name": "Armure en opale de vérité",
-      "description": "Recherche de la vérité : cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge."
-    },
-    "Runes of Fortification": {
-      "name": "Runes de fortification",
-      "description": "Douloureux : chaque fois que vous cochez un emplacement d’armure, vous devez également cocher un Stress."
-    },
-    "Tyris Soft Armor": {
-      "name": "Armure souple tyris",
-      "description": "Discret : vous gagnez un bonus de +2 aux jets pour vous déplacer en silencieusement."
-    },
-    "Elundrian Chain Mail": {
-      "name": "Cotte de mailles d'elundrian",
-      "description": "Protégé : vous réduisez les dégâts magiques subis d’un montant égal à votre score d’armure, avant de les appliquer à vos seuils de dégâts."
-    },
-    "Spiked Plate Armor": {
-      "name": "Armure de plate à pointes",
-      "description": "Tranchant : Lorsqu’une attaque réussie touche une cible à portée de mêlée, ajoutez un d4 au jet de dégâts."
-    },
-    "Legendary Full Plate Armor": {
-      "name": "Harnois légendaire",
-      "description": "Très lourde : −2 à l'Esquive ; −1 à l'Agilité"
-    },
-    "Legendary Leather Armor": {
-      "name": "Armure en cuir légendaire",
-      "description": ""
-    },
-    "Full Plate Armor": {
-      "name": "Harnois",
-      "description": "Très lourde : −2 à l'Esquive ; −1 à l'Agilité"
-    },
-    "Bellamoi Fine Armor": {
-      "name": "Armure élégante bellamoi",
-      "description": "Doré : +1 à la Présence."
-    },
-    "Emberwoven Armor": {
-      "name": "Armure tissée de braises",
-      "description": "Brûlante : lorsqu’un adversaire vous attaque à portée de mêlée, il doit cocher un Stress."
-    },
-    "Legendary Gambeson Armor": {
-      "name": "Armure gambison légendaire",
-      "description": "Flexible : +1 à l'Esquive"
+      "effects": {
+        "qlzHOAnpBYzosQxK": {
+          "name": "Lourde",
+          "description": "-1 à l'Esquive"
+        }
+      },
+      "actions": {}
     },
     "Advanced Full Plate Armor": {
       "name": "Harnois avancée",
-      "description": "Très lourde : −2 à l'Esquive ; −1 à l'Agilité"
-    },
-    "Harrowbone Armor": {
-      "name": "Armure en os maudit",
-      "description": "Résilient : avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure."
+      "effects": {
+        "awdHgEaM54G3emOU": {
+          "name": "Très lourde",
+          "description": "−2 à l'Esquive ; −1 à l'Agilité"
+        }
+      },
+      "actions": {}
     },
     "Advanced Gambeson Armor": {
       "name": "Armure gambison avancée",
-      "description": "Flexible : +1 à l'Esquive"
-    },
-    "Dunamis Silkchain": {
-      "name": "Chaîne de soie dunamis",
-      "description": "Ralentissement : cochez un emplacement d’armure pour lancer un d4 et ajouter le résultat à votre bonus d’Esquive contre une attaque imminente."
-    },
-    "Chainmail Armor": {
-      "name": "Cotte de mailles",
-      "description": ""
+      "effects": {
+        "Fq9Q93IHCchhfSss": {
+          "name": "Flexible",
+          "description": "+1 à l'Esquive"
+        }
+      },
+      "actions": {}
     },
     "Advanced Leather Armor": {
       "name": "Armure en cuir avancée",
-      "description": ""
+      "effects": {},
+      "actions": {}
     },
-    "Improved Gambeson Armor": {
-      "name": "Armure gambison améliorée",
-      "description": "Flexible : +1 à l'Esquive"
+    "Bare Bones": {
+      "name": "Sans armure",
+      "description": "<p></p><p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d'armure, vous disposez d'un score d'armure de base de 3 + votre force et utilisez les seuils de dégâts de base suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>",
+      "effects": {
+        "8ze88zUwdkQSKKJq": {
+          "name": "Sans armure",
+          "description": "<p></p><p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d'armure, vous disposez d'un score d'armure de base de 3 + votre force et utilisez les seuils de dégâts de base suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>"
+        }
+      },
+      "actions": {}
+    },
+    "Bellamoi Fine Armor": {
+      "name": "Armure élégante bellamoi",
+      "effects": {
+        "Hy0sNtFS1JAXxgwC": {
+          "name": "Doré",
+          "description": "+1 à la Présence"
+        }
+      },
+      "actions": {}
     },
     "Bladefare Armor": {
       "name": "Armure de combat à lames",
-      "description": "Physique : Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts magiques."
+      "effects": {
+        "s8KtTIngTjnOlaTP": {
+          "name": "Physique",
+          "description": "Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts magiques."
+        }
+      },
+      "actions": {}
     },
-    "Dragonscale Armor": {
-      "name": "Armure en écailles de dragon",
-      "description": "Imprenable : Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress."
-    },
-    "Leather Armor": {
-      "name": "Armure en cuir",
-      "description": ""
-    },
-    "Improved Leather Armor": {
-      "name": "Armure en cuir améliorée",
-      "description": ""
-    },
-    "Runetan Floating Armor": {
-      "name": "Armure flottante de runetan",
-      "description": "Fuyant : lorsqu’une attaque vous vise, vous pouvez cocher un emplacement d’armure pour que le jet d’attaque contre vous soit effectué avec un désavantage."
-    },
-    "Rosewild Armor": {
-      "name": "Armure de roses sauvages",
-      "description": "Plein d’espoir : lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place."
-    },
-    "Irontree Breastplate Armor": {
-      "name": "cuirasse en bois de fer",
-      "description": "Renforcé : lorsque vous cochez votre dernier emplacement d’armure, augmentez vos seuils de dégâts de +2 jusqu’à ce qu’au moins 1 emplacement d’armure soit libéré."
+    "Chainmail Armor": {
+      "name": "Cotte de mailles",
+      "effects": {
+        "ZfO5NjpqEIzZVlPq": {
+          "name": "Lourde",
+          "description": "-1 à l'Esquive"
+        }
+      },
+      "actions": {}
     },
     "Channeling Armor": {
       "name": "Armure de canalisation",
-      "description": "Canalisation : +1 aux jets d'Incantation"
+      "effects": {
+        "8bwf1Ri3jYkjphEv": {
+          "name": "Canalisation",
+          "description": "+1 aux jets d'Incantation"
+        }
+      },
+      "actions": {}
+    },
+    "Dragonscale Armor": {
+      "name": "Armure en écailles de dragon",
+      "effects": {},
+      "actions": {
+        "J1MCpcfXByKaSSgx": {
+          "name": "Imprenable",
+          "description": "Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress."
+        }
+      }
+    },
+    "Dunamis Silkchain": {
+      "name": "Chaîne de soie dunamis",
+      "effects": {},
+      "actions": {
+        "8PD5JQuS05IA6HJT": {
+          "name": "Ralentissement",
+          "description": "Cochez un emplacement d’armure pour lancer un d4 et ajouter le résultat à votre bonus d’Esquive contre une attaque imminente."
+        }
+      }
+    },
+    "Elundrian Chain Mail": {
+      "name": "Cotte de mailles d'elundrian",
+      "effects": {
+        "xGxqTCO8MjNq5Cw6": {
+          "name": "Protégé",
+          "description": "Vous réduisez les dégâts magiques subis d’un montant égal à votre score d’armure, avant de les appliquer à vos seuils de dégâts."
+        }
+      },
+      "actions": {}
+    },
+    "Emberwoven Armor": {
+      "name": "Armure tissée de braises",
+      "effects": {},
+      "actions": {
+        "L8mHf4A8SylyxsMH": {
+          "name": "Brûlante",
+          "description": "Lorsqu’un adversaire vous attaque à portée de mêlée, il doit cocher un Stress."
+        }
+      }
+    },
+    "Full Fortified Armor": {
+      "name": "Armure entièrement renforcée",
+      "effects": {
+        "QIefVb73cm9gYju8": {
+          "name": "Renforcée",
+          "description": "Lorsque vous marquez un emplacement d’armure, vous réduisez la gravité d’une attaque de deux seuils au lieu d’un seul."
+        }
+      },
+      "actions": {}
+    },
+    "Full Plate Armor": {
+      "name": "Harnois",
+      "effects": {
+        "mfKMW9SX3Mnos1nY": {
+          "name": "Très lourde",
+          "description": "2 à l'Esquive ; −1 à l'Agilité"
+        }
+      },
+      "actions": {}
     },
     "Gambeson Armor": {
       "name": "Armure gambison",
-      "description": "Flexible : +1 à l'Esquive"
+      "effects": {
+        "v1FNEsypRF5W6vVc": {
+          "name": "Flexible",
+          "description": "+1 à l'Esquive"
+        }
+      },
+      "actions": {}
+    },
+    "Harrowbone Armor": {
+      "name": "Armure en os maudit",
+      "effects": {},
+      "actions": {
+        "IzM88FIxQ35P5VB2": {
+          "name": "Résilient",
+          "description": "Avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure."
+        }
+      }
+    },
+    "Improved Chainmail Armor": {
+      "name": "Cotte de mailles améliorée",
+      "effects": {
+        "JHupzYULxdQzFzuj": {
+          "name": "Lourde",
+          "description": "-1 à l'Esquive"
+        }
+      },
+      "actions": {}
+    },
+    "Improved Full Plate Armor": {
+      "name": "Harnois améliorée",
+      "effects": {
+        "wstJ1aKKtmXgCwxB": {
+          "name": "Très lourde",
+          "description": "−2 à l'Esquive ; −1 à l'Agilité"
+        }
+      },
+      "actions": {}
+    },
+    "Improved Gambeson Armor": {
+      "name": "Armure gambison améliorée",
+      "effects": {
+        "BFwU3ErPaajUSMUz": {
+          "name": "Flexible",
+          "description": "+1 à l'Esquive"
+        }
+      },
+      "actions": {}
+    },
+    "Improved Leather Armor": {
+      "name": "Armure en cuir améliorée",
+      "effects": {},
+      "actions": {}
+    },
+    "Irontree Breastplate Armor": {
+      "name": "Cuirasse en bois de fer",
+      "effects": {
+        "P3aCN8PQgPXP4C9M": {
+          "name": "Renforcé",
+          "description": "Lorsque vous cochez votre dernier emplacement d’armure, augmentez vos seuils de dégâts de +2 jusqu’à ce qu’au moins 1 emplacement d’armure soit libéré."
+        }
+      },
+      "actions": {}
+    },
+    "Leather Armor": {
+      "name": "Armure en cuir",
+      "effects": {},
+      "actions": {}
+    },
+    "Legendary Chainmail Armor": {
+      "name": "Cotte de mailles légendaire",
+      "effects": {
+        "8Oa6Y375X8UpcPph": {
+          "name": "Lourde",
+          "description": "-1 à l'Esquive"
+        }
+      },
+      "actions": {}
+    },
+    "Legendary Full Plate Armor": {
+      "name": "Harnois légendaire",
+      "effects": {
+        "zvzkRX2Uevemmbz4": {
+          "name": "Très lourde",
+          "description": "−2 à l'Esquive ; −1 à l'Agilité"
+        }
+      },
+      "actions": {}
+    },
+    "Legendary Gambeson Armor": {
+      "name": "Armure gambison légendaire",
+      "effects": {
+        "3AUNxBoj7mp1ziJQ": {
+          "name": "Flexible",
+          "description": "+1 à l'Esquive"
+        }
+      },
+      "actions": {}
+    },
+    "Legendary Leather Armor": {
+      "name": "Armure en cuir légendaire",
+      "effects": {},
+      "actions": {}
+    },
+    "Monett's Cloak": {
+      "name": "Cape de Monett",
+      "effects": {
+        "3n4O7PyAWMEFdr5p": {
+          "name": "Magique",
+          "description": "Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts physiques."
+        }
+      },
+      "actions": {}
+    },
+    "Rosewild Armor": {
+      "name": "Armure de roses sauvages",
+      "effects": {},
+      "actions": {
+        "QRTnCYxJfuJHdnyV": {
+          "name": "Plein d’espoir",
+          "description": "Lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place."
+        }
+      }
+    },
+    "Runes of Fortification": {
+      "name": "Runes de fortification",
+      "effects": {},
+      "actions": {
+        "37KLF2bim9nRdPTU": {
+          "name": "Douloureux",
+          "description": "Chaque fois que vous cochez un emplacement d’armure, vous devez également cocher un Stress."
+        }
+      }
+    },
+    "Runetan Floating Armor": {
+      "name": "Armure flottante de Runetan",
+      "effects": {},
+      "actions": {
+        "Nn33zCIcWe6LQMDH": {
+          "name": "Fuyant",
+          "description": "Lorsqu’une attaque vous vise, vous pouvez cocher un emplacement d’armure pour que le jet d’attaque contre vous soit effectué avec un désavantage."
+        }
+      }
+    },
+    "Savior Chainmail": {
+      "name": "Cotte de mailles du sauveur",
+      "effects": {
+        "rkrqlwqtR9REgRx7": {
+          "name": "Difficile",
+          "description": "−1 à tous les traits de personnage et à l’Esquive."
+        }
+      },
+      "actions": {}
+    },
+    "Spiked Plate Armor": {
+      "name": "Armure de plate à pointes",
+      "effects": {
+        "V8CcTcVAIxHq8KNd": {
+          "name": "Tranchant",
+          "description": "Lorsqu’une attaque réussie touche une cible à portée de mêlée, ajoutez un d4 au jet de dégâts."
+        }
+      },
+      "actions": {}
+    },
+    "Tyris Soft Armor": {
+      "name": "Armure souple tyris",
+      "effects": {},
+      "actions": {
+        "Ch6IhuPewBeseGez": {
+          "name": "Discret",
+          "description": "Vous gagnez un bonus de +2 aux jets pour vous déplacer en silencieusement."
+        }
+      }
+    },
+    "Veritas Opal Armor": {
+      "name": "Armure en opale de vérité",
+      "effects": {},
+      "actions": {
+        "sY3W5JYspN5Du5ag": {
+          "name": "Recherche de la vérité",
+          "description": "Cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge."
+        }
+      }
     }
   }
 }
