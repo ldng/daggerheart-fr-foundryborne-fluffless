@@ -2,6 +2,8 @@
 module/daggerheart-fr-foundryborne.css
 module/daggerheart-fr-foundryborne.mjs
 module/daggerheart-fr-foundryborne.mjs.map
+scripts/compendium
+*.ORI
 
 # Node Modules
 node_modules/
