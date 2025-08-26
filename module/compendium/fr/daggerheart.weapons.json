@@ -257,11 +257,11 @@
     },
     "Advanced Scepter": {
       "name": "Sceptre avancé",
-      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+4.",
+      "description": "Polyvalent : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+4.",
       "effects": {},
       "actions": {
         "4w1WlA4yZzUcRMXA": {
-          "name": "Polyvalente",
+          "name": "Polyvalent",
           "description": ""
         }
       }
@@ -341,11 +341,11 @@
     },
     "Advanced Whip": {
       "name": "Fouet avancé",
-      "description": "Surprendre : cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
+      "description": "Surprenant : cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
       "effects": {},
       "actions": {
         "9x82us4KqCFp2ds0": {
-          "name": "Surprendre",
+          "name": "Surprenant",
           "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte."
         }
       }
@@ -479,11 +479,11 @@
     },
     "Casting Sword": {
       "name": "Épée d’incantation",
-      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Savoir, Long, d6+3.",
+      "description": "Polyvalent : cette arme peut également être utilisée avec les caractéristiques suivantes : Savoir, Long, d6+3.",
       "effects": {},
       "actions": {
         "jMGBWGhvcxDgVH86": {
-          "name": "Polyvalente",
+          "name": "Polyvalent",
           "description": ""
         }
       }
@@ -786,11 +786,11 @@
     },
     "Hand Sling": {
       "name": "Fronde de poing",
-      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Finesse, Courte, d8+4.",
+      "description": "Polyvalent : cette arme peut également être utilisée avec les caractéristiques suivantes : Finesse, Courte, d8+4.",
       "effects": {},
       "actions": {
         "GgtsuUCtxGX9e4Kg": {
-          "name": "Polyvalente",
+          "name": "Polyvalent",
           "description": ""
         }
       }
@@ -1040,11 +1040,11 @@
     },
     "Improved Scepter": {
       "name": "Sceptre amélioré",
-      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+3.",
+      "description": "Polyvalent : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+3.",
       "effects": {},
       "actions": {
         "1g3dZUkJPaGCfYN6": {
-          "name": "Polyvalente",
+          "name": "Polyvalent",
           "description": ""
         }
       }
@@ -1124,11 +1124,11 @@
     },
     "Improved Whip": {
       "name": "Fouet amélioré",
-      "description": "Surprendre : cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
+      "description": "Surprenant : cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
       "effects": {},
       "actions": {
         "itHKcDEckRlitu2z": {
-          "name": "Surprendre",
+          "name": "Surprenant",
           "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte."
         }
       }
@@ -1389,11 +1389,11 @@
     },
     "Legendary Scepter": {
       "name": "Sceptre légendaire",
-      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+6.",
+      "description": "Polyvalent : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+6.",
       "effects": {},
       "actions": {
         "h6UfUEGdR11jD6g4": {
-          "name": "Polyvalente",
+          "name": "Polyvalent",
           "description": ""
         }
       }
@@ -1473,11 +1473,11 @@
     },
     "Legendary Whip": {
       "name": "Fouet légendaire",
-      "description": "Surprendre : cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
+      "description": "Surprenant : cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
       "effects": {},
       "actions": {
         "0kcm7huG68hS7sRz": {
-          "name": "Surprendre",
+          "name": "Surprenant",
           "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte."
         }
       }
@@ -1688,11 +1688,11 @@
     },
     "Scepter": {
       "name": "Sceptre",
-      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8.",
+      "description": "Polyvalent : cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8.",
       "effects": {},
       "actions": {
         "c7McXmzSWTNGOdHL": {
-          "name": "Polyvalente",
+          "name": "Polyvalent",
           "description": ""
         }
       }
@@ -1782,11 +1782,11 @@
     },
     "Spiked Bow": {
       "name": "Arc épineux",
-      "description": "Polyvalente : cette arme peut également être utilisée avec les caractéristiques suivantes : Agilité, Mêlée, d10+5.",
+      "description": "Polyvalent : cette arme peut également être utilisée avec les caractéristiques suivantes : Agilité, Mêlée, d10+5.",
       "effects": {},
       "actions": {
         "WqhixEUWiKK4gwuG": {
-          "name": "Polyvalente",
+          "name": "Polyvalent",
           "description": ""
         }
       }
@@ -1936,11 +1936,11 @@
     },
     "Whip": {
       "name": "Fouet",
-      "description": "Surprendre : cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
+      "description": "Surprenant : cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
       "effects": {},
       "actions": {
         "N0CCc4o6N1HseQTn": {
-          "name": "Surprendre",
+          "name": "Surprenant",
           "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte."
         }
       }

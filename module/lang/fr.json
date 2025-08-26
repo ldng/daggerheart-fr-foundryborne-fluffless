@@ -169,7 +169,7 @@
         },
         "faith": "Foi",
         "levelUp": "Vous pouvez monter de niveau",
-        "maxEvasionBonus": "Bonus à l'évasion max",
+        "maxEvasionBonus": "Bonus à l'Esquive max",
         "maxHPBonus": "Bonus aux PV max",
         "pronouns": "Pronoms",
         "story": {
@@ -203,7 +203,7 @@
             "name": { "label": "Nom de l'attaque" }
           },
           "evasion": {
-            "value": { "label": "Évasion" }
+            "value": { "label": "Esquive" }
           },
           "partner": { "label": "Partenaire" },
           "resources": {
@@ -415,7 +415,7 @@
           "StressSlots": "Gagnez un emplacement de Stress de façon permanente.",
           "experiences": "Gagnez un bonus de +1 à deux expériences de façon permanente.",
           "domainCard": "Choisissez une carte de domaine supplémentaire de votre niveau ou inférieur dans un domaine auquel vous avez accès (jusqu'au niveau {maxLevel})",
-          "evasion": "Gagnez un bonus de +1 à votre Évasion de façon permanente.",
+          "evasion": "Gagnez un bonus de +1 à votre Esquive de façon permanente.",
           "proficiency": "Augmentez votre Maîtrise de +1.",
           "subclass": "Prenez une carte de sous-classe améliorée. Puis barrez l'option multi-classe pour ce rang.",
           "multiclass": "Multi-classe : choisissez une classe supplémentaire pour votre personnage, puis barrez l'option 'Prendre une carte de sous-classe améliorée' et l'autre option multi-classe inutilisées sur cette feuille."
@@ -433,7 +433,7 @@
           "Stress": "Gagnez un emplacement de Stress de façon permanente.",
           "experience": "Gagnez un bonus de +1 à deux expériences de façon permanente.",
           "domainCard": "Choisissez une carte de domaine supplémentaire de votre niveau ou inférieur dans un domaine auquel vous avez accès (jusqu'au niveau {maxLevel})",
-          "evasion": "Gagnez un bonus de +1 à votre Évasion de façon permanente.",
+          "evasion": "Gagnez un bonus de +1 à votre Esquive de façon permanente.",
           "subclass": "Prenez une carte de sous-classe améliorée. Puis barrez l'option multi-classe pour ce rang.",
           "proficiency": "Augmentez votre Maîtrise de +1.",
           "multiclass": "Multi-classe : choisissez une classe supplémentaire pour votre personnage, puis barrez l'option 'Prendre une carte de sous-classe améliorée' et l'autre option multi-classe inutilisées sur cette feuille.",
@@ -444,7 +444,7 @@
           "vicious": "Augmentez le dé de dégâts ou la portée de votre compagnon d'un cran (d6 en d8, Courte en Longue, etc.)",
           "resilient": "Votre compagnon gagne un emplacement de Stress supplémentaire.",
           "bonded": "Lorsque vous cochez votre dernier PV, votre compagnon se précipite à vos côtés pour vous réconforter. Jetez un nombre de d6 égal au nombre de points de Stress libres, et remplissez votre barre de Stress. Si vous obtenez un 6, votre compagnon vous aide à vous relever. Effacez votre dernier PV et revenez dans la scène.",
-          "aware": "Votre compagnon gagne un bonus permanent de +2 à son Évasion."
+          "aware": "Votre compagnon gagne un bonus permanent de +2 à son Esquive."
         },
         "selections": {
           "emptyDomainCardHint": "{domain} niveau {level} ou moins",
@@ -457,7 +457,7 @@
           "proficiencyIncrease": "Maîtrise augmentée : {proficiency}",
           "hpIncrease": "Points de Vie augmentés : {hitPoints}",
           "StressIncrease": "Stress augmenté : {Stress}",
-          "evasionIncrease": "Évasion augmentée : {evasion}",
+          "evasionIncrease": "Esquive augmentée : {evasion}",
           "damageThresholdMajorIncrease": "Majeur : {threshold}",
           "damageThresholdSevereIncrease": "Grave : {threshold}",
           "newExperiences": "Nouvelles expériences",
@@ -589,11 +589,11 @@
       },
       "ArmorFeature": {
         "burning": {
-          "name": "Brûlante",
+          "name": "brûlant",
           "description": "Lorsqu'un adversaire vous attaque à portée de mêlée, il marque un Stress.",
           "actions": {
             "burn": {
-              "name": "Brûler",
+              "name": "Brûlure",
               "description": "Lorsqu'un adversaire vous attaque à portée de mêlée, il marque un Stress."
             }
           }
@@ -610,51 +610,51 @@
         },
         "difficult": {
           "name": "Difficile",
-          "description": "-1 à tous les traits de personnage et à l'Évasion",
+          "description": "-1 à tous les traits de personnage et à l'Esquive",
           "effects": {
             "difficult": {
               "name": "Difficile",
-              "description": "-1 à tous les traits de personnage et à l'Évasion"
+              "description": "-1 à tous les traits de personnage et à l'Esquive"
             }
           }
         },
         "flexible": {
           "name": "Souple",
-          "description": "+1 à l'Évasion",
+          "description": "+1 à l'Esquive",
           "effects": {
             "flexible": {
               "name": "Souple",
-              "description": "+1 à l'Évasion"
+              "description": "+1 à l'Esquive"
             }
           }
         },
         "fortified": {
-          "name": "Fortifiée",
+          "name": "Fortifié",
           "description": "Lorsque vous cochez un Emplacement d'Armure, vous réduisez la gravité d'une attaque de deux seuils au lieu d'un seul.",
           "effects": {
             "fortified": {
-              "name": "Fortifiée",
+              "name": "Fortifié",
               "description": "Lorsque vous cochez un Emplacement d'Armure, vous réduisez la gravité d'une attaque de deux seuils au lieu d'un seul."
             }
           }
         },
         "gilded": {
-          "name": "Dorée",
+          "name": "Doré",
           "description": "+1 à la Présence",
           "effects": {
             "gilded": {
-              "name": "Dorée",
+              "name": "Doré",
               "description": "+1 à la Présence"
             }
           }
         },
         "heavy": {
-          "name": "Lourde",
-          "description": "-1 à l'Évasion",
+          "name": "Lourd",
+          "description": "-1 à l'Esquive",
           "effects": {
             "heavy": {
-              "name": "Lourde",
-              "description": "-1 à l'Évasion"
+              "name": "Lourd",
+              "description": "-1 à l'Esquive"
             }
           }
         },
@@ -689,7 +689,7 @@
           }
         },
         "painful": {
-          "name": "Douloureuse",
+          "name": "Douloureux",
           "description": "Chaque fois que vous cochez un Emplacement d'Armure, vous devez cocher un Stress.",
           "actions": {
             "pain": {
@@ -709,17 +709,17 @@
           }
         },
         "quiet": {
-          "name": "Silencieuse",
+          "name": "Silencieux",
           "description": "Vous gagnez un bonus de +2 aux jets que vous faites pour vous déplacer silencieusement.",
           "actions": {
             "quiet": {
-              "name": "Silencieuse",
+              "name": "Silencieux",
               "description": "Vous gagnez un bonus de +2 aux jets que vous faites pour vous déplacer silencieusement."
             }
           }
         },
         "reinforced": {
-          "name": "Renforcée",
+          "name": "Renforcé",
           "description": "Lorsque vous cochez votre dernier Emplacement d'Armure, augmentez vos seuils de dégâts de +2 jusqu'à ce que vous effaciez au moins 1 Emplacement d'Armure.",
           "actions": {
             "reinforce": {
@@ -729,33 +729,33 @@
           },
           "effects": {
             "reinforced": {
-              "name": "Renforcée",
+              "name": "Renforcé",
               "description": "Lorsque vous cochez votre dernier Emplacement d'Armure, augmentez vos seuils de dégâts de +2 jusqu'à ce que vous effaciez au moins 1 Emplacement d'Armure."
             }
           }
         },
         "resilient": {
-          "name": "Résiliente",
+          "name": "Résistant",
           "description": "Avant de cocher votre dernier Emplacement d'Armure, jetez un d6. Sur un résultat de 6, réduisez la gravité d'un seuil sans cocher d'Emplacement d'Armure.",
           "actions": {
             "resilient": {
-              "name": "Résiliente",
+              "name": "Résistant",
               "description": "Avant de cocher votre dernier Emplacement d'Armure, jetez un d6. Sur un résultat de 6, réduisez la gravité d'un seuil sans cocher d'Emplacement d'Armure."
             }
           }
         },
         "sharp": {
-          "name": "Tranchante",
+          "name": "Tranchant",
           "description": "En cas d'attaque réussie contre une cible à portée de mêlée, ajoutez un d4 au jet de dégâts.",
           "effects": {
             "sharp": {
-              "name": "Tranchante",
+              "name": "Tranchant",
               "description": "En cas d'attaque réussie contre une cible à portée de mêlée, ajoutez un d4 au jet de dégâts."
             }
           }
         },
         "shifting": {
-          "name": "Changeante",
+          "name": "Changeant",
           "description": "Lorsque vous êtes ciblé par une attaque, vous pouvez cocher un Emplacement d'Armure pour donner un désavantage au jet d'attaque contre vous.",
           "actions": {
             "shift": {
@@ -765,12 +765,12 @@
           }
         },
         "timeslowing": {
-          "name": "Ralentisseur de temps",
-          "description": "Cochez un Emplacement d'Armure pour jeter un d4 et cocher son résultat en bonus à votre Évasion contre une attaque entrante.",
+          "name": "Ralentissement du temps",
+          "description": "Lorsque vous cochez un emplacement d’armure, lancez un d4 et ajoutez son résultat comme bonus à votre Esquive contre une attaque imminente.",
           "actions": {
             "slowTime": {
-              "name": "Ralentir le temps",
-              "description": "Cochez un Emplacement d'Armure pour jeter un d4 et ajouter son résultat en bonus à votre Évasion contre une attaque entrante."
+              "name": "Temps ralenti",
+              "description": "Lorsque vous cochez un emplacement d’armure, lancez un d4 et ajoutez son résultat comme bonus à votre Esquive contre une attaque imminente."
             }
           }
         },
@@ -786,21 +786,21 @@
         },
         "veryHeavy": {
           "name": "Très lourde",
-          "description": "-2 à l'Évasion ; -1 à l'Agilité",
+          "description": "-2 à l'Esquive ; -1 à l'Agilité",
           "effects": {
             "veryHeavy": {
               "name": "Très lourde",
-              "description": "-2 à l'Évasion ; -1 à l'Agilité"
+              "description": "-2 à l'Esquive ; -1 à l'Agilité"
             }
           }
         },
         "warded": {
-          "name": "Protégée",
-          "description": "Vous réduisez les dégâts magiques entrants de votre score d'armure avant de les appliquer à vos seuils de dégâts.",
+          "name": "Protégé",
+          "description": "Vous réduisez les dégâts magiques imminents d’un montant égal à votre score d’armure, avant de les appliquer à vos seuils de dégâts.",
           "effects": {
             "warded": {
-              "name": "Protégée",
-              "description": "Vous réduisez les dégâts magiques entrants de votre score d'armure avant de les appliquer à vos seuils de dégâts."
+              "name": "Protégé",
+              "description": "Vous réduisez les dégâts magiques imminents d’un montant égal à votre score d’armure, avant de les appliquer à vos seuils de dégâts."
             }
           }
         }
@@ -1162,17 +1162,17 @@
         },
         "deflecting": {
           "name": "Déviante",
-          "description": "Quand on vous attaque, cochez un Emplacement d'Armure pour ajouter votre score d'Armure à votre Évasion contre cette attaque.",
+          "description": "Quand on vous attaque, cochez un Emplacement d'Armure pour ajouter votre score d'Armure à votre Esquive contre cette attaque.",
           "actions": {
             "deflect": {
               "name": "Déviation",
-              "description": "Quand on vous attaque, cochez un Emplacement d'Armure pour ajouter votre score d'Armure à votre Évasion contre cette attaque."
+              "description": "Quand on vous attaque, cochez un Emplacement d'Armure pour ajouter votre score d'Armure à votre Esquive contre cette attaque."
             }
           },
           "effects": {
             "deflecting": {
               "name": "Déviante",
-              "description": "Ajoute votre score d'Armure à votre Évasion contre l'attaque."
+              "description": "Ajoute votre score d'Armure à votre Esquive contre l'attaque."
             }
           }
         },
@@ -1274,11 +1274,11 @@
         },
         "heavy": {
           "name": "Lourde",
-          "description": "-1 à l'Évasion",
+          "description": "-1 à l'Esquive",
           "effects": {
             "heavy": {
               "name": "Lourde",
-              "description": "-1 à l'Évasion"
+              "description": "-1 à l'Esquive"
             }
           }
         },
@@ -1354,11 +1354,11 @@
         },
         "massive": {
           "name": "Massive",
-          "description": "-1 à l'Évasion ; en cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas.",
+          "description": "-1 à l'Esquive ; en cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas.",
           "effects": {
             "massive": {
               "name": "Massive",
-              "description": "-1 à l'Évasion ; en cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas."
+              "description": "-1 à l'Esquive ; en cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas."
             }
           }
         },
@@ -1917,7 +1917,7 @@
       "duality": "Dualité",
       "dualityRoll": "Jet de Dualité ",
       "enabled": "Activé",
-      "evasion": "Évasion",
+      "evasion": "Esquive",
       "equipment": "Équipement",
       "experience": {
         "single": "Expérience",
@@ -2388,7 +2388,7 @@
         "openItemWorld": "Ouvrir l'objet",
         "openActorWorld": "Ouvrir le PNJ",
         "sendToChat": "Envoyer dans le chat",
-        "maxEvasionClassBound": "Votre base d'Évasion est liée à votre classe. Ceci est le bonus ajouté à la base",
+        "maxEvasionClassBound": "Votre base d'Esquive est liée à votre classe. Ceci est le bonus ajouté à la base",
         "maxHPClassBound": "Votre base de PV max est liée à votre classe. Ceci est le bonus ajouté à la base",
         "moreOptions": "Plus d'options",
         "equip": "Équiper",
