@@ -195,9 +195,14 @@ export const generateFiles = async () => {
             result["entries"][fileContent.name]["name"] = fileContent.name;
           }
 
-          // description
-          if (fileContent.system?.description) {
-            result["entries"][fileContent.name]["description"] = fileContent.system.description;
+          // Plain keys
+          const plainKeys = ["description", "motivesAndTactics", "examples", "impulses"];
+          for (const key of plainKeys) {
+            if (
+              Object.hasOwn(fileContent.system ?? {}, key) &&
+              !fileContent.system[key].startsWith("DAGGERHEART.")
+            )
+              result["entries"][fileContent.name][key] = fileContent.system[key];
           }
 
           // effects
