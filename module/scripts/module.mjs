@@ -30,6 +30,7 @@ Hooks.once("init", () => {
 
     game.babele.registerConverters({
       actions: (value, translations) => {
+        if (!translations) return;
         Object.keys(value).forEach((actionKey) => {
           value[actionKey].name = translations[actionKey].name;
           value[actionKey].description = translations[actionKey].description;
@@ -37,6 +38,7 @@ Hooks.once("init", () => {
         return value;
       },
       effects: (value, translations) => {
+        if (!translations) return;
         value.map((effect) => {
           effect.name = translations[effect._id].name;
           effect.description = translations[effect._id].description;
@@ -44,6 +46,7 @@ Hooks.once("init", () => {
         return value;
       },
       experiences: (value, translations) => {
+        if (!translations) return;
         Object.keys(value).forEach((experienceKey) => {
           value[experienceKey].name = translations[experienceKey].name;
           if (translations[experienceKey].description) {
@@ -53,6 +56,7 @@ Hooks.once("init", () => {
         return value;
       },
       items: (value, translations) => {
+        if (!translations) return;
         value.map((item) => {
           item.name = translations[item._id].name;
           item.system.description = translations[item._id].description;
@@ -67,12 +71,14 @@ Hooks.once("init", () => {
         return value;
       },
       advantageOn: (value, translations) => {
+        if (!translations) return;
         Object.keys(value).forEach((advantageKey) => {
           value[advantageKey].value = translations[advantageKey].value;
         });
         return value;
       },
       potentialAdversaries: (value, translations) => {
+        if (!translations) return;
         Object.keys(value).forEach((potentialAdversariesKey) => {
           value[potentialAdversariesKey].name = translations[potentialAdversariesKey].name;
         });
