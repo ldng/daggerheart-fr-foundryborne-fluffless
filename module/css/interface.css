@@ -14,3 +14,9 @@
   background-image: url("./assets/artwork/dh-background-4K.webp");
   background-size: cover;
 }
+
+/*  Images adversary & character */
+.application.sheet.daggerheart.actor.dh-style .portrait img,
+.application.sheet.daggerheart.actor.dh-style .profile {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 60%);
+}

@@ -21,6 +21,7 @@
   "entries": {
     "Advanced Chainmail Armor": {
       "name": "Cotte de mailles avancée",
+      "description": "-1 à l'Esquive",
       "effects": {
         "qlzHOAnpBYzosQxK": {
           "name": "Lourde",
@@ -31,6 +32,7 @@
     },
     "Advanced Full Plate Armor": {
       "name": "Harnois avancée",
+      "description": "−2 à l'Esquive ; −1 à l'Agilité",
       "effects": {
         "awdHgEaM54G3emOU": {
           "name": "Très lourde",
@@ -41,6 +43,7 @@
     },
     "Advanced Gambeson Armor": {
       "name": "Armure gambison avancée",
+      "description": "+1 à l'Esquive",
       "effects": {
         "Fq9Q93IHCchhfSss": {
           "name": "Flexible",
@@ -67,6 +70,7 @@
     },
     "Bellamoi Fine Armor": {
       "name": "Armure élégante bellamoi",
+      "description": "+1 à la Présence",
       "effects": {
         "Hy0sNtFS1JAXxgwC": {
           "name": "Doré",
@@ -77,6 +81,7 @@
     },
     "Bladefare Armor": {
       "name": "Armure de combat à lames",
+      "description": "Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts magiques.",
       "effects": {
         "s8KtTIngTjnOlaTP": {
           "name": "Physique",
@@ -87,6 +92,7 @@
     },
     "Chainmail Armor": {
       "name": "Cotte de mailles",
+      "description": "-1 à l'Esquive",
       "effects": {
         "ZfO5NjpqEIzZVlPq": {
           "name": "Lourde",
@@ -97,6 +103,7 @@
     },
     "Channeling Armor": {
       "name": "Armure de canalisation",
+      "description": "+1 aux jets d'Incantation",
       "effects": {
         "8bwf1Ri3jYkjphEv": {
           "name": "Canalisation",
@@ -107,6 +114,7 @@
     },
     "Dragonscale Armor": {
       "name": "Armure en écailles de dragon",
+      "description": "Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress.",
       "effects": {},
       "actions": {
         "J1MCpcfXByKaSSgx": {
@@ -117,6 +125,7 @@
     },
     "Dunamis Silkchain": {
       "name": "Chaîne de soie dunamis",
+      "description": "Cochez un emplacement d’armure pour lancer un d4 et ajouter le résultat à votre bonus d’Esquive contre une attaque imminente.",
       "effects": {},
       "actions": {
         "8PD5JQuS05IA6HJT": {
@@ -127,6 +136,7 @@
     },
     "Elundrian Chain Mail": {
       "name": "Cotte de mailles d'elundrian",
+      "description": "Vous réduisez les dégâts magiques subis d’un montant égal à votre score d’armure, avant de les appliquer à vos seuils de dégâts.",
       "effects": {
         "xGxqTCO8MjNq5Cw6": {
           "name": "Protégé",
@@ -137,6 +147,7 @@
     },
     "Emberwoven Armor": {
       "name": "Armure tissée de braises",
+      "description": "Lorsqu’un adversaire vous attaque à portée de mêlée, il doit cocher un Stress.",
       "effects": {},
       "actions": {
         "L8mHf4A8SylyxsMH": {
@@ -147,6 +158,7 @@
     },
     "Full Fortified Armor": {
       "name": "Armure entièrement renforcée",
+      "description": "Lorsque vous marquez un emplacement d’armure, vous réduisez la gravité d’une attaque de deux seuils au lieu d’un seul.",
       "effects": {
         "QIefVb73cm9gYju8": {
           "name": "Renforcée",
@@ -157,16 +169,18 @@
     },
     "Full Plate Armor": {
       "name": "Harnois",
+      "description": "-2 à l'Esquive ; −1 à l'Agilité",
       "effects": {
         "mfKMW9SX3Mnos1nY": {
           "name": "Très lourde",
-          "description": "2 à l'Esquive ; −1 à l'Agilité"
+          "description": "-2 à l'Esquive ; −1 à l'Agilité"
         }
       },
       "actions": {}
     },
     "Gambeson Armor": {
       "name": "Armure gambison",
+      "description": "+1 à l'Esquive",
       "effects": {
         "v1FNEsypRF5W6vVc": {
           "name": "Flexible",
@@ -177,6 +191,7 @@
     },
     "Harrowbone Armor": {
       "name": "Armure en os maudit",
+      "description": "Avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure.",
       "effects": {},
       "actions": {
         "IzM88FIxQ35P5VB2": {
@@ -187,6 +202,7 @@
     },
     "Improved Chainmail Armor": {
       "name": "Cotte de mailles améliorée",
+      "description": "-1 à l'Esquive",
       "effects": {
         "JHupzYULxdQzFzuj": {
           "name": "Lourde",
@@ -197,6 +213,7 @@
     },
     "Improved Full Plate Armor": {
       "name": "Harnois améliorée",
+      "description": "−2 à l'Esquive ; −1 à l'Agilité",
       "effects": {
         "wstJ1aKKtmXgCwxB": {
           "name": "Très lourde",
@@ -207,6 +224,7 @@
     },
     "Improved Gambeson Armor": {
       "name": "Armure gambison améliorée",
+      "description": "+1 à l'Esquive",
       "effects": {
         "BFwU3ErPaajUSMUz": {
           "name": "Flexible",
@@ -222,6 +240,7 @@
     },
     "Irontree Breastplate Armor": {
       "name": "Cuirasse en bois de fer",
+      "description": "Lorsque vous cochez votre dernier emplacement d’armure, augmentez vos seuils de dégâts de +2 jusqu’à ce qu’au moins 1 emplacement d’armure soit libéré.",
       "effects": {
         "P3aCN8PQgPXP4C9M": {
           "name": "Renforcé",
@@ -237,6 +256,7 @@
     },
     "Legendary Chainmail Armor": {
       "name": "Cotte de mailles légendaire",
+      "description": "-1 à l'Esquive",
       "effects": {
         "8Oa6Y375X8UpcPph": {
           "name": "Lourde",
@@ -247,6 +267,7 @@
     },
     "Legendary Full Plate Armor": {
       "name": "Harnois légendaire",
+      "description": "−2 à l'Esquive ; −1 à l'Agilité",
       "effects": {
         "zvzkRX2Uevemmbz4": {
           "name": "Très lourde",
@@ -257,6 +278,7 @@
     },
     "Legendary Gambeson Armor": {
       "name": "Armure gambison légendaire",
+      "description": "+1 à l'Esquive",
       "effects": {
         "3AUNxBoj7mp1ziJQ": {
           "name": "Flexible",
@@ -272,6 +294,7 @@
     },
     "Monett's Cloak": {
       "name": "Cape de Monett",
+      "description": "Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts physiques.",
       "effects": {
         "3n4O7PyAWMEFdr5p": {
           "name": "Magique",
@@ -282,6 +305,7 @@
     },
     "Rosewild Armor": {
       "name": "Armure de roses sauvages",
+      "description": "Lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place.",
       "effects": {},
       "actions": {
         "QRTnCYxJfuJHdnyV": {
@@ -292,6 +316,7 @@
     },
     "Runes of Fortification": {
       "name": "Runes de fortification",
+      "description": "Chaque fois que vous cochez un emplacement d’armure, vous devez également cocher un Stress.",
       "effects": {},
       "actions": {
         "37KLF2bim9nRdPTU": {
@@ -302,6 +327,7 @@
     },
     "Runetan Floating Armor": {
       "name": "Armure flottante de Runetan",
+      "description": "Lorsqu’une attaque vous vise, vous pouvez cocher un emplacement d’armure pour que le jet d’attaque contre vous soit effectué avec un désavantage.",
       "effects": {},
       "actions": {
         "Nn33zCIcWe6LQMDH": {
@@ -312,6 +338,7 @@
     },
     "Savior Chainmail": {
       "name": "Cotte de mailles du sauveur",
+      "description": "−1 à tous les traits de personnage et à l’Esquive.",
       "effects": {
         "rkrqlwqtR9REgRx7": {
           "name": "Difficile",
@@ -322,6 +349,7 @@
     },
     "Spiked Plate Armor": {
       "name": "Armure de plate à pointes",
+      "description": "Lorsqu’une attaque réussie touche une cible à portée de mêlée, ajoutez un d4 au jet de dégâts.",
       "effects": {
         "V8CcTcVAIxHq8KNd": {
           "name": "Tranchant",
@@ -332,6 +360,7 @@
     },
     "Tyris Soft Armor": {
       "name": "Armure souple tyris",
+      "description": "Vous gagnez un bonus de +2 aux jets pour vous déplacer en silencieusement.",
       "effects": {},
       "actions": {
         "Ch6IhuPewBeseGez": {
@@ -342,6 +371,7 @@
     },
     "Veritas Opal Armor": {
       "name": "Armure en opale de vérité",
+      "description": "Cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge.",
       "effects": {},
       "actions": {
         "sY3W5JYspN5Du5ag": {

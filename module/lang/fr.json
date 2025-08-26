@@ -1056,61 +1056,61 @@
       "WeaponFeature": {
         "barrier": {
           "name": "Barrière",
-          "description": "Ajoute 'Rang de l'arme' + 1 au score d'Armure ; -1 à l'Évasion",
+          "description": "Ajouter +1 par Rang au score d'armure; -1 en Esquive.",
           "effects": {
             "barrier": {
               "name": "Barrière",
-              "description": "Ajoute 'Rang de l'arme' + 1 au score d'Armure ; -1 à l'Évasion"
+              "description": "Ajouter +1 par Rang au score d'armure; -1 en Esquive."
             }
           }
         },
         "bonded": {
-          "name": "Liée",
-          "description": "Vos jets de dégâts reçoivent un bonus égal à votre niveau.",
+          "name": "Pacte avec l’arme",
+          "description": "Gagnez un bonus à vos jets de dégâts égal à votre niveau.",
           "effects": {
             "damage": {
-              "name": "Lien avec l'arme",
-              "description": "Vos jets de dégâts reçoivent un bonus égal à votre niveau."
+              "name": "Pacte avec l’arme",
+              "description": "Gagnez un bonus à vos jets de dégâts égal à votre niveau."
             }
           }
         },
         "bouncing": {
-          "name": "Bondissante",
-          "description": "Cochez 1 Stress ou plus pour toucher ce nombre de cibles à portée de l'attaque.",
+          "name": "Ricochet",
+          "description": "Cochez 1 ou plusieurs Stress pour toucher autant de cibles que possible dans la zone d'attaque.",
           "actions": {
             "bounce": {
-              "name": "Rebond",
-              "description": "Cochez 1 Stress ou plus pour toucher ce nombre de cibles à portée de l'attaque."
+              "name": "Ricochet",
+              "description": "Cochez 1 ou plusieurs Stress pour toucher autant de cibles que possible dans la zone d'attaque."
             }
           }
         },
         "brave": {
-          "name": "Courageuse",
-          "description": "-1 à l'Évasion ; ajoute 'Rang de l'arme' au seuil de dégâts Graves",
+          "name": "Courageux",
+          "description": "-1 en Esquive; +1 par Rang d'arme au seuil de dégâts Graves.",
           "effects": {
             "brave": {
-              "name": "Courageuse",
-              "description": "-1 à l'Évasion ; ajoute 'Rang de l'arme' au seuil de dégâts Graves"
+              "name": "Courageux",
+              "description": "-1 en Esquive; +1 par Rang d'arme au seuil de dégâts Graves."
             }
           }
         },
         "brutal": {
           "name": "Brutale",
-          "description": "Quand vous obtenez la valeur maximale sur un dé de dégâts, jetez un dé de dégâts supplémentaire.",
+          "description": "Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.",
           "actions": {
             "addDamage": {
-              "name": "Brutalité",
-              "description": "Quand vous obtenez la valeur maximale sur un dé de dégâts, jetez un dé de dégâts supplémentaire."
+              "name": "Brutale",
+              "description": "Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire."
             }
           }
         },
         "burning": {
-          "name": "Brûlante",
-          "description": "Quand vous obtenez un 6 sur un jet de dégâts, la cible doit cocher 1 Stress.",
+          "name": "Brûlure",
+          "description": "Lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress.",
           "actions": {
             "burn": {
               "name": "Brûlure",
-              "description": "Quand vous obtenez un 6 sur un jet de dégâts, la cible doit cocher 1 Stress."
+              "description": "Lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress."
             }
           }
         },
@@ -1131,22 +1131,22 @@
           }
         },
         "concussive": {
-          "name": "Concussive",
-          "description": "En cas de réussite d'une attaque, vous pouvez dépenser un point d'Espoir pour repousser la cible à la portée Lointaine.",
+          "name": "Commotion",
+          "description": "Lorsque vous réussissez une attaque, vous pouvez dépenser un Espoir pour repousser la cible à portée Longue.",
           "actions": {
             "attack": {
               "name": "Commotion",
-              "description": "En cas de réussite d'une attaque, vous pouvez dépenser un point d'Espoir pour repousser la cible à la portée Lointaine."
+              "description": "Lorsque vous réussissez une attaque, vous pouvez dépenser un Espoir pour repousser la cible à portée Longue."
             }
           }
         },
         "cumbersome": {
           "name": "Encombrante",
-          "description": "-1 à la Finesse",
+          "description": "-1 en Finesse",
           "effects": {
             "cumbersome": {
               "name": "Encombrante",
-              "description": "-1 à la Finesse"
+              "description": "-1 en Finesse"
             }
           }
         },
