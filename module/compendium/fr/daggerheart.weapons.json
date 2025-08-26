@@ -58,11 +58,13 @@
     },
     "Advanced Arcane Gauntlets": {
       "name": "Gantelets arcaniques avancés",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Battleaxe": {
       "name": "Hache d'armes avancée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -79,26 +81,31 @@
     },
     "Advanced Crossbow": {
       "name": "Arbalète avancée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Cutlass": {
       "name": "Coutelas avancé",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Dagger": {
       "name": "Dague avancée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Dualstaff": {
       "name": "Double bâton avancé",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Glowing Rings": {
       "name": "Anneaux lumineux avancés",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -148,16 +155,19 @@
     },
     "Advanced Hallowed Axe": {
       "name": "Hache sacrée avancée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Hand Crossbow": {
       "name": "Arbalète de poing avancée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Hand Runes": {
       "name": "Runes de poing avancées",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -196,16 +206,19 @@
     },
     "Advanced Longsword": {
       "name": "Épée longue avancée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Mace": {
       "name": "Masse avancée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Quarterstaff": {
       "name": "Bâton de combat avancé",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -255,11 +268,13 @@
     },
     "Advanced Shortbow": {
       "name": "Arc court avancé",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Advanced Shortstaff": {
       "name": "Bâton court avancé",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -309,6 +324,7 @@
     },
     "Advanced Wand": {
       "name": "Baguette avancée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -347,6 +363,7 @@
     },
     "Arcane Gauntlets": {
       "name": "Gantelets arcaniques",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -363,6 +380,7 @@
     },
     "Battleaxe": {
       "name": "Hache d'armes",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -472,6 +490,7 @@
     },
     "Crossbow": {
       "name": "Arbalète",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -488,11 +507,13 @@
     },
     "Cutlass": {
       "name": "Coutelas",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Dagger": {
       "name": "Dague",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -531,6 +552,7 @@
     },
     "Dualstaff": {
       "name": "Double bâton",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -624,6 +646,7 @@
     },
     "Ghostblade": {
       "name": "Lame fantôme",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -651,6 +674,7 @@
     },
     "Glowing Rings": {
       "name": "Anneaux lumineux",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -667,6 +691,7 @@
     },
     "Greatbow": {
       "name": "Grand arc",
+      "description": "",
       "effects": {
         "K4VgrDjVj1U1m9Ie": {
           "name": "Puissant",
@@ -710,6 +735,7 @@
     },
     "Hallowed Axe": {
       "name": "Hache sacrée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -748,11 +774,13 @@
     },
     "Hand Crossbow": {
       "name": "Arbalète de poing",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Hand Runes": {
       "name": "Runes de poing",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -813,11 +841,13 @@
     },
     "Improved Arcane Gauntlets": {
       "name": "Gantelets arcaniques améliorés",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Battleaxe": {
       "name": "Hache d'armes améliorée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -834,26 +864,31 @@
     },
     "Improved Crossbow": {
       "name": "Arbalète améliorée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Cutlass": {
       "name": "Coutelas amélioré",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Dagger": {
       "name": "Dague améliorée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Dualstaff": {
       "name": "Double bâton amélioré",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Glowing Rings": {
       "name": "Anneaux lumineux améliorés",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -903,16 +938,19 @@
     },
     "Improved Hallowed Axe": {
       "name": "Hache sacrée améliorée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Hand Crossbow": {
       "name": "Arbalète de poing améliorée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Hand Runes": {
       "name": "Runes de poing améliorées",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -951,16 +989,19 @@
     },
     "Improved Longsword": {
       "name": "Épée longue améliorée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Mace": {
       "name": "Masse améliorée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Quarterstaff": {
       "name": "Bâton de combat amélioré",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1010,11 +1051,13 @@
     },
     "Improved Shortbow": {
       "name": "Arc court amélioré",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Improved Shortstaff": {
       "name": "Bâton court amélioré",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1064,6 +1107,7 @@
     },
     "Improved Wand": {
       "name": "Baguette améliorée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1102,6 +1146,7 @@
     },
     "Knuckle Blades": {
       "name": "Lame coup-de-poing",
+      "description": "",
       "effects": {},
       "actions": {
         "oTuCXX7dCQYmabzi": {
@@ -1112,6 +1157,7 @@
     },
     "Knuckle Claws": {
       "name": "Griffes coup-de-poing",
+      "description": "",
       "effects": {},
       "actions": {
         "B0uT1D1WRidiHxyh": {
@@ -1144,11 +1190,13 @@
     },
     "Legendary Arcane Gauntlets": {
       "name": "Gantelets arcaniques légendaires",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Battleaxe": {
       "name": "Hache d'armes légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1165,26 +1213,31 @@
     },
     "Legendary Crossbow": {
       "name": "Arbalète légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Cutlass": {
       "name": "coutelas légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Dagger": {
       "name": "Dague légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Dualstaff": {
       "name": "Double bâton légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Glowing Rings": {
       "name": "Anneaux lumineux légendaires",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1234,16 +1287,19 @@
     },
     "Legendary Hallowed Axe": {
       "name": "Hache sacrée légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Hand Crossbow": {
       "name": "Arbalète de poing légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Hand Runes": {
       "name": "Runes de poing légendaires",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1282,16 +1338,19 @@
     },
     "Legendary Longsword": {
       "name": "Épée longue légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Mace": {
       "name": "Masse légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Quarterstaff": {
       "name": "Bâton de combat légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1341,11 +1400,13 @@
     },
     "Legendary Shortbow": {
       "name": "Arc court légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Legendary Shortstaff": {
       "name": "Bâton court légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1395,6 +1456,7 @@
     },
     "Legendary Wand": {
       "name": "Baguette légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1444,11 +1506,13 @@
     },
     "Longsword": {
       "name": "Épée longue",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Mace": {
       "name": "Masse",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1476,6 +1540,7 @@
     },
     "Meridian Cutlass": {
       "name": "Coutelas méridien",
+      "description": "",
       "effects": {},
       "actions": {
         "KcmlvkOW0EbdCxTz": {
@@ -1486,6 +1551,7 @@
     },
     "Midas Scythe": {
       "name": "Faux de midas",
+      "description": "",
       "effects": {
         "1C5o1D5JYgLdt2eU": {
           "name": "Greed",
@@ -1501,6 +1567,7 @@
     },
     "Parrying Dagger": {
       "name": "Dague de parade",
+      "description": "",
       "effects": {},
       "actions": {
         "zcYv4uYbkMS4OLdc": {
@@ -1511,6 +1578,7 @@
     },
     "Powered Gauntlet": {
       "name": "Gantelet énergisé",
+      "description": "",
       "effects": {
         "n5EB7pI0kv2Zx35G": {
           "name": "Charged",
@@ -1526,6 +1594,7 @@
     },
     "Primer Shard": {
       "name": "Éclat primaire",
+      "description": "",
       "effects": {},
       "actions": {
         "dNN2KOfUxGzQ2yjY": {
@@ -1536,6 +1605,7 @@
     },
     "Quarterstaff": {
       "name": "Bâton de combat",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1552,6 +1622,7 @@
     },
     "Retractable Saber": {
       "name": "Sabre rétractable",
+      "description": "",
       "effects": {},
       "actions": {
         "u5thk5lEvDuHXAHq": {
@@ -1628,6 +1699,7 @@
     },
     "Scepter of Elias": {
       "name": "Sceptre d'elias",
+      "description": "",
       "effects": {},
       "actions": {
         "LI0LkywSh5xjkWrf": {
@@ -1638,11 +1710,13 @@
     },
     "Shortbow": {
       "name": "Arc court",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Shortstaff": {
       "name": "Bâton court",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -1659,6 +1733,7 @@
     },
     "Siphoning Gauntlets": {
       "name": "Gantelets siphonneurs",
+      "description": "",
       "effects": {},
       "actions": {
         "JdOTTVL4daHd7iGp": {
@@ -1669,6 +1744,7 @@
     },
     "Sledge Axe": {
       "name": "Merlin à fendre",
+      "description": "",
       "effects": {
         "dhhIibfRBwCGZ6Ab": {
           "name": "Destructive",
@@ -1717,6 +1793,7 @@
     },
     "Spiked Shield": {
       "name": "Bouclier à pointes",
+      "description": "",
       "effects": {
         "d3TJtlpoHBCztbom": {
           "name": "Double Duty",
@@ -1727,6 +1804,7 @@
     },
     "Steelforged Halberd": {
       "name": "Hallebarde en acier forgé",
+      "description": "",
       "effects": {},
       "actions": {
         "XJS4UHwz3j41g9Fc": {
@@ -1737,6 +1815,7 @@
     },
     "Swinging Ropeblade": {
       "name": "Lame de corde oscillante",
+      "description": "",
       "effects": {},
       "actions": {
         "VDbthRuLKgowyruc": {
@@ -1747,6 +1826,7 @@
     },
     "Sword of Light & Flame": {
       "name": "Épée de lumière et de flammes",
+      "description": "",
       "effects": {},
       "actions": {
         "KRjyYdwb8WgPhDVt": {
@@ -1757,6 +1837,7 @@
     },
     "Talon Blades": {
       "name": "Lame de serres",
+      "description": "",
       "effects": {},
       "actions": {
         "G7pAyfTwQ8uteLsP": {
@@ -1789,6 +1870,7 @@
     },
     "Urok Broadsword": {
       "name": "Épée large d'urok",
+      "description": "",
       "effects": {},
       "actions": {
         "mig52M2Mp3JDmH2p": {
@@ -1799,11 +1881,13 @@
     },
     "Wand": {
       "name": "Baguette",
+      "description": "",
       "effects": {},
       "actions": {}
     },
     "Wand of Enthrallment": {
       "name": "Baguette d'envoûtement",
+      "description": "",
       "effects": {
         "hrJJzzepVs2BPYf5": {
           "name": "Persuasive",
@@ -1819,6 +1903,7 @@
     },
     "Wand of Essek": {
       "name": "Baguette d'essek",
+      "description": "",
       "effects": {},
       "actions": {
         "TzNsQcYm4OVNFQyD": {
@@ -1862,6 +1947,7 @@
     },
     "Widogast Pendant": {
       "name": "Pendentif de widogast",
+      "description": "",
       "effects": {},
       "actions": {
         "gQFuVhPeKzNj93p6": {
@@ -1872,6 +1958,7 @@
     },
     "Yutari Bloodbow": {
       "name": "Arc de sang yutari",
+      "description": "",
       "effects": {},
       "actions": {
         "cLBfHGpuGzOatf5i": {

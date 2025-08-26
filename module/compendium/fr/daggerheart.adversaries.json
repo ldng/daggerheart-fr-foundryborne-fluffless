@@ -23,6 +23,7 @@
     "Acid Burrower": {
       "name": "Fouisseur acide",
       "description": "<p>Un insecte de la taille d'un cheval, doté de griffes pour creuser et d'un sang acide.</p>",
+      "motivesAndTactics": "Burrow, drag away, feed, reposition",
       "effects": {},
       "items": {
         "MFmGN6Tbf5GYxrQ9": {
@@ -74,6 +75,7 @@
     "Adult Flickerfly": {
       "name": "Papillon étincelant adulte",
       "description": "<p>Un insecte géant aux ailes et aux écailles scintillantes, se mouvant plus vite que l’œil ne peut suivre.</p>",
+      "motivesAndTactics": "Collect shiny things, hunt, nest, swoop",
       "effects": {},
       "items": {
         "fFOhhMl4SDUnYNNO": {
@@ -137,6 +139,7 @@
     "Apprentice Assassin": {
       "name": "Apprentice Assassin",
       "description": "<p>A young trainee eager to prove themselves.</p>",
+      "motivesAndTactics": "Act reckless, kill, prove their worth, show off",
       "effects": {},
       "items": {
         "2yREz60uPY80tAa4": {
@@ -165,6 +168,7 @@
     "Arch-Necromancer": {
       "name": "Arch-Necromancer",
       "description": "<p>A decaying mage adorned in dark, tattered robes.</p>",
+      "motivesAndTactics": "Corrupt, decay, flee to fight another day, resurrect",
       "effects": {},
       "items": {
         "jNmMyq5QI2HNgffy": {
@@ -240,6 +244,7 @@
     "Archer Guard": {
       "name": "Garde Archer",
       "description": "<p>Un grand garde portant un arc long et un carquois d’où dépassent des flèches aux couleurs de la colonie.</p>",
+      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
       "effects": {},
       "items": {
         "DMtd1EXQPlPaoRmV": {
@@ -262,6 +267,7 @@
     "Archer Squadron": {
       "name": "Escouade d'archers",
       "description": "<p>Une troupe d’archers aguerris armés d'énormes arcs.</p>",
+      "motivesAndTactics": "Stick together, survive, volley fire",
       "effects": {
         "bq8hTzQoCXmA3xad": {
           "name": "Horde",
@@ -300,6 +306,7 @@
     "Assassin Poisoner": {
       "name": "Assassin Poisoner",
       "description": "<p>A cunning scoundrel skilled in both poisons and ambushing.</p>",
+      "motivesAndTactics": "Anticipate, get paid, kill, taint food and water",
       "effects": {},
       "items": {
         "Fz2lnUEeBxsDpx0G": {
@@ -338,6 +345,7 @@
     "Battle Box": {
       "name": "Battle Box",
       "description": "<p>A cube-shaped construct with a different rune on each of their six sides.</p>",
+      "motivesAndTactics": "Change tactics, trample foes, wait in disguise",
       "effects": {},
       "items": {
         "RSovCwuGrZ1mk5py": {
@@ -446,6 +454,7 @@
     "Bear": {
       "name": "Ours",
       "description": "<p>Un gros ours à la fourrure épaisse et aux puissantes griffes.</p>",
+      "motivesAndTactics": "Climb, defend territory, pummel, track",
       "effects": {},
       "items": {
         "2fXzhh2qil8dw3vw": {
@@ -483,6 +492,7 @@
     "Bladed Guard": {
       "name": "Garde armé",
       "description": "<p>Un garde en armure, portant une épée et un bouclier aux couleurs de la colonie.</p>",
+      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
       "effects": {},
       "items": {
         "qEn4baWgkjKtmILp": {
@@ -516,6 +526,7 @@
     "Brawny Zombie": {
       "name": "Zombie robuste",
       "description": "<p>Un cadavre massif, bouffi par la décomposition et furieux.</p>",
+      "motivesAndTactics": "Crush, destroy, hail debris, slam",
       "effects": {},
       "items": {
         "yBaLF9DwPH2GSRKf": {
@@ -556,6 +567,7 @@
     "Cave Ogre": {
       "name": "Ogre des cavernes",
       "description": "<p>Un géant humanoïde pour qui toute vie intelligente n’est qu’un festin.</p>",
+      "motivesAndTactics": "Bite off  heads, feast, rip limbs, stomp, throw enemies",
       "effects": {},
       "items": {
         "ynuyMl1sMQYINfcQ": {
@@ -607,6 +619,7 @@
     "Chaos Skull": {
       "name": "Chaos Skull",
       "description": "<p>A floating humanoid skull animated by scintillating magic.</p>",
+      "motivesAndTactics": "Cackle, consume magic, serve creator",
       "effects": {},
       "items": {
         "m6uPm4vujrUjSFPw": {
@@ -645,6 +658,7 @@
     "Conscript": {
       "name": "Conscrit",
       "description": "<p>Un civil mal entraîné, enrôlé de force dans la guerre.</p>",
+      "motivesAndTactics": "Follow orders, gang up, survive",
       "effects": {},
       "items": {
         "DgzY4TV3FrxDvhhY": {
@@ -668,6 +682,7 @@
     "Construct": {
       "name": "Construct",
       "description": "<p>A roughly humanoid being of stone and steel, assembled and animated by magic.</p>",
+      "motivesAndTactics": "Destroy environment, serve creator, smash target, trample groups",
       "effects": {},
       "items": {
         "y3oUmDLGkcSjOO5Q": {
@@ -716,6 +731,7 @@
     "Courtesan": {
       "name": "Courtesan",
       "description": "<p>An accomplished manipulator and master of the social arts.</p>",
+      "motivesAndTactics": "Entice, maneuver, secure patrons",
       "effects": {},
       "items": {
         "rSMUPC5GhR982ifg": {
@@ -743,6 +759,7 @@
     "Courtier": {
       "name": "Courtier",
       "description": "<p>Une mondaine ambitieuse et richement vêtue.</p>",
+      "motivesAndTactics": "Discredit, gain favor, maneuver, scheme",
       "effects": {},
       "items": {
         "LYNaKEYcYMgvF4Rf": {
@@ -776,6 +793,7 @@
     "Cult Adept": {
       "name": "Cultiste",
       "description": "<p>Un mage aguerri maniant l’ombre et la peur.</p>",
+      "motivesAndTactics": "Curry favor, hinder foes, uncover knowledge",
       "effects": {},
       "items": {
         "kCffzM8rX8NEr9d2": {
@@ -833,6 +851,7 @@
     "Cult Fang": {
       "name": "Cult Fang",
       "description": "<p>A professional killer-turned-cultist.</p>",
+      "motivesAndTactics": "Capture sacrifices, isolate prey, rise in the ranks",
       "effects": {},
       "items": {
         "vX5FHwLvFjuc4JC1": {
@@ -861,6 +880,7 @@
     "Cult Initiate": {
       "name": "Cult Initiate",
       "description": "<p>A low-ranking cultist in simple robes, eager to gain power.</p>",
+      "motivesAndTactics": "Follow orders, gain power, seek forbidden knowledge",
       "effects": {},
       "items": {
         "oYoMjSd4OKLWUxlP": {
@@ -884,6 +904,7 @@
     "Deeproot Defender": {
       "name": "Protecteur des racines",
       "description": "<p>A burly vegetable-person with grasping vines.</p>",
+      "motivesAndTactics": "Ambush, grab, protect, pummel",
       "effects": {},
       "items": {
         "0DSCzAFXy0hV4afJ": {
@@ -916,6 +937,7 @@
     "Demon of Avarice": {
       "name": "Demon of Avarice",
       "description": "<p>A regal cloaked monstrosity with circular horns adorned with treasure.</p>",
+      "motivesAndTactics": "Consume, fuel greed, sow dissent",
       "effects": {},
       "items": {
         "qoQinutpe4Itohp0": {
@@ -944,6 +966,7 @@
     "Demon of Despair": {
       "name": "Demon of Despair",
       "description": "<p>A cloaked demon-creature with long limbs, seeping shadows.</p>",
+      "motivesAndTactics": "Make fear contagious, stick to the shadows, undermine resolve",
       "effects": {},
       "items": {
         "2ESeh4tPhr6DI5ty": {
@@ -987,6 +1010,7 @@
     "Demon of Hubris": {
       "name": "Démon d'Hubris",
       "description": "<p>Un démon d’une beauté parfaite et d’une cruauté infinie, portant une lance étincelante et des robes élégantes.</p>",
+      "motivesAndTactics": "Condescend, declare premature victory, prove superiority",
       "effects": {},
       "items": {
         "kgPZs8Vx1FpQi2g1": {
@@ -1050,6 +1074,7 @@
     "Demon of Jealousy": {
       "name": "Démon de la Jalousie",
       "description": "<p>Créature capricieuse aux membres frêles et aux désirs insatiables.</p>",
+      "motivesAndTactics": "Join in on others’ success, take what belongs to others, hold grudges",
       "effects": {},
       "items": {
         "m8qmsssYQ3uFHkil": {
@@ -1093,6 +1118,7 @@
     "Demon of Wrath": {
       "name": "Démon de la Colère",
       "description": "<p>Un démon massif aux poings gros comme des rochers, animé par une rage sans fin.</p>",
+      "motivesAndTactics": "Fuel anger, impress rivals, wreak havoc",
       "effects": {},
       "items": {
         "QDrOLKVWVjUnDPK3": {
@@ -1136,6 +1162,7 @@
     "Demonic Hound Pack": {
       "name": "Meute de Chiens Démoniaques",
       "description": "<p>Des chiens démoniaques, irradiant un feu infernal.</p>",
+      "motivesAndTactics": "Cause fear, consume fl esh, please masters",
       "effects": {
         "dPZ7PwvTERjtG92P": {
           "name": "Horde",
@@ -1174,6 +1201,7 @@
     "Dire Bat": {
       "name": "Dire Bat",
       "description": "<p>A wide-winged pet endlessly loyal to their vampire owner.</p>",
+      "motivesAndTactics": "Dive-bomb, hide, protect leader",
       "effects": {},
       "items": {
         "gx22MpD8fWoi8klZ": {
@@ -1212,6 +1240,7 @@
     "Dire Wolf": {
       "name": "Dire Wolf",
       "description": "<p>A large wolf with menacing teeth, seldom encountered alone.</p>",
+      "motivesAndTactics": "Defend territory, harry, protect pack, surround, trail",
       "effects": {},
       "items": {
         "wQXEnMqrl2jo91oy": {
@@ -1245,6 +1274,7 @@
     "Dryad": {
       "name": "Dryad",
       "description": "<p>A nature spirit in the form of a humanoid tree.</p>",
+      "motivesAndTactics": "Command, cultivate, drive out, preserve the forest",
       "effects": {},
       "items": {
         "i9HbArl09dX2BvzY": {
@@ -1292,6 +1322,7 @@
     "Electric Eels": {
       "name": "Electric Eels",
       "description": "<p>A swarm of eels that encircle and electrocute.</p>",
+      "motivesAndTactics": "Avoid larger predators, shock prey, tear apart",
       "effects": {
         "xoal60Ed3Ih7saBJ": {
           "name": "Horde",
@@ -1320,6 +1351,7 @@
     "Elemental Spark": {
       "name": "Étincelle Élémentaire",
       "description": "<p>Une petite flamme élémentaire flamboyante.</p>",
+      "motivesAndTactics": "Blast, consume, gain mass",
       "effects": {},
       "items": {
         "ZwQ2W90hoMe3KFxk": {
@@ -1343,6 +1375,7 @@
     "Elite Soldier": {
       "name": "Elite Soldier",
       "description": "<p>An armored squire or experienced commoner looking to advance.</p>",
+      "motivesAndTactics": "Gain glory, keep order, make alliances",
       "effects": {},
       "items": {
         "ojiIZHBd0sMLxSUE": {
@@ -1371,6 +1404,7 @@
     "Failed Experiment": {
       "name": "Expérience ratée",
       "description": "<p>Une expérience nécromantique ratée, laissant la créature difforme et gauche.</p>",
+      "motivesAndTactics": "Devour, hunt, track",
       "effects": {},
       "items": {
         "nCIGFPFOKzyznL0O": {
@@ -1404,6 +1438,7 @@
     "Fallen Shock Troop": {
       "name": "Soldats d’Elite Déchus",
       "description": "<p>Une âme maudite liée à la volonté des Déchus.</p>",
+      "motivesAndTactics": "Crush, dominate, earn relief, punish",
       "effects": {},
       "items": {
         "yvyAJTEyCDsDXgkb": {
@@ -1437,6 +1472,7 @@
     "Fallen Sorcerer": {
       "name": "Sorcier déchu",
       "description": "<p>Un puissant mage lié par les pactes qu’il a conclus de son vivant.</p>",
+      "motivesAndTactics": "Acquire, dishearten, dominate, torment",
       "effects": {},
       "items": {
         "s15sNyb3JYMzBLIU": {
@@ -1489,6 +1525,7 @@
     "Fallen Warlord: Realm Breaker": {
       "name": "Fallen Warlord: Realm Breaker",
       "description": "<p><em>A Fallen God, wreathed in rage and resentment, bearing millennia of experience in breaking heroes’ spirits.</em></p>",
+      "motivesAndTactics": "Corrupt, dominate, punish, break the weak",
       "effects": {},
       "items": {
         "feb6vTfDsi1yQLpn": {
@@ -1564,6 +1601,7 @@
     "Fallen Warlord: Undefeated Champion": {
       "name": "Seigneur de Guerre Déchu : Champion Invaincu",
       "description": "<p><em>Celui que seuls les plus redoutés ont une chance de craindre.</em></p>",
+      "motivesAndTactics": "Dispatch merciless death, punish the defi ant, secure victory at any cost",
       "effects": {},
       "items": {
         "ct5vhSsNP25arggo": {
@@ -1649,6 +1687,7 @@
     "Giant Beastmaster": {
       "name": "Maître des bêtes géant",
       "description": "<p>Un guerrier vêtu de cuir, portant un fouet et un arc gigantesque.</p>",
+      "motivesAndTactics": "Command, make a living, maneuver, pin down, protect companion animals",
       "effects": {},
       "items": {
         "oUuUwtHMJidzLN6q": {
@@ -1687,6 +1726,7 @@
     "Giant Brawler": {
       "name": "Giant Brawler",
       "description": "<p>An especially muscular giant wielding a warhammer larger than a human.</p>",
+      "motivesAndTactics": "Make a living, overwhelm, slam, topple",
       "effects": {},
       "items": {
         "ro8AtBdgklyyuydK": {
@@ -1725,6 +1765,7 @@
     "Giant Eagle": {
       "name": "Aigle géant",
       "description": "<p>Un rapace gigantesque aux serres couvertes de sang.</p>",
+      "motivesAndTactics": "Hunt prey, stay mobile, strike decisively",
       "effects": {},
       "items": {
         "wdNrstuoh4MFShYG": {
@@ -1768,6 +1809,7 @@
     "Giant Mosquitoes": {
       "name": "Moustique géant",
       "description": "<p>Des dizaines de moustiques de la taille d’un poing, formant un essaim protecteur.</p>",
+      "motivesAndTactics": "Fly away, harass, steal blood",
       "effects": {
         "dQgcYTz5vmV25Y6G": {
           "name": "Horde",
@@ -1806,6 +1848,7 @@
     "Giant Rat": {
       "name": "Rat géant",
       "description": "<p>Un rongeur de taille féline, doué pour le pillage et la survie.</p>",
+      "motivesAndTactics": "Burrow, hunger, scavenge, wear down",
       "effects": {},
       "items": {
         "v3AcLcWrXy2rtW4Z": {
@@ -1834,6 +1877,7 @@
     "Giant Recruit": {
       "name": "Novice géant",
       "description": "<p>Un géant combattant dans une armure qui n’est pas la sienne.</p>",
+      "motivesAndTactics": "Batter, make a living, overwhelm, terrify",
       "effects": {},
       "items": {
         "OB05ek8TQpauEjCQ": {
@@ -1857,6 +1901,7 @@
     "Giant Scorpion": {
       "name": "Giant Scorpion",
       "description": "<p>A human-sized insect with tearing claws and a stinging tail.</p>",
+      "motivesAndTactics": "Ambush, feed, grapple, poison",
       "effects": {},
       "items": {
         "4ct6XEXiTBFQKvXW": {
@@ -1895,6 +1940,7 @@
     "Glass Snake": {
       "name": "Serpent de verre",
       "description": "<p>Un serpent transparent à tête énorme, qui trace un sillage d’éclats de verre à chacun de ses déplacements.</p>",
+      "motivesAndTactics": "Climb, feed, keep distance, scare",
       "effects": {},
       "items": {
         "Efa6t9Ow8b1DRyZV": {
@@ -1941,6 +1987,7 @@
     "Gorgon": {
       "name": "Gorgon",
       "description": "<p>Un humanoïde écailleux à tête de serpent, portant un arc doré, furieux que son repos ait été perturbé.</p>",
+      "motivesAndTactics": "Corner, hit-and-run, petrify, seek vengeance",
       "effects": {},
       "items": {
         "OqE6hBijxAkn5gIm": {
@@ -1994,6 +2041,7 @@
     "Greater Earth Elemental": {
       "name": "Greater Earth Elemental",
       "description": "<p>A living landslide of boulders and dust, as large as a house.</p>",
+      "motivesAndTactics": "Avalanche, knock over, pummel",
       "effects": {},
       "items": {
         "Lrgpyfc067a2JHCF": {
@@ -2037,6 +2085,7 @@
     "Greater Water Elemental": {
       "name": "Greater Water Elemental",
       "description": "<p>A huge living wave that crashes down upon enemies.</p>",
+      "motivesAndTactics": "Deluge, disperse, drown",
       "effects": {},
       "items": {
         "B8ZrtRCZrwwwWJOE": {
@@ -2075,6 +2124,7 @@
     "Green Ooze": {
       "name": "Slime vert",
       "description": "<p>Une masse mouvante de slime vert translucide.</p>",
+      "motivesAndTactics": "Camouflage, consume and multiply, creep up, envelop",
       "effects": {},
       "items": {
         "DquXi9yCNsPAFEmK": {
@@ -2123,6 +2173,7 @@
     "Hallowed Archer": {
       "name": "Hallowed Archer",
       "description": "<p>Spirit soldiers with sanctified bows.</p>",
+      "motivesAndTactics": "Focus fire, obey, reposition, volley",
       "effects": {},
       "items": {
         "FGJTAeL38zTVd4fA": {
@@ -2146,6 +2197,7 @@
     "Hallowed Soldier": {
       "name": "Hallowed Soldier",
       "description": "<p>Souls of the faithful, lifted up with divine weaponry.</p>",
+      "motivesAndTactics": "Obey, outmaneuver, punish, swarm",
       "effects": {},
       "items": {
         "3QmaqgI6imRUvb7M": {
@@ -2179,6 +2231,7 @@
     "Harrier": {
       "name": "Harrier",
       "description": "<p>A nimble fighter armed with javelins.</p>",
+      "motivesAndTactics": "Flank, harry, kite, profit",
       "effects": {},
       "items": {
         "t9Fa5jKLhvjD8Ar2": {
@@ -2206,6 +2259,7 @@
     "Head Guard": {
       "name": "Head Guard",
       "description": "<p>A seasoned guard with a mace, a whistle, and a bellowing voice.</p>",
+      "motivesAndTactics": "Arrest, close gates, pin down, seek glory",
       "effects": {},
       "items": {
         "SsgN2qSYpQLR43Cz": {
@@ -2243,6 +2297,7 @@
     "Head Vampire": {
       "name": "Head Vampire",
       "description": "<p>A captivating undead dressed in aristocratic finery.</p>",
+      "motivesAndTactics": "Create thralls, charm, command, fly, intimidate",
       "effects": {},
       "items": {
         "c30Cc5mofs2arb9j": {
@@ -2306,6 +2361,7 @@
     "High Seraph": {
       "name": "High Seraph",
       "description": "<p>A divine champion, head of a hallowed host of warriors who enforce their god’s will.</p>",
+      "motivesAndTactics": "Enforce dogma, fl y, pronounce judgment, smite",
       "effects": {},
       "items": {
         "jUu058IZwt4u2goM": {
@@ -2364,6 +2420,7 @@
     "Huge Green Ooze": {
       "name": "Énorme Slime Vert",
       "description": "<p>Une masse d’acide vert translucide, dépassant la taille de la plupart des humains.</p>",
+      "motivesAndTactics": "Camouflage, creep up, envelop, multiply",
       "effects": {},
       "items": {
         "k9VopaGHqefLVfUq": {
@@ -2412,6 +2469,7 @@
     "Hydra": {
       "name": "Hydre",
       "description": "<p>Une bête écailleuse, quadrupède, aux multiples têtes au long cou, chacune garnie de crocs menaçants.</p>",
+      "motivesAndTactics": "Devour, regenerate, terrify",
       "effects": {},
       "items": {
         "Lg40vTEegQh2He7A": {
@@ -2460,6 +2518,7 @@
     "Jagged Knife Bandit": {
       "name": "Bandit au couteau dentelé",
       "description": "<p>Un criminel rusé, vêtu d’une cape, portant l’un des couteaux emblématiques du gang.</p>",
+      "motivesAndTactics": "Escape, profi t, steal, throw smoke",
       "effects": {},
       "items": {
         "5VPb3OJDv6Q5150r": {
@@ -2488,6 +2547,7 @@
     "Jagged Knife Hexer": {
       "name": "Ensorceleur au Couteau Dentelé",
       "description": "<p>Un bandit portant un bâton et une cape ornée d’artefacts magiques, utilisant des malédictions pour tourmenter ses ennemis.</p>",
+      "motivesAndTactics": "Command, hex, profit",
       "effects": {},
       "items": {
         "Bl8L0RCGOgVUzuXo": {
@@ -2520,6 +2580,7 @@
     "Jagged Knife Kneebreaker": {
       "name": "Briseur de genoux au couteau dentelé",
       "description": "<p>Un brute imposante, brandissant une lourde massue.</p>",
+      "motivesAndTactics": "Grapple, intimidate, profit, steal",
       "effects": {},
       "items": {
         "vipYd2zMFs0i4Ock": {
@@ -2552,6 +2613,7 @@
     "Jagged Knife Lackey": {
       "name": "Sbire au couteau dentelé",
       "description": "<p>Un voleur vêtu simplement, armé de petits poignards, désireux de faire ses preuves.</p>",
+      "motivesAndTactics": "Escape, profit, throw smoke",
       "effects": {},
       "items": {
         "hfP30YIlYDW9wkHe": {
@@ -2580,6 +2642,7 @@
     "Jagged Knife Lieutenant": {
       "name": "Jagged Knife Lieutenant",
       "description": "<p>A seasoned bandit in quality leathers with a strong voice and cunning eyes.</p>",
+      "motivesAndTactics": "Bully, command, profit, reinforce",
       "effects": {},
       "items": {
         "LIAbel7pMzAHpgF3": {
@@ -2622,6 +2685,7 @@
     "Jagged Knife Shadow": {
       "name": "Jagged Knife Shadow",
       "description": "<p>A nimble scoundrel bearing a wicked knife and utilizing shadow magic to isolate targets.</p>",
+      "motivesAndTactics": "Ambush, conceal, divide, profit",
       "effects": {},
       "items": {
         "dhycdSd4NYdPOYbP": {
@@ -2655,6 +2719,7 @@
     "Jagged Knife Sniper": {
       "name": "Tireur au couteau dentelé",
       "description": "<p>Un bandit élancé attaquant à couvert avec un arc court.</p>",
+      "motivesAndTactics": "Ambush, hide, profi t, reposition",
       "effects": {},
       "items": {
         "adPXzpvLREjN3len": {
@@ -2677,6 +2742,7 @@
     "Juvenile Flickerfly": {
       "name": "Jeune Papillon étincelant",
       "description": "<p>Un insecte de la taille d'un cheval aux ailes et aux écailles scintillantes, se mouvant plus vite que l’œil ne peut suivre.</p>",
+      "motivesAndTactics": "Collect shiny things, hunt, swoop",
       "effects": {},
       "items": {
         "6SnqNCeSEY7Q2tSI": {
@@ -2720,6 +2786,7 @@
     "Knight of the Realm": {
       "name": "Chevalier de la Couronne",
       "description": "<p>Un guerrier décoré portant une armure lourde et monté sur un puissant destrier.</p>",
+      "motivesAndTactics": "Run down, seek glory, show dominance",
       "effects": {},
       "items": {
         "5ag5tOemPJToOoUq": {
@@ -2771,6 +2838,7 @@
     "Kraken": {
       "name": "Kraken",
       "description": "<p>Une bête légendaire des mers, plus grande que le plus imposant des galions, aux tentacules couverts de ventouses et à la gueule terrifiante.</p>",
+      "motivesAndTactics": "Consume, crush, drown, grapple",
       "effects": {},
       "items": {
         "1YxbPc8C0X64w1JN": {
@@ -2819,6 +2887,7 @@
     "Masked Thief": {
       "name": "Masked Thief",
       "description": "<p>A cunning thief with acrobatic skill and a flair for the dramatic.</p>",
+      "motivesAndTactics": "Evade, hide, pilfer, profit",
       "effects": {},
       "items": {
         "Cgk36WXthA9LwOYb": {
@@ -2852,6 +2921,7 @@
     "Master Assassin": {
       "name": "Master Assassin",
       "description": "<p>A seasoned killer with a threatening voice and a deadly blade.</p>",
+      "motivesAndTactics": "Ambush, get out alive, kill, prepare for all scenarios",
       "effects": {},
       "items": {
         "Pb3qWLBJmpOmoKq0": {
@@ -2899,6 +2969,7 @@
     "Merchant": {
       "name": "Marchand",
       "description": "<p>Un marchand raffiné, toujours à l’affût du profit.</p>",
+      "motivesAndTactics": "Buy low and sell high, create demand, inflate prices, seek profit",
       "effects": {},
       "items": {
         "3Fwj28UxUcdMifoi": {
@@ -2927,6 +2998,7 @@
     "Merchant Baron": {
       "name": "Merchant Baron",
       "description": "<p>An accomplished merchant with a large operation under their command.</p>",
+      "motivesAndTactics": "Abuse power, gather resources, mobilize minions",
       "effects": {},
       "items": {
         "7dxToUpxOyISXXde": {
@@ -2964,6 +3036,7 @@
     "Minor Chaos Elemental": {
       "name": "Minor Chaos Elemental",
       "description": "<p>A coruscating mass of uncontrollable magic.</p>",
+      "motivesAndTactics": "Confound, destabilize, transmogrify",
       "effects": {},
       "items": {
         "4Rw5KC5klRseiLvn": {
@@ -3007,6 +3080,7 @@
     "Minor Demon": {
       "name": "Démon mineur",
       "description": "<p>Une créature d’un rouge profond, issue des Cercles Inférieurs, dévorée par la colère envers tous les mortels.</p>",
+      "motivesAndTactics": "Act erratically, corral targets, relish pain, torment",
       "effects": {},
       "items": {
         "4xoydX3YwsLujuaI": {
@@ -3055,6 +3129,7 @@
     "Minor Fire Elemental": {
       "name": "Élementaire de feu mineur",
       "description": "<p>Une flamme vivante de la taille d’un grand feu de joie.</p>",
+      "motivesAndTactics": "Encircle enemies, grow in size, intimidate, start fires",
       "effects": {},
       "items": {
         "c1jcZZD616J5Y4Mb": {
@@ -3107,6 +3182,7 @@
     "Minor Treant": {
       "name": "Jeune treant",
       "description": "<p>Un jeune arbre ambulant se dressant pour défendre sa forêt.</p>",
+      "motivesAndTactics": "Crush, overwhelm, protect",
       "effects": {},
       "items": {
         "gOgqATDRzPP7Jzbh": {
@@ -3130,6 +3206,7 @@
     "Minotaur Wrecker": {
       "name": "Minotaur Wrecker",
       "description": "<p>A massive bull-headed firbolg with a quick temper.</p>",
+      "motivesAndTactics": "Consume, gore, navigate, overpower, pursue",
       "effects": {},
       "items": {
         "RxTetAI1hmmxzJTg": {
@@ -3172,6 +3249,7 @@
     "Monarch": {
       "name": "Monarch",
       "description": "<p>The sovereign ruler of a nation, wreathed in the privilege of tradition and wielding unmatched power in their domain.</p>",
+      "motivesAndTactics": "Control vassals, destroy rivals, forge a legacy",
       "effects": {},
       "items": {
         "iYHCYTJzZbw5f0pF": {
@@ -3214,6 +3292,7 @@
     "Mortal Hunter": {
       "name": "Mortal Hunter",
       "description": "<p>An undead figure wearing a heavy leather coat, with searching eyes and a casually cruel demeanor.</p>",
+      "motivesAndTactics": "Devour, hunt, track",
       "effects": {},
       "items": {
         "cID8rYBYealYs7mO": {
@@ -3278,6 +3357,7 @@
     "Oracle of Doom": {
       "name": "Oracle of Doom",
       "description": "<p>A towering immortal and incarnation of fate, cursed to only see bad outcomes.</p>",
+      "motivesAndTactics": "Change environment, condemn, dishearten, toss aside",
       "effects": {},
       "items": {
         "mKSk2GBYLoATQlVT": {
@@ -3346,6 +3426,7 @@
     "Outer Realms Abomination": {
       "name": "Abomination des Royaumes Extérieurs",
       "description": "<p>Une parodie chaotique de la vie, toujours changeante.</p>",
+      "motivesAndTactics": "Demolish, devour, undermine",
       "effects": {},
       "items": {
         "yGeHxe8Loe21QSgH": {
@@ -3389,6 +3470,7 @@
     "Outer Realms Corrupter": {
       "name": "Outer Realms Corrupter",
       "description": "<p>A shifting, formless mass seemingly made of chromatic light.</p>",
+      "motivesAndTactics": "Confuse, distract, overwhelm",
       "effects": {},
       "items": {
         "Z4R768thOzKWzqOo": {
@@ -3417,6 +3499,7 @@
     "Outer Realms Thrall": {
       "name": "Outer Realms Thrall",
       "description": "<p>A vaguely humanoid form stripped of memory and identity.</p>",
+      "motivesAndTactics": "Destroy, disgust, disorient, intimidate",
       "effects": {},
       "items": {
         "1jaA64hZ2OMdSPYK": {
@@ -3440,6 +3523,7 @@
     "Patchwork Zombie Hulk": {
       "name": "Zombie géant en morceaux",
       "description": "<p>Une masse titanesque de corps animés, avec des bras de la taille d’un torse et des poings gigantesques.</p>",
+      "motivesAndTactics": "Absorb corpses, flail, hunger, terrify",
       "effects": {},
       "items": {
         "rEJ1kAfhHQZWhrZj": {
@@ -3485,6 +3569,7 @@
     "Perfected Zombie": {
       "name": "Zombie Perfectionné",
       "description": "<p>Un zombie gigantesque et musclé, doté d’une force et d’une habileté infusées par la magie.</p>",
+      "motivesAndTactics": "Consume, hound, maim, terrify",
       "effects": {},
       "items": {
         "xyz5d7QISdB5X5ey": {
@@ -3528,6 +3613,7 @@
     "Petty Noble": {
       "name": "Petty Noble",
       "description": "<p>A richly dressed and adorned aristocrat brimming with hubris.</p>",
+      "motivesAndTactics": "Abuse power, gather resources, mobilize minions",
       "effects": {},
       "items": {
         "Jbq36nElH6RDacLU": {
@@ -3566,6 +3652,7 @@
     "Pirate Captain": {
       "name": "Capitaine Pirate",
       "description": "<p>Un pirate charismatique arborant un chapeau imposant, avide de pillages et de razzias.</p>",
+      "motivesAndTactics": "Command, make ’em walk the plank, plunder, raid",
       "effects": {},
       "items": {
         "PsMA3x6giL8tixbf": {
@@ -3618,6 +3705,7 @@
     "Pirate Raiders": {
       "name": "Pirates maraudeurs",
       "description": "<p>Des forbans des mers avançant en meute destructrice.</p>",
+      "motivesAndTactics": "Gang up, plunder, raid",
       "effects": {
         "OU05YZwFQffawtna": {
           "name": "Horde",
@@ -3651,6 +3739,7 @@
     "Pirate Tough": {
       "name": "Pirate Tough",
       "description": "<p>A thickly muscled and tattooed pirate with melon-sized fists.</p>",
+      "motivesAndTactics": "Plunder, raid, smash, terrorize",
       "effects": {},
       "items": {
         "Zz5ITZOmPdtoLaUH": {
@@ -3684,6 +3773,7 @@
     "Red Ooze": {
       "name": "Slime rouge",
       "description": "<p>Un monticule mouvant de slime rouge translucide en flammes.</p>",
+      "motivesAndTactics": "Camouflage, consume and multiply, ignite, start fires",
       "effects": {},
       "items": {
         "QGQTLWXIMMLUvm7c": {
@@ -3726,6 +3816,7 @@
     "Rotted Zombie": {
       "name": "Rotted Zombie",
       "description": "<p>A decaying corpse ambling toward their prey.</p>",
+      "motivesAndTactics": "Eat flesh, hunger, maul, surround",
       "effects": {},
       "items": {
         "cwV1kNkNrrrHWEwX": {
@@ -3749,6 +3840,7 @@
     "Royal Advisor": {
       "name": "Conseiller royal",
       "description": "<p>Un courtisan de haut rang bénéficiant de l’attention de la noblesse locale.</p>",
+      "motivesAndTactics": "Curry favor, manufacture evidence, scheme",
       "effects": {},
       "items": {
         "XFpF0FfTdqCjbHHF": {
@@ -3796,6 +3888,7 @@
     "Secret-Keeper": {
       "name": "Secret-Keeper",
       "description": "<p>A clandestine leader with a direct channel to the Fallen Gods.</p>",
+      "motivesAndTactics": "Amass great power, plot, take command",
       "effects": {},
       "items": {
         "WLnguxRo9egh2hfX": {
@@ -3857,6 +3950,7 @@
     "Sellsword": {
       "name": "Sellsword",
       "description": "<p>An armed mercenary testing their luck.</p>",
+      "motivesAndTactics": "Charge, lacerate, overwhelm, profit",
       "effects": {},
       "items": {
         "nLlbuGTKAvsFRnUB": {
@@ -3880,6 +3974,7 @@
     "Shambling Zombie": {
       "name": "Zombie titubant",
       "description": "<p>Un cadavre animé, titubant, poussé uniquement par la faim.</p>",
+      "motivesAndTactics": "Devour, hungry, mob enemy, shred flesh",
       "effects": {},
       "items": {
         "IpUWqXjwP2Lp5Zhs": {
@@ -3903,6 +3998,7 @@
     "Shark": {
       "name": "Shark",
       "description": "<p>A large aquatic predator, always on the move.</p>",
+      "motivesAndTactics": "Find the blood, isolate prey, target the weak",
       "effects": {},
       "items": {
         "w46d3D2gXUIJh2GH": {
@@ -3941,6 +4037,7 @@
     "Siren": {
       "name": "Sirène",
       "description": "<p>Un être mi-humain, mi‑poisson, aux écailles scintillantes et à la voix irrésistible.</p>",
+      "motivesAndTactics": "Consume, lure prey, subdue with song",
       "effects": {},
       "items": {
         "Zc3PFPTgKRX03Fx6": {
@@ -3974,6 +4071,7 @@
     "Skeleton Archer": {
       "name": "Archer Squelette",
       "description": "<p>Un squelette fragile, équipé d’un arc court et de flèches.</p>",
+      "motivesAndTactics": "Perforate distracted targets, play dead, steal skin",
       "effects": {},
       "items": {
         "6mL2FQ9pQdfoDNzG": {
@@ -3997,6 +4095,7 @@
     "Skeleton Dredge": {
       "name": "Squelette Fouilleur",
       "description": "<p>Un tas d’os qui s’entrechoquent.</p>",
+      "motivesAndTactics": "Fall apart, overwhelm, play dead, steal skin",
       "effects": {},
       "items": {
         "g9GQ9cMPNETxKXOz": {
@@ -4020,6 +4119,7 @@
     "Skeleton Knight": {
       "name": "Chevalier squelette",
       "description": "<p>Un grand squelette en armure avec une énorme épée.</p>",
+      "motivesAndTactics": "Cut down the living, steal skin, wreak havoc",
       "effects": {},
       "items": {
         "OZKEz4eK9h7zCbuf": {
@@ -4058,6 +4158,7 @@
     "Skeleton Warrior": {
       "name": "Guerrier squelette",
       "description": "<p>Un squelette couvert de terre, armé d’une lame rouillée.</p>",
+      "motivesAndTactics": "Feign death, gang up, steal skin",
       "effects": {},
       "items": {
         "ouvJweENF1kLYcOT": {
@@ -4081,6 +4182,7 @@
     "Spectral Archer": {
       "name": "Archer Spectral",
       "description": "<p>Un guerrier fantomatique avec un arc éthéré, figé tant que sa proie est à sa merci.</p>",
+      "motivesAndTactics": "Move through solid objects, stay out of the fray, rehash old battles",
       "effects": {},
       "items": {
         "qvJRjKrdr6MG05iJ": {
@@ -4114,6 +4216,7 @@
     "Spectral Captain": {
       "name": "Capitaine Spectral",
       "description": "<p>Un commandant spectral menant ses troupes au-delà de la mort.</p>",
+      "motivesAndTactics": "Move through solid objects, rally troops, rehash old battles",
       "effects": {},
       "items": {
         "JU93RyfAB5XhZ6FN": {
@@ -4162,6 +4265,7 @@
     "Spectral Guardian": {
       "name": "Spectral Guardian",
       "description": "<p>A ghostly fighter with spears and swords, anchored by duty.</p>",
+      "motivesAndTactics": "Move through solid objects, protect treasure, rehash old battles",
       "effects": {},
       "items": {
         "x3g1lM5S1W7DAKIc": {
@@ -4195,6 +4299,7 @@
     "Spellblade": {
       "name": "Spellblade",
       "description": "<p>A mercenary combining swordplay and magic to deadly effect.</p>",
+      "motivesAndTactics": "Blast, command, endure",
       "effects": {},
       "items": {
         "BwuoAv3EWT0m1apk": {
@@ -4238,6 +4343,7 @@
     "Spy": {
       "name": "Espion",
       "description": "<p>Un espion aguerri, toujours au bon endroit pour glaner des secret.</p>",
+      "motivesAndTactics": "Cut and run, disguise appearance, eavesdrop",
       "effects": {},
       "items": {
         "csCWQuSqic5ckHeO": {
@@ -4275,6 +4381,7 @@
     "Stag Knight": {
       "name": "Chevalier-Cerf",
       "description": "<p>Un chevalier aux immenses bois majestueux, portant une armure faite de ronces acérées.</p>",
+      "motivesAndTactics": "Isolate, maneuver, protect the forest, weed the unwelcome",
       "effects": {},
       "items": {
         "3Na2mDfKFB5Hqbqu": {
@@ -4318,6 +4425,7 @@
     "Stonewraith": {
       "name": "Spectre de pierre",
       "description": "<p>Un chasseur rôdeur, tel un lion de montagne rampant, avec un corps de pierre gris ardoise.</p>",
+      "motivesAndTactics": "Defend territory, isolate prey, stalk",
       "effects": {},
       "items": {
         "SL5JOOefJEeWJCSz": {
@@ -4361,6 +4469,7 @@
     "Swarm of Rats": {
       "name": "Swarm of Rats",
       "description": "<p>A skittering mass of ordinary rodents moving as one like a ravenous wave.</p>",
+      "motivesAndTactics": "Consume, obscure, swarm",
       "effects": {
         "FOV6AzngiR0PZyuN": {
           "name": "Horde",
@@ -4384,6 +4493,7 @@
     "Sylvan Soldier": {
       "name": "Sylvan Soldier",
       "description": "<p>A faerie warrior adorned in armor made of leaves and bark.</p>",
+      "motivesAndTactics": "Ambush, hide, overwhelm, protect, trail",
       "effects": {},
       "items": {
         "uo5DbPuQQ018Pyfd": {
@@ -4427,6 +4537,7 @@
     "Tangle Bramble Swarm": {
       "name": "Essaim de Ronces Enchevêtrantes",
       "description": "<p>Un amas de chardons roulants animés et suceurs de sang, chacun gros comme une grosse courge.</p>",
+      "motivesAndTactics": "Digest, entangle, immobilize",
       "effects": {
         "ki4vrzrFcEYtGeJu": {
           "name": "Horde",
@@ -4469,6 +4580,7 @@
     "Tangle Bramble": {
       "name": "Tangle Bramble",
       "description": "<p>An animate, blood-drinking tumbleweed.</p>",
+      "motivesAndTactics": "Combine, drain, entangle",
       "effects": {},
       "items": {
         "jH1VMpj4dCUhKVCJ": {
@@ -4497,6 +4609,7 @@
     "Tiny Green Ooze": {
       "name": "Tiny Green Ooze",
       "description": "<p>A small moving mound of translucent green slime.</p>",
+      "motivesAndTactics": "Camouflage, creep up",
       "effects": {},
       "items": {
         "WpOh5kHHx7lcTvEY": {
@@ -4515,6 +4628,7 @@
     "Tiny Red Ooze": {
       "name": "Petit slime rouge",
       "description": "<p>Une petite masse mouvante de gelée translucide rouge flamboyante</p>",
+      "motivesAndTactics": "Blaze, camouflage",
       "effects": {},
       "items": {
         "zsUMP2qNmNpVHwk0": {
@@ -4533,6 +4647,7 @@
     "Treant Sapling": {
       "name": "Treant Sapling",
       "description": "<p>A small, sentient tree sapling.</p>",
+      "motivesAndTactics": "Blend in, preserve the forest, pummel, surround",
       "effects": {},
       "items": {
         "OlJpLaFanzspeShi": {
@@ -4556,6 +4671,7 @@
     "Vampire": {
       "name": "Vampire",
       "description": "<p>An intelligent undead with blood-stained lips and a predator’s smile.</p>",
+      "motivesAndTactics": "Bite, charm, deceive, feed, intimidate",
       "effects": {},
       "items": {
         "X0VgwJbK2n3mez0p": {
@@ -4589,6 +4705,7 @@
     "Vault Guardian Gaoler": {
       "name": "Geôlier Gardien du Coffre",
       "description": "<p>Un automate carré, couvert de poussière, avec de lourdes portes métalliques battantes sur le torse.</p>",
+      "motivesAndTactics": "Carry away, entrap, protect, pummel",
       "effects": {},
       "items": {
         "YiF0i85DeRoP4lEs": {
@@ -4612,6 +4729,7 @@
     "Vault Guardian Sentinel": {
       "name": "Sentinelle Gardien du Coffre",
       "description": "<p>Un automate doré couvert de poussière, aux membres carrés et doté d’une énorme masse en guise de main.</p>",
+      "motivesAndTactics": "Destroy at any cost, expunge, protect",
       "effects": {},
       "items": {
         "eXgcX8stbsTetuoU": {
@@ -4650,6 +4768,7 @@
     "Vault Guardian Turret": {
       "name": "Vault Guardian Turret",
       "description": "<p>A massive living turret with reinforced armor and twelve piston-driven mechanical legs.</p>",
+      "motivesAndTactics": "Concentrate fire, lock down, mark, protect",
       "effects": {},
       "items": {
         "TwVkBln6URoPHvlC": {
@@ -4693,6 +4812,7 @@
     "Volcanic Dragon: Ashen Tyrant": {
       "name": "Volcanic Dragon: Ashen Tyrant",
       "description": "<p><em>No enemy has ever had the insolence to wound the dragon so. As the lava settles, it’s ground to ash like the dragon’s past foes.</em></p>",
+      "motivesAndTactics": "Choke, fly, intimidate, kill or be killed",
       "effects": {},
       "items": {
         "saz3Vr0xgfAl10tU": {
@@ -4770,6 +4890,7 @@
     "Volcanic Dragon: Molten Scourge": {
       "name": "Volcanic Dragon: Molten Scourge",
       "description": "<p><em>Enraged by their wounds, the dragon bursts into molten lava.</em></p>",
+      "motivesAndTactics": "Douse with lava, incinerate, repel Invaders, reposition",
       "effects": {},
       "items": {
         "DVtxHnbvNDz2POSD": {
@@ -4842,6 +4963,7 @@
     "Volcanic Dragon: Obsidian Predator": {
       "name": "Volcanic Dragon: Obsidian Predator",
       "description": "<p><em>A massive winged creature with obsidian scales and impossibly sharp claws.</em></p>",
+      "motivesAndTactics": "Defend lair, dive-bomb, fly, hunt, intimidate",
       "effects": {},
       "items": {
         "hnr2drwGFJAXRJLo": {
@@ -4895,6 +5017,7 @@
     "War Wizard": {
       "name": "War Wizard",
       "description": "<p>A battle-hardened mage trained in destructive magic.</p>",
+      "motivesAndTactics": "Develop new spells, seek power, shatter formations",
       "effects": {},
       "items": {
         "PUUz48dsObawcSgp": {
@@ -4962,6 +5085,7 @@
     "Weaponmaster": {
       "name": "Weaponmaster",
       "description": "<p>A master-at-arms wielding a sword twice their size.</p>",
+      "motivesAndTactics": "Act fi rst, aim for the weakest, intimidate",
       "effects": {},
       "items": {
         "tyGgOqQzDSIypoMz": {
@@ -4995,6 +5119,7 @@
     "Young Dryad": {
       "name": "Jeune Dryad",
       "description": "<p>Un être-arbre impérial, à la tête des défenses de sa forêt.</p>",
+      "motivesAndTactics": "Command, nurture, prune the unwelcome",
       "effects": {},
       "items": {
         "lXhVuh31S2N4NVPG": {
@@ -5033,6 +5158,7 @@
     "Young Ice Dragon": {
       "name": "Young Ice Dragon",
       "description": "<p>A glacier-blue dragon with four powerful limbs and frost-tinged wings.</p>",
+      "motivesAndTactics": "Avalanche, defend lair, fly, freeze, defend what is mine, maul",
       "effects": {},
       "items": {
         "lsHoXHZ452axhyEr": {
@@ -5101,6 +5227,7 @@
     "Zombie Legion": {
       "name": "Zombie Legion",
       "description": "<p>A large pack of undead, still powerful despite their rotting flesh.</p>",
+      "motivesAndTactics": "Consume brain, shred fl esh, surround",
       "effects": {
         "9D6SteWlhbfMPhvt": {
           "name": "Horde",
@@ -5139,6 +5266,7 @@
     "Zombie Pack": {
       "name": "Meute de Zombie",
       "description": "<p>Un groupe de cadavres titubants se déplaçant instinctivement ensemble.</p>",
+      "motivesAndTactics": "Consume flesh, hunger, maul",
       "effects": {
         "aWWZTlNS9zYoUay7": {
           "name": "Horde",

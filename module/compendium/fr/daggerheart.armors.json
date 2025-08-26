@@ -54,6 +54,7 @@
     },
     "Advanced Leather Armor": {
       "name": "Armure en cuir avancée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -235,6 +236,7 @@
     },
     "Improved Leather Armor": {
       "name": "Armure en cuir améliorée",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -251,6 +253,7 @@
     },
     "Leather Armor": {
       "name": "Armure en cuir",
+      "description": "",
       "effects": {},
       "actions": {}
     },
@@ -289,6 +292,7 @@
     },
     "Legendary Leather Armor": {
       "name": "Armure en cuir légendaire",
+      "description": "",
       "effects": {},
       "actions": {}
     },

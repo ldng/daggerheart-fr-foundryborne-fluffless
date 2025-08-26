@@ -26,6 +26,7 @@
   "entries": {
     "Agile Scout": {
       "name": "Éclaireur agile",
+      "examples": "Fox, Mouse, Weasel, etc.",
       "effects": {
         "ehfx2SUKMiM6f5Pd": {
           "name": "Beastform Transformation",
@@ -46,6 +47,7 @@
     },
     "Aquatic Predator": {
       "name": "Prédateur aquatique",
+      "examples": "Dolphin, Orca, Shark, etc.",
       "effects": {
         "7OTbmhQNtKhRAl59": {
           "name": "Beastform Transformation",
@@ -66,6 +68,7 @@
     },
     "Aquatic Scout": {
       "name": "Éclaireur aquatique",
+      "examples": "Eel, Fish, Octopus, etc.",
       "effects": {
         "TsXyfEOCk0ma5tp9": {
           "name": "Beastform Transformation",
@@ -86,6 +89,7 @@
     },
     "Armored Sentry": {
       "name": "Sentinelle blindée",
+      "examples": "Armadillo, Pangolin, Turtle, etc.",
       "effects": {
         "hd0uVl6ZZeyPJn9O": {
           "name": "Beastform Transformation",
@@ -106,6 +110,7 @@
     },
     "Epic Aquatic Beast": {
       "name": "Bête aquatique épique",
+      "examples": "Giant Squid, Whale, etc.",
       "effects": {
         "zYUexUr2e3k4kzhw": {
           "name": "Beastform Transformation",
@@ -129,6 +134,7 @@
     },
     "Great Predator": {
       "name": "Grand prédateur",
+      "examples": "Dire Wolf, Velociraptor, Sabertooth Tiger, etc.",
       "effects": {
         "TFzvHClwIAQUFxyP": {
           "name": "Beastform Transformation",
@@ -149,6 +155,7 @@
     },
     "Great Winged Beast": {
       "name": "Grande bête ailée",
+      "examples": "Giant Eagle, Falcon, etc.",
       "effects": {
         "qGSm1QpICpxRZxLn": {
           "name": "Beastform Transformation",
@@ -169,6 +176,7 @@
     },
     "Household Friend": {
       "name": "Ami domestique",
+      "examples": "Cat, Dog, Rabbit, etc.",
       "effects": {
         "CzMAMg2q5gL15JrZ": {
           "name": "Beastform Transformation",
@@ -189,6 +197,7 @@
     },
     "Legendary Beast": {
       "name": "Bête légendaire",
+      "examples": "",
       "effects": {
         "cL4kH57pf2nGIxaK": {
           "name": "Beastform Transformation",
@@ -199,6 +208,7 @@
     },
     "Legendary Hybrid": {
       "name": "Hybride légendaire",
+      "examples": "",
       "effects": {
         "RbZKFWATkfLZm67j": {
           "name": "Beastform Transformation",
@@ -209,6 +219,7 @@
     },
     "Massive Behemoth": {
       "name": "Colosse massif",
+      "examples": "Elephant, Mammoth, Rhinoceros, etc.",
       "effects": {
         "RR6ySJU5zaC7ws6A": {
           "name": "Beastform Transformation",
@@ -232,6 +243,7 @@
     },
     "Mighty Lizard": {
       "name": "Lézard puissant",
+      "examples": "Alligator, Crocodile, Gila Monster, etc.",
       "effects": {
         "d13EzuP8Co04Jk8K": {
           "name": "Beastform Transformation",
@@ -252,6 +264,7 @@
     },
     "Mighty Strider": {
       "name": "Grande foulée",
+      "examples": "Camel, Horse, Zebra, etc.",
       "effects": {
         "IWg2cWUdvucUOLAL": {
           "name": "Beastform Transformation",
@@ -272,6 +285,7 @@
     },
     "Mythic Aerial Hunter": {
       "name": "Chasseur aérien mythique",
+      "examples": "Dragon, Pterodactyl, Roc, Wyvern, etc.",
       "effects": {
         "hnKnaOaswWJdaYmf": {
           "name": "Beastform Transformation",
@@ -295,6 +309,7 @@
     },
     "Mythic Beast": {
       "name": "Bête mythique",
+      "examples": "",
       "effects": {
         "vhwbPQ2YT64qD1t1": {
           "name": "Beastform Transformation",
@@ -305,6 +320,7 @@
     },
     "Mythic Hybrid": {
       "name": "Hybride mythique",
+      "examples": "",
       "effects": {
         "HutJQ9HGtr1Eoibp": {
           "name": "Beastform Transformation",
@@ -315,6 +331,7 @@
     },
     "Nimble Grazer": {
       "name": "Brouteur agile",
+      "examples": "Deer, Gazelle, Goat, etc.",
       "effects": {
         "lIbJFb5XQ98Eaauu": {
           "name": "Beastform Transformation",
@@ -335,6 +352,7 @@
     },
     "Pack Predator": {
       "name": "Prédateur de la meute",
+      "examples": "Coyote, Hyena, Wolf, etc.",
       "effects": {
         "amuFS9LlEnzZnaIN": {
           "name": "Beastform Transformation",
@@ -355,6 +373,7 @@
     },
     "Pouncing Predator": {
       "name": "Prédateur bondissant",
+      "examples": "Cheetah, Lion, Panther, etc.",
       "effects": {
         "GSmW6nJ3kyIoEK2H": {
           "name": "Beastform Transformation",
@@ -375,6 +394,7 @@
     },
     "Powerful Beast": {
       "name": "Bête puissante",
+      "examples": "Bear, Bull, Moose, etc.",
       "effects": {
         "AZGTvqzFVHa4wS1a": {
           "name": "Beastform Transformation",
@@ -395,6 +415,7 @@
     },
     "Stalking Arachnid": {
       "name": "Arachnide traqueur",
+      "examples": "Tarantula, Wolf Spider, etc.",
       "effects": {
         "YkZX2yc2X0QDFPBG": {
           "name": "Beastform Transformation",
@@ -415,6 +436,7 @@
     },
     "Striking Serpent": {
       "name": "Serpent foudroyant",
+      "examples": "Cobra, Rattlesnake, Viper, etc.",
       "effects": {
         "qGhLojWa5430zRd1": {
           "name": "Beastform Transformation",
@@ -435,6 +457,7 @@
     },
     "Terrible Lizard": {
       "name": "Lézard terrifiant",
+      "examples": "Brachiosaurus, Tyrannosaurus, etc.",
       "effects": {
         "qPtjZIkRVm68TGHN": {
           "name": "Beastform Transformation",
@@ -458,6 +481,7 @@
     },
     "Winged Beast": {
       "name": "Bête ailée",
+      "examples": "Hawk, Owl, Raven, etc.",
       "effects": {
         "Ln3atrxiqtPA0Wi6": {
           "name": "Beastform Transformation",

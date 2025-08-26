@@ -22,6 +22,7 @@
     "Abandoned Grove": {
       "name": "Bosquet abandonné",
       "description": "<p>Un ancien bosquet druidique laissé à l’abandon, reconquis par une nature sauvage et implacable.</p>",
+      "impulses": "Draw in the curious, echo the past",
       "effects": {},
       "items": {
         "MX4q2xxuWts9gBfT": {
@@ -67,6 +68,7 @@
     "Ambushed": {
       "name": "Pris en embuscade",
       "description": "<p>Une embuscade tendue pour prendre un groupe imprudent au dépourvu.</p>",
+      "impulses": "Overwhelm, scatter, surround",
       "effects": {},
       "items": {
         "NMErq9B4NS3NSiMy": {
@@ -90,6 +92,7 @@
     "Ambushers": {
       "name": "Tendre une embuscade",
       "description": "<p>Une embuscade tendue par les PJ pour prendre leurs adversaires au dépourvu.</p>",
+      "impulses": "Escape, group up, protect the most vulnerable",
       "effects": {},
       "items": {
         "hAGzlRjI3lpadVs7": {
@@ -113,6 +116,7 @@
     "Burning Heart of the Woods": {
       "name": "Cœur embrasé de la forêt",
       "description": "<p>Une épaisse cendre indigo emplit l’air autour d’un arbre gigantesque couvert de mousse, consumé éternellement par des flammes maladives d’un bleu spectral.</p>",
+      "impulses": "Beat out an uncanny rhythm for all to follow, corrupt the woods",
       "effects": {},
       "items": {
         "hU32a8QZy62gdLGc": {
@@ -175,6 +179,7 @@
     "Bustling Marketplace": {
       "name": "Marché animé",
       "description": "<p>Le cœur économique de la communauté, animé par les artisans locaux, les marchands itinérants et des clients de toutes conditions.</p>",
+      "impulses": "Buy low, and sell high, tempt and tantalize with wares from near and far",
       "effects": {},
       "items": {
         "w8YmhoWPGc66Wrx3": {
@@ -219,6 +224,7 @@
     "Castle Siege": {
       "name": "Siège de château",
       "description": "<p>Un siège en cours, avec une armée attaquante qui tente de percer les défenses d’un château fortifié.</p>",
+      "impulses": "Bleed out the will to fi ght, breach the walls, build tension",
       "effects": {},
       "items": {
         "2qUw5c3e22eywSwg": {
@@ -268,6 +274,7 @@
     "Chaos Realm": {
       "name": "Royaume du chaos",
       "description": "<p>Un espace surnaturel où les lois de la réalité sont instables et dangereuses.</p>",
+      "impulses": "Annihilate certainty, consume power, defy logic",
       "effects": {},
       "items": {
         "yXCBy1MQuh5GwH5Q": {
@@ -334,6 +341,7 @@
     "Cliffside Ascent": {
       "name": "Ascension de falaise",
       "description": "<p>Une falaise abrupte et rocheuse, si haute que sa traversée devient périlleuse.</p>",
+      "impulses": "Cast the unready down to a rocky doom, draw people in with promise of what lies at the top",
       "effects": {},
       "items": {
         "bKBwM72OwVnlsHG6": {
@@ -388,6 +396,7 @@
     "Cult Ritual": {
       "name": "Rituel de culte",
       "description": "<p>Un culte déchu rassemblé autour d’un ancien sigil des dieux vaincus et d’un brasier qui brûle d’une lueur maladive, teintée de vert.</p>",
+      "impulses": "Profane the land, unite the Mortal Realm with the Circles Below",
       "effects": {},
       "items": {
         "iiHjguQG2aBn9g8i": {
@@ -425,6 +434,7 @@
     "Divine Usurpation": {
       "name": "Usurpation divine",
       "description": "<p>Un rituel titanesque destiné à forcer les portes du royaume céleste et à renverser les Nouveaux Dieux eux-mêmes.</p>",
+      "impulses": "Collect power, overawe, silence dissent",
       "effects": {},
       "items": {
         "IHLJjpOQyWjmCLAL": {
@@ -500,6 +510,7 @@
     "Hallowed Temple": {
       "name": "Temple sacré",
       "description": "<p>Un temple animé mais soigneusement entretenu, offrant soins et offices réguliers, dirigé par un prêtre ou un séraphin.</p>",
+      "impulses": "Connect the Mortal Realm with the Hallows Above, display the power of the divine, provide aid and succor to the faithful",
       "effects": {},
       "items": {
         "hgHpS2k1sVxHKiG1": {
@@ -547,6 +558,7 @@
     "Haunted City": {
       "name": "Cité hantée",
       "description": "<p>Une cité abandonnée, hantée par les esprits agités des époques révolues.</p>",
+      "impulses": "Misdirect and disorient, replay apocalypses both public and personal",
       "effects": {},
       "items": {
         "h8Dv8pToiCVklPhv": {
@@ -589,6 +601,7 @@
     "Imperial Court": {
       "name": "Cour impériale",
       "description": "<p>Le domaine majestueux d’un puissant empire, orné avec faste de trésors volés.</p>",
+      "impulses": "Justify and perpetuate imperial rule, seduce rivals with promises of power and comfort",
       "effects": {},
       "items": {
         "OXUbWRt1Dj0vk7mW": {
@@ -641,6 +654,7 @@
     "Local Tavern": {
       "name": "Taverne locale",
       "description": "<p>Une taverne animée, véritable cœur social de la ville.</p>",
+      "impulses": "Provide opportunities for adventurers, nurture community",
       "effects": {},
       "items": {
         "7to5Zu0lNycExCQi": {
@@ -689,6 +703,7 @@
     "Mountain Pass": {
       "name": "Col de montagne",
       "description": "<p>Des sommets pierreux qui transpercent les nuages, traversés par un sentier sinueux aux innombrables lacets.</p>",
+      "impulses": "Exact a chilling toll in supplies and stamina, reveal magical tampering, slow down travel",
       "effects": {},
       "items": {
         "cIAMenvMXHPTpOFn": {
@@ -738,6 +753,7 @@
     "Necromancer’s Ossuary": {
       "name": "Ossuaire du nécromancien",
       "description": "<p>Une crypte poussiéreuse renfermant une bibliothèque, des couloirs tortueux et d’innombrables sarcophages, maculée du sang des envahisseurs malchanceux.</p>",
+      "impulses": "Confound intruders, delve into secrets best left buried, manifest unlife, unleash a tide of undead",
       "effects": {},
       "items": {
         "SJo1Pw0fE4vKnisr": {
@@ -795,6 +811,7 @@
     "Outpost Town": {
       "name": "Ville avant-poste",
       "description": "<p>Une petite ville en lisière d’une nation ou d’une région, proche d’un donjon, de tombeaux ou d’autres lieux d’aventure.</p>",
+      "impulses": "Drive the desperate to certain doom, profi t off  of ragged hope",
       "effects": {},
       "items": {
         "whN2Ztn2wMqD7uW3": {
@@ -840,6 +857,7 @@
     "Pitched Battle": {
       "name": "Bataille rangée",
       "description": "<p>Un combat titanesque opposant deux grandes forces armées.</p>",
+      "impulses": "Seize people, land, and wealth, spill blood for greed and glory",
       "effects": {},
       "items": {
         "HG9GwIZoCDcqOEOc": {
@@ -880,6 +898,7 @@
     "Raging River": {
       "name": "Rivière déchaînée",
       "description": "<p>Une rivière au courant impétueux, sans pont pour la franchir, assez profonde pour emporter quiconque s’y risque.</p>",
+      "impulses": "Bar crossing, carry away the unready, divide the land",
       "effects": {},
       "items": {
         "4ILX7BCinmsGqrJM": {
