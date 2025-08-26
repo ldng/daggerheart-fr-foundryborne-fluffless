@@ -37,7 +37,6 @@
     "A Soldier’s Bond": {
       "name": "Compagnon d’armes",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, lorsque vous complimentez quelqu’un ou lui demandez de parler d’une chose dans laquelle il excelle, vous gagnez tous deux 3 Espoirs.</p>",
-      "effects": {},
       "actions": {
         "7Tcn3wYxEIGEfbJ5": {
           "name": "Gain 3 Hope",
@@ -48,7 +47,6 @@
     "Adjust Reality": {
       "name": "Altérer la réalité",
       "description": "<p class=\"Body-Foundation\">Après qu’un jet a été effectué par vous ou un allié consentant, vous pouvez <strong>dépenser 5 Espoirs</strong> pour remplacer le résultat obtenu par un résultat de votre choix. Le résultat doit être plausible dans la fourchette des valeurs possibles du dé.</p>",
-      "effects": {},
       "actions": {
         "3Aiqds9jVXdlWmfm": {
           "name": "Spend Hope",
@@ -75,7 +73,6 @@
     "Arcane Reflection": {
       "name": "Réflexion arcanique",
       "description": "<p class=\"Body-Foundation\">Lorsque vous devriez subir des dégâts magiques, vous pouvez <strong>dépenser autant d’Espoirs que vous le souhaitez</strong> pour lancer le même nombre de <strong>d6</strong>. Si l’un d’eux donne 6, l’attaque est renvoyée vers son lanceur, qui subit alors les dégâts à votre place.</p>",
-      "effects": {},
       "actions": {
         "45ywf6Juwz4mmn9j": {
           "name": "Reflect Back",
@@ -102,7 +99,6 @@
     "Astral Projection": {
       "name": "Projection astrale",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, <strong>cocher un Stress</strong> pour créer une projection de vous-même qui peut apparaître dans n’importe quel lieu où vous êtes déjà allé.</p><p class=\"Body-Foundation\">Vous pouvez voir et entendre à travers la projection comme s’il s’agissait de vous, et interagir avec le monde comme si vous y étiez. Une créature qui enquête sur la projection peut déterminer qu’elle est magique. Cet effet dure jusqu’à votre prochain repos ou jusqu’à ce que votre projection subisse des dégâts.</p>",
-      "effects": {},
       "actions": {
         "jhEOXtmSiwm4AX1R": {
           "name": "Project",
@@ -113,7 +109,6 @@
     "Banish": {
       "name": "Bannir",
       "description": "<p class=\"Body-Foundation\">Effectuez un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’Incantation</strong></tooltip> contre une cible à <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">portée Courte</tooltip>. En cas de réussite, lancez un nombre de <strong>d20</strong> égal à votre trait d’Incantation. La cible doit effectuer un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"reaction-roll\" nexus=\"daggerheart\">jet de réaction</tooltip> avec une <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"difficulty\" nexus=\"daggerheart\">Difficulté</tooltip> égale à votre résultat le plus élevé. En cas de réussite, la cible doit cocher un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">Stress</tooltip> mais n’est pas bannie. Une fois par repos, en cas d’échec, elle est bannie de ce royaume.</p><p class=\"Body-Foundation\">Lorsque les PJ lancent avec <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"fear\" nexus=\"daggerheart\">Peur</tooltip>, la Difficulté subit un malus de −1 et la cible effectue un nouveau jet de réaction. En cas de réussite, elle revient de son bannissement.</p>",
-      "effects": {},
       "actions": {
         "pgBalKb5NeRFQ9rt": {
           "name": "Spellcast Roll",
@@ -123,9 +118,7 @@
     },
     "Bare Bones": {
       "name": "Sans armure",
-      "description": "<p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d’armure, vous avez un Score d’Armure de base de 3 + votre Force et utilisez les seuils de dégâts suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1&nbsp;:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2&nbsp;:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3&nbsp;:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4&nbsp;:</strong></em> 15/38</li></ul><p>Équipez l’armure ci-dessous pour utiliser Sans armure.</p><p>@UUID[Compendium.daggerheart.armors.Item.ITAjcigTcUw5pMCN]{Sans armure}</p>",
-      "effects": {},
-      "actions": {}
+      "description": "<p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d’armure, vous avez un Score d’Armure de base de 3 + votre Force et utilisez les seuils de dégâts suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1&nbsp;:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2&nbsp;:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3&nbsp;:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4&nbsp;:</strong></em> 15/38</li></ul><p>Équipez l’armure ci-dessous pour utiliser Sans armure.</p><p>@UUID[Compendium.daggerheart.armors.Item.ITAjcigTcUw5pMCN]{Sans armure}</p>"
     },
     "Battle Cry": {
       "name": "Cri de guerre",
@@ -146,7 +139,6 @@
     "Battle-Hardened": {
       "name": "Forgé par la bataille",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, lorsque vous devriez effectuer un Acte de Mort, vous pouvez <strong>dépenser un Espoir</strong> pour récupérer un Point de Vie à la place.</p>",
-      "effects": {},
       "actions": {
         "iucXKML1P8Q7nmcp": {
           "name": "Spend a Hope",
@@ -157,7 +149,6 @@
     "Battle Monster": {
       "name": "Bête de guerre",
       "description": "<p class=\"Body-Foundation\">Lorsque vous réussissez une attaque contre un adversaire, vous pouvez <strong>cocher 4 Stress</strong> pour contraindre la cible à cocher un nombre de Points de Vie égal au nombre de Points de Vie que vous avez actuellement cochés, au lieu de lancer les dés de dégâts.</p>",
-      "effects": {},
       "actions": {
         "lekCIrTCQ2FhwGd1": {
           "name": "Mark 4 Stress",
@@ -178,7 +169,6 @@
     "Blink Out": {
       "name": "Disparition éclair",
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (12)</strong>. En cas de réussite, <strong>dépensez un Espoir</strong> pour vous téléporter à un autre point visible à portée Longue. Si des créatures consentantes se trouvent à portée Très courte, <strong>dépensez un Espoir supplémentaire</strong> par créature pour les emmener avec vous.</p>",
-      "effects": {},
       "actions": {
         "LsAdmSinOiNr9jH8": {
           "name": "Teleport",
@@ -194,8 +184,7 @@
           "name": "Body Basher",
           "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">On a successful attack using a weapon with a </span><span class=\"tooltip-convert\" style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Melee</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> range, gain a bonus to your damage roll equal to your </span><span class=\"tooltip-convert\" style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Strength</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">.</span></p>"
         }
-      },
-      "actions": {}
+      }
     },
     "Bold Presence": {
       "name": "Présence hardie",
@@ -280,7 +269,6 @@
     "Book of Exota": {
       "name": "Livre d’exota",
       "description": "<p class=\"Card-Feature\"><em><strong>Répudiation :</strong></em> Vous pouvez interrompre un effet magique en cours. Effectuez un Jet de Réaction en utilisant votre trait d’Incantation. Une fois par repos, en cas de réussite, l’effet s’arrête et toute conséquence est évitée.</p><p class=\"Card-Feature\"><em><strong>Créer un Construct :</strong></em> <strong>dépenser un Espoir</strong> pour choisir un groupe d’objets autour de vous et créer un construct animé qui obéit à des ordres simples. Effectuez un <strong>Jet d’Incantation</strong> pour lui ordonner d’agir. Le cas échéant, il partage votre Esquive et vos traits, et ses attaques infligent <strong>2d10+3</strong> dégâts physiques. Vous ne pouvez maintenir qu’un seul construct à la fois, et il se désagrège dès qu’il subit des dégâts, quel qu’en soit le montant.</p>",
-      "effects": {},
       "actions": {
         "6eioK8CoAPfObBP2": {
           "name": "Repudiate",
@@ -299,7 +287,6 @@
     "Book of Grynn": {
       "name": "Livre de grynn",
       "description": "<p class=\"Card-Feature\"><em><strong>Déviation arcanique :</strong></em> Une fois par repos long, <strong>dépenser un Espoir</strong> pour annuler les dégâts d’une attaque qui vous vise ou qui vise un allié à portée Très courte.</p><p class=\"Card-Feature\"><em><strong>Verrou temporel :</strong></em> Ciblez un objet à portée Longue. Cet objet est figé dans le temps et l’espace jusqu’à votre prochain repos. Si une créature tente de le déplacer, effectuez un <strong>Jet d’Incantation</strong> contre elle pour maintenir le sort.</p><p class=\"Card-Feature\"><em><strong>Mur de flammes :</strong></em> Effectuez un <strong>Jet d’Incantation (15)</strong>. En cas de réussite, créez un mur de flammes magiques entre deux points à portée Longue. Toutes les créatures sur son passage doivent choisir un côté. Toute créature qui traverse ensuite le mur subit <strong>4d10+3</strong> dégâts magiques.</p>",
-      "effects": {},
       "actions": {
         "2pyqgdVZDCUQPYaj": {
           "name": "Arcane Deflection",
@@ -318,7 +305,6 @@
     "Book of Homet": {
       "name": "Livre d’homet",
       "description": "<p class=\"Card-Feature\"><em><strong>Traversée :</strong></em> Effectuez un <strong>Jet d’Incantation (13)</strong>. Une fois par repos, en cas de réussite, vous et toutes les créatures qui vous touchent pouvez traverser un mur ou une porte à portée Courte. L’effet se termine une fois que tout le monde est de l’autre côté.</p><p class=\"Card-Feature\"><em><strong>Portail planaire :</strong></em> Effectuez un <strong>Jet d’Incantation (14)</strong>. Une fois par repos long, en cas de réussite, ouvrez un portail vers un lieu d’un autre plan ou d’une autre dimension que vous avez déjà visité. Ce portail reste actif jusqu’à votre prochain repos.</p>",
-      "effects": {},
       "actions": {
         "4cKqwH2jWsYylzI7": {
           "name": "Pass Through",
@@ -361,7 +347,6 @@
     "Book of Korvax": {
       "name": "Livre de korvax",
       "description": "<p class=\"Card-Feature\"><em><strong>Lévitation :</strong></em> Effectuez un <strong>Jet d’Incantation</strong> pour soulever temporairement une cible que vous voyez dans les airs et la déplacer à portée Courte de sa position d’origine.</p><p class=\"Card-Feature\"><em><strong>Renoncement :</strong></em> <strong>dépenser un Espoir</strong> pour contraindre une cible à portée de Mêlée à effectuer un <strong>Jet de Réaction (15)</strong>. En cas d’échec, elle oublie la dernière minute de votre conversation.</p><p class=\"Card-Feature\"><em><strong>Cercle runique :</strong></em> <strong>cocher un Stress</strong> pour créer un cercle magique temporaire au sol à l’endroit où vous vous trouvez. Tous les adversaires à portée de Mêlée, ou entrant à portée de Mêlée, subissent <strong>2d12+4</strong> dégâts magiques et sont repoussés à portée Très courte.</p>",
-      "effects": {},
       "actions": {
         "fgBLkAtuv9okxUd4": {
           "name": "Levitation",
@@ -452,7 +437,6 @@
     "Book of Tyfar": {
       "name": "Livre de tyfar",
       "description": "<p class=\"Card-Feature\"><em><strong>Flamme sauvage :</strong></em> Effectuez un <strong>Jet d’Incantation</strong> contre jusqu’à trois adversaires à portée de Mêlée. Les cibles affectées subissent <strong>2d6</strong> dégâts magiques et doivent cocher un Stress lorsque des flammes jaillissent de votre main.</p><p class=\"Card-Feature\"><em><strong>Main magique :</strong></em> Vous invoquez une main magique de même taille et force que la vôtre, à portée Longue.</p><p class=\"Card-Feature\"><em><strong>Brume mystérieuse :</strong></em> Effectuez un <strong>Jet d’Incantation (13)</strong> pour créer un épais brouillard temporaire qui se forme dans une zone fixe à portée Très courte. Le brouillard obscurcit fortement la zone et tout ce qui s’y trouve.</p>",
-      "effects": {},
       "actions": {
         "E3AnyfI7LDL0z9tT": {
           "name": "Wild Flame",
@@ -471,7 +455,6 @@
     "Book of Vagras": {
       "name": "Livre de vagras",
       "description": "<p class=\"Card-Feature\"><em><strong>Sceau runique :</strong></em> Effectuez un <strong>Jet d’Incantation (15)</strong> sur un objet que vous touchez et qui peut se fermer (comme une serrure, un coffre ou une boîte). Une fois par repos, en cas de réussite, vous pouvez verrouiller l’objet de façon à ce qu’il ne puisse être ouvert que par les créatures de votre choix. Une personne ayant accès à la magie et une heure pour étudier le sort peut le briser.</p><p class=\"Card-Feature\"><em><strong>Porte arcanique :</strong></em> Lorsque vous n’avez aucun adversaire à portée de Mêlée, effectuez un <strong>Jet d’Incantation (13)</strong>. En cas de réussite, <strong>dépenser un Espoir</strong> pour créer un portail de votre position jusqu’à un point à portée Longue que vous pouvez voir. Il se referme dès qu’une créature l’a traversé.</p><p class=\"Card-Feature\"><em><strong>Révélation :</strong></em> Effectuez un <strong>Jet d’Incantation</strong>. S’il existe quelque chose de caché magiquement à portée Courte et que le jet réussit, cela est révélé.</p>",
-      "effects": {},
       "actions": {
         "kfJZdT3F4SH1h1dc": {
           "name": "Runic Lock",
@@ -530,7 +513,6 @@
     "Boost": {
       "name": "Propulsion",
       "description": "<p class=\"Body-Foundation\"><strong>Cocher un Stress</strong> pour utiliser un allié consentant à portée Courte comme tremplin. Vous vous propulsez dans les airs et effectuez une attaque aérienne contre une cible à portée Longue. Vous avez l’avantage sur cette attaque, ajoutez un <strong>d10</strong> à votre jet de dégâts, puis terminez votre mouvement à portée de Mêlée de la cible.</p>",
-      "effects": {},
       "actions": {
         "EA3lGjFhJAX1xoT4": {
           "name": "Mark Stress",
@@ -567,7 +549,6 @@
     "Chain Lightning": {
       "name": "Chaîne d’éclair",
       "description": "<p class=\"Body-Foundation\"><strong>Cochez 2 Stress</strong> pour effectuer un <strong>Jet d’Incantation</strong>, déclenchant la foudre sur toutes les cibles à portée Courte. Les cibles contre lesquelles vous réussissez doivent effectuer un jet de réaction avec une Difficulté égale au résultat de votre Jet d’Incantation. Les cibles qui échouent subissent <strong>2d8+4</strong> dégâts magiques. Les adversaires supplémentaires qui n'ont pas encore été touchés par Chaîne d'éclair et qui se trouvent à portée Courte des cibles précédentes ayant subi des dégâts doivent également effectuer le jet de réaction. Les cibles qui échouent subissent <strong>2d8+4</strong> dégâts magiques. Cette chaîne se poursuit jusqu'à ce qu'il n'y ait plus d'adversaires à portée.</p>",
-      "effects": {},
       "actions": {
         "2jjOspoj5HGgUBmE": {
           "name": "Cast",
@@ -582,7 +563,6 @@
     "Champion’s Edge": {
       "name": "Avantage du champion",
       "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Lorsque vous obtenez une réussite critique à une attaque, vous pouvez <strong>dépenser jusqu’à 3 Espoirs</strong> et choisir l’une des options suivantes pour chaque Espoir dépensé :</p><ul><li class=\"vertical-card-list\"><p>Vous récupérez 1 Point de Vie.</p></li><li class=\"vertical-card-list\"><p>Vous récupérez un Emplacement d’armure.</p></li><li class=\"vertical-card-list\">La cible doit cocher 1 Point de Vie supplémentaire.</li></ul><p class=\"Card-Feature\">Vous ne pouvez pas choisir la même option plus d’une fois.</p>",
-      "effects": {},
       "actions": {
         "CbKKgf1TboGPZitf": {
           "name": "Clear 1 HP",
@@ -677,7 +657,6 @@
     "Confusing Aura": {
       "name": "Aura déroutante",
       "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Effectuez un <strong>Jet d’Incantation (14)</strong>. Une fois par repos long, en cas de réussite, vous créez une couche d’illusion autour de votre corps qui rend difficile de déterminer votre position exacte. <strong>Cochez autant de Stress que vous le souhaitez</strong> pour créer autant de couches supplémentaires. Lorsqu’un adversaire vous attaque, lancez un nombre de <strong>d6</strong> égal au nombre de couches actives. Si l’un des dés obtient 5 ou plus, une couche de l’aura est détruite et l’attaque échoue. Si tous les résultats sont de 4 ou moins, vous subissez les dégâts et ce sort prend fin.</p>",
-      "effects": {},
       "actions": {
         "L2hCs7xXO6sD4tUa": {
           "name": "Create First Layer",
@@ -732,7 +711,6 @@
     "Copycat": {
       "name": "Imitateur",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, cette carte peut copier les spécificités d’une autre carte de domaine de niveau 8 ou inférieur dans la Main d’un autre joueur. <strong>Dépensez un nombre d’Espoirs égal à la moitié du niveau de la carte</strong> pour accéder à la spécificité. L’effet dure jusqu’à votre prochain repos ou jusqu’à ce que l’autre joueur place la carte dans son Caveau.</p>",
-      "effects": {},
       "actions": {
         "RKEceNKiQirYwN45": {
           "name": "Mimic",
@@ -763,7 +741,6 @@
     "Counterspell": {
       "name": "Contresort",
       "description": "<p class=\"Body-Foundation\">Vous pouvez interrompre un effet magique en cours en effectuant un jet de réaction en utilisant votre trait d’Incantation. En cas de réussite, l’effet s’interrompt et toute conséquence est évitée, puis cette carte est placée dans votre Caveau.</p>",
-      "effects": {},
       "actions": {
         "SeOcGdKAc7egwg9H": {
           "name": "Interrupt",
@@ -774,7 +751,6 @@
     "Critical Inspiration": {
       "name": "Inspiration critique",
       "description": "<p class=\"Body-Foundation\">Une fois par repos, lorsque vous réussissez de manière critique une attaque, tous les alliés à portée Très courte peuvent enlever un Stress ou gagner un Espoir.</p>",
-      "effects": {},
       "actions": {
         "kyPCNwzwrbb3LhWm": {
           "name": "Critically Succeed",
@@ -799,7 +775,6 @@
     "Dark Whispers": {
       "name": "Chuchotements obscurs",
       "description": "<p class=\"Body-Foundation\">Vous pouvez parler dans l’esprit de toute personne avec laquelle vous avez eu un contact physique. Une fois le lien établi, cette personne peut également vous répondre par la pensée. De plus, vous pouvez <strong>cocher un Stress</strong> pour effectuer un <strong>Jet d’Incantation</strong> contre elle. En cas de réussite, vous pouvez poser au MJ l’une des questions suivantes et recevoir une réponse :</p><ul><li class=\"vertical-card-list-found\">Où se trouve-t-elle&nbsp;?</li><li class=\"vertical-card-list-found\">Que fait-elle&nbsp;?</li><li class=\"vertical-card-list-found\">De quoi a-t-elle peur&nbsp;?</li><li class=\"vertical-card-list-found\">Quelle est la chose qu’elle chérit le plus au monde&nbsp;?</li></ul>",
-      "effects": {},
       "actions": {
         "3F2zSCsdMMeztQye": {
           "name": "Ask a question",
@@ -858,7 +833,6 @@
     "Deathrun": {
       "name": "Course mortelle",
       "description": "<p class=\"Body-Foundation\"><strong>Dépenser 3 Espoirs</strong> pour tracer une ligne droite à travers le champ de bataille jusqu’à un point à portée Longue, en effectuant une attaque contre tous les adversaires se trouvant à portée de votre arme le long de cette ligne. Choisissez l'ordre dans lequel vous infligez des dégâts aux cibles que vous avez touchées. Pour la première, lancez les dégâts de votre arme avec un bonus de +1 à votre Maîtrise. Retirez ensuite un dé de votre jet de dégâts et infligez les dégâts restants à la cible suivante. Continuez à retirer un dé pour chaque cible supplémentaire jusqu’à ce qu’il ne vous reste plus de dés de dégâts ou plus d’adversaires.</p><p class=\"Body-Foundation\">Vous ne pouvez pas cibler le même adversaire plus d’une fois par attaque.</p>",
-      "effects": {},
       "actions": {
         "Eo4z2ns80222m7lO": {
           "name": "Spend Hope",
@@ -901,7 +875,6 @@
     "Disintegration Wave": {
       "name": "Vague de désintégration",
       "description": "<p class=\"Body\">Effectuez un <strong>Jet d’Incantation (18)</strong>. Une fois par repos long, en cas de réussite, le MJ vous indique quels adversaires à portée Longue ont une Difficulté de 18 ou moins. <strong>Cochez un Stress</strong> pour chacun de ceux que vous souhaitez atteindre avec ce sort. Ils sont tués et ne peuvent revenir à la vie par quelque moyen que ce soit.</p>",
-      "effects": {},
       "actions": {
         "38A4Q7WVvGCFlRpc": {
           "name": "Spellcast Roll",
@@ -912,7 +885,6 @@
     "Divination": {
       "name": "Divination",
       "description": "<p class=\"Body-Foundation\">Une fois par long repos, <strong>dépenser 3 Espoirs</strong> pour interroger les forces de l’au-delà en posant une question fermée (réponse par “oui” ou “non”) concernant un événement, une personne, un lieu ou une situation du futur proche. Un instant, le présent se dissipe et la réponse se révèle à vous.</p>",
-      "effects": {},
       "actions": {
         "wKwNncd5XKH312Lz": {
           "name": "Ask one Question",
@@ -959,7 +931,6 @@
     "Encore": {
       "name": "Rappel",
       "description": "<p><p class=\"Body-Foundation\">Lorsqu’un allié à <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"close\" nexus=\"daggerheart\">portée Courte</tooltip> inflige des dégâts à un adversaire, vous pouvez effectuer un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’Incantation</strong></tooltip> contre cette même cible. En cas de réussite, vous infligez à la cible les mêmes dégâts que votre allié. Si votre Jet d’Incantation réussit avec <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"fear\" nexus=\"daggerheart\">Peur</tooltip>, placez cette carte dans votre <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">Caveau</tooltip>.</p></p>",
-      "effects": {},
       "actions": {
         "raz0BnldcCkMrKfn": {
           "name": "Repeat Attack",
@@ -970,7 +941,6 @@
     "Endless Charisma": {
       "name": "Charisme éternel",
       "description": "<p class=\"Body-Foundation\">Après avoir effectué un jet d’action pour persuader, mentir ou obtenir une faveur, vous pouvez <strong>dépenser un Espoir</strong> pour relancer le dé d’Espoir ou le dé de Peur.</p>",
-      "effects": {},
       "actions": {
         "EPhd2d8lHEnBd1pO": {
           "name": "Spend Hope to Reroll",
@@ -1001,7 +971,6 @@
     "Falling Sky": {
       "name": "Déluge arcanique",
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation</strong> contre tous les adversaires situés à Longue portée. <strong>Cochez un nombre de Stress de votre choix</strong> pour faire pleuvoir des éclats d’arcanes depuis les hauteurs. Les cibles contre lesquelles vous réussissez subissent <strong>1d20+2</strong> dégâts magiques pour chaque Stress coché.</p><p>@Template[type:emanation|range:f]</p>",
-      "effects": {},
       "actions": {
         "xJfXJDVsBayGaqkr": {
           "name": "Attack",
@@ -1011,13 +980,11 @@
     },
     "Fane of the Wilds": {
       "name": "Sanctuaire sauvage",
-      "description": "<p class=\"Body-Foundation\">Après un repos long, placez sur cette carte un nombre de marqueurs égal au nombre de cartes du domaine de la Sagesse dans votre Main et votre Caveau.</p><p class=\"Body-Foundation\">Lorsque vous effectuez un Jet d’Incantation, vous pouvez dépenser autant de marqueurs que vous le souhaitez après le jet pour gagner un bonus de +1 par marqueur dépensé.</p><p class=\"Body-Foundation\">Lorsque vous obtenez une réussite critique à un Jet d’Incantation pour un sort du domaine de la Sagesse, gagnez un marqueur.</p><p class=\"Body-Foundation\">Lorsque vous prenez un repos long, retirez tous les marqueurs non utilisés.</p>",
-      "effects": {}
+      "description": "<p class=\"Body-Foundation\">Après un repos long, placez sur cette carte un nombre de marqueurs égal au nombre de cartes du domaine de la Sagesse dans votre Main et votre Caveau.</p><p class=\"Body-Foundation\">Lorsque vous effectuez un Jet d’Incantation, vous pouvez dépenser autant de marqueurs que vous le souhaitez après le jet pour gagner un bonus de +1 par marqueur dépensé.</p><p class=\"Body-Foundation\">Lorsque vous obtenez une réussite critique à un Jet d’Incantation pour un sort du domaine de la Sagesse, gagnez un marqueur.</p><p class=\"Body-Foundation\">Lorsque vous prenez un repos long, retirez tous les marqueurs non utilisés.</p>"
     },
     "Ferocity": {
       "name": "Férocité",
       "description": "<p class=\"Body-Foundation\">Lorsque vous forcez un adversaire à cocher un ou plusieurs Points de Vie, vous pouvez <strong>dépenser 2 Espoirs</strong> pour augmenter votre Esquive d’un montant égal aux Points de Vie qu’il a cochés. Ce bonus dure jusqu’à la fin de la prochaine attaque dirigée contre vous.</p>",
-      "effects": {},
       "actions": {
         "2X4CqDTpEQjfSE8r": {
           "name": "Spend Hope",
@@ -1028,7 +995,6 @@
     "Final Words": {
       "name": "Derniers mots",
       "description": "<p class=\"Body-Foundation\">Vous pouvez insuffler un instant de vie à un cadavre pour lui parler. Effectuez un <strong>Jet d’Incantation (13)</strong>. En cas de réussite avec Espoir, le cadavre répond à trois questions. En cas de réussite avec Peur, le cadavre répond à une question. Le cadavre répond honnêtement, mais ne peut transmettre que les informations qu’il connaissait de son vivant. En cas d’échec, ou une fois qu’il a répondu à vos questions, le corps se change en poussière.</p>",
-      "effects": {},
       "actions": {
         "XQD9kHORVBowly4H": {
           "name": "Infuse Corpse",
@@ -1202,8 +1168,7 @@
           "name": "Get Back Up",
           "description": "<p class=\"Body-Foundation\">When you take Severe damage, you can <strong>mark a Stress</strong> to reduce the severity by one threshold.</p>"
         }
-      },
-      "actions": {}
+      }
     },
     "Gifted Tracker": {
       "name": "Pisteur doué",
@@ -1224,7 +1189,6 @@
     "Glancing Blow": {
       "name": "Coup de travers",
       "description": "<p class=\"Body-Foundation\">Lorsque vous ratez une attaque, vous pouvez <strong>cocher un Stress</strong> pour infliger les dégâts de l’arme en utilisant la moitié de votre Maîtrise.</p>",
-      "effects": {},
       "actions": {
         "DUojhK0OtvsotiE6": {
           "name": "Mark a Stress",
@@ -1271,7 +1235,6 @@
     "Gore and Glory": {
       "name": "Sang et gloire",
       "description": "<p class=\"Body-Foundation\">Lorsque vous obtenez une réussite critique avec une attaque d’arme, gagnez un Espoir supplémentaire ou récupérez un Stress supplémentaire.</p><p class=\"Body-Foundation\">De plus, lorsque vous infligez assez de dégâts pour vaincre un ennemi, gagnez un Espoir ou récupérez un Stress.</p>",
-      "effects": {},
       "actions": {
         "crvDbD8V8linpzeg": {
           "name": "Clear Stress",
@@ -1306,7 +1269,6 @@
     "Ground Pound": {
       "name": "Frappe au sol",
       "description": "<p class=\"Body-Foundation\"><strong>Dépenser 2 Espoirs</strong> pour frapper le sol à l’endroit où vous vous trouvez et effectuez un <strong>Jet de Force</strong> contre toutes les cibles à portée Très courte. Les cibles contre lesquelles vous réussissez sont projetées jusqu’à portée Longue et doivent réussir un Jet de Réaction (17). Les cibles qui échouent subissent <strong>4d10+8</strong> dégâts. Les cibles qui réussissent subissent la moitié des dégâts.</p><p>@Template[type:emanation|range:vc]</p>",
-      "effects": {},
       "actions": {
         "FOrohOCnzfdBl4sM": {
           "name": "Strike Ground",
@@ -1317,7 +1279,6 @@
     "Healing Field": {
       "name": "Champ de guérison",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, vous pouvez faire jaillir autour de vous un champ de plantes guérisseuses. Toute la zone à portée Courte s’anime de nature vibrante, permettant à <strong>vos alliés et vous</strong> d’enlever 1 Point de Vie.</p><p class=\"Body-Foundation\"><strong>Dépensez 2 Espoirs</strong> pour que <strong>vos alliés et vous</strong> enleviez chacun 2 Points de Vie à la place.</p>",
-      "effects": {},
       "actions": {
         "oQ4nCYdwCXqd7NWt": {
           "name": "Heal 1 Hit Point",
@@ -1364,7 +1325,6 @@
     "Healing Strike": {
       "name": "Frappe guérisseuse",
       "description": "<p class=\"Body-Foundation\">Lorsque vous infligez des dégâts à un adversaire, vous pouvez <strong>dépenser 2 Espoirs</strong> pour faire récupérer 1 Point de Vie à un allié à portée Courte.</p>",
-      "effects": {},
       "actions": {
         "ECYp5SeXDAQzRTgC": {
           "name": "Clear Hit Point",
@@ -1435,7 +1395,6 @@
     "I Am Your Shield": {
       "name": "Je suis ton bouclier",
       "description": "<p class=\"Body-Foundation\">Lorsqu’un allié à Très courte portée subit des dégâts, vous pouvez <strong>cocher un Stress</strong> pour vous mettre en travers du chemin et faire de vous la cible de l’attaque à sa place. Lorsque vous subissez des dégâts de cette attaque, vous pouvez cocher autant d'emplacements d’armure que vous le souhaitez.</p>",
-      "effects": {},
       "actions": {
         "0rLdATV71dviB2MG": {
           "name": "Mark Stress",
@@ -1446,7 +1405,6 @@
     "I See It Coming": {
       "name": "Je l’avais vu venir",
       "description": "<p class=\"Body-Foundation\">Lorsque vous êtes ciblé par une attaque effectuée depuis une portée supérieure à Mêlée, vous pouvez <strong>cocher un Stress</strong> pour lancer un <strong>d4</strong> et ajouter le résultat à votre Esquive égal en tant que bonus contre cette attaque.</p>",
-      "effects": {},
       "actions": {
         "lVyTDd44pGJgF3w7": {
           "name": "Roll d4",
@@ -1467,7 +1425,6 @@
     "Inspirational Words": {
       "name": "Paroles inspirantes",
       "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Votre discours est imprégné de puissance. Après un repos long, placez sur cette carte un nombre de jetons égal à votre Présence. Lorsque vous parlez à un allié, vous pouvez dépenser un jeton de cette carte pour lui accorder l’un des avantages suivants :</p><ul><li class=\"vertical-card-list-found\"><p>Votre allié enlève un Stress.</p></li><li class=\"vertical-card-list-found\"><p>Votre allié récupère 1 Point de Vie.</p></li><li class=\"vertical-card-list-found\"><p>Votre allié gagne un Espoir.</p></li></ul><p class=\"Body-Foundation\">Lorsque vous prenez un repos long, retirez tous les jetons non dépensés.</p>",
-      "effects": {},
       "actions": {
         "5sGMd6m6Ltahit4h": {
           "name": "Clear Stress",
@@ -1486,7 +1443,6 @@
     "Invigoration": {
       "name": "Réactivation",
       "description": "<p class=\"Body-Foundation\">Lorsque vous ou un allié à portée Courte utilisez une spécificité qui a une limite d’épuisement (par exemple une fois par repos ou une fois par session), vous pouvez <strong>dépenser autant d’Espoirs que vous le souhaitez</strong> et lancer autant de <strong>d6</strong>. Si l’un des dés fait un 6, la spécificité peut être utilisée de nouveau.</p>",
-      "effects": {},
       "actions": {
         "bbWofyWTChZVuW60": {
           "name": "Roll Dice Pool",
@@ -1513,7 +1469,6 @@
     "Know Thy Enemy": {
       "name": "Connais ton ennemi",
       "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">En observant une créature, vous pouvez effectuer un <strong>Jet d’Instinct</strong> contre elle. En cas de réussite, <strong>dépenser un Espoir</strong> et demander au MJ un ensemble d’informations sur la cible parmi les options suivantes :</p><ul><li class=\"vertical-card-list-found\"><p>Ses Points de Vie et Stress non cochés.</p></li><li class=\"vertical-card-list-found\"><p>Sa Difficulté et ses seuils de dégâts.</p></li><li class=\"vertical-card-list-found\">Ses tactiques et dés de dégâts d’attaque standards.</li><li class=\"vertical-card-list-found\"><p>Ses spécificités et Expériences.</p></li></ul><p class=\"Body-Foundation-No-BOLDITALIC\">De plus, en cas de réussite, vous pouvez <strong>cocher un Stress</strong> pour retirer une Peur de la réserve de Peur du MJ.</p>",
-      "effects": {},
       "actions": {
         "CTIjJn5xFME0DCWm": {
           "name": "Instinct Roll",
@@ -1544,7 +1499,6 @@
     "Lean on Me": {
       "name": "Appuyez-vous sur moi",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, lorsque vous consolez ou inspirez un allié qui a échoué à un jet d’action, vous pouvez récupérer 2 Stress, lui et vous.</p>",
-      "effects": {},
       "actions": {
         "ByT4FdZX9YSLmKcL": {
           "name": "Healing",
@@ -1571,7 +1525,6 @@
     "Manifest Wall": {
       "name": "Mur invoqué",
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (15)</strong>. Une fois par repos, en cas de réussite, <strong>dépenser un Espoir</strong> pour créer un mur magique temporaire entre deux points à portée Longue. Il peut mesurer jusqu’à 15 mètres de haut et se former selon n’importe quel angle. Les créatures ou objets sur son tracé sont repoussés d’un côté de votre choix. Le mur reste en place jusqu’à votre prochain repos ou jusqu’à ce que vous lanciez de nouveau Mur invoqué.</p><p>@Template[type:ray|range:f]</p>",
-      "effects": {},
       "actions": {
         "nFzMCrW7wuXCCmJW": {
           "name": "Spend Hope",
@@ -1617,13 +1570,11 @@
     },
     "Master of the Craft": {
       "name": "Maître de l’art",
-      "description": "<p class=\"Body-Foundation\">Gagnez un bonus permanent de +2 à deux de vos <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"experience\" nexus=\"daggerheart\">Expériences</tooltip>, ou un bonus permanent de +3 à l’une de vos Expériences. Placez ensuite cette carte dans votre <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">Caveau</tooltip> de manière permanente.</p>",
-      "effects": {}
+      "description": "<p class=\"Body-Foundation\">Gagnez un bonus permanent de +2 à deux de vos <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"experience\" nexus=\"daggerheart\">Expériences</tooltip>, ou un bonus permanent de +3 à l’une de vos Expériences. Placez ensuite cette carte dans votre <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">Caveau</tooltip> de manière permanente.</p>"
     },
     "Mending Touch": {
       "name": "Toucher réparateur",
       "description": "<p class=\"Body-Foundation\">Vous posez vos mains sur une créature et canalisez une magie de guérison pour refermer ses blessures. Lorsque vous pouvez prendre quelques minutes pour vous concentrer sur la cible que vous aidez, vous pouvez <strong>dépenser 2 Espoirs</strong> pour récupérer un Point de Vie ou un Stress sur elle.</p><p class=\"Body-Foundation\">Une fois par repos long, lorsque vous consacrez ce temps de soin à apprendre quelque chose de nouveau sur elle ou à révéler quelque chose sur vous-même, vous pouvez récupérer 2 Points de Vie ou 2 Stress sur elle à la place.</p>",
-      "effects": {},
       "actions": {
         "sDoL9p1cpIx8Vdbb": {
           "name": "Heal One Hitpoint",
@@ -1646,7 +1597,6 @@
     "Midnight Spirit": {
       "name": "Esprit de minuit",
       "description": "<p class=\"Body-Foundation\"><strong>Dépensez un Espoir</strong> pour invoquer un esprit de taille humanoïde capable de se déplacer ou de transporter des objets pour vous jusqu’à votre prochain repos.</p><p class=\"Body-Foundation\">Vous pouvez aussi l’envoyer attaquer un adversaire. Lorsque vous le faites, effectuez un <strong>Jet d’Incantation</strong> contre une cible à portée Très longue. En cas de réussite, l’esprit se projette à portée de Mêlée de cette cible. Lancez un nombre de <strong>d6</strong> égal à votre trait d’Incantation et infligez autant de dégâts magiques à la cible. L’esprit se dissipe ensuite. Vous ne pouvez contrôler qu’un seul esprit à la fois.</p>",
-      "effects": {},
       "actions": {
         "BDKCP4FvntHkYqXp": {
           "name": "Summon Spirit",
@@ -1784,13 +1734,11 @@
     },
     "Not Good Enough": {
       "name": "Pas assez bon",
-      "description": "<p><p class=\"Body-Foundation\">Lorsque vous lancez vos dés de dégâts, vous pouvez relancer n’importe combien de 1 ou 2.</p></p>",
-      "effects": {}
+      "description": "<p><p class=\"Body-Foundation\">Lorsque vous lancez vos dés de dégâts, vous pouvez relancer n’importe combien de 1 ou 2.</p></p>"
     },
     "Notorious": {
       "name": "Notorious",
       "description": "<p class=\"Body-Foundation\">People know who you are and what you’ve done, and they treat you differently because of it. When you leverage your notoriety to get what you want, you can <strong>mark a Stress</strong> before you roll to gain a +10 bonus to the result. Your food and drinks are always free wherever you go, and everything else you buy is reduced in price by one bag of gold (to a minimum of one handful).</p><p class=\"Body-Foundation\">This card doesn’t count against your loadout’s domain card maximum of 5 and can’t be placed in your vault.</p>",
-      "effects": {},
       "actions": {
         "Cb39VXOUPVWl3ea4": {
           "name": "Gain Bonus",
@@ -1811,7 +1759,6 @@
     "Onslaught": {
       "name": "Assaut",
       "description": "<p class=\"Body-Foundation\">Lorsque vous réussissez une attaque avec votre arme, vous infligez toujours au moins des dégâts égaux au seuil de dégâts majeurs de la cible (celle-ci marque toujours un minimum de 2 Points de Vie).</p><p class=\"Body-Foundation\">De plus, lorsqu’une créature à portée de votre arme inflige des dégâts à un allié sans vous inclure dans son attaque, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à effectuer un <strong>Jet de Réaction (15)</strong>. En cas d’échec, la cible doit marquer un Point de Vie.</p>",
-      "effects": {},
       "actions": {
         "MxaqNvY9IfWnFe5P": {
           "name": "Mark a Stress",
@@ -1838,7 +1785,6 @@
     "Phantom Retreat": {
       "name": "Retraite fantôme",
       "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> pour activer Retraite fantôme à l’endroit où vous vous tenez. <strong>Dépensez un autre Espoir</strong> à tout moment avant votre prochain repos pour disparaître de votre position et réapparaître à l’endroit où vous aviez activé Retraite fantôme. Ce sort prend fin après votre réapparition.</p>",
-      "effects": {},
       "actions": {
         "SE2C9Andtlw3OQLL": {
           "name": "Activate",
@@ -1863,7 +1809,6 @@
     "Plant Dominion": {
       "name": "Domination végétale",
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (18)</strong>. Une fois par repos long, en cas de réussite, vous remodelez le monde naturel, transformant la végétation à portée Longue autour de vous. Vous pouvez, par exemple, faire surgir des arbres en un instant, ouvrir un passage à travers des vignes épaisses ou dresser un mur de racines.</p>",
-      "effects": {},
       "actions": {
         "7yUMXSJVnDBB25jP": {
           "name": "Reshape Natural World",
@@ -1874,7 +1819,6 @@
     "Premonition": {
       "name": "Prémonition",
       "description": "<p class=\"Body-Foundation\">Vous pouvez canaliser l’énergie arcanique pour avoir des visions de l’avenir. Une fois par <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"long-rest\" nexus=\"daggerheart\">repos long</tooltip>, immédiatement après que le MJ a exposé les conséquences d’un jet que vous avez effectué, vous pouvez annuler l’action et ses conséquences comme si elles n’avaient jamais eu lieu et effectuer une autre action à la place.</p>",
-      "effects": {},
       "actions": {
         "OR0EkGeqY25BhO1h": {
           "name": "Rescind Move",
@@ -1885,7 +1829,6 @@
     "Preservation Blast": {
       "name": "Déflagration de préservation",
       "description": "<p class=\"Body-Foundation\">Effectuez un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’Incantation</strong></tooltip> contre toutes les cibles à <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"melee\" nexus=\"daggerheart\">portée de Mêlée</tooltip>. Les cibles affectées sont repoussées jusqu’à <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"far\" nexus=\"daggerheart\">portée Longue</tooltip> et subissent <strong>1d8+3</strong> dégâts magiques en utilisant votre trait d’Incantation.</p>",
-      "effects": {},
       "actions": {
         "QiUrqjOnvkzIymzC": {
           "name": "Cast",
@@ -1920,7 +1863,6 @@
     "Rain of Blades": {
       "name": "Pluie de lames",
       "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> pour faire un <strong>Jet d’Incantation</strong> et invoquer des lames de jet qui frappent toutes les cibles à Très courte portée. Les cibles contre lesquelles vous réussissez subissent <strong>d8+2</strong> magiques en utilisant votre Compétence.</p><p class=\"Body-Foundation\">Si une cible que vous touchez est <em>Vulnérable</em>, elle subit <strong>1d8</strong> de dégâts supplémentaires.</p>",
-      "effects": {},
       "actions": {
         "WTnjKQs2uI1TuF9r": {
           "name": "Cast",
@@ -1935,7 +1877,6 @@
     "Rapid Riposte": {
       "name": "Riposte rapide",
       "description": "<p class=\"Body-Foundation\">Lorsqu’une attaque contre vous à portée de Mêlée échoue, vous pouvez <strong>cocher un Stress</strong> et riposter, infligeant à l’attaquant les dégâts de l’une de vos armes actives.</p>",
-      "effects": {},
       "actions": {
         "4mdm2rcPDfm8tEIA": {
           "name": "Mark Stress",
@@ -1946,7 +1887,6 @@
     "Reaper’s Strike": {
       "name": "Frappe du faucheur",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, <strong>dépenser un Espoir</strong> pour effectuer un jet d’attaque. Le MJ vous indique contre quelles cibles à portée cela réussirait. Choisissez l’une de ces cibles et contraignez-la à cocher 5 Points de Vie.</p>",
-      "effects": {},
       "actions": {
         "bFW8Qgv6fUswbA6s": {
           "name": "Spend a Hope",
@@ -1957,7 +1897,6 @@
     "Reassurance": {
       "name": "Encouragement",
       "description": "<p class=\"Body-Foundation\">Une fois par repos, après qu'un allié ait tenté un jet d'action mais avant que les conséquences ne se produisent, vous pouvez lui offrir votre aide ou des mots d'encouragement. Lorsque vous le faites, votre allié peut relancer ses dés.</p>",
-      "effects": {},
       "actions": {
         "QZGSuYgLE6BMbFsD": {
           "name": "Reassure",
@@ -1968,7 +1907,6 @@
     "Reckless": {
       "name": "Téméraire",
       "description": "<p class=\"Body-Foundation\"><strong>Cochez un Stress</strong> pour obtenir l’avantage sur une attaque.</p>",
-      "effects": {},
       "actions": {
         "1vOYZjiUbRBmLcVr": {
           "name": "Mark a Stress",
@@ -1999,7 +1937,6 @@
     "Redirect": {
       "name": "Redirection",
       "description": "<p class=\"Body-Foundation\">Lorsqu’une attaque lancée contre vous depuis une distance supérieure à la portée de Mêlée échoue, lancez un nombre de <strong>d6</strong> égal à votre Maîtrise. Si au moins l’un des dés obtient un 6, vous pouvez <strong>cocher un Stress</strong> pour rediriger l’attaque et infliger ses dégâts à un adversaire à portée Très courte à la place.</p>",
-      "effects": {},
       "actions": {
         "DRluINMGyhCR84ok": {
           "name": "Mark Stress",
@@ -2026,7 +1963,6 @@
     "Restoration": {
       "name": "Restauration",
       "description": "<p class=\"Body-Foundation\">Après un repos long, placez un nombre de jetons égal à votre trait d’Incantation sur cette carte. Touchez une créature et dépensez autant de jetons que vous le souhaitez pour lui faire récupérer 2 Points de Vie ou 2 Stress pour chaque jeton dépensé.</p><p class=\"Body-Foundation\">Vous pouvez aussi dépenser un jeton de cette carte en touchant une créature pour lui faire récupérer la condition <em>Vulnérable</em> ou guérir une affliction physique ou magique (le MJ peut exiger des jetons supplémentaires selon la gravité de l’affliction).</p><p class=\"Body-Foundation\">Lorsque vous prenez un repos long, retirez tous les jetons non dépensés.</p>",
-      "effects": {},
       "actions": {
         "udmHKUtCDClxeB4h": {
           "name": "Heal Hitpoints",
@@ -2045,7 +1981,6 @@
     "Resurrection": {
       "name": "Résurrection",
       "description": "<p class=\"Body-Foundation\">Effectuez un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"spellcast-roll\" nexus=\"daggerheart\"><strong>Jet d’Incantation</strong></tooltip><strong> (20)</strong>. En cas de réussite, vous ramenez une créature morte depuis moins de 100 ans à toute sa vigueur. Lancez ensuite un <strong>d6</strong>. Sur un résultat de 5 ou moins, placez cette carte dans votre <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"loadout-and-vault\" nexus=\"daggerheart\">Caveau</tooltip> de manière permanente.</p><p class=\"Body-Foundation\">En cas d’échec, vous ne pouvez plus lancer Résurrection pendant une semaine.</p>",
-      "effects": {},
       "actions": {
         "znSDInMjOlFZn7Vp": {
           "name": "Cast",
@@ -2060,7 +1995,6 @@
     "Rift Walker": {
       "name": "Passeur de faille",
       "description": "<p class=\"Body-Foundation-No-BOLDITALIC\">Effectuez un <strong>Jet d’Incantation (15)</strong>. En cas de réussite, vous placez une marque arcanique au sol à l’endroit où vous vous trouvez. La prochaine fois que vous lancez Passeur de faille avec succès, une faille s'ouvrira dans l'espace, vous permettant de retourner en toute sécurité à l'endroit exact où la marque a été placée. Cette faille restera ouverte jusqu'à ce que vous décidiez de la fermer ou que vous lanciez un autre sort.</p><p class=\"Body-Foundation-No-BOLDITALIC\">Vous pouvez abandonner le sort à tout moment pour lancer à nouveau Passeur de faille et placer la marque à un nouvel endroit.</p>",
-      "effects": {},
       "actions": {
         "KV6Vt4prS15q2UV9": {
           "name": "Cast",
@@ -2087,7 +2021,6 @@
     "Rousing Strike": {
       "name": "Frappe revigorante",
       "description": "<p class=\"Body-Foundation\">Une fois par repos, lorsque vous obtenez une réussite critique à une attaque, vous et tous les alliés qui peuvent vous voir ou vous entendre pouvez récupérer 1 Point de Vie ou <strong>1d4</strong> Stress.</p>",
-      "effects": {},
       "actions": {
         "rnt24R8xyeyBrJS0": {
           "name": "Critically Succeed",
@@ -2098,7 +2031,6 @@
     "Rune Ward": {
       "name": "Protection runique",
       "description": "<p class=\"Body-Foundation\">Vous possédez un talisman personnel, chargé de magie protectrice, que vous ou un allié pouvez garder comme garde. Décrivez ce qu’il est et pourquoi il vous est cher. Le porteur de la garde peut dépenser un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\">Espoir</tooltip> pour réduire les dégâts subis de <strong>1d8</strong>.</p><p class=\"Body-Foundation\">Si le résultat du Dé de garde est 8, le pouvoir de la garde s’éteint après avoir réduit les dégâts de ce tour. Elle peut être rechargée gratuitement à votre prochain repos.</p>",
-      "effects": {},
       "actions": {
         "VwtkvnNeU9tZQMDT": {
           "name": "Reduce Damage",
@@ -2153,7 +2085,6 @@
     "Salvation Beam": {
       "name": "Rayon de salut",
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (16)</strong>. En cas de réussite, <strong>cochez un nombre quelconque de Stress</strong> pour cibler une ligne d’alliés à portée Longue. Vous pouvez récupérer des Points de Vie chez ces alliés, pour un total égal au nombre de Stress cochés, répartis comme vous le souhaitez.</p>",
-      "effects": {},
       "actions": {
         "dmnB4ZMSk8lsB8Lg": {
           "name": "Cast",
@@ -2164,7 +2095,6 @@
     "Scramble": {
       "name": "Se faufiler",
       "description": "<p class=\"Body-Foundation\">Une fois par repos, lorsqu’une créature à portée de Mêlée devrait vous infliger des dégâts, vous pouvez éviter l’attaque et vous déplacer en sécurité hors de portée de Mêlée de l’ennemi.</p>",
-      "effects": {},
       "actions": {
         "lcEmS1XXO5wH54cQ": {
           "name": "Avoid",
@@ -2175,7 +2105,6 @@
     "Second Wind": {
       "name": "Second souffle",
       "description": "<p class=\"Body-Foundation\">Une fois par repos, lorsque vous réussissez une attaque contre un adversaire, vous pouvez récupérer 3 Stress ou 1 Point de Vie. En cas de réussite avec Espoir, vous pouvez aussi faire récupérer 3 Stress ou 1 Point de Vie à un allié à portée Courte de vous.</p>",
-      "effects": {},
       "actions": {
         "1w6rcNGdI6H9wVIz": {
           "name": "Clear Three Stress",
@@ -2190,7 +2119,6 @@
     "Sensory Projection": {
       "name": "Projection sensorielle",
       "description": "<p class=\"Body-Foundation\">Une fois par repos, effectuez un <strong>Jet d’Incantation (15)</strong>. En cas de réussite, vous entrez dans une vision vous permettant de voir et d’entendre clairement un lieu où vous vous êtes déjà rendu, comme si vous y étiez à cet instant. Vous pouvez vous déplacer librement dans cette vision, sans être contraint par la physique ou les obstacles physiques. Ce sort ne peut être détecté par des moyens ordinaires ou magiques. La vision prend fin si vous subissez des dégâts ou lancez un autre sort.</p>",
-      "effects": {},
       "actions": {
         "DAM8Q4vezuUsz8xG": {
           "name": "Cast",
@@ -2226,13 +2154,11 @@
           "name": "Shadowhunter Advantage Hint",
           "description": ""
         }
-      },
-      "actions": {}
+      }
     },
     "Shape Material": {
       "name": "Façonner la matière",
       "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> pour façonner une portion de matière naturelle que vous touchez (comme de la pierre, de la glace ou du bois) afin de l’adapter à vos besoins. La zone affectée ne peut pas être plus grande que vous. Par exemple, vous pouvez former un outil rudimentaire ou créer une porte.</p><p class=\"Body-Foundation\">Vous ne pouvez affecter que la matière située à portée Courte de l’endroit où vous la touchez.</p>",
-      "effects": {},
       "actions": {
         "TQ830KcZOKCdTFuD": {
           "name": "Shape",
@@ -2243,7 +2169,6 @@
     "Share the Burden": {
       "name": "Partage du fardeau",
       "description": "<p class=\"Body-Foundation\">Une fois par repos, prenez sur vous le Stress d’une créature consentante à portée de Mêlée. Dans ce moment de lien, des pensées intimes ou des émotions de la cible s’échappent télépathiquement vers vous. Transférez autant de Stress cochés que vous le souhaitez, puis gagnez un Espoir pour chacun d’eux.</p>",
-      "effects": {},
       "actions": {
         "MjSx44ovuKBGVKGs": {
           "name": "Take Stress",
@@ -2301,8 +2226,7 @@
     },
     "Signature Move": {
       "name": "Coup signature",
-      "description": "<p class=\"Body-Foundation\">Nommez et décrivez votre coup de combat signature. Une fois par repos, lorsque vous exécutez ce coup signature dans le cadre d’une action que vous entreprenez, vous pouvez lancer un <strong>d20</strong> comme votre Dé d’<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\">Espoir</tooltip>. En cas de réussite, récupérez un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">Stress</tooltip>.</p>",
-      "effects": {}
+      "description": "<p class=\"Body-Foundation\">Nommez et décrivez votre coup de combat signature. Une fois par repos, lorsque vous exécutez ce coup signature dans le cadre d’une action que vous entreprenez, vous pouvez lancer un <strong>d20</strong> comme votre Dé d’<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\">Espoir</tooltip>. En cas de réussite, récupérez un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"stress\" nexus=\"daggerheart\">Stress</tooltip>.</p>"
     },
     "Smite": {
       "name": "Châtiment",
@@ -2323,7 +2247,6 @@
     "Soothing Speech": {
       "name": "Discours apaisant",
       "description": "<p class=\"Body-Foundation\">Pendant un repos court, lorsque vous prenez le temps de réconforter un autre personnage en utilisant l’Acte de repos Prendre soin des blessures sur lui, récupérez un Point de Vie supplémentaire sur ce personnage. Lorsque vous le faites, vous récupérez aussi 2 Points de Vie.</p>",
-      "effects": {},
       "actions": {
         "r9mQqwdwL6J15IEf": {
           "name": "Heal Another",
@@ -2354,7 +2277,6 @@
     "Spellcharge": {
       "name": "Charge magique",
       "description": "<p class=\"Body-Foundation\">Lorsque vous subissez des dégâts magiques, placez sur cette carte un nombre de jetons égal au nombre de Points de Vie que vous avez perdus. Vous pouvez stocker un nombre de jetons égal à votre trait Incantation.</p><p class=\"Body-Foundation\">Lorsque vous réussissez une attaque contre une cible, vous pouvez dépenser autant de jetons que vous le souhaitez pour ajouter un <strong>d6</strong> par jeton dépensé à votre jet de dégâts.</p>",
-      "effects": {},
       "actions": {
         "jCgZ0yCoIhSAVEw3": {
           "name": "Spend Tokens",
@@ -2375,7 +2297,6 @@
     "Splintering Strike": {
       "name": "Frappe éclatante",
       "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> et effectuez une attaque contre tous les adversaires à portée de votre arme. Une fois par repos long, en cas de réussite contre plusieurs cibles, additionnez les dégâts infligés, puis redistribuez-les comme vous le souhaitez entre les cibles que vous avez touchées. Lorsque vous infligez des dégâts à une cible, lancez un dé de dégâts supplémentaire et ajoutez son résultat aux dégâts infligés à cette cible.</p>",
-      "effects": {},
       "actions": {
         "yjEcSlzsWGX79gpB": {
           "name": "Spend Hope",
@@ -2386,7 +2307,6 @@
     "Stealth Expertise": {
       "name": "Expert en discrétion",
       "description": "<p class=\"Body-Foundation\">Lorsque vous effectuez un jet avec Peur en tentant de passer inaperçu dans une zone dangereuse, vous pouvez <strong>cocher un Stress</strong> pour lancer avec Espoir à la place.</p><p class=\"Body-Foundation\">Si un allié à portée Courte tente aussi de passer inaperçu et effectue un jet avec Peur, vous pouvez <strong>cocher un Stress</strong> pour changer son résultat en un jet avec Espoir.</p>",
-      "effects": {},
       "actions": {
         "Auocpi3okFJyXRS5": {
           "name": "Change Fear to Hope",
@@ -2397,7 +2317,6 @@
     "Strategic Approach": {
       "name": "Approche stratégique",
       "description": "<p class=\"Body-Foundation\">Après un repos long, placez un nombre de jetons égal à votre Savoir sur cette carte (minimum 1). La première fois que vous vous déplacez à portée Courte d’un adversaire et que vous effectuez une attaque contre lui, vous pouvez dépenser un jeton pour choisir l’une des options suivantes :</p><ul><li class=\"vertical-card-list-found\"><p>Vous effectuez l’attaque avec avantage.</p></li><li class=\"vertical-card-list-found\"><p>Vous faites récupérer un Stress à un allié à portée de Mêlée de l’adversaire.</p></li><li class=\"vertical-card-list-found\"><p>Vous ajoutez un <strong>d8</strong> à votre jet de dégâts.</p></li></ul><p class=\"Body-Foundation\">Lorsque vous effectuez un repos long, effacez tous les jetons non dépensés.</p>",
-      "effects": {},
       "actions": {
         "jTC0GbsBpGmaQLi7": {
           "name": "Spend Token",
@@ -2428,7 +2347,6 @@
     "Support Tank": {
       "name": "Rempart de soutien",
       "description": "<p class=\"Body-Foundation\">Lorsqu’un allié à portée Courte rate un jet, vous pouvez <strong>dépenser 2 Espoirs</strong> pour lui permettre de relancer soit son dé d’Espoir, soit son dé de Peur.</p>",
-      "effects": {},
       "actions": {
         "YEzqOIIV4HqzCKx4": {
           "name": "Spend Hope",
@@ -2439,7 +2357,6 @@
     "Swift Step": {
       "name": "Pas vif",
       "description": "<p class=\"Body-Foundation\">Lorsqu’une attaque contre vous échoue, enlevez un Stress. Si vous ne pouvez pas enlever un Stress, gagnez un Espoir.</p>",
-      "effects": {},
       "actions": {
         "Yqyfl459M3q3TACB": {
           "name": "Clear Stress",
@@ -2453,13 +2370,11 @@
     },
     "Tactician": {
       "name": "Tacticien",
-      "description": "<p class=\"Body-Foundation\">Lorsque vous <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"help-an-ally\" nexus=\"daggerheart\">Aidez un allié</tooltip>, il peut dépenser un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\">Espoir</tooltip> pour ajouter l’une de vos <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"experience\" nexus=\"daggerheart\">Expériences</tooltip> à son jet en plus de votre dé d’<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"advantage-and-disadvantage\" nexus=\"daggerheart\">avantage</tooltip>.</p><p class=\"Body-Foundation\">Lors d’un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"tag-team-roll\" nexus=\"daggerheart\">Jet en duo</tooltip>, vous pouvez lancer un <strong>d20</strong> en tant que votre Dé d’Espoir.</p>",
-      "effects": {}
+      "description": "<p class=\"Body-Foundation\">Lorsque vous <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"help-an-ally\" nexus=\"daggerheart\">Aidez un allié</tooltip>, il peut dépenser un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"hope\" nexus=\"daggerheart\">Espoir</tooltip> pour ajouter l’une de vos <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"experience\" nexus=\"daggerheart\">Expériences</tooltip> à son jet en plus de votre dé d’<tooltip category=\"rule\" class=\"tooltip-convert\" element=\"advantage-and-disadvantage\" nexus=\"daggerheart\">avantage</tooltip>.</p><p class=\"Body-Foundation\">Lors d’un <tooltip category=\"rule\" class=\"tooltip-convert\" element=\"tag-team-roll\" nexus=\"daggerheart\">Jet en duo</tooltip>, vous pouvez lancer un <strong>d20</strong> en tant que votre Dé d’Espoir.</p>"
     },
     "Telekinesis": {
       "name": "Télékinésie",
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation</strong> contre une cible à portée Longue. En cas de réussite, vous pouvez la déplacer mentalement vers n’importe quel point à portée Longue de sa position initiale. Vous pouvez aussi la projeter comme une attaque en effectuant un Jet d’Incantation supplémentaire contre une seconde cible. En cas de réussite, infligez <strong>1d12+4</strong> dégâts physiques à cette seconde cible en ajoutant votre Maîtrise. Ce sort prend alors fin.</p>",
-      "effects": {},
       "actions": {
         "IPtULQVFaBoeWDfz": {
           "name": "Move Target",
@@ -2474,7 +2389,6 @@
     "Teleport": {
       "name": "Téléportation",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, vous pouvez téléporter instantanément <strong>vos alliés consentants à portée Courte et vous</strong> vers un lieu que vous avez déjà visité. Choisissez une des options suivantes, puis effectuez un <strong>Jet d’Incantation (16)</strong> :</p><ul><li class=\"vertical-card-list\">Si vous connaissez parfaitement le lieu, gagnez un bonus de +3.</li><li class=\"vertical-card-list\">Si vous l’avez visité fréquemment, gagnez un bonus de +1.</li><li class=\"vertical-card-list\">Si vous l’avez visité rarement, aucun modificateur.</li><li class=\"vertical-card-list\">Si vous n’y êtes allé qu’une seule fois, appliquez un malus de −2.</li></ul><p class=\"Body-Foundation\">En cas de réussite, vous apparaissez à l’endroit prévu. En cas d’échec, vous apparaissez ailleurs, la gravité de l’écart dépendant de votre marge d’échec.</p>",
-      "effects": {},
       "actions": {
         "Fc38nN8i4z2VYW2T": {
           "name": "Spellcast Roll",
@@ -2589,7 +2503,6 @@
     "Towering Stalk": {
       "name": "Tige imposante",
       "description": "<p class=\"Body-Foundation\">Une fois par repos, vous pouvez faire surgir une tige épaisse et torsadée à portée Courte, facilement escaladable. Sa hauteur peut atteindre la portée Longue.</p><p class=\"Body-Foundation\"><strong>Cocher un Stress</strong> pour utiliser ce sort comme une attaque. Effectuez un <strong>Jet d’Incantation</strong> contre un adversaire ou un groupe d’adversaires à portée Courte. La tige jaillissante soulève dans les airs les cibles contre lesquelles vous réussissez, puis les laisse retomber, leur infligeant <strong>1d8</strong> dégâts physiques en utilisant votre Maîtrise.</p>",
-      "effects": {},
       "actions": {
         "KzEDeofyjxeg3pV5": {
           "name": "Use as attack",
@@ -2620,7 +2533,6 @@
     "Troublemaker": {
       "name": "Agitateur",
       "description": "<p class=\"Body-Foundation\">Lorsque vous raillez ou provoquez une cible à Longue portée, effectuez un <strong>Jet de Présence</strong> contre elle. Une fois par repos, en cas de réussite, lancez un nombre de <strong>d4</strong> égal à votre Maîtrise. La cible doit cocher un nombre de Stress égal au résultat le plus élevé obtenu.</p>",
-      "effects": {},
       "actions": {
         "8fv9Rk2Nq6kalkEQ": {
           "name": "Provoke",
@@ -2647,7 +2559,6 @@
     "Unbreakable": {
       "name": "Indestructible",
       "description": "<p class=\"Body-Foundation\">Lorsque vous cochez votre dernier Point de Vie, au lieu d’effectuer un Acte de Mort, lancez un <strong>d6</strong> et récupérez un nombre de Points de Vie égal au résultat. Placez ensuite cette carte dans votre Caveau.</p>",
-      "effects": {},
       "actions": {
         "NXWbijHKKgqgcAMB": {
           "name": "Roll d6",
@@ -2707,8 +2618,7 @@
     },
     "Unyielding Armor": {
       "name": "Armure inflexible",
-      "description": "<p class=\"Body-Foundation\">Lorsque vous devriez cocher un <strong>Emplacement d’armure</strong>, lancez un nombre de <strong>d6</strong> égal à votre Maîtrise. Si l’un d’eux fait 6, réduisez la gravité d’un seuil sans cocher d’Emplacement d’armure.</p>",
-      "effects": {}
+      "description": "<p class=\"Body-Foundation\">Lorsque vous devriez cocher un <strong>Emplacement d’armure</strong>, lancez un nombre de <strong>d6</strong> égal à votre Maîtrise. Si l’un d’eux fait 6, réduisez la gravité d’un seuil sans cocher d’Emplacement d’armure.</p>"
     },
     "Valor-Touched": {
       "name": "Imprégné par la vaillance",
@@ -2761,7 +2671,6 @@
     "Versatile Fighter": {
       "name": "Combattant polyvalent",
       "description": "<p class=\"Body-Foundation\">Vous pouvez utiliser un trait de personnage différent pour une arme équipée, plutôt que le trait normalement requis par l’arme.</p><p class=\"Body-Foundation\">Lorsque vous infligez des dégâts, vous pouvez <strong>cocher un Stress</strong> pour utiliser le résultat maximal de l’un de vos dés de dégâts au lieu de le lancer.</p>",
-      "effects": {},
       "actions": {
         "XAaygVE635axvBX7": {
           "name": "Mark a Stress",
@@ -2850,7 +2759,6 @@
     "Whirlwind": {
       "name": "Tourbillon",
       "description": "<p class=\"Body-Foundation\">Lorsque vous réussissez une attaque contre une cible à Très courte portée, vous pouvez <strong>dépenser un Espoir</strong> pour utiliser l’attaque contre toutes les autres cibles à Très courte portée. Tous les adversaires supplémentaires que vous touchez avec cette capacité subissent la moitié des dégâts.</p><p>@Template[type:emanation|range:vc]</p>",
-      "effects": {},
       "actions": {
         "g9X0wRuCtAYzF576": {
           "name": "Spend a Hope",
@@ -2861,7 +2769,6 @@
     "Wild Fortress": {
       "name": "Forteresse sauvage",
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (13)</strong>. En cas de réussite, <strong>dépensez 2 Espoirs</strong> pour faire croître une barricade naturelle en forme de dôme, assez large pour abriter un allié et vous. Tant que vous êtes à l’intérieur, aucune créature ne peut être prise pour cible ni effectuer d’attaques. Les assauts dirigés contre le dôme touchent automatiquement. Il possède un seuil de dégâts majeurs de 15 et un seuil de dégâts graves de 30, et il se dissipe après avoir coché 3 Points de Vie. Utilisez des marqueurs sur cette carte pour représenter les Points de Vie cochés.</p>",
-      "effects": {},
       "actions": {
         "WlcAj8f6THUudbWp": {
           "name": "Cast",
@@ -2872,7 +2779,6 @@
     "Wild Surge": {
       "name": "Déferlement sauvage",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, <strong>cochez un Stress</strong> pour canaliser la force du monde naturel et vous renforcer. Décrivez comment votre apparence se transforme, puis placez un <strong>d6</strong> sur cette carte avec la face 1 vers le haut.</p><p class=\"Body-Foundation\">Tant que le Déferlement sauvage est actif, ajoutez la valeur du dé à chacun de vos jets d’action. Après avoir ajouté sa valeur à un jet, augmentez-la de 1. Lorsque la valeur dépasserait 6 ou que vous prenez un repos, cette forme cesse et vous devez <strong>cocher un Stress supplémentaire</strong>.</p>",
-      "effects": {},
       "actions": {
         "nYu6LRNVDKfWUJhx": {
           "name": "Channel Nature",
@@ -2899,7 +2805,6 @@
     "Wrangle": {
       "name": "Maîtriser",
       "description": "<p class=\"Body-Foundation\">Effectuez un Jet d’Agilité contre toutes les cibles à portée Courte. <strong>Dépensez un Espoir</strong> pour déplacer les cibles que vous réussissez à affecter, ainsi que tout allié consentant à portée Courte, vers un autre point situé à portée Courte.</p><p>@Template[type:emanation|range:c]</p>",
-      "effects": {},
       "actions": {
         "XKY0LJYmvuILmNNU": {
           "name": "Agility Check",
@@ -2910,7 +2815,6 @@
     "Zone of Protection": {
       "name": "Zone de protection",
       "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (16)</strong>. Une fois par repos long, en cas de réussite, choisissez un point à portée Longue et créez une zone de protection visible pour tous les alliés à portée Très courte de ce point. Lorsque vous le faites, placez un <strong>d6</strong> sur cette carte avec la valeur 1 face visible. Lorsqu’un allié dans cette zone subit des dégâts, il les réduit de la valeur du dé. Vous augmentez ensuite la valeur du dé de un. Lorsque la valeur du dé devrait dépasser 6, cet effet prend fin.</p><p><span style=\"color:oklab(0.952331 0.000418991 -0.00125992);font-family:'gg mono', 'Source Code Pro', Consolas, 'Andale Mono WT', 'Andale Mono', 'Lucida Console', 'Lucida Sans Typewriter', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Liberation Mono', 'Nimbus Mono L', Monaco, 'Courier New', Courier, monospace;font-size:13.6px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:left;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:pre-wrap;background-color:oklab(0.57738 0.0140701 -0.208587 / 0.0784314);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">@Template[type:emanation|range:vc]</span></p>",
-      "effects": {},
       "actions": {
         "U4faKrfbdN797zJm": {
           "name": "Cast",

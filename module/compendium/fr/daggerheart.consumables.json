@@ -11,12 +11,10 @@
       "converter": "actions"
     }
   },
-  "folders": {},
   "entries": {
     "Acidpaste": {
       "name": "Pâte acide",
       "description": "<p>Cette pâte ronge les murs et autres surfaces en émettant des éclairs lumineux.</p>",
-      "effects": {},
       "actions": {
         "FQ2Ty0pP3z6JrBr6": {
           "name": "Use",
@@ -27,7 +25,6 @@
     "Armor Stitcher": {
       "name": "Ravaudage d’armure",
       "description": "<p>Vous pouvez utiliser ce ravaudage pour dépenser autant d’Espoirs que vous le souhaitez et récupérer autant d’emplacements d’armure.</p>",
-      "effects": {},
       "actions": {
         "htoGx8qrv8trds81": {
           "name": "Stitch",
@@ -70,7 +67,6 @@
     "Blood of the Yorgi": {
       "name": "Sang du yorgi",
       "description": "<p>Vous pouvez boire ce sang pour disparaître à l’endroit où vous êtes et réapparaître immédiatement à un point que vous voyez à portée Très longue.</p>",
-      "effects": {},
       "actions": {
         "6QGfkGkFqqzuVOOY": {
           "name": "Drink",
@@ -97,7 +93,6 @@
     "Bonding Honey": {
       "name": "Miel liant",
       "description": "<p>Ce miel peut être utilisé pour coller deux objets ensemble de manière permanente.</p>",
-      "effects": {},
       "actions": {
         "SWrgUGHIWCXpED1b": {
           "name": "Use",
@@ -108,7 +103,6 @@
     "Bridge Seed": {
       "name": "Graine-pont",
       "description": "<p>De grosses lianes poussent depuis votre position jusqu’à un point de votre choix à portée Longue, vous permettant de grimper ou de traverser. Les lianes se dissipent à votre prochain repos court.</p>",
-      "effects": {},
       "actions": {
         "dk7fhkfA4m5lqNWB": {
           "name": "Plant",
@@ -119,7 +113,6 @@
     "Channelstone": {
       "name": "Pierre de canalisation",
       "description": "<p>Vous pouvez utiliser cette pierre pour prendre un sort ou un grimoire de votre Caveau, l’utiliser une fois, puis le remettre dans votre Caveau.</p>",
-      "effects": {},
       "actions": {
         "X4KtBG5Uve09hRoj": {
           "name": "Use",
@@ -146,7 +139,6 @@
     "Circle of the Void": {
       "name": "Cercle du vide",
       "description": "<p>Cochez un Stress pour créer un vide qui s’étend jusqu’à portée Longue. Aucune magie ne peut être lancée à l’intérieur et les créatures qui s’y trouvent sont immunisées contre les dégâts magiques.</p>",
-      "effects": {},
       "actions": {
         "ovR11FWCpXaFMPVx": {
           "name": "Use",
@@ -189,7 +181,6 @@
     "Dragonbloom Tea": {
       "name": "Thé de fleur-dragon",
       "description": "<p>Vous pouvez boire ce thé pour libérer une attaque de souffle enflammé. Effectuez un Jet d’Instinct contre tous les adversaires devant vous à portée Courte. Les cibles contre lesquelles vous réussissez subissent 1d20 dégâts physiques en utilisant votre Maîtrise.</p>",
-      "effects": {},
       "actions": {
         "rcHEz3ImUDwo6lPC": {
           "name": "Drink",
@@ -200,7 +191,6 @@
     "Dripfang Poison": {
       "name": "Poison de croc-goutte",
       "description": "<p>Une créature qui consomme ce poison subit 8d10 dégâts magiques directs.</p>",
-      "effects": {},
       "actions": {
         "F8CUhhCuZMnXVCrw": {
           "name": "Consume",
@@ -227,7 +217,6 @@
     "Feast of Xuria": {
       "name": "Festin de xuria",
       "description": "<p>Vous pouvez manger ce repas pour récupérer tous vos Points de Vie et tout votre Stress, et gagner 1d4 Espoirs.</p>",
-      "effects": {},
       "actions": {
         "TL1fJitAJmDzrnHT": {
           "name": "Eat",
@@ -238,7 +227,6 @@
     "Featherbone": {
       "name": "Os-plume",
       "description": "<p>Vous pouvez utiliser cet os pour contrôler votre vitesse de chute pendant un nombre de minutes égal à votre niveau.</p>",
-      "effects": {},
       "actions": {
         "MC0EA6TDZpEHMz11": {
           "name": "Use",
@@ -249,7 +237,6 @@
     "Gill Salve": {
       "name": "Baume branchial",
       "description": "<p>Vous pouvez appliquer ce baume sur votre cou afin de respirer sous l’eau pendant un nombre de minutes égal à votre niveau.</p>",
-      "effects": {},
       "actions": {
         "57IIcyhEs2ByoENx": {
           "name": "Apply",
@@ -292,7 +279,6 @@
     "Health Potion": {
       "name": "Potion de soin",
       "description": "<p>Récupérez 1d4+1 Points de Vie.</p>",
-      "effects": {},
       "actions": {
         "O5MYyHpkiEz9uf6A": {
           "name": "Drink",
@@ -319,7 +305,6 @@
     "Hopehold Flare": {
       "name": "Fusée de l’espoir",
       "description": "<p>Lorsque vous utilisez cette fusée, les alliés à portée Courte lancent 1d6 lorsqu’ils dépensent un Espoir. Sur un résultat de 6, ils gagnent l’effet de cet Espoir sans le dépenser. La fusée dure jusqu’à la fin de la scène.</p><p>@Template[type:emanation|range:c]</p>",
-      "effects": {},
       "actions": {
         "hTF2K4uWcrUypLbs": {
           "name": "Use",
@@ -330,7 +315,6 @@
     "Improved Arcane Shard": {
       "name": "Éclat arcanique amélioré",
       "description": "<p>Vous pouvez effectuer un Jet de Finesse pour lancer cet éclat sur un groupe d’adversaires à portée Longue. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts magiques.</p>",
-      "effects": {},
       "actions": {
         "g3sQoxS6sL3mut3u": {
           "name": "Throw",
@@ -357,7 +341,6 @@
     "Jar of Lost Voices": {
       "name": "Jarres des voix perdues",
       "description": "<p>Vous pouvez ouvrir cette jarre pour libérer un écho assourdissant pendant un nombre de minutes égal à votre Instinct. Les créatures à portée Longue non préparées au son subissent 6d8 dégâts magiques.</p><p>@Template[type:emanation|range:f]</p>",
-      "effects": {},
       "actions": {
         "QEk4TaJeN9FX8cZN": {
           "name": "Open",
@@ -368,7 +351,6 @@
     "Jumping Root": {
       "name": "Racine bondissante",
       "description": "<p>Mangez cette racine pour bondir jusqu’à portée Longue une fois sans avoir à lancer de dé.</p>",
-      "effects": {},
       "actions": {
         "TT4jzve7o2ykPcQO": {
           "name": "Eat",
@@ -379,7 +361,6 @@
     "Knowledge Stone": {
       "name": "Pierre de savoir",
       "description": "<p>Si vous mourez en tenant cette pierre, un allié peut prendre une carte de votre Main pour la placer dans sa Main ou dans son Caveau. Après cela, la pierre se réduit en poussière.</p>",
-      "effects": {},
       "actions": {
         "We38aIuxBrv8zhfr": {
           "name": "Use",
@@ -390,7 +371,6 @@
     "Major Arcane Shard": {
       "name": "Éclat arcanique majeur",
       "description": "<p>Vous pouvez effectuer un Jet de Finesse pour lancer cet éclat sur un groupe d’adversaires à portée Longue. Les cibles contre lesquelles vous réussissez subissent 4d20 dégâts magiques.</p>",
-      "effects": {},
       "actions": {
         "8JHqtEYD0uOGwHdd": {
           "name": "Throw",
@@ -481,7 +461,6 @@
     "Major Health Potion": {
       "name": "Potion de soin majeure",
       "description": "<p>Récupérez 1d4+2 Points de Vie.</p>",
-      "effects": {},
       "actions": {
         "Xm2ldAlmUQY4jlLb": {
           "name": "Drink",
@@ -492,7 +471,6 @@
     "Major Stamina Potion": {
       "name": "Potion d’endurance majeure",
       "description": "<p>Récupérez 1d4+2 Stress.</p>",
-      "effects": {},
       "actions": {
         "3duuNVqCeQaUUKTo": {
           "name": "Drink",
@@ -519,7 +497,6 @@
     "Minor Health Potion": {
       "name": "Potion de santé mineure",
       "description": "<p>Récupérez 1d4 Points de Vie.</p>",
-      "effects": {},
       "actions": {
         "9HVL2MPFX9VGiSsV": {
           "name": "Drink",
@@ -530,7 +507,6 @@
     "Minor Stamina Potion": {
       "name": "Potion d’endurance mineure",
       "description": "<p>Récupérez 1d4 Stress.</p>",
-      "effects": {},
       "actions": {
         "fdjpkjhzHQOrZPm0": {
           "name": "Drink",
@@ -541,7 +517,6 @@
     "Mirror of Marigold": {
       "name": "Miroir de marigold",
       "description": "<p>Lorsque vous subissez des dégâts, vous pouvez dépenser un Espoir pour annuler ces dégâts, après quoi le miroir se brise.</p>",
-      "effects": {},
       "actions": {
         "EPN43cQmNC97cCw9": {
           "name": "Use",
@@ -632,7 +607,6 @@
     "Replication Parchment": {
       "name": "Parchemin de réplication",
       "description": "<p>En touchant ce parchemin avec un autre, vous pouvez copier parfaitement son contenu. Une fois utilisé, ce parchemin devient un papier ordinaire.</p>",
-      "effects": {},
       "actions": {
         "j5gIVHXvcGu7PEZZ": {
           "name": "Use",
@@ -659,7 +633,6 @@
     "Sleeping Sap": {
       "name": "Sève soporifique",
       "description": "<p>Vous pouvez boire cette potion pour vous endormir comme pour un repos nocturne complet. Vous récupérez tout votre Stress à votre réveil.</p>",
-      "effects": {},
       "actions": {
         "0cqzI66ChzO6x8WF": {
           "name": "Wake",
@@ -670,7 +643,6 @@
     "Snap Powder": {
       "name": "Poudre claquante",
       "description": "<p>Cochez un Stress et récupérez 1 Point de Vie.</p>",
-      "effects": {},
       "actions": {
         "FVn1NAbzHHyX2lsM": {
           "name": "Imbibe",
@@ -681,7 +653,6 @@
     "Stamina Potion": {
       "name": "Potion d’endurance",
       "description": "<p>Récupérez 1d4+1 Stress.</p>",
-      "effects": {},
       "actions": {
         "BnYXCo5zr50Sw8gj": {
           "name": "Drink",
@@ -692,7 +663,6 @@
     "Stardrop": {
       "name": "Goutte d’étoile",
       "description": "<p>Vous pouvez utiliser cette goutte d’étoile pour invoquer une pluie de comètes infligeant 8d20 dégâts physiques à toutes les cibles à portée Très longue.</p><p>@Template[type:emanation|range:vf]</p>",
-      "effects": {},
       "actions": {
         "pt5U6hlyx4T7MUOa": {
           "name": "Use",
@@ -719,7 +689,6 @@
     "Sun Tree Sap": {
       "name": "Sève de l’arbre-soleil",
       "description": "<p>Consommez cette sève et lancez [[/r d6]]. Sur un résultat de 5–6, récupérez 2 Points de Vie. Sur 2–4, récupérez 3 Stress. Sur 1, vous percevez le voile de la mort et revenez changé, gagnant une cicatrice.</p>",
-      "effects": {},
       "actions": {
         "Fh7OR8ZmiLNvRPHa": {
           "name": "Consume",
@@ -730,7 +699,6 @@
     "Sweet Moss": {
       "name": "Mousse sucrée",
       "description": "<p>Vous pouvez consommer cette mousse pendant un repos pour récupérer 1d10 Points de Vie ou 1d10 Stress.</p>",
-      "effects": {},
       "actions": {
         "Sft4HkhlqsYH5qKI": {
           "name": "Clear Hit Points",
@@ -745,7 +713,6 @@
     "Unstable Arcane Shard": {
       "name": "Éclat arcanique instable",
       "description": "<p>Vous pouvez effectuer un Jet de Finesse pour lancer cet éclat sur un groupe d’adversaires à portée Longue. Les cibles contre lesquelles vous réussissez subissent 1d20 dégâts magiques.</p>",
-      "effects": {},
       "actions": {
         "D7BTCUV5DOXmqC0l": {
           "name": "Throw",
@@ -756,7 +723,6 @@
     "Varik Leaves": {
       "name": "Feuilles de varik",
       "description": "<p>Vous pouvez manger ces feuilles jumelles pour gagner immédiatement 2 Espoirs.</p>",
-      "effects": {},
       "actions": {
         "9e4l2Yiy8uV26SQF": {
           "name": "Eat",
@@ -767,7 +733,6 @@
     "Vial of Darksmoke": {
       "name": "Fiole de fumée noire",
       "description": "<p>Lorsqu’un adversaire vous attaque, utilisez cette fiole et lancez un nombre de d6 égal à votre Agilité. Ajoutez le résultat le plus élevé à votre Évasion contre cette attaque.</p>",
-      "effects": {},
       "actions": {
         "4nFnAoyH5dENizsx": {
           "name": "Use",

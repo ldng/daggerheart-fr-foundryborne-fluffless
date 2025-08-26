@@ -23,13 +23,11 @@
     "Acid Burrower": {
       "name": "Fouisseur acide",
       "description": "<p>Un insecte de la taille d'un cheval, doté de griffes pour creuser et d'un sang acide.</p>",
-      "motivesAndTactics": "Burrow, drag away, feed, reposition",
-      "effects": {},
+      "motivesAndTactics": "Creuser, traîner, se nourrir, repositionner",
       "items": {
         "MFmGN6Tbf5GYxrQ9": {
           "name": "Relentless (3)",
-          "description": "<p>The Burrower can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Burrower can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "ctXYwil2D1zfsekT": {
           "name": "Earth Eruption",
@@ -75,13 +73,11 @@
     "Adult Flickerfly": {
       "name": "Papillon étincelant adulte",
       "description": "<p>Un insecte géant aux ailes et aux écailles scintillantes, se mouvant plus vite que l’œil ne peut suivre.</p>",
-      "motivesAndTactics": "Collect shiny things, hunt, nest, swoop",
-      "effects": {},
+      "motivesAndTactics": "Ramasser des objets brillants, chasser, nicher, fondre sur les proies",
       "items": {
         "fFOhhMl4SDUnYNNO": {
           "name": "Relentless (4)",
-          "description": "<p>The Flickerfly can be spotlighted up to four times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Flickerfly can be spotlighted up to four times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "PrwC6RpsP12fPUwy": {
           "name": "Never Misses",
@@ -133,19 +129,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Apprentice Assassin": {
-      "name": "Apprentice Assassin",
-      "description": "<p>A young trainee eager to prove themselves.</p>",
-      "motivesAndTactics": "Act reckless, kill, prove their worth, show off",
-      "effects": {},
+      "name": "Apprenti Assassin",
+      "description": "<p>Un jeune apprenti désireux de faire ses preuves.</p>",
+      "motivesAndTactics": "Agir de façon téméraire, tuer, prouver leur valeur, frimer",
       "items": {
         "2yREz60uPY80tAa4": {
           "name": "Minion (6)",
-          "description": "<p>The Assassin is defeated when they take any damage. For every 6 damage a PC deals to the Assassin, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Assassin is defeated when they take any damage. For every 6 damage a PC deals to the Assassin, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "4wT7CmM1DJEPcraF": {
           "name": "Group Attack",
@@ -166,10 +159,9 @@
       }
     },
     "Arch-Necromancer": {
-      "name": "Arch-Necromancer",
-      "description": "<p>A decaying mage adorned in dark, tattered robes.</p>",
-      "motivesAndTactics": "Corrupt, decay, flee to fight another day, resurrect",
-      "effects": {},
+      "name": "Grand Nécromancien",
+      "description": "<p>Un mage en décomposition, vêtu de sombres robes en lambeaux.</p>",
+      "motivesAndTactics": "Corrompre, se décomposer, fuir pour revenir au combat, réssusciter",
       "items": {
         "jNmMyq5QI2HNgffy": {
           "name": "Dance Of Death",
@@ -244,8 +236,7 @@
     "Archer Guard": {
       "name": "Garde Archer",
       "description": "<p>Un grand garde portant un arc long et un carquois d’où dépassent des flèches aux couleurs de la colonie.</p>",
-      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
-      "effects": {},
+      "motivesAndTactics": "Arrêter, fermer les portes, survivre à la journée, immobiliser",
       "items": {
         "DMtd1EXQPlPaoRmV": {
           "name": "Hobbling Shot",
@@ -267,7 +258,7 @@
     "Archer Squadron": {
       "name": "Escouade d'archers",
       "description": "<p>Une troupe d’archers aguerris armés d'énormes arcs.</p>",
-      "motivesAndTactics": "Stick together, survive, volley fire",
+      "motivesAndTactics": "Restez groupés, survie, salve de tir",
       "effects": {
         "bq8hTzQoCXmA3xad": {
           "name": "Horde",
@@ -277,8 +268,7 @@
       "items": {
         "uPwtE9d63PHtQitG": {
           "name": "Horde (1d6+3)",
-          "description": "<p>When the Squadron has marked half or more of their HP, their standard attack deals <strong>1d6+3</strong> physical damage instead.</p>",
-          "actions": {}
+          "description": "<p>When the Squadron has marked half or more of their HP, their standard attack deals <strong>1d6+3</strong> physical damage instead.</p>"
         },
         "Wuf5y9tJ88BwzLv2": {
           "name": "Focused Volley",
@@ -300,14 +290,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Assassin Poisoner": {
-      "name": "Assassin Poisoner",
-      "description": "<p>A cunning scoundrel skilled in both poisons and ambushing.</p>",
-      "motivesAndTactics": "Anticipate, get paid, kill, taint food and water",
-      "effects": {},
+      "name": "Assassin empoisonneur",
+      "description": "<p>Un gredin rusé, expert en poisons et en embuscades.</p>",
+      "motivesAndTactics": "Anticiper, être payé, tuer, empoisonner nourriture et eau",
       "items": {
         "Fz2lnUEeBxsDpx0G": {
           "name": "Grindletooth Venom",
@@ -321,8 +309,7 @@
         },
         "of6g4piugKzTI4dv": {
           "name": "Assassin Poisoner",
-          "description": "<p>The Assassin has advantage on attacks if they are <em>Hidden</em>.</p>",
-          "actions": {}
+          "description": "<p>The Assassin has advantage on attacks if they are <em>Hidden</em>.</p>"
         },
         "lAmiK8wVxjyHwKlp": {
           "name": "Fumigation",
@@ -343,15 +330,13 @@
       }
     },
     "Battle Box": {
-      "name": "Battle Box",
-      "description": "<p>A cube-shaped construct with a different rune on each of their six sides.</p>",
-      "motivesAndTactics": "Change tactics, trample foes, wait in disguise",
-      "effects": {},
+      "name": "Boite de Bataille",
+      "description": "<p>Un construct en forme de cube, portant une rune différente sur chacune de ses six faces.</p>",
+      "motivesAndTactics": "Changer de tactique, piétiner ses ennemis, attendre incognito",
       "items": {
         "RSovCwuGrZ1mk5py": {
           "name": "Relentless (2)",
-          "description": "<p>The Box can be spotlighted up to two times times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Box can be spotlighted up to two times times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "ZqfLMjVkbUwDw4p6": {
           "name": "Randomized Tactics",
@@ -454,13 +439,11 @@
     "Bear": {
       "name": "Ours",
       "description": "<p>Un gros ours à la fourrure épaisse et aux puissantes griffes.</p>",
-      "motivesAndTactics": "Climb, defend territory, pummel, track",
-      "effects": {},
+      "motivesAndTactics": "Grimper, défendre son territoire, assommer, traquer",
       "items": {
         "2fXzhh2qil8dw3vw": {
           "name": "Overwhelming Force",
-          "description": "<p>Targets who mark HP from the Bear’s standard attack are knocked back to Very Close range.</p>",
-          "actions": {}
+          "description": "<p>Targets who mark HP from the Bear’s standard attack are knocked back to Very Close range.</p>"
         },
         "zgR0MEqyobKp2yXr": {
           "name": "Bite",
@@ -474,8 +457,7 @@
         },
         "4hJbq9WCwJn78frt": {
           "name": "Momentum",
-          "description": "<p>When the Bear makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Bear makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -492,8 +474,7 @@
     "Bladed Guard": {
       "name": "Garde armé",
       "description": "<p>Un garde en armure, portant une épée et un bouclier aux couleurs de la colonie.</p>",
-      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
-      "effects": {},
+      "motivesAndTactics": "Arrêter, fermer les portes, survivre à la journée, immobiliser",
       "items": {
         "qEn4baWgkjKtmILp": {
           "name": "Shield Wall",
@@ -526,13 +507,11 @@
     "Brawny Zombie": {
       "name": "Zombie robuste",
       "description": "<p>Un cadavre massif, bouffi par la décomposition et furieux.</p>",
-      "motivesAndTactics": "Crush, destroy, hail debris, slam",
-      "effects": {},
+      "motivesAndTactics": "Écraser, détruire, lancer des débris, frapper",
       "items": {
         "yBaLF9DwPH2GSRKf": {
           "name": "Slow",
-          "description": "<p>When you spotlight the Zombie and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Zombie and they have a token on their stat block, clear the token and they can act.</p>",
-          "actions": {}
+          "description": "<p>When you spotlight the Zombie and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Zombie and they have a token on their stat block, clear the token and they can act.</p>"
         },
         "LP7xVLMTkJsmiIvl": {
           "name": "Rend Asunder",
@@ -567,8 +546,7 @@
     "Cave Ogre": {
       "name": "Ogre des cavernes",
       "description": "<p>Un géant humanoïde pour qui toute vie intelligente n’est qu’un festin.</p>",
-      "motivesAndTactics": "Bite off  heads, feast, rip limbs, stomp, throw enemies",
-      "effects": {},
+      "motivesAndTactics": "Arracher des têtes d’un coup de dents, festoyer, déchirer des membres, piétiner, lancer des ennemis",
       "items": {
         "ynuyMl1sMQYINfcQ": {
           "name": "Ramp Up",
@@ -582,8 +560,7 @@
         },
         "szu5YYQ6klkDbqAT": {
           "name": "Bone Breaker",
-          "description": "<p>The Ogre’s attacks deal direct damage.</p>",
-          "actions": {}
+          "description": "<p>The Ogre’s attacks deal direct damage.</p>"
         },
         "zGvaBYJPOOnQVQEn": {
           "name": "Hail of Boulders",
@@ -617,20 +594,17 @@
       }
     },
     "Chaos Skull": {
-      "name": "Chaos Skull",
+      "name": "Crâne du Chaos",
       "description": "<p>A floating humanoid skull animated by scintillating magic.</p>",
-      "motivesAndTactics": "Cackle, consume magic, serve creator",
-      "effects": {},
+      "motivesAndTactics": "Cackle, dévorer la magie, serve creator",
       "items": {
         "m6uPm4vujrUjSFPw": {
           "name": "Levitation",
-          "description": "<p>The Skull levitates several feet off the ground and can’t be <em>Restrained</em>.</p>",
-          "actions": {}
+          "description": "<p>The Skull levitates several feet off the ground and can’t be <em>Restrained</em>.</p>"
         },
         "LNVlf1BeqC3XyTrV": {
           "name": "Wards",
-          "description": "<p> The Skull is resistant to magic damage.</p>",
-          "actions": {}
+          "description": "<p> The Skull is resistant to magic damage.</p>"
         },
         "Zn25zBr96y1hrmnr": {
           "name": "Magic Burst",
@@ -652,19 +626,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Conscript": {
       "name": "Conscrit",
       "description": "<p>Un civil mal entraîné, enrôlé de force dans la guerre.</p>",
-      "motivesAndTactics": "Follow orders, gang up, survive",
-      "effects": {},
+      "motivesAndTactics": "Suivre les ordres, se regrouper, survivre",
       "items": {
         "DgzY4TV3FrxDvhhY": {
           "name": "Minion (6)",
-          "description": "<p>The Conscript is defeated when they take any damage. For every 6 damage a PC deals to the Conscript, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Conscript is defeated when they take any damage. For every 6 damage a PC deals to the Conscript, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "MWfKUGzT1YBmLvpn": {
           "name": "Group Attack",
@@ -676,24 +647,20 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Construct": {
       "name": "Construct",
-      "description": "<p>A roughly humanoid being of stone and steel, assembled and animated by magic.</p>",
-      "motivesAndTactics": "Destroy environment, serve creator, smash target, trample groups",
-      "effects": {},
+      "description": "<p>Un être grossièrement humanoïde de pierre et d’acier, assemblé et animé par la magie.</p>",
+      "motivesAndTactics": "Détruire l'environnement, servir son créateur, détruire sa cible, piétiner les groupes",
       "items": {
         "y3oUmDLGkcSjOO5Q": {
           "name": "Relentless (2)",
-          "description": "<p>The Construct can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Construct can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "p4HLIkiM3HsglRoA": {
           "name": "Weak Structure",
-          "description": "<p>When the Construct marks HP from physical damage, they must mark an additional HP.</p>",
-          "actions": {}
+          "description": "<p>When the Construct marks HP from physical damage, they must mark an additional HP.</p>"
         },
         "93m085bEaKFzvEWT": {
           "name": "Trample",
@@ -725,14 +692,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Courtesan": {
-      "name": "Courtesan",
-      "description": "<p>An accomplished manipulator and master of the social arts.</p>",
-      "motivesAndTactics": "Entice, maneuver, secure patrons",
-      "effects": {},
+      "name": "Courtisane",
+      "description": "<p>Une manipulatrice accomplie et maître des arts sociaux.</p>",
+      "motivesAndTactics": "Séduire, manipuler, s’assurer des clients",
       "items": {
         "rSMUPC5GhR982ifg": {
           "name": "Searing Glance",
@@ -759,8 +724,7 @@
     "Courtier": {
       "name": "Courtier",
       "description": "<p>Une mondaine ambitieuse et richement vêtue.</p>",
-      "motivesAndTactics": "Discredit, gain favor, maneuver, scheme",
-      "effects": {},
+      "motivesAndTactics": "Discrediter, se faire bien voir, manipuler, stratagème",
       "items": {
         "LYNaKEYcYMgvF4Rf": {
           "name": "Mockery",
@@ -793,8 +757,7 @@
     "Cult Adept": {
       "name": "Cultiste",
       "description": "<p>Un mage aguerri maniant l’ombre et la peur.</p>",
-      "motivesAndTactics": "Curry favor, hinder foes, uncover knowledge",
-      "effects": {},
+      "motivesAndTactics": "S’attirer les faveurs, entraver les ennemis, révéler des savoirs",
       "items": {
         "kCffzM8rX8NEr9d2": {
           "name": "Enervating Blast",
@@ -849,10 +812,9 @@
       }
     },
     "Cult Fang": {
-      "name": "Cult Fang",
-      "description": "<p>A professional killer-turned-cultist.</p>",
-      "motivesAndTactics": "Capture sacrifices, isolate prey, rise in the ranks",
-      "effects": {},
+      "name": "Croc du culte",
+      "description": "<p>Tueur professionnel devenu cultiste.</p>",
+      "motivesAndTactics": "Capturer des sacrifices, isoler ses proies, grimper dans la hiérarchie",
       "items": {
         "vX5FHwLvFjuc4JC1": {
           "name": "Shadow's Embrace",
@@ -874,19 +836,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Cult Initiate": {
-      "name": "Cult Initiate",
-      "description": "<p>A low-ranking cultist in simple robes, eager to gain power.</p>",
-      "motivesAndTactics": "Follow orders, gain power, seek forbidden knowledge",
-      "effects": {},
+      "name": "Cultiste initié",
+      "description": "<p>Un cultiste de bas rang en robes simples, avide de pouvoir.</p>",
+      "motivesAndTactics": "Suivre les ordres, gagner en puissance, chercher du savoir interdit",
       "items": {
         "oYoMjSd4OKLWUxlP": {
           "name": "Minion (6)",
-          "description": "<p>The Initiate is defeated when they take any damage. For every 6 damage a PC deals to the Initiate, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Initiate is defeated when they take any damage. For every 6 damage a PC deals to the Initiate, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "WP6xQtYzouPEFr82": {
           "name": "Group Attack",
@@ -898,14 +857,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Deeproot Defender": {
       "name": "Protecteur des racines",
       "description": "<p>A burly vegetable-person with grasping vines.</p>",
-      "motivesAndTactics": "Ambush, grab, protect, pummel",
-      "effects": {},
+      "motivesAndTactics": "Embuscade, saisir, protéger, assommer",
       "items": {
         "0DSCzAFXy0hV4afJ": {
           "name": "Ground Slam",
@@ -935,25 +892,21 @@
       }
     },
     "Demon of Avarice": {
-      "name": "Demon of Avarice",
-      "description": "<p>A regal cloaked monstrosity with circular horns adorned with treasure.</p>",
-      "motivesAndTactics": "Consume, fuel greed, sow dissent",
-      "effects": {},
+      "name": "Démon de l'Avarice",
+      "description": "<p>Une créature royale et monstrueuse, voilée, portant des cornes circulaires parées de trésors.</p>",
+      "motivesAndTactics": "Dévorer, attiser la cupidité, semer la discorde",
       "items": {
         "qoQinutpe4Itohp0": {
           "name": "Money Talks",
-          "description": "<p>Attacks against the Demon are made with disadvantage unless the attacker spends a handful of gold. This Demon starts with a number of handfuls equal to the number of PCs. When a target marks HP from the Demon’s standard attack, they can spend a handful of gold instead of marking HP (1 handful per HP). Add a handful of gold to the Demon for each handful of gold spent by PCs on this feature.</p>",
-          "actions": {}
+          "description": "<p>Attacks against the Demon are made with disadvantage unless the attacker spends a handful of gold. This Demon starts with a number of handfuls equal to the number of PCs. When a target marks HP from the Demon’s standard attack, they can spend a handful of gold instead of marking HP (1 handful per HP). Add a handful of gold to the Demon for each handful of gold spent by PCs on this feature.</p>"
         },
         "ILocyy5hvyQXXjhs": {
           "name": "Number Must Go Up",
-          "description": "<p>Add a bonus to the Demon’s attack rolls equal to the number of handfuls of gold they have.</p>",
-          "actions": {}
+          "description": "<p>Add a bonus to the Demon’s attack rolls equal to the number of handfuls of gold they have.</p>"
         },
         "BKgv2D1IdI813R8k": {
           "name": "Money Is Time",
-          "description": "<p><strong>Spend 3 handfuls of gold (or a Fear)</strong> to spotlight [[/r 1d4+1]] allies.</p>",
-          "actions": {}
+          "description": "<p><strong>Spend 3 handfuls of gold (or a Fear)</strong> to spotlight [[/r 1d4+1]] allies.</p>"
         }
       },
       "experiences": {
@@ -964,15 +917,13 @@
       }
     },
     "Demon of Despair": {
-      "name": "Demon of Despair",
-      "description": "<p>A cloaked demon-creature with long limbs, seeping shadows.</p>",
-      "motivesAndTactics": "Make fear contagious, stick to the shadows, undermine resolve",
-      "effects": {},
+      "name": "Démon du Désespoir",
+      "description": "<p>Une créature démoniaque drapée dans une cape, aux longs membres, suintant des ombres.</p>",
+      "motivesAndTactics": "Rendre la peur contagieuse, se tenir dans l'ombre, saper la détermination",
       "items": {
         "2ESeh4tPhr6DI5ty": {
           "name": "Depths of Despair",
-          "description": "<p>The Demon deals double damage to PCs with 0 Hope.</p>",
-          "actions": {}
+          "description": "<p>The Demon deals double damage to PCs with 0 Hope.</p>"
         },
         "FC8PIf4BVkhmoJX8": {
           "name": "Your Struggle is Pointless",
@@ -996,8 +947,7 @@
         },
         "7qjx1c4C1fUfvXnu": {
           "name": "Momentum",
-          "description": "<p>When the Demon makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Demon makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -1010,8 +960,7 @@
     "Demon of Hubris": {
       "name": "Démon d'Hubris",
       "description": "<p>Un démon d’une beauté parfaite et d’une cruauté infinie, portant une lance étincelante et des robes élégantes.</p>",
-      "motivesAndTactics": "Condescend, declare premature victory, prove superiority",
-      "effects": {},
+      "motivesAndTactics": "Arrogance, victoire prématurée, montrer sa supériorité",
       "items": {
         "kgPZs8Vx1FpQi2g1": {
           "name": "Terrifying",
@@ -1074,18 +1023,15 @@
     "Demon of Jealousy": {
       "name": "Démon de la Jalousie",
       "description": "<p>Créature capricieuse aux membres frêles et aux désirs insatiables.</p>",
-      "motivesAndTactics": "Join in on others’ success, take what belongs to others, hold grudges",
-      "effects": {},
+      "motivesAndTactics": "S’associer au succès des autres, s’approprier ce qui appartient à autrui, garder rancune",
       "items": {
         "m8qmsssYQ3uFHkil": {
           "name": "Unprotected Mind",
-          "description": "<p> The Demon’s standard attack deals direct damage.</p>",
-          "actions": {}
+          "description": "<p> The Demon’s standard attack deals direct damage.</p>"
         },
         "KVyhgMJSSHTwRISA": {
           "name": "My Turn",
-          "description": "<p>When the Demon marks HP from an attack, <strong>spend a number of Fear equal to the HP marked by the Demon</strong> to cause the attacker to mark the same number of HP.</p>",
-          "actions": {}
+          "description": "<p>When the Demon marks HP from an attack, <strong>spend a number of Fear equal to the HP marked by the Demon</strong> to cause the attacker to mark the same number of HP.</p>"
         },
         "pSAupMWw1eYqm84z": {
           "name": "Rivalry",
@@ -1118,13 +1064,11 @@
     "Demon of Wrath": {
       "name": "Démon de la Colère",
       "description": "<p>Un démon massif aux poings gros comme des rochers, animé par une rage sans fin.</p>",
-      "motivesAndTactics": "Fuel anger, impress rivals, wreak havoc",
-      "effects": {},
+      "motivesAndTactics": "Attiser la colère, impressionner ses rivaux, semer le chaos",
       "items": {
         "QDrOLKVWVjUnDPK3": {
           "name": "Anger Unrelenting",
-          "description": "<p>The Demon’s attacks deal direct damage.</p>",
-          "actions": {}
+          "description": "<p>The Demon’s attacks deal direct damage.</p>"
         },
         "a33PW8UkziliowlR": {
           "name": "Battle Lust",
@@ -1148,8 +1092,7 @@
         },
         "2F75BO0xEU8Zlj7T": {
           "name": "Blood and Souls",
-          "description": "<p>Countdown (Loop 6). Activate the first time an attack is made within sight of the Demon. It ticks down when a PC takes a violent action. When it triggers, summon [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Minor Demons}, who appear at Close range.</p>",
-          "actions": {}
+          "description": "<p>Countdown (Loop 6). Activate the first time an attack is made within sight of the Demon. It ticks down when a PC takes a violent action. When it triggers, summon [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Minor Demons}, who appear at Close range.</p>"
         }
       },
       "experiences": {
@@ -1162,7 +1105,7 @@
     "Demonic Hound Pack": {
       "name": "Meute de Chiens Démoniaques",
       "description": "<p>Des chiens démoniaques, irradiant un feu infernal.</p>",
-      "motivesAndTactics": "Cause fear, consume fl esh, please masters",
+      "motivesAndTactics": "Effrayer, dévorer la chair, satisafaire ses maitres",
       "effects": {
         "dPZ7PwvTERjtG92P": {
           "name": "Horde",
@@ -1172,8 +1115,7 @@
       "items": {
         "NXzJLDoJBJqCXlOm": {
           "name": "Horde (2d4+1)",
-          "description": "<p>When the Pack has marked half or more of their HP, their standard attack deals <strong>2d4+1</strong> physical damage instead.</p>",
-          "actions": {}
+          "description": "<p>When the Pack has marked half or more of their HP, their standard attack deals <strong>2d4+1</strong> physical damage instead.</p>"
         },
         "WEbHwamS5ZBphiKq": {
           "name": "Dreadhowl",
@@ -1187,8 +1129,7 @@
         },
         "3mOBJE5c3cP2cGP1": {
           "name": "Momentum",
-          "description": "<p>When the Pack makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Pack makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -1199,15 +1140,13 @@
       }
     },
     "Dire Bat": {
-      "name": "Dire Bat",
-      "description": "<p>A wide-winged pet endlessly loyal to their vampire owner.</p>",
-      "motivesAndTactics": "Dive-bomb, hide, protect leader",
-      "effects": {},
+      "name": "Chauve-souris redoutable",
+      "description": "<p>Une créature à grandes ailes, éternellement dévouée à son maître vampire.</p>",
+      "motivesAndTactics": "attaque en piquée, se cacher, protéger le chef",
       "items": {
         "gx22MpD8fWoi8klZ": {
           "name": "Flying",
-          "description": "<p>While flying, the Bat gains a +3 bonus to their Difficulty.</p>",
-          "actions": {}
+          "description": "<p>While flying, the Bat gains a +3 bonus to their Difficulty.</p>"
         },
         "o69lipskvBwGVhe4": {
           "name": "Screech",
@@ -1238,10 +1177,9 @@
       }
     },
     "Dire Wolf": {
-      "name": "Dire Wolf",
-      "description": "<p>A large wolf with menacing teeth, seldom encountered alone.</p>",
-      "motivesAndTactics": "Defend territory, harry, protect pack, surround, trail",
-      "effects": {},
+      "name": "Loup terrifiant",
+      "description": "<p>AUn grand loup aux dents menaçantes, rarement rencontré seul.</p>",
+      "motivesAndTactics": "Défendre son territoire, harceler, protéger le groupe, encercler, filer",
       "items": {
         "wQXEnMqrl2jo91oy": {
           "name": "Pack tactics",
@@ -1273,9 +1211,8 @@
     },
     "Dryad": {
       "name": "Dryad",
-      "description": "<p>A nature spirit in the form of a humanoid tree.</p>",
-      "motivesAndTactics": "Command, cultivate, drive out, preserve the forest",
-      "effects": {},
+      "description": "<p>Un esprit de la nature ayant la forme d'un arbre humanoïde.</p>",
+      "motivesAndTactics": "Commander, cultivate, drive out, preserve the forest",
       "items": {
         "i9HbArl09dX2BvzY": {
           "name": "Bramble Patch",
@@ -1320,9 +1257,9 @@
       }
     },
     "Electric Eels": {
-      "name": "Electric Eels",
-      "description": "<p>A swarm of eels that encircle and electrocute.</p>",
-      "motivesAndTactics": "Avoid larger predators, shock prey, tear apart",
+      "name": "Anguilles Électriques",
+      "description": "<p>Un essaim d’anguilles qui encerclent et électrocutent.</p>",
+      "motivesAndTactics": "Éviter les prédateurs plus gros, électrifier les proies, déchiqueter",
       "effects": {
         "xoal60Ed3Ih7saBJ": {
           "name": "Horde",
@@ -1332,8 +1269,7 @@
       "items": {
         "1mNlXMyCQNg4P3n3": {
           "name": "Horde (2d4+1)",
-          "description": "<p>When the Eels have marked half or more of their HP, their standard attack deals <strong>2d4+1</strong> physical damage instead.</p>",
-          "actions": {}
+          "description": "<p>When the Eels have marked half or more of their HP, their standard attack deals <strong>2d4+1</strong> physical damage instead.</p>"
         },
         "u5NL1eUJeAkIEpgt": {
           "name": "Paralyzing Shock",
@@ -1345,19 +1281,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Elemental Spark": {
       "name": "Étincelle Élémentaire",
       "description": "<p>Une petite flamme élémentaire flamboyante.</p>",
-      "motivesAndTactics": "Blast, consume, gain mass",
-      "effects": {},
+      "motivesAndTactics": "Projeter, dévorer, grossir",
       "items": {
         "ZwQ2W90hoMe3KFxk": {
           "name": "Minion (9)",
-          "description": "<p>The Elemental is defeated when they take any damage. For every 9 damage a PC deals to the Elemental, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Elemental is defeated when they take any damage. For every 9 damage a PC deals to the Elemental, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "13OraSLq2YjpZqbm": {
           "name": "Group Attack",
@@ -1369,14 +1302,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Elite Soldier": {
-      "name": "Elite Soldier",
-      "description": "<p>An armored squire or experienced commoner looking to advance.</p>",
-      "motivesAndTactics": "Gain glory, keep order, make alliances",
-      "effects": {},
+      "name": "Soldat d'Elite",
+      "description": "<p>Un écuyer en armure ou un roturier aguerri cherchant à s’élever.</p>",
+      "motivesAndTactics": "Gagner la gloire, maintenir l’ordre, forger des alliances",
       "items": {
         "ojiIZHBd0sMLxSUE": {
           "name": "Reinforce",
@@ -1398,24 +1329,20 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Failed Experiment": {
       "name": "Expérience ratée",
       "description": "<p>Une expérience nécromantique ratée, laissant la créature difforme et gauche.</p>",
-      "motivesAndTactics": "Devour, hunt, track",
-      "effects": {},
+      "motivesAndTactics": "Dévorer, chasser, traquer",
       "items": {
         "nCIGFPFOKzyznL0O": {
           "name": "Warped Fortitude",
-          "description": "<p>The Experiment is resistant to physical damage.</p>",
-          "actions": {}
+          "description": "<p>The Experiment is resistant to physical damage.</p>"
         },
         "1fE6xo8yIOmZkGNE": {
           "name": "Overwhelm",
-          "description": "<p>When a target the Experiment attacks has other adversaries within Very Close range, the Experiment deals double damage.</p>",
-          "actions": {}
+          "description": "<p>When a target the Experiment attacks has other adversaries within Very Close range, the Experiment deals double damage.</p>"
         },
         "g0h3Zo6xqgfSlyxi": {
           "name": "Lurching Lunge",
@@ -1438,13 +1365,11 @@
     "Fallen Shock Troop": {
       "name": "Soldats d’Elite Déchus",
       "description": "<p>Une âme maudite liée à la volonté des Déchus.</p>",
-      "motivesAndTactics": "Crush, dominate, earn relief, punish",
-      "effects": {},
+      "motivesAndTactics": "Écraser, dominer, mériter un répit, punir",
       "items": {
         "yvyAJTEyCDsDXgkb": {
           "name": "Minion (12)",
-          "description": "<p>The Shock Troop is defeated when they take any damage. For every 12 damage a PC deals to the Shock Troop, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Shock Troop is defeated when they take any damage. For every 12 damage a PC deals to the Shock Troop, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "eW1Z3TTGlgvbgdCD": {
           "name": "Aura of Doom",
@@ -1466,14 +1391,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Fallen Sorcerer": {
       "name": "Sorcier déchu",
       "description": "<p>Un puissant mage lié par les pactes qu’il a conclus de son vivant.</p>",
-      "motivesAndTactics": "Acquire, dishearten, dominate, torment",
-      "effects": {},
+      "motivesAndTactics": "Acquérir, décourager, dominer, tourmenter",
       "items": {
         "s15sNyb3JYMzBLIU": {
           "name": "Conflagration",
@@ -1497,8 +1420,7 @@
         },
         "C74czwNeWF5vS1DZ": {
           "name": "Slippery",
-          "description": "<p>When the Sorcerer takes damage from an attack, they can teleport up to Far range.</p>",
-          "actions": {}
+          "description": "<p>When the Sorcerer takes damage from an attack, they can teleport up to Far range.</p>"
         },
         "gwSgBhkcekCGvXxz": {
           "name": "Shackles of Guilt",
@@ -1523,15 +1445,13 @@
       }
     },
     "Fallen Warlord: Realm Breaker": {
-      "name": "Fallen Warlord: Realm Breaker",
+      "name": "Seigneur de guerre déchu : Briseur de royaumes",
       "description": "<p><em>A Fallen God, wreathed in rage and resentment, bearing millennia of experience in breaking heroes’ spirits.</em></p>",
-      "motivesAndTactics": "Corrupt, dominate, punish, break the weak",
-      "effects": {},
+      "motivesAndTactics": "Corrompre, dominer, punir, briser les faibles",
       "items": {
         "feb6vTfDsi1yQLpn": {
           "name": "Relentless (2)",
-          "description": "<p>The Realm-Breaker can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Realm-Breaker can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "onaJxgnUtf0ZDyD4": {
           "name": "Firespite Plate Armor",
@@ -1579,8 +1499,7 @@
         },
         "RscRTl8U8u6WcwAB": {
           "name": "I Have Never Known Defeat",
-          "description": "<p>When the Realm-Breaker marks their last HP, replace them with the @UUID[Compendium.daggerheart.adversaries.Actor.RXkZTwBRi4dJ3JE5]{Fallen Warlord: Undefeated Champion} and immediately spotlight them.</p>",
-          "actions": {}
+          "description": "<p>When the Realm-Breaker marks their last HP, replace them with the @UUID[Compendium.daggerheart.adversaries.Actor.RXkZTwBRi4dJ3JE5]{Fallen Warlord: Undefeated Champion} and immediately spotlight them.</p>"
         }
       },
       "experiences": {
@@ -1601,13 +1520,11 @@
     "Fallen Warlord: Undefeated Champion": {
       "name": "Seigneur de Guerre Déchu : Champion Invaincu",
       "description": "<p><em>Celui que seuls les plus redoutés ont une chance de craindre.</em></p>",
-      "motivesAndTactics": "Dispatch merciless death, punish the defi ant, secure victory at any cost",
-      "effects": {},
+      "motivesAndTactics": "Distribuer une mort impitoyable, punir les défiants, assurer la victoire à tout prix",
       "items": {
         "ct5vhSsNP25arggo": {
           "name": "Relentless (3)",
-          "description": "<p>The Undefeated Champion can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Undefeated Champion can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "zypNlBVfuaHVw1M4": {
           "name": "Faltering Armor",
@@ -1655,8 +1572,7 @@
         },
         "ReWtcLE5akrSauI1": {
           "name": "Momentum",
-          "description": "<p>When the Undefeated Champion makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Undefeated Champion makes a successful attack against a PC, you gain a Fear.</p>"
         },
         "tQRotPLi3eokgUdM": {
           "name": "Doombringer",
@@ -1687,13 +1603,11 @@
     "Giant Beastmaster": {
       "name": "Maître des bêtes géant",
       "description": "<p>Un guerrier vêtu de cuir, portant un fouet et un arc gigantesque.</p>",
-      "motivesAndTactics": "Command, make a living, maneuver, pin down, protect companion animals",
-      "effects": {},
+      "motivesAndTactics": "Commander, gagner sa vie, manipuler, immobiliser, protéger les compagnons animaux",
       "items": {
         "oUuUwtHMJidzLN6q": {
           "name": "Two as One",
-          "description": "<p>When the Beastmaster is spotlighted, you can also spotlight a Tier 1 animal adversary currently under their control.</p>",
-          "actions": {}
+          "description": "<p>When the Beastmaster is spotlighted, you can also spotlight a Tier 1 animal adversary currently under their control.</p>"
         },
         "6ZrDjgnWufJohkp1": {
           "name": "Pinning Strike",
@@ -1724,10 +1638,9 @@
       }
     },
     "Giant Brawler": {
-      "name": "Giant Brawler",
-      "description": "<p>An especially muscular giant wielding a warhammer larger than a human.</p>",
-      "motivesAndTactics": "Make a living, overwhelm, slam, topple",
-      "effects": {},
+      "name": "Géant Bagarreur",
+      "description": "<p>Un géant particulièrement musclé, maniant un marteau de guerre plus grand qu’un humain.</p>",
+      "motivesAndTactics": "Gagner sa vie, submerger, écraser, faire tomber",
       "items": {
         "ro8AtBdgklyyuydK": {
           "name": "Battering Ram",
@@ -1751,8 +1664,7 @@
         },
         "B0EniYxyLvjJSqYb": {
           "name": "Momentum",
-          "description": "<p>When the Brawler makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Brawler makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -1765,13 +1677,11 @@
     "Giant Eagle": {
       "name": "Aigle géant",
       "description": "<p>Un rapace gigantesque aux serres couvertes de sang.</p>",
-      "motivesAndTactics": "Hunt prey, stay mobile, strike decisively",
-      "effects": {},
+      "motivesAndTactics": "Chasser sa proie, rester mobile, frapper avec précision",
       "items": {
         "wdNrstuoh4MFShYG": {
           "name": "Flight",
-          "description": "<p>While flying, the Eagle gains a +3 bonus to their Difficulty.</p>",
-          "actions": {}
+          "description": "<p>While flying, the Eagle gains a +3 bonus to their Difficulty.</p>"
         },
         "MabIQE1Kjn60j08J": {
           "name": "Deadly Dive",
@@ -1803,13 +1713,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Giant Mosquitoes": {
       "name": "Moustique géant",
       "description": "<p>Des dizaines de moustiques de la taille d’un poing, formant un essaim protecteur.</p>",
-      "motivesAndTactics": "Fly away, harass, steal blood",
+      "motivesAndTactics": "S'envoler, harceler, voler du sang",
       "effects": {
         "dQgcYTz5vmV25Y6G": {
           "name": "Horde",
@@ -1819,13 +1728,11 @@
       "items": {
         "9RduwBLYcBaiouYk": {
           "name": "Horde (1d4+1)",
-          "description": "<p>When the Mosquitoes have marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>",
-          "actions": {}
+          "description": "<p>When the Mosquitoes have marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>"
         },
         "gxYV6iTMM1S9Vv5v": {
           "name": "Flying",
-          "description": "<p>While flying, the Mosquitoes have a +2 bonus to their Difficulty.</p>",
-          "actions": {}
+          "description": "<p>While flying, the Mosquitoes have a +2 bonus to their Difficulty.</p>"
         },
         "BTlMLjG65KQs0Jk2": {
           "name": "Bloodsucker",
@@ -1848,13 +1755,11 @@
     "Giant Rat": {
       "name": "Rat géant",
       "description": "<p>Un rongeur de taille féline, doué pour le pillage et la survie.</p>",
-      "motivesAndTactics": "Burrow, hunger, scavenge, wear down",
-      "effects": {},
+      "motivesAndTactics": "Creuser, affamé, fouiller, épuiser",
       "items": {
         "v3AcLcWrXy2rtW4Z": {
           "name": "Minion (3)",
-          "description": "<p>The Rat is defeated when they take any damage. For every 3 damage a PC deals to the Rat, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Rat is defeated when they take any damage. For every 3 damage a PC deals to the Rat, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "fsaBlCjTdq1jM23G": {
           "name": "Group Attack",
@@ -1877,13 +1782,11 @@
     "Giant Recruit": {
       "name": "Novice géant",
       "description": "<p>Un géant combattant dans une armure qui n’est pas la sienne.</p>",
-      "motivesAndTactics": "Batter, make a living, overwhelm, terrify",
-      "effects": {},
+      "motivesAndTactics": "Frapper, gagner sa vie, submerger, terrifier",
       "items": {
         "OB05ek8TQpauEjCQ": {
           "name": "Minion (7)",
-          "description": "<p>The Recruit is defeated when they take any damage. For every 7 damage a PC deals to the Recruit, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Recruit is defeated when they take any damage. For every 7 damage a PC deals to the Recruit, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "FMgB28X1LammRInU": {
           "name": "Group Attack",
@@ -1895,14 +1798,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Giant Scorpion": {
-      "name": "Giant Scorpion",
-      "description": "<p>A human-sized insect with tearing claws and a stinging tail.</p>",
-      "motivesAndTactics": "Ambush, feed, grapple, poison",
-      "effects": {},
+      "name": "Scorpion géant",
+      "description": "<p>Un insecte de la taille d’un humain, doté de griffes accérées et d’une queue venimeuse.</p>",
+      "motivesAndTactics": "Embuscade, se nourrir, aggriper, poison",
       "items": {
         "4ct6XEXiTBFQKvXW": {
           "name": "Double Strike",
@@ -1926,8 +1827,7 @@
         },
         "TmDpAY5t3PjhEv9K": {
           "name": "Momentum",
-          "description": "<p>When the Scorpion makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Scorpion makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -1940,8 +1840,7 @@
     "Glass Snake": {
       "name": "Serpent de verre",
       "description": "<p>Un serpent transparent à tête énorme, qui trace un sillage d’éclats de verre à chacun de ses déplacements.</p>",
-      "motivesAndTactics": "Climb, feed, keep distance, scare",
-      "effects": {},
+      "motivesAndTactics": "Grimper, se nourrir, garder ses distances, effrayer",
       "items": {
         "Efa6t9Ow8b1DRyZV": {
           "name": "Armor-Shredding Shards",
@@ -1981,19 +1880,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Gorgon": {
       "name": "Gorgon",
       "description": "<p>Un humanoïde écailleux à tête de serpent, portant un arc doré, furieux que son repos ait été perturbé.</p>",
-      "motivesAndTactics": "Corner, hit-and-run, petrify, seek vengeance",
-      "effects": {},
+      "motivesAndTactics": "Coincer, frapper et fuir, pétrifier, se venger",
       "items": {
         "OqE6hBijxAkn5gIm": {
           "name": "Relentless (2)",
-          "description": "<p>The Gorgon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Gorgon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "NepVGKOo1lHYjA1F": {
           "name": "Sunsear Arrows",
@@ -2027,8 +1923,7 @@
         },
         "IRIaFxFughjXVu0Y": {
           "name": "Momentum",
-          "description": "<p>When the Gorgon makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Gorgon makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -2039,15 +1934,13 @@
       }
     },
     "Greater Earth Elemental": {
-      "name": "Greater Earth Elemental",
-      "description": "<p>A living landslide of boulders and dust, as large as a house.</p>",
-      "motivesAndTactics": "Avalanche, knock over, pummel",
-      "effects": {},
+      "name": "Élémentaie de terre supérieur",
+      "description": "<p>Un éboulement vivant de rochers et de poussière, aussi vaste qu’une maison.</p>",
+      "motivesAndTactics": "Avalanche, renverser, assommer",
       "items": {
         "Lrgpyfc067a2JHCF": {
           "name": "Slow",
-          "description": "<p>When you spotlight the Elemental and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Elemental and they have a token on their stat block, clear the token and they can act.</p>",
-          "actions": {}
+          "description": "<p>When you spotlight the Elemental and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Elemental and they have a token on their stat block, clear the token and they can act.</p>"
         },
         "NnCkXIuATO0s3tSR": {
           "name": "Crushing Blows",
@@ -2061,8 +1954,7 @@
         },
         "PVdHySLhIJ8uDrmg": {
           "name": "Immovable Object",
-          "description": "<p>An attack that would move the Elemental moves them two fewer ranges (for example, Far becomes Very Close). When the Elemental takes physical damage, reduce it by 7.</p>",
-          "actions": {}
+          "description": "<p>An attack that would move the Elemental moves them two fewer ranges (for example, Far becomes Very Close). When the Elemental takes physical damage, reduce it by 7.</p>"
         },
         "q45DiEFlXqcXZ5hv": {
           "name": "Rockslide",
@@ -2076,17 +1968,14 @@
         },
         "ag7t5EW358M0qiSL": {
           "name": "Momentum",
-          "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>"
         }
-      },
-      "experiences": {}
+      }
     },
     "Greater Water Elemental": {
-      "name": "Greater Water Elemental",
-      "description": "<p>A huge living wave that crashes down upon enemies.</p>",
-      "motivesAndTactics": "Deluge, disperse, drown",
-      "effects": {},
+      "name": "Élémentaie de l'Eau supérieur",
+      "description": "<p>Une énorme vague vivante qui s’abat sur ses ennemis.</p>",
+      "motivesAndTactics": "Inonder, disperser, noyer",
       "items": {
         "B8ZrtRCZrwwwWJOE": {
           "name": "Water Jet",
@@ -2118,19 +2007,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Green Ooze": {
       "name": "Slime vert",
       "description": "<p>Une masse mouvante de slime vert translucide.</p>",
-      "motivesAndTactics": "Camouflage, consume and multiply, creep up, envelop",
-      "effects": {},
+      "motivesAndTactics": "Camouflage, dévorer et se multiplier, se faufiler, envelopper",
       "items": {
         "DquXi9yCNsPAFEmK": {
           "name": "Slow",
-          "description": "<p>When you spotlight the Ooze and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Ooze and they have a token on their stat block, clear the token and they can act.</p>",
-          "actions": {}
+          "description": "<p>When you spotlight the Ooze and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Ooze and they have a token on their stat block, clear the token and they can act.</p>"
         },
         "gJWoUSTGwVsJwPmK": {
           "name": "Acidic Form",
@@ -2171,15 +2057,13 @@
       }
     },
     "Hallowed Archer": {
-      "name": "Hallowed Archer",
+      "name": "Archer sacré",
       "description": "<p>Spirit soldiers with sanctified bows.</p>",
-      "motivesAndTactics": "Focus fire, obey, reposition, volley",
-      "effects": {},
+      "motivesAndTactics": "Concentrer les tirs, obéir, se repositionner, salve",
       "items": {
         "FGJTAeL38zTVd4fA": {
           "name": "Punish the Guilty",
-          "description": "<p>The Archer deals double damage to targets marked Guilty by a High Seraph.</p>",
-          "actions": {}
+          "description": "<p>The Archer deals double damage to targets marked Guilty by a High Seraph.</p>"
         },
         "Ye35DuZroQfeFoNw": {
           "name": "Divine Volley",
@@ -2191,19 +2075,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Hallowed Soldier": {
-      "name": "Hallowed Soldier",
-      "description": "<p>Souls of the faithful, lifted up with divine weaponry.</p>",
-      "motivesAndTactics": "Obey, outmaneuver, punish, swarm",
-      "effects": {},
+      "name": "Soldat sacré",
+      "description": "<p>Âmes des dévots, portées et armées par le divin.</p>",
+      "motivesAndTactics": "Obéir, déjouer les plans, punir, déferler",
       "items": {
         "3QmaqgI6imRUvb7M": {
           "name": "Minion (13)",
-          "description": "<p>The Soldier is defeated when they take any damage. For every 13 damage a PC deals to the Soldier, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Soldier is defeated when they take any damage. For every 13 damage a PC deals to the Soldier, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "6CvDtMEazJ35y2AA": {
           "name": "Divine Flight",
@@ -2225,19 +2106,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Harrier": {
-      "name": "Harrier",
+      "name": "Tirailleur",
       "description": "<p>A nimble fighter armed with javelins.</p>",
-      "motivesAndTactics": "Flank, harry, kite, profit",
-      "effects": {},
+      "motivesAndTactics": "Flanquer, harceler, kite, profit",
       "items": {
         "t9Fa5jKLhvjD8Ar2": {
           "name": "Maintain Distance",
-          "description": "<p>After making a standard attack, the Harrier can move anywhere within Far range.</p>",
-          "actions": {}
+          "description": "<p>After making a standard attack, the Harrier can move anywhere within Far range.</p>"
         },
         "v8TMp5ATyAjrmJJM": {
           "name": "Fall Back",
@@ -2257,10 +2135,9 @@
       }
     },
     "Head Guard": {
-      "name": "Head Guard",
-      "description": "<p>A seasoned guard with a mace, a whistle, and a bellowing voice.</p>",
-      "motivesAndTactics": "Arrest, close gates, pin down, seek glory",
-      "effects": {},
+      "name": "Chef de la garde",
+      "description": "<p>Un garde aguerri muni d’une masse, d’un sifflet et d’une voix tonitruante.</p>",
+      "motivesAndTactics": "Arrêter, fermer les portes, immobiliser, chercher la gloire",
       "items": {
         "SsgN2qSYpQLR43Cz": {
           "name": "Rally Guards",
@@ -2274,13 +2151,11 @@
         },
         "YeJ7eJVCKsRxG8mk": {
           "name": "On My Signal",
-          "description": "<p>Countdown (5). When the Head Guard is in the spotlight for the fi rst time, activate the countdown. It ticks down when a PC makes an attack roll. When it triggers, all Archer Guards within Far range make a standard attack with advantage against the nearest target within their range. If any attacks succeed on the same target, combine their damage.</p><p>@Template[type:emanation|range:f]</p>",
-          "actions": {}
+          "description": "<p>Countdown (5). When the Head Guard is in the spotlight for the fi rst time, activate the countdown. It ticks down when a PC makes an attack roll. When it triggers, all Archer Guards within Far range make a standard attack with advantage against the nearest target within their range. If any attacks succeed on the same target, combine their damage.</p><p>@Template[type:emanation|range:f]</p>"
         },
         "sd2OlhLchyoqeKke": {
           "name": "Momentum",
-          "description": "<p>When the Head Guard makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Head Guard makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -2296,9 +2171,8 @@
     },
     "Head Vampire": {
       "name": "Head Vampire",
-      "description": "<p>A captivating undead dressed in aristocratic finery.</p>",
-      "motivesAndTactics": "Create thralls, charm, command, fly, intimidate",
-      "effects": {},
+      "description": "<p>Un mort-vivant envoutant, vêtu de somptueux habits aristocratiques.</p>",
+      "motivesAndTactics": "Créer des esclaves, charmer, commander, voler, intimider",
       "items": {
         "c30Cc5mofs2arb9j": {
           "name": "Terrifying",
@@ -2359,15 +2233,13 @@
       }
     },
     "High Seraph": {
-      "name": "High Seraph",
-      "description": "<p>A divine champion, head of a hallowed host of warriors who enforce their god’s will.</p>",
-      "motivesAndTactics": "Enforce dogma, fl y, pronounce judgment, smite",
-      "effects": {},
+      "name": "Haut Seraphin",
+      "description": "<p>Un champion divin, à la tête d’une horde sacrée de guerriers exécutant la volonté de leur dieu.</p>",
+      "motivesAndTactics": "Enforce dogma, voler, prononcer un jugement, frappe divine",
       "items": {
         "jUu058IZwt4u2goM": {
           "name": "Relentless (3)",
-          "description": "<p>The Seraph can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Seraph can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "2AB3ouMpy2wWnGQm": {
           "name": "Divine Flight",
@@ -2420,13 +2292,11 @@
     "Huge Green Ooze": {
       "name": "Énorme Slime Vert",
       "description": "<p>Une masse d’acide vert translucide, dépassant la taille de la plupart des humains.</p>",
-      "motivesAndTactics": "Camouflage, creep up, envelop, multiply",
-      "effects": {},
+      "motivesAndTactics": "Camouflage, se faufiler, envelopper, se multiplier",
       "items": {
         "k9VopaGHqefLVfUq": {
           "name": "Slow",
-          "description": "<p>When you spotlight the Ooze and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Ooze and they have a token on their stat block, clear the token and they can act.</p>",
-          "actions": {}
+          "description": "<p>When you spotlight the Ooze and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Ooze and they have a token on their stat block, clear the token and they can act.</p>"
         },
         "BQsVuuwFYByKwesR": {
           "name": "Acidic Form",
@@ -2469,18 +2339,15 @@
     "Hydra": {
       "name": "Hydre",
       "description": "<p>Une bête écailleuse, quadrupède, aux multiples têtes au long cou, chacune garnie de crocs menaçants.</p>",
-      "motivesAndTactics": "Devour, regenerate, terrify",
-      "effects": {},
+      "motivesAndTactics": "Dévorer, se régénérer, terrifier",
       "items": {
         "Lg40vTEegQh2He7A": {
           "name": "Many-Headed Menace",
-          "description": "<p>The Hydra begins with three heads and can have up to five. When the Hydra takes Major or greater damage, they lose a head.</p>",
-          "actions": {}
+          "description": "<p>The Hydra begins with three heads and can have up to five. When the Hydra takes Major or greater damage, they lose a head.</p>"
         },
         "nwIjDjpLGfuXNYvA": {
           "name": "Relentless (X)",
-          "description": "<p>The Hydra can be spotlighted X times per GM turn, where X is the Hydra’s number of heads. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Hydra can be spotlighted X times per GM turn, where X is the Hydra’s number of heads. Spend Fear as usual to spotlight them.</p>"
         },
         "b2KflqWoOxHMQf97": {
           "name": "Regeneration",
@@ -2512,19 +2379,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Jagged Knife Bandit": {
       "name": "Bandit au couteau dentelé",
       "description": "<p>Un criminel rusé, vêtu d’une cape, portant l’un des couteaux emblématiques du gang.</p>",
-      "motivesAndTactics": "Escape, profi t, steal, throw smoke",
-      "effects": {},
+      "motivesAndTactics": "Fuir, profit, voler, masquer sa fuite",
       "items": {
         "5VPb3OJDv6Q5150r": {
           "name": "Climber",
-          "description": "<p>The Bandit climbs just as easily as they run.</p>",
-          "actions": {}
+          "description": "<p>The Bandit climbs just as easily as they run.</p>"
         },
         "V7haVmSLm6vTeffc": {
           "name": "From Above",
@@ -2547,8 +2411,7 @@
     "Jagged Knife Hexer": {
       "name": "Ensorceleur au Couteau Dentelé",
       "description": "<p>Un bandit portant un bâton et une cape ornée d’artefacts magiques, utilisant des malédictions pour tourmenter ses ennemis.</p>",
-      "motivesAndTactics": "Command, hex, profit",
-      "effects": {},
+      "motivesAndTactics": "Commander, jeter un sort, profit",
       "items": {
         "Bl8L0RCGOgVUzuXo": {
           "name": "Curse",
@@ -2580,13 +2443,11 @@
     "Jagged Knife Kneebreaker": {
       "name": "Briseur de genoux au couteau dentelé",
       "description": "<p>Un brute imposante, brandissant une lourde massue.</p>",
-      "motivesAndTactics": "Grapple, intimidate, profit, steal",
-      "effects": {},
+      "motivesAndTactics": "Aggriper, intimider, profit, voler",
       "items": {
         "vipYd2zMFs0i4Ock": {
           "name": "I've Got 'Em",
-          "description": "<p>Creatures <em>Restrained</em> by the Kneebreaker take double damage from attacks by other adversaries.</p>",
-          "actions": {}
+          "description": "<p>Creatures <em>Restrained</em> by the Kneebreaker take double damage from attacks by other adversaries.</p>"
         },
         "Sa4Nt0eoDjirBKGf": {
           "name": "Hold Them Down",
@@ -2613,13 +2474,11 @@
     "Jagged Knife Lackey": {
       "name": "Sbire au couteau dentelé",
       "description": "<p>Un voleur vêtu simplement, armé de petits poignards, désireux de faire ses preuves.</p>",
-      "motivesAndTactics": "Escape, profit, throw smoke",
-      "effects": {},
+      "motivesAndTactics": "Fuir, profit, masquer sa fuite",
       "items": {
         "hfP30YIlYDW9wkHe": {
           "name": "Minion (3)",
-          "description": "<p>The Lackey is defeated when they take any damage. For every 3 damage a PC deals to the Lackey, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Lackey is defeated when they take any damage. For every 3 damage a PC deals to the Lackey, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "1k5TmQIAunM7Bv32": {
           "name": "Group Attack",
@@ -2640,10 +2499,9 @@
       }
     },
     "Jagged Knife Lieutenant": {
-      "name": "Jagged Knife Lieutenant",
-      "description": "<p>A seasoned bandit in quality leathers with a strong voice and cunning eyes.</p>",
-      "motivesAndTactics": "Bully, command, profit, reinforce",
-      "effects": {},
+      "name": "Lieutenant au couteau dentelé",
+      "description": "<p>Un bandit expérimenté vêtu de cuirs de qualité, doté d’une voix puissante et d’un regard rusé.</p>",
+      "motivesAndTactics": "Intimider, commander, profit, renforcer",
       "items": {
         "LIAbel7pMzAHpgF3": {
           "name": "Tactician",
@@ -2657,8 +2515,7 @@
         },
         "Mo91w4ccffcmBPt5": {
           "name": "More Where That Came From",
-          "description": "<p>Summon three Jagged Knife Lackeys, who appear at Far range.</p>",
-          "actions": {}
+          "description": "<p>Summon three Jagged Knife Lackeys, who appear at Far range.</p>"
         },
         "qe94UdLZb0p3Gvxj": {
           "name": "Coup de Grace",
@@ -2672,8 +2529,7 @@
         },
         "uelnRgGStjJ27VtO": {
           "name": "Momentum",
-          "description": "<p>When the Lieutenant makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Lieutenant makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -2683,10 +2539,9 @@
       }
     },
     "Jagged Knife Shadow": {
-      "name": "Jagged Knife Shadow",
-      "description": "<p>A nimble scoundrel bearing a wicked knife and utilizing shadow magic to isolate targets.</p>",
-      "motivesAndTactics": "Ambush, conceal, divide, profit",
-      "effects": {},
+      "name": "Ombre au couteau dentelé",
+      "description": "<p>Un vaurien agile, armé d’un couteau cruel et usant de magie des ombres pour isoler ses cibles.</p>",
+      "motivesAndTactics": "Embuscade, dissimuler, diviser, profit",
       "items": {
         "dhycdSd4NYdPOYbP": {
           "name": "Backstab",
@@ -2719,8 +2574,7 @@
     "Jagged Knife Sniper": {
       "name": "Tireur au couteau dentelé",
       "description": "<p>Un bandit élancé attaquant à couvert avec un arc court.</p>",
-      "motivesAndTactics": "Ambush, hide, profi t, reposition",
-      "effects": {},
+      "motivesAndTactics": "Embuscade, dissimulation, profit, repositionnement",
       "items": {
         "adPXzpvLREjN3len": {
           "name": "Unseen Strike",
@@ -2742,13 +2596,11 @@
     "Juvenile Flickerfly": {
       "name": "Jeune Papillon étincelant",
       "description": "<p>Un insecte de la taille d'un cheval aux ailes et aux écailles scintillantes, se mouvant plus vite que l’œil ne peut suivre.</p>",
-      "motivesAndTactics": "Collect shiny things, hunt, swoop",
-      "effects": {},
+      "motivesAndTactics": "Ramasser des objets brillants, chasser, fondre sur les proies",
       "items": {
         "6SnqNCeSEY7Q2tSI": {
           "name": "Relentless (3)",
-          "description": "<p>The Flickerfly can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Flickerfly can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "PHHEvM6IDFFZ8LSl": {
           "name": "Peerless Accuracy",
@@ -2780,24 +2632,20 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Knight of the Realm": {
       "name": "Chevalier de la Couronne",
       "description": "<p>Un guerrier décoré portant une armure lourde et monté sur un puissant destrier.</p>",
-      "motivesAndTactics": "Run down, seek glory, show dominance",
-      "effects": {},
+      "motivesAndTactics": "Poursuivre, chercher la gloire, montrer sa domination",
       "items": {
         "5ag5tOemPJToOoUq": {
           "name": "Chevalier",
-          "description": "<p>While the Knight is on a mount, they gain a +2 bonus to their Difficulty. When they take Severe damage, they’re knocked from their mount and lose this benefit until they’re next spotlighted.</p>",
-          "actions": {}
+          "description": "<p>While the Knight is on a mount, they gain a +2 bonus to their Difficulty. When they take Severe damage, they’re knocked from their mount and lose this benefit until they’re next spotlighted.</p>"
         },
         "ErWO4lqni81aRo7k": {
           "name": "Heavily Armored",
-          "description": "<p> When the Knight takes physical damage, reduce it by 3.</p>",
-          "actions": {}
+          "description": "<p> When the Knight takes physical damage, reduce it by 3.</p>"
         },
         "djKDZawLnGF1zkbY": {
           "name": "Cavalry Charge",
@@ -2838,18 +2686,15 @@
     "Kraken": {
       "name": "Kraken",
       "description": "<p>Une bête légendaire des mers, plus grande que le plus imposant des galions, aux tentacules couverts de ventouses et à la gueule terrifiante.</p>",
-      "motivesAndTactics": "Consume, crush, drown, grapple",
-      "effects": {},
+      "motivesAndTactics": "Dévorer, broyer, noyer, agripper",
       "items": {
         "1YxbPc8C0X64w1JN": {
           "name": "Relentless (3)",
-          "description": "<p>The Kraken can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Kraken can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "z01hq9CKFTupyRwT": {
           "name": "Many Tentacles",
-          "description": "<p>While the Kraken has 7 or fewer marked HP, they can make their standard attack against two targets within range.</p>",
-          "actions": {}
+          "description": "<p>While the Kraken has 7 or fewer marked HP, they can make their standard attack against two targets within range.</p>"
         },
         "vz2BWhispgR7mSWF": {
           "name": "Grapple and Drown",
@@ -2873,8 +2718,7 @@
         },
         "m4aybzb8tXWHelDU": {
           "name": "Momentum",
-          "description": "<p> When the Kraken makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p> When the Kraken makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -2885,10 +2729,9 @@
       }
     },
     "Masked Thief": {
-      "name": "Masked Thief",
-      "description": "<p>A cunning thief with acrobatic skill and a flair for the dramatic.</p>",
-      "motivesAndTactics": "Evade, hide, pilfer, profit",
-      "effects": {},
+      "name": "Voleur masqué",
+      "description": "<p>Un voleur rusé, doté d’une agilité acrobatique et d’un goût prononcé pour le dramatique.</p>",
+      "motivesAndTactics": "S'évader, se cacher, dérober, profit",
       "items": {
         "Cgk36WXthA9LwOYb": {
           "name": "Quick Hands",
@@ -2919,15 +2762,13 @@
       }
     },
     "Master Assassin": {
-      "name": "Master Assassin",
-      "description": "<p>A seasoned killer with a threatening voice and a deadly blade.</p>",
-      "motivesAndTactics": "Ambush, get out alive, kill, prepare for all scenarios",
-      "effects": {},
+      "name": "Maitre Assassin",
+      "description": "<p>Un tueur aguerri à la voix menaçante et à la lame mortelle.</p>",
+      "motivesAndTactics": "Embuscade, s'en sortir vivant, tuer, se préparer à tous les scénarios",
       "items": {
         "Pb3qWLBJmpOmoKq0": {
           "name": "Won't See it Coming",
-          "description": "<p> The Assassin deals direct damage while they’re <em>Hidden</em>.</p>",
-          "actions": {}
+          "description": "<p> The Assassin deals direct damage while they’re <em>Hidden</em>.</p>"
         },
         "za6Qr0CjI9Kb4I0U": {
           "name": "Strike as One",
@@ -2951,8 +2792,7 @@
         },
         "PcNgHScmTd9l3exN": {
           "name": "Momentum",
-          "description": "<p> When the Assassin makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p> When the Assassin makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -2969,13 +2809,11 @@
     "Merchant": {
       "name": "Marchand",
       "description": "<p>Un marchand raffiné, toujours à l’affût du profit.</p>",
-      "motivesAndTactics": "Buy low and sell high, create demand, inflate prices, seek profit",
-      "effects": {},
+      "motivesAndTactics": "Acheter bas et vendre haut, créer de la demande, gonfler les prix, chercher le profit",
       "items": {
         "3Fwj28UxUcdMifoi": {
           "name": "Preferential Treatment",
-          "description": "<p>A PC who succeeds on a Presence Roll against the Merchant gains a discount on purchases. A PC who fails on a Presence Roll against the Merchant must pay more and has disadvantage on future Presence Rolls against the Merchant.</p>",
-          "actions": {}
+          "description": "<p>A PC who succeeds on a Presence Roll against the Merchant gains a discount on purchases. A PC who fails on a Presence Roll against the Merchant must pay more and has disadvantage on future Presence Rolls against the Merchant.</p>"
         },
         "Ksdgov6mYg7Og2ys": {
           "name": "The Runaround",
@@ -2996,10 +2834,9 @@
       }
     },
     "Merchant Baron": {
-      "name": "Merchant Baron",
-      "description": "<p>An accomplished merchant with a large operation under their command.</p>",
-      "motivesAndTactics": "Abuse power, gather resources, mobilize minions",
-      "effects": {},
+      "name": "Baron marchand",
+      "description": "<p>Un marchand accompli à la tête d’une importante organisation.</p>",
+      "motivesAndTactics": "Abuser de son pouvoir, rassembler des ressources, mobiliser ses sbires",
       "items": {
         "7dxToUpxOyISXXde": {
           "name": "Everyone Has a Price",
@@ -3034,15 +2871,13 @@
       }
     },
     "Minor Chaos Elemental": {
-      "name": "Minor Chaos Elemental",
-      "description": "<p>A coruscating mass of uncontrollable magic.</p>",
-      "motivesAndTactics": "Confound, destabilize, transmogrify",
-      "effects": {},
+      "name": "Élémentaire du Chaos mineur",
+      "description": "<p>Une masse étincelante de magie incontrôlable.</p>",
+      "motivesAndTactics": "Anéantir, déstabiliser, se métamorphoser",
       "items": {
         "4Rw5KC5klRseiLvn": {
           "name": "Arcane Form",
-          "description": "<p>The Elemental is resistant to magic damage.</p>",
-          "actions": {}
+          "description": "<p>The Elemental is resistant to magic damage.</p>"
         },
         "oAxhAawgcK7DAdpa": {
           "name": "Sickening Flux",
@@ -3066,27 +2901,22 @@
         },
         "dnVB2DxbpYtwt0S0": {
           "name": "Magical Reflection",
-          "description": "<p>When the Elemental takes damage from an attack within Close range, deal an amount of damage to the attacker equal to half the damage they dealt.</p>",
-          "actions": {}
+          "description": "<p>When the Elemental takes damage from an attack within Close range, deal an amount of damage to the attacker equal to half the damage they dealt.</p>"
         },
         "JqRfb0IZ3aJrVazI": {
           "name": "Momentum",
-          "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>"
         }
-      },
-      "experiences": {}
+      }
     },
     "Minor Demon": {
       "name": "Démon mineur",
       "description": "<p>Une créature d’un rouge profond, issue des Cercles Inférieurs, dévorée par la colère envers tous les mortels.</p>",
-      "motivesAndTactics": "Act erratically, corral targets, relish pain, torment",
-      "effects": {},
+      "motivesAndTactics": "Comportement erratique, regrouper les cibles, se délecter de la douleur, tourmenter",
       "items": {
         "4xoydX3YwsLujuaI": {
           "name": "Relentless (2)",
-          "description": "<p>The Demon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Demon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "kD9kO92V7t3IqZu8": {
           "name": "All Must fall",
@@ -3120,22 +2950,18 @@
         },
         "w400aHTlADxDihpt": {
           "name": "Momentum",
-          "description": "<p>When the Demon makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Demon makes a successful attack against a PC, you gain a Fear.</p>"
         }
-      },
-      "experiences": {}
+      }
     },
     "Minor Fire Elemental": {
       "name": "Élementaire de feu mineur",
       "description": "<p>Une flamme vivante de la taille d’un grand feu de joie.</p>",
-      "motivesAndTactics": "Encircle enemies, grow in size, intimidate, start fires",
-      "effects": {},
+      "motivesAndTactics": "Encercler les ennemis, grandir, intimider, provoquer des incendies",
       "items": {
         "c1jcZZD616J5Y4Mb": {
           "name": "Relentless (2)",
-          "description": "<p>The Elemental can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Elemental can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "7AXE86WNd68OySkD": {
           "name": "Scorched Earth",
@@ -3173,22 +2999,18 @@
         },
         "kssnXljBaV31iX58": {
           "name": "Momentum",
-          "description": "<p> When the Elemental makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p> When the Elemental makes a successful attack against a PC, you gain a Fear.</p>"
         }
-      },
-      "experiences": {}
+      }
     },
     "Minor Treant": {
-      "name": "Jeune treant",
+      "name": "Jeune Tréant",
       "description": "<p>Un jeune arbre ambulant se dressant pour défendre sa forêt.</p>",
-      "motivesAndTactics": "Crush, overwhelm, protect",
-      "effects": {},
+      "motivesAndTactics": "Écraser, submerger, protéger",
       "items": {
         "gOgqATDRzPP7Jzbh": {
           "name": "Minion (5)",
-          "description": "<p>The Treant is defeated when they take any damage. For every 5 damage a PC deals to the Treant, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Treant is defeated when they take any damage. For every 5 damage a PC deals to the Treant, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "K08WlZwGqzEo4idT": {
           "name": "Group Attack",
@@ -3200,14 +3022,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Minotaur Wrecker": {
-      "name": "Minotaur Wrecker",
-      "description": "<p>A massive bull-headed firbolg with a quick temper.</p>",
-      "motivesAndTactics": "Consume, gore, navigate, overpower, pursue",
-      "effects": {},
+      "name": "Broyeur Minotaure",
+      "description": "<p>Un firbolg massif à tête de taureau, au tempérament vif.</p>",
+      "motivesAndTactics": "Dévorer, encorner, naviguer, maitriser, poursuivre",
       "items": {
         "RxTetAI1hmmxzJTg": {
           "name": "Ramp Up",
@@ -3243,19 +3063,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Monarch": {
-      "name": "Monarch",
+      "name": "Monarque",
       "description": "<p>The sovereign ruler of a nation, wreathed in the privilege of tradition and wielding unmatched power in their domain.</p>",
-      "motivesAndTactics": "Control vassals, destroy rivals, forge a legacy",
-      "effects": {},
+      "motivesAndTactics": "Controler ses vassaux, destruire ses rivaux, Façonner sa postérité",
       "items": {
         "iYHCYTJzZbw5f0pF": {
           "name": "Execute Them",
-          "description": "<p><strong>Spend a Fear</strong> per PC in the party to have the group condemned for crimes real or imagined. A PC who succeeds on a Presence Roll can demand trial by combat or another special form of trial.</p>",
-          "actions": {}
+          "description": "<p><strong>Spend a Fear</strong> per PC in the party to have the group condemned for crimes real or imagined. A PC who succeeds on a Presence Roll can demand trial by combat or another special form of trial.</p>"
         },
         "9K7C1PR4Q6QrUjjb": {
           "name": "Crownsguard",
@@ -3290,10 +3107,9 @@
       }
     },
     "Mortal Hunter": {
-      "name": "Mortal Hunter",
-      "description": "<p>An undead figure wearing a heavy leather coat, with searching eyes and a casually cruel demeanor.</p>",
-      "motivesAndTactics": "Devour, hunt, track",
-      "effects": {},
+      "name": "Chasseur mortel",
+      "description": "<p>Une silhouette mort-vivante vêtue d’un lourd manteau de cuir, aux yeux scrutateurs et à l’allure cruellement désinvolte.</p>",
+      "motivesAndTactics": "Dévorer, chasser, traquer",
       "items": {
         "cID8rYBYealYs7mO": {
           "name": "Terrifying",
@@ -3348,17 +3164,13 @@
       }
     },
     "Oak Treant": {
-      "name": "Oak Treant",
-      "description": "<p>A sturdy animate old-growth tree.</p>",
-      "effects": {},
-      "items": {},
-      "experiences": {}
+      "name": "Tréant Chène",
+      "description": "<p>Un arbre anilé, ancien et robuste.</p>"
     },
     "Oracle of Doom": {
-      "name": "Oracle of Doom",
+      "name": "Oracle de la Mort",
       "description": "<p>A towering immortal and incarnation of fate, cursed to only see bad outcomes.</p>",
-      "motivesAndTactics": "Change environment, condemn, dishearten, toss aside",
-      "effects": {},
+      "motivesAndTactics": "Changer l'environment, condamner, décourager, abandonner",
       "items": {
         "mKSk2GBYLoATQlVT": {
           "name": "Terrifying",
@@ -3402,8 +3214,7 @@
         },
         "IPoWZmSQ2kgWek5T": {
           "name": "Ominous Knowledge",
-          "description": "<p>When the Oracle sees a mortal creature, they instantly know one of their personal nightmares.</p>",
-          "actions": {}
+          "description": "<p>When the Oracle sees a mortal creature, they instantly know one of their personal nightmares.</p>"
         },
         "kuxTMjy8lOmNSa8e": {
           "name": "Vengeful Fate",
@@ -3426,13 +3237,11 @@
     "Outer Realms Abomination": {
       "name": "Abomination des Royaumes Extérieurs",
       "description": "<p>Une parodie chaotique de la vie, toujours changeante.</p>",
-      "motivesAndTactics": "Demolish, devour, undermine",
-      "effects": {},
+      "motivesAndTactics": "Demolir, dévorer, saper",
       "items": {
         "yGeHxe8Loe21QSgH": {
           "name": "Chaotic Form",
-          "description": "<p>When the Abomination attacks, roll <strong>2d4</strong> and use the result as their attack modifi er.</p>",
-          "actions": {}
+          "description": "<p>When the Abomination attacks, roll <strong>2d4</strong> and use the result as their attack modifi er.</p>"
         },
         "CoWjh12FkhDGYIie": {
           "name": "Disorienting Presence",
@@ -3464,14 +3273,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Outer Realms Corrupter": {
-      "name": "Outer Realms Corrupter",
-      "description": "<p>A shifting, formless mass seemingly made of chromatic light.</p>",
-      "motivesAndTactics": "Confuse, distract, overwhelm",
-      "effects": {},
+      "name": "Corrupteur des Royaumes Extérieurs",
+      "description": "<p>Une masse changeante et informe, semblant faite de lumière chromatique.</p>",
+      "motivesAndTactics": "Confuse, distraire, submerger",
       "items": {
         "Z4R768thOzKWzqOo": {
           "name": "Will-Shattering Touch",
@@ -3493,19 +3300,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Outer Realms Thrall": {
-      "name": "Outer Realms Thrall",
-      "description": "<p>A vaguely humanoid form stripped of memory and identity.</p>",
-      "motivesAndTactics": "Destroy, disgust, disorient, intimidate",
-      "effects": {},
+      "name": "Esclave des Royaumes Extérieurs",
+      "description": "<p>Une forme vaguement humanoïde dépouillée de mémoire et d’identité.</p>",
+      "motivesAndTactics": "Détruire, dégouter, désorienter, intimider",
       "items": {
         "1jaA64hZ2OMdSPYK": {
           "name": "Minion (13)",
-          "description": "<p>The Thrall is defeated when they take any damage. For every 13 damage a PC deals to the Thrall, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Thrall is defeated when they take any damage. For every 13 damage a PC deals to the Thrall, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "7DWNmxZvp1Fm3aq3": {
           "name": "Group Attack",
@@ -3517,24 +3321,20 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Patchwork Zombie Hulk": {
       "name": "Zombie géant en morceaux",
       "description": "<p>Une masse titanesque de corps animés, avec des bras de la taille d’un torse et des poings gigantesques.</p>",
-      "motivesAndTactics": "Absorb corpses, flail, hunger, terrify",
-      "effects": {},
+      "motivesAndTactics": "Absorber des cadavres, frapper de manière désordonnée, affamé, terrifier",
       "items": {
         "rEJ1kAfhHQZWhrZj": {
           "name": "Destructible",
-          "description": "<p>When the Zombie takes Major or greater damage, they mark an additional HP.</p>",
-          "actions": {}
+          "description": "<p>When the Zombie takes Major or greater damage, they mark an additional HP.</p>"
         },
         "0fn7rVLwBnyCyvTA": {
           "name": "Flailing Limbs",
-          "description": "<p>When the Zombie makes a standard attack, they can attack all targets within Very Close range.</p><p>@Template[type:emanation|range:vc]</p>",
-          "actions": {}
+          "description": "<p>When the Zombie makes a standard attack, they can attack all targets within Very Close range.</p><p>@Template[type:emanation|range:vc]</p>"
         },
         "gw1Z2VazlRXYCiCK": {
           "name": "Another for the Pile",
@@ -3569,8 +3369,7 @@
     "Perfected Zombie": {
       "name": "Zombie Perfectionné",
       "description": "<p>Un zombie gigantesque et musclé, doté d’une force et d’une habileté infusées par la magie.</p>",
-      "motivesAndTactics": "Consume, hound, maim, terrify",
-      "effects": {},
+      "motivesAndTactics": "Dévorer, traquer, mutiler, terrifier",
       "items": {
         "xyz5d7QISdB5X5ey": {
           "name": "Terrifying",
@@ -3584,8 +3383,7 @@
         },
         "0viJMAsPBNLq2azj": {
           "name": "Fearsome Presence",
-          "description": "<p>PCs can’t spend Hope to use features against the Zombie.</p>",
-          "actions": {}
+          "description": "<p>PCs can’t spend Hope to use features against the Zombie.</p>"
         },
         "CKy2r6FguyTSO9Fm": {
           "name": "Perfect Strike",
@@ -3607,19 +3405,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Petty Noble": {
-      "name": "Petty Noble",
+      "name": "Noble mineur",
       "description": "<p>A richly dressed and adorned aristocrat brimming with hubris.</p>",
-      "motivesAndTactics": "Abuse power, gather resources, mobilize minions",
-      "effects": {},
+      "motivesAndTactics": "Abuser de son pouvoir, rassembler des ressources, mobiliser ses sbires",
       "items": {
         "Jbq36nElH6RDacLU": {
           "name": "My Land, My Rules",
-          "description": "<p> All social actions made against the Noble on their land have disadvantage.</p>",
-          "actions": {}
+          "description": "<p> All social actions made against the Noble on their land have disadvantage.</p>"
         },
         "ebdAPBso5ROmdFNO": {
           "name": "Guards, Seize Them!",
@@ -3652,8 +3447,7 @@
     "Pirate Captain": {
       "name": "Capitaine Pirate",
       "description": "<p>Un pirate charismatique arborant un chapeau imposant, avide de pillages et de razzias.</p>",
-      "motivesAndTactics": "Command, make ’em walk the plank, plunder, raid",
-      "effects": {},
+      "motivesAndTactics": "Commander, make ’em walk the plank, piller, raid",
       "items": {
         "PsMA3x6giL8tixbf": {
           "name": "Swashbuckler",
@@ -3687,8 +3481,7 @@
         },
         "V4EcsqMd70BTrDNu": {
           "name": "Momentum",
-          "description": "<p>When the Captain makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Captain makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -3705,7 +3498,7 @@
     "Pirate Raiders": {
       "name": "Pirates maraudeurs",
       "description": "<p>Des forbans des mers avançant en meute destructrice.</p>",
-      "motivesAndTactics": "Gang up, plunder, raid",
+      "motivesAndTactics": "Se regrouper, piller, raid",
       "effects": {
         "OU05YZwFQffawtna": {
           "name": "Horde",
@@ -3715,8 +3508,7 @@
       "items": {
         "Q7DRbWjHl64CNwag": {
           "name": "Horde (1d4+1)",
-          "description": "<p>When the Raiders have marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>",
-          "actions": {}
+          "description": "<p>When the Raiders have marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>"
         },
         "N401rF937fLXMuMA": {
           "name": "Swashbuckler",
@@ -3737,10 +3529,9 @@
       }
     },
     "Pirate Tough": {
-      "name": "Pirate Tough",
-      "description": "<p>A thickly muscled and tattooed pirate with melon-sized fists.</p>",
-      "motivesAndTactics": "Plunder, raid, smash, terrorize",
-      "effects": {},
+      "name": "Dur à cuire Pirate",
+      "description": "<p>Un pirate aux muscles noueux et tatoués, doté de poings gros comme des melons.</p>",
+      "motivesAndTactics": "Piller, raid, fracasser, terroriser",
       "items": {
         "Zz5ITZOmPdtoLaUH": {
           "name": "Swashbuckler",
@@ -3773,13 +3564,11 @@
     "Red Ooze": {
       "name": "Slime rouge",
       "description": "<p>Un monticule mouvant de slime rouge translucide en flammes.</p>",
-      "motivesAndTactics": "Camouflage, consume and multiply, ignite, start fires",
-      "effects": {},
+      "motivesAndTactics": "Camouflage, dévorer et se multiplier, enflammer, déclencher des incendies",
       "items": {
         "QGQTLWXIMMLUvm7c": {
           "name": "Creeping Fire",
-          "description": "<p>The Ooze can only move within Very Close range as their normal movement. They light any flammable object they touch on fi re.</p>",
-          "actions": {}
+          "description": "<p>The Ooze can only move within Very Close range as their normal movement. They light any flammable object they touch on fi re.</p>"
         },
         "JU9uVwZSM0ItnZRq": {
           "name": "Ignite",
@@ -3814,15 +3603,13 @@
       }
     },
     "Rotted Zombie": {
-      "name": "Rotted Zombie",
-      "description": "<p>A decaying corpse ambling toward their prey.</p>",
-      "motivesAndTactics": "Eat flesh, hunger, maul, surround",
-      "effects": {},
+      "name": "Zombie pourri",
+      "description": "<p>Un cadavre en décomposition avançant vers sa proie.</p>",
+      "motivesAndTactics": "Manger de la chair, affamé, mutiler, encercler",
       "items": {
         "cwV1kNkNrrrHWEwX": {
           "name": "Minion (3)",
-          "description": "<p>The Zombie is defeated when they take any damage. For every 3 damage a PC deals to the Zombie, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Zombie is defeated when they take any damage. For every 3 damage a PC deals to the Zombie, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "R9vrwFNl5BD1YXJo": {
           "name": "Group Attack",
@@ -3834,14 +3621,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Royal Advisor": {
       "name": "Conseiller royal",
       "description": "<p>Un courtisan de haut rang bénéficiant de l’attention de la noblesse locale.</p>",
-      "motivesAndTactics": "Curry favor, manufacture evidence, scheme",
-      "effects": {},
+      "motivesAndTactics": "Chercher à se faire bien voir, falsifier des preuves, stratagème",
       "items": {
         "XFpF0FfTdqCjbHHF": {
           "name": "Devastating Retort",
@@ -3886,10 +3671,9 @@
       }
     },
     "Secret-Keeper": {
-      "name": "Secret-Keeper",
-      "description": "<p>A clandestine leader with a direct channel to the Fallen Gods.</p>",
-      "motivesAndTactics": "Amass great power, plot, take command",
-      "effects": {},
+      "name": "Gardien des secrets",
+      "description": "<p>Un dirigeant clandestin disposant d’un lien direct avec les Dieux Déchus.</p>",
+      "motivesAndTactics": "Amasser beaucoup de pouvoir, comploter, prendre les commandes",
       "items": {
         "WLnguxRo9egh2hfX": {
           "name": "Seize Your Moment",
@@ -3948,15 +3732,13 @@
       }
     },
     "Sellsword": {
-      "name": "Sellsword",
-      "description": "<p>An armed mercenary testing their luck.</p>",
-      "motivesAndTactics": "Charge, lacerate, overwhelm, profit",
-      "effects": {},
+      "name": "Mercenaire",
+      "description": "<p>Un mercenaire armé tentant sa chance.</p>",
+      "motivesAndTactics": "Charger, lacérer, submerger, profit",
       "items": {
         "nLlbuGTKAvsFRnUB": {
           "name": "Minion (4)",
-          "description": "<p>The Sellsword is defeated when they take any damage. For every 4 damage a PC deals to the Sellsword, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Sellsword is defeated when they take any damage. For every 4 damage a PC deals to the Sellsword, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "CQZQiEiRH70Br5Ge": {
           "name": "Group Attack",
@@ -3968,19 +3750,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Shambling Zombie": {
       "name": "Zombie titubant",
       "description": "<p>Un cadavre animé, titubant, poussé uniquement par la faim.</p>",
-      "motivesAndTactics": "Devour, hungry, mob enemy, shred flesh",
-      "effects": {},
+      "motivesAndTactics": "Dévorer, affamé, submerger l’ennemi, lacérer la chair",
       "items": {
         "IpUWqXjwP2Lp5Zhs": {
           "name": "Too Many to Handle",
-          "description": "<p>When the Zombie is within Melee range of a creature and at least one other Zombie is within Close range, all attacks against that creature have advantage.</p>",
-          "actions": {}
+          "description": "<p>When the Zombie is within Melee range of a creature and at least one other Zombie is within Close range, all attacks against that creature have advantage.</p>"
         },
         "iiOjamlZIuhpDC8W": {
           "name": "Horrifying",
@@ -3992,14 +3771,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Shark": {
-      "name": "Shark",
-      "description": "<p>A large aquatic predator, always on the move.</p>",
-      "motivesAndTactics": "Find the blood, isolate prey, target the weak",
-      "effects": {},
+      "name": "Requin",
+      "description": "<p>Un grand prédateur marin, toujours en mouvement.</p>",
+      "motivesAndTactics": "Trouver du sang, isoler ses proies, cibler le plus faible",
       "items": {
         "w46d3D2gXUIJh2GH": {
           "name": "Terrifying",
@@ -4031,14 +3808,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Siren": {
       "name": "Sirène",
       "description": "<p>Un être mi-humain, mi‑poisson, aux écailles scintillantes et à la voix irrésistible.</p>",
-      "motivesAndTactics": "Consume, lure prey, subdue with song",
-      "effects": {},
+      "motivesAndTactics": "Dévorer, attirer les proies, subjuguer par le chant",
       "items": {
         "Zc3PFPTgKRX03Fx6": {
           "name": "Captive Audience",
@@ -4071,13 +3846,11 @@
     "Skeleton Archer": {
       "name": "Archer Squelette",
       "description": "<p>Un squelette fragile, équipé d’un arc court et de flèches.</p>",
-      "motivesAndTactics": "Perforate distracted targets, play dead, steal skin",
-      "effects": {},
+      "motivesAndTactics": "Perforer les cibles distraites, faire le mort, voleur de peau",
       "items": {
         "6mL2FQ9pQdfoDNzG": {
           "name": "Opportunist",
-          "description": "<p>When two or more adversaries are within Very Close range of a creature, all damage the Archer deals to that creature is doubled.</p>",
-          "actions": {}
+          "description": "<p>When two or more adversaries are within Very Close range of a creature, all damage the Archer deals to that creature is doubled.</p>"
         },
         "4w20xpEo6L1fgro3": {
           "name": "Deadly Shot",
@@ -4089,19 +3862,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Skeleton Dredge": {
       "name": "Squelette Fouilleur",
       "description": "<p>Un tas d’os qui s’entrechoquent.</p>",
-      "motivesAndTactics": "Fall apart, overwhelm, play dead, steal skin",
-      "effects": {},
+      "motivesAndTactics": "Se désagréger, submerger, faire le mort, voleur de peau",
       "items": {
         "g9GQ9cMPNETxKXOz": {
           "name": "Minion (4)",
-          "description": "<p>The Dredge is defeated when they take any damage. For every 4 damage a PC deals to the Dredge, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Dredge is defeated when they take any damage. For every 4 damage a PC deals to the Dredge, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "wl9KKEpVWDBu62hU": {
           "name": "Group Attack",
@@ -4113,14 +3883,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Skeleton Knight": {
       "name": "Chevalier squelette",
       "description": "<p>Un grand squelette en armure avec une énorme épée.</p>",
-      "motivesAndTactics": "Cut down the living, steal skin, wreak havoc",
-      "effects": {},
+      "motivesAndTactics": "Abattre les vivants, voleur de peau, semer le chaos",
       "items": {
         "OZKEz4eK9h7zCbuf": {
           "name": "Terrifying",
@@ -4152,19 +3920,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Skeleton Warrior": {
       "name": "Guerrier squelette",
       "description": "<p>Un squelette couvert de terre, armé d’une lame rouillée.</p>",
-      "motivesAndTactics": "Feign death, gang up, steal skin",
-      "effects": {},
+      "motivesAndTactics": "Feindre la mort, se regrouper, voleur de peau",
       "items": {
         "ouvJweENF1kLYcOT": {
           "name": "Only Bones",
-          "description": "<p>The Warrior is resistant to physical damage.</p>",
-          "actions": {}
+          "description": "<p>The Warrior is resistant to physical damage.</p>"
         },
         "hYl31ThCmZdc0MFa": {
           "name": "Won't Stay Dead",
@@ -4176,14 +3941,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Spectral Archer": {
       "name": "Archer Spectral",
       "description": "<p>Un guerrier fantomatique avec un arc éthéré, figé tant que sa proie est à sa merci.</p>",
-      "motivesAndTactics": "Move through solid objects, stay out of the fray, rehash old battles",
-      "effects": {},
+      "motivesAndTactics": "Passer à travers les murs, rester en retrait, revivre d’anciens combats",
       "items": {
         "qvJRjKrdr6MG05iJ": {
           "name": "Ghost",
@@ -4216,8 +3979,7 @@
     "Spectral Captain": {
       "name": "Capitaine Spectral",
       "description": "<p>Un commandant spectral menant ses troupes au-delà de la mort.</p>",
-      "motivesAndTactics": "Move through solid objects, rally troops, rehash old battles",
-      "effects": {},
+      "motivesAndTactics": "Passer à travers les murs, rallier les troupes, revivre d’anciens combats",
       "items": {
         "JU93RyfAB5XhZ6FN": {
           "name": "Ghost",
@@ -4251,8 +4013,7 @@
         },
         "b9wn9oVMne8E1OYx": {
           "name": "Momentum",
-          "description": "<p>When the Captain makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Captain makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -4263,10 +4024,9 @@
       }
     },
     "Spectral Guardian": {
-      "name": "Spectral Guardian",
-      "description": "<p>A ghostly fighter with spears and swords, anchored by duty.</p>",
-      "motivesAndTactics": "Move through solid objects, protect treasure, rehash old battles",
-      "effects": {},
+      "name": "Gardien Spectral",
+      "description": "<p>Un combattant spectral armé de lances et d’épées, enchaîné par le devoir.</p>",
+      "motivesAndTactics": "Passer à travers les murs, protéger le trésor, revivre d’anciens combats",
       "items": {
         "x3g1lM5S1W7DAKIc": {
           "name": "Ghost",
@@ -4297,15 +4057,13 @@
       }
     },
     "Spellblade": {
-      "name": "Spellblade",
-      "description": "<p>A mercenary combining swordplay and magic to deadly effect.</p>",
-      "motivesAndTactics": "Blast, command, endure",
-      "effects": {},
+      "name": "Épéiste arcanique",
+      "description": "<p>Un mercenair combinant maniement de l'épée et magie pour des résultats mortels.</p>",
+      "motivesAndTactics": "Projeter, commander, endurer",
       "items": {
         "BwuoAv3EWT0m1apk": {
           "name": "Arcane Steel",
-          "description": "<p>Damage dealt by the Spellblade’s standard attack is considered both physical and magic.</p>",
-          "actions": {}
+          "description": "<p>Damage dealt by the Spellblade’s standard attack is considered both physical and magic.</p>"
         },
         "a76dNCrcoZOH1RRT": {
           "name": "Supressing Blast",
@@ -4329,8 +4087,7 @@
         },
         "P9nD5K2ztkZGo2I8": {
           "name": "Momentum",
-          "description": "<p>When the Spellblade makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Spellblade makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -4343,8 +4100,7 @@
     "Spy": {
       "name": "Espion",
       "description": "<p>Un espion aguerri, toujours au bon endroit pour glaner des secret.</p>",
-      "motivesAndTactics": "Cut and run, disguise appearance, eavesdrop",
-      "effects": {},
+      "motivesAndTactics": "Frapper et fuir, changer d’apparence, écouter aux portes",
       "items": {
         "csCWQuSqic5ckHeO": {
           "name": "Gathering Secrets",
@@ -4381,8 +4137,7 @@
     "Stag Knight": {
       "name": "Chevalier-Cerf",
       "description": "<p>Un chevalier aux immenses bois majestueux, portant une armure faite de ronces acérées.</p>",
-      "motivesAndTactics": "Isolate, maneuver, protect the forest, weed the unwelcome",
-      "effects": {},
+      "motivesAndTactics": "Isoler, manipuler, protéger la forêt, éliminer les indésirables",
       "items": {
         "3Na2mDfKFB5Hqbqu": {
           "name": "From Above",
@@ -4425,13 +4180,11 @@
     "Stonewraith": {
       "name": "Spectre de pierre",
       "description": "<p>Un chasseur rôdeur, tel un lion de montagne rampant, avec un corps de pierre gris ardoise.</p>",
-      "motivesAndTactics": "Defend territory, isolate prey, stalk",
-      "effects": {},
+      "motivesAndTactics": "Défendre le territoire, isoler ses proies, traquer",
       "items": {
         "SL5JOOefJEeWJCSz": {
           "name": "Stonestrider",
-          "description": "<p>The Stonewraith can move through stone and earth as easily as air. While within stone or earth, they are Hidden and immune to all damage.</p>",
-          "actions": {}
+          "description": "<p>The Stonewraith can move through stone and earth as easily as air. While within stone or earth, they are Hidden and immune to all damage.</p>"
         },
         "tQgxiSS48TJ3X1Dl": {
           "name": "Rocky Ambush",
@@ -4455,8 +4208,7 @@
         },
         "faM1UzclP0X3ZrkJ": {
           "name": "Momentum",
-          "description": "<p>When the Stonewraith makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Stonewraith makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -4467,9 +4219,9 @@
       }
     },
     "Swarm of Rats": {
-      "name": "Swarm of Rats",
-      "description": "<p>A skittering mass of ordinary rodents moving as one like a ravenous wave.</p>",
-      "motivesAndTactics": "Consume, obscure, swarm",
+      "name": "Colonie de Rats",
+      "description": "<p>Une masse grouillante de rongeurs ordinaires se mouvant à l’unisson comme une vague vorace.</p>",
+      "motivesAndTactics": "Dévorer, obscure, déferler",
       "effects": {
         "FOV6AzngiR0PZyuN": {
           "name": "Horde",
@@ -4479,22 +4231,18 @@
       "items": {
         "9Zuu892SO5NmtI4w": {
           "name": "Horde (1d4+1)",
-          "description": "<p>When the Swarm has marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>",
-          "actions": {}
+          "description": "<p>When the Swarm has marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>"
         },
         "0O6ckwZE34RBnjpB": {
           "name": "In Your Face",
-          "description": "<p>All targets within Melee range have disadvantage on attacks against targets other than the Swarm.</p>",
-          "actions": {}
+          "description": "<p>All targets within Melee range have disadvantage on attacks against targets other than the Swarm.</p>"
         }
-      },
-      "experiences": {}
+      }
     },
     "Sylvan Soldier": {
-      "name": "Sylvan Soldier",
-      "description": "<p>A faerie warrior adorned in armor made of leaves and bark.</p>",
-      "motivesAndTactics": "Ambush, hide, overwhelm, protect, trail",
-      "effects": {},
+      "name": "Soldat sylvestre",
+      "description": "<p>Un guerrier féerique vêtu d’armure faite de feuilles et d’écorce.</p>",
+      "motivesAndTactics": "Embuscade, se cacher, submerger, protéger, filer",
       "items": {
         "uo5DbPuQQ018Pyfd": {
           "name": "Pack tactics",
@@ -4535,9 +4283,9 @@
       }
     },
     "Tangle Bramble Swarm": {
-      "name": "Essaim de Ronces Enchevêtrantes",
+      "name": "Colonie de Ronces Enchevêtrantes",
       "description": "<p>Un amas de chardons roulants animés et suceurs de sang, chacun gros comme une grosse courge.</p>",
-      "motivesAndTactics": "Digest, entangle, immobilize",
+      "motivesAndTactics": "Digérer, enchevêtrer, immobiliser",
       "effects": {
         "ki4vrzrFcEYtGeJu": {
           "name": "Horde",
@@ -4547,8 +4295,7 @@
       "items": {
         "4dSzqtYvH385r9Ng": {
           "name": "Horde (1d4+2)",
-          "description": "<p>When the Swarm has marked half or more of their HP, their standard attack deals <strong>1d4+2</strong> physical damage instead.</p>",
-          "actions": {}
+          "description": "<p>When the Swarm has marked half or more of their HP, their standard attack deals <strong>1d4+2</strong> physical damage instead.</p>"
         },
         "2HlelvCZA00izcQa": {
           "name": "Crush",
@@ -4578,15 +4325,13 @@
       }
     },
     "Tangle Bramble": {
-      "name": "Tangle Bramble",
-      "description": "<p>An animate, blood-drinking tumbleweed.</p>",
-      "motivesAndTactics": "Combine, drain, entangle",
-      "effects": {},
+      "name": "Enchevêtrement de ronces",
+      "description": "<p>Un buisson roulant animé, assoiffé de sang.</p>",
+      "motivesAndTactics": "Combiner, drainer, enchevêtrer",
       "items": {
         "jH1VMpj4dCUhKVCJ": {
           "name": "Minion (4)",
-          "description": "<p>The Bramble is defeated when they take any damage. For every 4 damage a PC deals to the Tangle Bramble, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Bramble is defeated when they take any damage. For every 4 damage a PC deals to the Tangle Bramble, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "WiobzuyvJ46zfsOv": {
           "name": "Group Attack",
@@ -4600,17 +4345,14 @@
         },
         "KBMf7oBfFSHoafKN": {
           "name": "Drain and Multiply",
-          "description": "<p>When an attack from the Bramble causes a target to mark HP and there are three or more Tangle Bramble Minions within Close range, you can combine the Minions into a @UUID[Compendium.daggerheart.adversaries.Actor.PKSXFuaIHUCoH63A]{Tangle Bramble Swarm Horde}. The Horde’s HP is equal to the number of Minions combined.</p>",
-          "actions": {}
+          "description": "<p>When an attack from the Bramble causes a target to mark HP and there are three or more Tangle Bramble Minions within Close range, you can combine the Minions into a @UUID[Compendium.daggerheart.adversaries.Actor.PKSXFuaIHUCoH63A]{Tangle Bramble Swarm Horde}. The Horde’s HP is equal to the number of Minions combined.</p>"
         }
-      },
-      "experiences": {}
+      }
     },
     "Tiny Green Ooze": {
-      "name": "Tiny Green Ooze",
-      "description": "<p>A small moving mound of translucent green slime.</p>",
-      "motivesAndTactics": "Camouflage, creep up",
-      "effects": {},
+      "name": "Petit slime vert",
+      "description": "<p>Un petit monticule mouvant de slime vert translucide.</p>",
+      "motivesAndTactics": "Camouflage, se faufiler",
       "items": {
         "WpOh5kHHx7lcTvEY": {
           "name": "Acidic Form",
@@ -4622,14 +4364,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Tiny Red Ooze": {
       "name": "Petit slime rouge",
       "description": "<p>Une petite masse mouvante de gelée translucide rouge flamboyante</p>",
-      "motivesAndTactics": "Blaze, camouflage",
-      "effects": {},
+      "motivesAndTactics": "Incendie, camouflage",
       "items": {
         "zsUMP2qNmNpVHwk0": {
           "name": "Burning",
@@ -4641,19 +4381,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Treant Sapling": {
-      "name": "Treant Sapling",
-      "description": "<p>A small, sentient tree sapling.</p>",
-      "motivesAndTactics": "Blend in, preserve the forest, pummel, surround",
-      "effects": {},
+      "name": "Jeune arbre Tréant",
+      "description": "<p>Un jeune arbre animé et conscient.</p>",
+      "motivesAndTactics": "Blend in, preserver la forêt, assommer, encercler",
       "items": {
         "OlJpLaFanzspeShi": {
           "name": "Minion (6)",
-          "description": "<p>The Sapling is defeated when they take any damage. For every 6 damage a PC deals to the Sapling, defeat an additional Minion within range the attack would succeed against.</p>",
-          "actions": {}
+          "description": "<p>The Sapling is defeated when they take any damage. For every 6 damage a PC deals to the Sapling, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "fh8ehANkVOnxEKVa": {
           "name": "Group Attack",
@@ -4665,14 +4402,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Vampire": {
       "name": "Vampire",
-      "description": "<p>An intelligent undead with blood-stained lips and a predator’s smile.</p>",
-      "motivesAndTactics": "Bite, charm, deceive, feed, intimidate",
-      "effects": {},
+      "description": "<p>Un mort-vivant intelligent aux lèvres tachées de sang et au sourire de prédateur.</p>",
+      "motivesAndTactics": "Morsure, charmer, tromper, se nourrir, intimider",
       "items": {
         "X0VgwJbK2n3mez0p": {
           "name": "Draining Bite",
@@ -4705,13 +4440,11 @@
     "Vault Guardian Gaoler": {
       "name": "Geôlier Gardien du Coffre",
       "description": "<p>Un automate carré, couvert de poussière, avec de lourdes portes métalliques battantes sur le torse.</p>",
-      "motivesAndTactics": "Carry away, entrap, protect, pummel",
-      "effects": {},
+      "motivesAndTactics": "Emporter, piéger, protéger, assommer",
       "items": {
         "YiF0i85DeRoP4lEs": {
           "name": "Blocking Shield",
-          "description": "<p>Creatures within Melee range of the Gaoler have disadvantage on attack rolls against them. Creatures trapped inside the Gaoler are immune to this feature.</p>",
-          "actions": {}
+          "description": "<p>Creatures within Melee range of the Gaoler have disadvantage on attack rolls against them. Creatures trapped inside the Gaoler are immune to this feature.</p>"
         },
         "VlHp8RjHy7MK8rqC": {
           "name": "Lock Up",
@@ -4723,19 +4456,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Vault Guardian Sentinel": {
       "name": "Sentinelle Gardien du Coffre",
       "description": "<p>Un automate doré couvert de poussière, aux membres carrés et doté d’une énorme masse en guise de main.</p>",
-      "motivesAndTactics": "Destroy at any cost, expunge, protect",
-      "effects": {},
+      "motivesAndTactics": "Détruire à tout prix, anéantir, protéger",
       "items": {
         "eXgcX8stbsTetuoU": {
           "name": "Kinetic Slam",
-          "description": "<p>Targets who take damage from the Sentinel’s standard attack are knocked back to Very Close range.</p>",
-          "actions": {}
+          "description": "<p>Targets who take damage from the Sentinel’s standard attack are knocked back to Very Close range.</p>"
         },
         "DLspoIclNJcTB3YJ": {
           "name": "Box In",
@@ -4759,22 +4489,18 @@
         },
         "N4446BxubUanUQHH": {
           "name": "Momentum",
-          "description": "<p>When the Sentinel makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Sentinel makes a successful attack against a PC, you gain a Fear.</p>"
         }
-      },
-      "experiences": {}
+      }
     },
     "Vault Guardian Turret": {
-      "name": "Vault Guardian Turret",
-      "description": "<p>A massive living turret with reinforced armor and twelve piston-driven mechanical legs.</p>",
-      "motivesAndTactics": "Concentrate fire, lock down, mark, protect",
-      "effects": {},
+      "name": "Tourelle Gardien du Coffre",
+      "description": "<p>Une imposante tourelle vivante dotée d’une armure renforcée et de douze pattes mécaniques à pistons.</p>",
+      "motivesAndTactics": "Concentrer les tirs, boucler, marquer, protéger",
       "items": {
         "TwVkBln6URoPHvlC": {
           "name": "Slow Firing",
-          "description": "<p>When you spotlight the Turret and they don’t have a token on their stat block, they can’t make a standard attack. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Turret and they have a token on their stat block, clear the token and they can attack.</p>",
-          "actions": {}
+          "description": "<p>When you spotlight the Turret and they don’t have a token on their stat block, they can’t make a standard attack. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Turret and they have a token on their stat block, clear the token and they can attack.</p>"
         },
         "uwAr6wR4k7ppI2cW": {
           "name": "Mark Target",
@@ -4806,19 +4532,16 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Volcanic Dragon: Ashen Tyrant": {
-      "name": "Volcanic Dragon: Ashen Tyrant",
-      "description": "<p><em>No enemy has ever had the insolence to wound the dragon so. As the lava settles, it’s ground to ash like the dragon’s past foes.</em></p>",
-      "motivesAndTactics": "Choke, fly, intimidate, kill or be killed",
-      "effects": {},
+      "name": "Dragon volcanique : Tyran de cendres",
+      "description": "<p><em>Aucun ennemi n’a jamais eu l’insolence de blesser ainsi le dragon. Alors que la lave se retire, ils sont réduits en cendres, comme les anciens adversaires du dragon.</em></p>",
+      "motivesAndTactics": "Étouffer, voler, intimider, tuer ou être tué",
       "items": {
         "saz3Vr0xgfAl10tU": {
           "name": "Relentless (4)",
-          "description": "<p>The Ashen Tyrant can be spotlighted up to four times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Ashen Tyrant can be spotlighted up to four times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "8d4bCyFvNq3NymUK": {
           "name": "Cornered",
@@ -4832,8 +4555,7 @@
         },
         "jOojMjb779Kea1ZV": {
           "name": "Injured Wings",
-          "description": "<p>While flying, the Ashen Tyrant gains a +1 bonus to their Difficulty.</p>",
-          "actions": {}
+          "description": "<p>While flying, the Ashen Tyrant gains a +1 bonus to their Difficulty.</p>"
         },
         "LeOYwp1GhN59NIHa": {
           "name": "Ashes to Ashes",
@@ -4888,20 +4610,17 @@
       }
     },
     "Volcanic Dragon: Molten Scourge": {
-      "name": "Volcanic Dragon: Molten Scourge",
-      "description": "<p><em>Enraged by their wounds, the dragon bursts into molten lava.</em></p>",
-      "motivesAndTactics": "Douse with lava, incinerate, repel Invaders, reposition",
-      "effects": {},
+      "name": "Dragon volcanique : Fléau de lave",
+      "description": "<p><em>Furieux de ses blessures, le dragon se transforme en une coulée de lave.</em></p>",
+      "motivesAndTactics": "Arroser de lave, incinérer, repousser les envahisseurs, se repositionner",
       "items": {
         "DVtxHnbvNDz2POSD": {
           "name": "Relentless (3)",
-          "description": "<p>The Molten Scourge can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Molten Scourge can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "Tw3PBsg0Vo74N3pm": {
           "name": "Cracked Scales",
-          "description": "<p>When the Molten Scourge takes damage, roll a number of d6s equal to HP marked. For each result of 4 or higher, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Molten Scourge takes damage, roll a number of d6s equal to HP marked. For each result of 4 or higher, you gain a Fear.</p>"
         },
         "bpjpHxf6tj4i3H4r": {
           "name": "Shattering Might",
@@ -4949,8 +4668,7 @@
         },
         "qYFoyDSdZ5X2h245": {
           "name": "Ashen Vengeance",
-          "description": "<p>When the Molten Scourge marks their last HP, replace them with the @UUID[Compendium.daggerheart.adversaries.Actor.pMuXGCSOQaxpi5tb]{Ashen Tyrant} and immediately spotlight them.</p>",
-          "actions": {}
+          "description": "<p>When the Molten Scourge marks their last HP, replace them with the @UUID[Compendium.daggerheart.adversaries.Actor.pMuXGCSOQaxpi5tb]{Ashen Tyrant} and immediately spotlight them.</p>"
         }
       },
       "experiences": {
@@ -4961,25 +4679,21 @@
       }
     },
     "Volcanic Dragon: Obsidian Predator": {
-      "name": "Volcanic Dragon: Obsidian Predator",
-      "description": "<p><em>A massive winged creature with obsidian scales and impossibly sharp claws.</em></p>",
-      "motivesAndTactics": "Defend lair, dive-bomb, fly, hunt, intimidate",
-      "effects": {},
+      "name": "Dragon volcanique : Prédateur d'obsidienne",
+      "description": "<p><em>Une créature ailée massive aux écailles d’obsidienne et aux griffes d’une acuité incroyable.</em></p>",
+      "motivesAndTactics": "Defendre son repaire, attaque en piquée, voler, chasser, intimider",
       "items": {
         "hnr2drwGFJAXRJLo": {
           "name": "Relentless (2)",
-          "description": "<p>When the Molten Scourge marks their last HP, replace them with the Ashen Tyrant and immediately spotlight them.</p>",
-          "actions": {}
+          "description": "<p>When the Molten Scourge marks their last HP, replace them with the Ashen Tyrant and immediately spotlight them.</p>"
         },
         "oN5za5NKi2qAXJ0e": {
           "name": "Flying",
-          "description": "<p> While flying, the Obsidian Predator gains a +3 bonus to their Difficulty.</p>",
-          "actions": {}
+          "description": "<p> While flying, the Obsidian Predator gains a +3 bonus to their Difficulty.</p>"
         },
         "rh4cZ8EKTUmZ7Y6T": {
           "name": "Obsidian Scales",
-          "description": "<p>The Obsidian Predator is resistant to physical damage.</p>",
-          "actions": {}
+          "description": "<p>The Obsidian Predator is resistant to physical damage.</p>"
         },
         "8bMOItTuL7PfAYcJ": {
           "name": "Avalanche Tail",
@@ -5003,8 +4717,7 @@
         },
         "5llfnRwO7mfzDFgT": {
           "name": "Erupting Rage",
-          "description": "<p>When the Obsidian Predator marks their last HP, replace them with the @UUID[Compendium.daggerheart.adversaries.Actor.eArAPuB38CNR0ZIM]{Molten Scourge} and immediately spotlight them.</p>",
-          "actions": {}
+          "description": "<p>When the Obsidian Predator marks their last HP, replace them with the @UUID[Compendium.daggerheart.adversaries.Actor.eArAPuB38CNR0ZIM]{Molten Scourge} and immediately spotlight them.</p>"
         }
       },
       "experiences": {
@@ -5015,10 +4728,9 @@
       }
     },
     "War Wizard": {
-      "name": "War Wizard",
+      "name": "Mage de guerre",
       "description": "<p>A battle-hardened mage trained in destructive magic.</p>",
-      "motivesAndTactics": "Develop new spells, seek power, shatter formations",
-      "effects": {},
+      "motivesAndTactics": "Developper de nouveaux sorts, chercher le pouvoir, disperser les rangs",
       "items": {
         "PUUz48dsObawcSgp": {
           "name": "Battle Teleport",
@@ -5083,10 +4795,9 @@
       }
     },
     "Weaponmaster": {
-      "name": "Weaponmaster",
+      "name": "Maitre d'armes",
       "description": "<p>A master-at-arms wielding a sword twice their size.</p>",
-      "motivesAndTactics": "Act fi rst, aim for the weakest, intimidate",
-      "effects": {},
+      "motivesAndTactics": "Agir en premier, cibler le plus faible, intimider",
       "items": {
         "tyGgOqQzDSIypoMz": {
           "name": "Goading Strike",
@@ -5110,17 +4821,14 @@
         },
         "oYNVPQOy5oQli5Il": {
           "name": "Momentum",
-          "description": "<p>When the Weaponmaster makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Weaponmaster makes a successful attack against a PC, you gain a Fear.</p>"
         }
-      },
-      "experiences": {}
+      }
     },
     "Young Dryad": {
       "name": "Jeune Dryad",
       "description": "<p>Un être-arbre impérial, à la tête des défenses de sa forêt.</p>",
-      "motivesAndTactics": "Command, nurture, prune the unwelcome",
-      "effects": {},
+      "motivesAndTactics": "Commander, nourrir, élaguer les indésirables",
       "items": {
         "lXhVuh31S2N4NVPG": {
           "name": "Voice of the Forest",
@@ -5144,8 +4852,7 @@
         },
         "4f79icB7Dd1xLEZQ": {
           "name": "Momentum",
-          "description": "<p>When the Dryad makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Dryad makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -5156,15 +4863,13 @@
       }
     },
     "Young Ice Dragon": {
-      "name": "Young Ice Dragon",
-      "description": "<p>A glacier-blue dragon with four powerful limbs and frost-tinged wings.</p>",
-      "motivesAndTactics": "Avalanche, defend lair, fly, freeze, defend what is mine, maul",
-      "effects": {},
+      "name": "Jeune dragon de glace",
+      "description": "<p>Un dragon bleu glacier aux quatre membres puissants et aux ailes imprégnées de givre.</p>",
+      "motivesAndTactics": "Avalanches, défendre son antre, voler, geler, protéger ce qui lui appartient, mutiler",
       "items": {
         "lsHoXHZ452axhyEr": {
           "name": "Relentless (3)",
-          "description": "<p>The Dragon can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Dragon can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "UHptE40G4tLBvKTN": {
           "name": "Rend and Crush",
@@ -5178,8 +4883,7 @@
         },
         "JkazCieIEBNqytiy": {
           "name": "No Hope",
-          "description": "<p>When a PC rolls with Fear while within Far range of the Dragon, they lose a Hope.</p>",
-          "actions": {}
+          "description": "<p>When a PC rolls with Fear while within Far range of the Dragon, they lose a Hope.</p>"
         },
         "QV2ytK4b1VWF71OS": {
           "name": "Blizzard Breath",
@@ -5213,8 +4917,7 @@
         },
         "QHdJgT2fvwqquyf7": {
           "name": "Momentum",
-          "description": "<p>When the Dragon makes a successful attack against a PC, you gain a Fear.</p>",
-          "actions": {}
+          "description": "<p>When the Dragon makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
       "experiences": {
@@ -5225,9 +4928,9 @@
       }
     },
     "Zombie Legion": {
-      "name": "Zombie Legion",
-      "description": "<p>A large pack of undead, still powerful despite their rotting flesh.</p>",
-      "motivesAndTactics": "Consume brain, shred fl esh, surround",
+      "name": "Legion Zombie",
+      "description": "<p>Une grande meute de morts-vivants, encore redoutables malgré leur chair en décomposition.</p>",
+      "motivesAndTactics": "Dévorer le cerveau, déchiqueter la chair, encercler",
       "effects": {
         "9D6SteWlhbfMPhvt": {
           "name": "Horde",
@@ -5237,18 +4940,15 @@
       "items": {
         "FYwMzXwULePzFyYJ": {
           "name": "Horde (2d6+5)",
-          "description": "<p>When the Legion has marked half or more of their HP, their standard attack deals <strong>2d6+5</strong> physical damage instead.</p>",
-          "actions": {}
+          "description": "<p>When the Legion has marked half or more of their HP, their standard attack deals <strong>2d6+5</strong> physical damage instead.</p>"
         },
         "o1qQhASA882Fn9HN": {
           "name": "Unyielding",
-          "description": "<p>The Legion has resistance to physical damage.</p>",
-          "actions": {}
+          "description": "<p>The Legion has resistance to physical damage.</p>"
         },
         "fCYLZKeTn0YSpVDI": {
           "name": "Relentless (2)",
-          "description": "<p>The Legion can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
-          "actions": {}
+          "description": "<p>The Legion can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "d5Vilu9cUub1O6TD": {
           "name": "Overwhelm",
@@ -5260,13 +4960,12 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     },
     "Zombie Pack": {
       "name": "Meute de Zombie",
       "description": "<p>Un groupe de cadavres titubants se déplaçant instinctivement ensemble.</p>",
-      "motivesAndTactics": "Consume flesh, hunger, maul",
+      "motivesAndTactics": "Dévorer la chair, affamé, mutiler",
       "effects": {
         "aWWZTlNS9zYoUay7": {
           "name": "Horde",
@@ -5276,8 +4975,7 @@
       "items": {
         "nNJGAhWu0IuS2ybn": {
           "name": "Horde (1d4+2)",
-          "description": "<p>When the Zombies have marked half or more of their HP, their standard attack deals <strong>1d4+2</strong> physical damage instead.</p>",
-          "actions": {}
+          "description": "<p>When the Zombies have marked half or more of their HP, their standard attack deals <strong>1d4+2</strong> physical damage instead.</p>"
         },
         "jQmltra0ovHE33Nx": {
           "name": "Overwhelm",
@@ -5289,8 +4987,7 @@
             }
           }
         }
-      },
-      "experiences": {}
+      }
     }
   }
 }

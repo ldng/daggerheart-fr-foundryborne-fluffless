@@ -23,12 +23,10 @@
       "name": "Bosquet abandonné",
       "description": "<p>Un ancien bosquet druidique laissé à l’abandon, reconquis par une nature sauvage et implacable.</p>",
       "impulses": "Draw in the curious, echo the past",
-      "effects": {},
       "items": {
         "MX4q2xxuWts9gBfT": {
           "name": "Overgrown Battlefield",
-          "description": "<p>There has been a battle here. A PC can make an Instinct Roll to identify evidence of that fight. On a success with Hope, learn all three pieces of information below. On a success with Fear, learn two. On a failure, a PC can mark a Stress to learn one and gain advantage on the next action roll to investigate this environment. A PC with an appropriate background or Experience can learn an additional detail and ask a follow-up question about the scene and get a truthful (if not always complete) answer.</p><ul><li><p>Traces of a battle (broken weapons and branches, gouges in the ground) litter the ground.</p></li><li><p>A moss-covered tree trunk is actually the corpse of a treant.</p></li><li><p>Still-standing trees are twisted in strange ways, as if by powerful magic.</p></li></ul><section id=\"secret-eSdgCltFm45vLh9H\" class=\"secret\"><p><em>Why did these groups come to blows? Why is the grove unused now?</em></p></section>",
-          "actions": {}
+          "description": "<p>There has been a battle here. A PC can make an Instinct Roll to identify evidence of that fight. On a success with Hope, learn all three pieces of information below. On a success with Fear, learn two. On a failure, a PC can mark a Stress to learn one and gain advantage on the next action roll to investigate this environment. A PC with an appropriate background or Experience can learn an additional detail and ask a follow-up question about the scene and get a truthful (if not always complete) answer.</p><ul><li><p>Traces of a battle (broken weapons and branches, gouges in the ground) litter the ground.</p></li><li><p>A moss-covered tree trunk is actually the corpse of a treant.</p></li><li><p>Still-standing trees are twisted in strange ways, as if by powerful magic.</p></li></ul><section id=\"secret-eSdgCltFm45vLh9H\" class=\"secret\"><p><em>Why did these groups come to blows? Why is the grove unused now?</em></p></section>"
         },
         "maK5OyfrOxcjCoPt": {
           "name": "Barbed Vines",
@@ -42,8 +40,7 @@
         },
         "uG5A2XQuUcPsXzgP": {
           "name": "You Are Not Welcome Here",
-          "description": "<p>A @UUID[Compendium.daggerheart.adversaries.Actor.8yUj2Mzvnifhxegm]{Young Dryad}, two @UUID[Compendium.daggerheart.adversaries.Actor.VtFBt9XBE0WrGGxP]{Sylvan Soldiers}, and a number of @UUID[Compendium.daggerheart.adversaries.Actor.G62k4oSkhkoXEs2D]{Minor Treants} equal to the number of PCs appear to confront the party for their intrusion.</p><section id=\"secret-01hkXuVJc5Kei4QW\" class=\"secret\"><p><em>What are the grove guardians concealing? What threat to the forest could the PCs confront to appease the Dryad?</em></p></section>",
-          "actions": {}
+          "description": "<p>A @UUID[Compendium.daggerheart.adversaries.Actor.8yUj2Mzvnifhxegm]{Young Dryad}, two @UUID[Compendium.daggerheart.adversaries.Actor.VtFBt9XBE0WrGGxP]{Sylvan Soldiers}, and a number of @UUID[Compendium.daggerheart.adversaries.Actor.G62k4oSkhkoXEs2D]{Minor Treants} equal to the number of PCs appear to confront the party for their intrusion.</p><section id=\"secret-01hkXuVJc5Kei4QW\" class=\"secret\"><p><em>What are the grove guardians concealing? What threat to the forest could the PCs confront to appease the Dryad?</em></p></section>"
         },
         "3kkkbnWEvXk5TPK8": {
           "name": "Defiler",
@@ -69,12 +66,10 @@
       "name": "Pris en embuscade",
       "description": "<p>Une embuscade tendue pour prendre un groupe imprudent au dépourvu.</p>",
       "impulses": "Overwhelm, scatter, surround",
-      "effects": {},
       "items": {
         "NMErq9B4NS3NSiMy": {
           "name": "Relative Strength",
-          "description": "<p>The Difficulty of this environment equals that of the adversary with the highest Difficulty.</p><section class=\"secret\" id=\"secret-FZokhR7CFr2tXkGn\"><p><em>Who cues the ambush? What makes it clear they’re in charge?</em></p></section>",
-          "actions": {}
+          "description": "<p>The Difficulty of this environment equals that of the adversary with the highest Difficulty.</p><section class=\"secret\" id=\"secret-FZokhR7CFr2tXkGn\"><p><em>Who cues the ambush? What makes it clear they’re in charge?</em></p></section>"
         },
         "HfuVxgVidIVsapvI": {
           "name": "Surprise",
@@ -86,19 +81,16 @@
             }
           }
         }
-      },
-      "potentialAdversaries": {}
+      }
     },
     "Ambushers": {
       "name": "Tendre une embuscade",
       "description": "<p>Une embuscade tendue par les PJ pour prendre leurs adversaires au dépourvu.</p>",
       "impulses": "Escape, group up, protect the most vulnerable",
-      "effects": {},
       "items": {
         "hAGzlRjI3lpadVs7": {
           "name": "Ambushers",
-          "description": "<p>The Difficulty of this environment equals that of the adversary with the highest Difficulty.</p><section class=\"secret\" id=\"secret-zPYO0951x4IKM5FN\"><p><em>Which adversary is the least prepared? Which one is the most?</em></p></section>",
-          "actions": {}
+          "description": "<p>The Difficulty of this environment equals that of the adversary with the highest Difficulty.</p><section class=\"secret\" id=\"secret-zPYO0951x4IKM5FN\"><p><em>Which adversary is the least prepared? Which one is the most?</em></p></section>"
         },
         "b6Qviz1ANG8OrAYq": {
           "name": "Where Did They Come From?",
@@ -110,24 +102,20 @@
             }
           }
         }
-      },
-      "potentialAdversaries": {}
+      }
     },
     "Burning Heart of the Woods": {
       "name": "Cœur embrasé de la forêt",
       "description": "<p>Une épaisse cendre indigo emplit l’air autour d’un arbre gigantesque couvert de mousse, consumé éternellement par des flammes maladives d’un bleu spectral.</p>",
       "impulses": "Beat out an uncanny rhythm for all to follow, corrupt the woods",
-      "effects": {},
       "items": {
         "hU32a8QZy62gdLGc": {
           "name": "Chaos Magic Locus",
-          "description": "<p>When a PC makes a Spellcast Roll, they must roll two Fear Dice and take the higher result. </p><section id=\"secret-oR4iWlNQoOg4IXMr\" class=\"secret\"><p><em>What does it feel like to work magic in this chaostouched place? What do you fear will happen if you lose control of the spell?</em></p></section>",
-          "actions": {}
+          "description": "<p>When a PC makes a Spellcast Roll, they must roll two Fear Dice and take the higher result. </p><section id=\"secret-oR4iWlNQoOg4IXMr\" class=\"secret\"><p><em>What does it feel like to work magic in this chaostouched place? What do you fear will happen if you lose control of the spell?</em></p></section>"
         },
         "nrwEMjdl5F86oES9": {
           "name": "The Indigo Flame",
-          "description": "<p>PCs who approach the central tree can make a Knowledge Roll to try to identify the magic that consumed this environment. </p><ul><li><p><strong>On a success:</strong> They learn three of the below details. On a success with Fear, they learn two. </p></li><li><p><strong>On a failure:</strong> They can mark a Stress to learn one and gain advantage on the next action roll to investigate this environment. </p></li><li><p><strong>Details:</strong> This is a result of Fallen magic. The corruption is spread through the ashen moss. It can be cleansed only by a ritual of nature magic with a Progress Countdown (8).</p></li></ul><section id=\"secret-SkDRzA8454MaIFU3\" class=\"secret\"><p><em>What Fallen cult corrupted these woods? What have they already done with the cursed wood and sap from this tree?</em></p></section>",
-          "actions": {}
+          "description": "<p>PCs who approach the central tree can make a Knowledge Roll to try to identify the magic that consumed this environment. </p><ul><li><p><strong>On a success:</strong> They learn three of the below details. On a success with Fear, they learn two. </p></li><li><p><strong>On a failure:</strong> They can mark a Stress to learn one and gain advantage on the next action roll to investigate this environment. </p></li><li><p><strong>Details:</strong> This is a result of Fallen magic. The corruption is spread through the ashen moss. It can be cleansed only by a ritual of nature magic with a Progress Countdown (8).</p></li></ul><section id=\"secret-SkDRzA8454MaIFU3\" class=\"secret\"><p><em>What Fallen cult corrupted these woods? What have they already done with the cursed wood and sap from this tree?</em></p></section>"
         },
         "1aOeMMX0XuDtZbbB": {
           "name": "Grasping Vines",
@@ -180,17 +168,14 @@
       "name": "Marché animé",
       "description": "<p>Le cœur économique de la communauté, animé par les artisans locaux, les marchands itinérants et des clients de toutes conditions.</p>",
       "impulses": "Buy low, and sell high, tempt and tantalize with wares from near and far",
-      "effects": {},
       "items": {
         "w8YmhoWPGc66Wrx3": {
           "name": "Tip the Scales",
-          "description": "<p>PCs can gain advantage on a Presence Roll by off ering a handful of gold as part of the interaction. </p><section id=\"secret-SkvXxhBWKBtYdJaq\" class=\"secret\"><p><em>Will any coin be accepted or only local currency? How overt are the PCs in offering this bribe?</em></p></section>",
-          "actions": {}
+          "description": "<p>PCs can gain advantage on a Presence Roll by off ering a handful of gold as part of the interaction. </p><section id=\"secret-SkvXxhBWKBtYdJaq\" class=\"secret\"><p><em>Will any coin be accepted or only local currency? How overt are the PCs in offering this bribe?</em></p></section>"
         },
         "60uDqt9omFifZ7xd": {
           "name": "Unexpected Find",
-          "description": "<p>Reveal to the PCs that one of the merchants has something they want or need, such as food from their home, a rare book, magical components, a dubious treasure map, or a magical key. </p><section id=\"secret-vuqosTt63aXllb93\" class=\"secret\"><p><em>What cost beyond gold will the merchant ask for in exchange for this rarity?</em></p></section>",
-          "actions": {}
+          "description": "<p>Reveal to the PCs that one of the merchants has something they want or need, such as food from their home, a rare book, magical components, a dubious treasure map, or a magical key. </p><section id=\"secret-vuqosTt63aXllb93\" class=\"secret\"><p><em>What cost beyond gold will the merchant ask for in exchange for this rarity?</em></p></section>"
         },
         "56qjiKMoN6S9riI6": {
           "name": "Sticky Fingers",
@@ -208,8 +193,7 @@
         },
         "l2FzZpR2reVmlkdp": {
           "name": "Crowd Closes In",
-          "description": "<p> When one of the PCs splits from the group, the crowds shift and cut them off  from the party. </p><section id=\"secret-JECVv19GdEo8ngkq\" class=\"secret\"><p><em>Where does the crowd’s movement carry them? How do they feel about being alone but surrounded?</em></p></section>",
-          "actions": {}
+          "description": "<p> When one of the PCs splits from the group, the crowds shift and cut them off  from the party. </p><section id=\"secret-JECVv19GdEo8ngkq\" class=\"secret\"><p><em>Where does the crowd’s movement carry them? How do they feel about being alone but surrounded?</em></p></section>"
         }
       },
       "potentialAdversaries": {
@@ -225,12 +209,10 @@
       "name": "Siège de château",
       "description": "<p>Un siège en cours, avec une armée attaquante qui tente de percer les défenses d’un château fortifié.</p>",
       "impulses": "Bleed out the will to fi ght, breach the walls, build tension",
-      "effects": {},
       "items": {
         "2qUw5c3e22eywSwg": {
           "name": "Secret Entrance",
-          "description": "<p>A PC can find or recall a secret way into the castle with a successful Instinct or Knowledge Roll. </p><section id=\"secret-6U0wYxm3kM3G7mAX\" class=\"secret\"><p><em>How do they get in without revealing the pathway to the attackers? Are any of the defenders monitoring this path?</em></p></section>",
-          "actions": {}
+          "description": "<p>A PC can find or recall a secret way into the castle with a successful Instinct or Knowledge Roll. </p><section id=\"secret-6U0wYxm3kM3G7mAX\" class=\"secret\"><p><em>How do they get in without revealing the pathway to the attackers? Are any of the defenders monitoring this path?</em></p></section>"
         },
         "eSTq8Y0v4Dwd13XU": {
           "name": "Siege Weapons (Environment Change)",
@@ -248,8 +230,7 @@
         },
         "U59K0WKVjwbgzMZU": {
           "name": "Reinforcements!",
-          "description": "<p>Summon a @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF]{Knight of the Realm}, a number of Tier 3 Minions equal to the number of PCs, and two adversaries of your choice within Far range of a chosen PC as reinforcements. The Knight of the Realm immediately takes the spotlight. </p><section id=\"secret-qYx1WuL81hHF5XW8\" class=\"secret\"><p><em>Who are they targeting first? What formation do they take?</em></p></section>",
-          "actions": {}
+          "description": "<p>Summon a @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF]{Knight of the Realm}, a number of Tier 3 Minions equal to the number of PCs, and two adversaries of your choice within Far range of a chosen PC as reinforcements. The Knight of the Realm immediately takes the spotlight. </p><section id=\"secret-qYx1WuL81hHF5XW8\" class=\"secret\"><p><em>Who are they targeting first? What formation do they take?</em></p></section>"
         },
         "bemKmwjBtbEFVWXM": {
           "name": "Collateral Damage",
@@ -275,7 +256,6 @@
       "name": "Royaume du chaos",
       "description": "<p>Un espace surnaturel où les lois de la réalité sont instables et dangereuses.</p>",
       "impulses": "Annihilate certainty, consume power, defy logic",
-      "effects": {},
       "items": {
         "yXCBy1MQuh5GwH5Q": {
           "name": "Impossible Architecture",
@@ -342,7 +322,6 @@
       "name": "Ascension de falaise",
       "description": "<p>Une falaise abrupte et rocheuse, si haute que sa traversée devient périlleuse.</p>",
       "impulses": "Cast the unready down to a rocky doom, draw people in with promise of what lies at the top",
-      "effects": {},
       "items": {
         "bKBwM72OwVnlsHG6": {
           "name": "The Climb",
@@ -397,12 +376,10 @@
       "name": "Rituel de culte",
       "description": "<p>Un culte déchu rassemblé autour d’un ancien sigil des dieux vaincus et d’un brasier qui brûle d’une lueur maladive, teintée de vert.</p>",
       "impulses": "Profane the land, unite the Mortal Realm with the Circles Below",
-      "effects": {},
       "items": {
         "iiHjguQG2aBn9g8i": {
           "name": "Desecrated Ground",
-          "description": "<p>Cultists dedicated this place to the Fallen Gods, and their foul influence seeps into it. Reduce the PCs’ Hope Die to a d10 while in this environment. The desecration can be removed with a Progress Countdown (6).</p><section class=\"secret\" id=\"secret-iPgKjrXJYw4cy0EX\"><p><em>How do the PCs fist notice that something is wrong about this place? What fears resurface while hope is kept at bay?</em></p></section>",
-          "actions": {}
+          "description": "<p>Cultists dedicated this place to the Fallen Gods, and their foul influence seeps into it. Reduce the PCs’ Hope Die to a d10 while in this environment. The desecration can be removed with a Progress Countdown (6).</p><section class=\"secret\" id=\"secret-iPgKjrXJYw4cy0EX\"><p><em>How do the PCs fist notice that something is wrong about this place? What fears resurface while hope is kept at bay?</em></p></section>"
         },
         "0Rgqw1kUPeJ11ldd": {
           "name": "Blashemous Might",
@@ -416,13 +393,11 @@
         },
         "oFfu3hUhp4ta4qwT": {
           "name": "The Summoning",
-          "description": "<p>Countdown (6). When the PCs enter the scene or the cult begins the ritual to summon a demon, activate the countdown. Designate one adversary to lead the ritual. The countdown ticks down when a PC rolls with Fear. When it triggers, summon a Minor Demon within Very Close range of the ritual’s leader. If the leader is defeated, the countdown ends with no effect as the ritual fails.</p><section class=\"secret\" id=\"secret-OXdRqIZ0R8wGn3Gm\"><p><em>What will the cult do with this leashed demon if they succeed? What will they try to summon next?</em></p></section>",
-          "actions": {}
+          "description": "<p>Countdown (6). When the PCs enter the scene or the cult begins the ritual to summon a demon, activate the countdown. Designate one adversary to lead the ritual. The countdown ticks down when a PC rolls with Fear. When it triggers, summon a Minor Demon within Very Close range of the ritual’s leader. If the leader is defeated, the countdown ends with no effect as the ritual fails.</p><section class=\"secret\" id=\"secret-OXdRqIZ0R8wGn3Gm\"><p><em>What will the cult do with this leashed demon if they succeed? What will they try to summon next?</em></p></section>"
         },
         "WltEUhtYwfnX8WCc": {
           "name": "Complete the Ritual",
-          "description": "<p>If the ritual’s leader is targeted by an attack or spell, an ally within Very Close range of them can <strong>mark a Stress</strong> to be targeted by that attack or spell instead. </p><section id=\"secret-4QYQNJKFywfwkGGp\" class=\"secret\"><p><em>What does it feel like to see such devotion turned to the pursuit of fear and domination?</em></p></section>",
-          "actions": {}
+          "description": "<p>If the ritual’s leader is targeted by an attack or spell, an ally within Very Close range of them can <strong>mark a Stress</strong> to be targeted by that attack or spell instead. </p><section id=\"secret-4QYQNJKFywfwkGGp\" class=\"secret\"><p><em>What does it feel like to see such devotion turned to the pursuit of fear and domination?</em></p></section>"
         }
       },
       "potentialAdversaries": {
@@ -435,7 +410,6 @@
       "name": "Usurpation divine",
       "description": "<p>Un rituel titanesque destiné à forcer les portes du royaume céleste et à renverser les Nouveaux Dieux eux-mêmes.</p>",
       "impulses": "Collect power, overawe, silence dissent",
-      "effects": {},
       "items": {
         "IHLJjpOQyWjmCLAL": {
           "name": "Final Preparations",
@@ -453,8 +427,7 @@
         },
         "fA2wVTxpDPaTlP9v": {
           "name": "Divine Blessing",
-          "description": "<p>When a PC critically succeeds, they can spend 2 Hope to refresh an ability normally limited by uses (such as once per rest, once per session). </p><section id=\"secret-IRlwaXlRxPqtJ6eg\" class=\"secret\"><p><em>What god favors you as you fi ght against this usurpation? How does your renewed power reflect their influence?</em></p></section>",
-          "actions": {}
+          "description": "<p>When a PC critically succeeds, they can spend 2 Hope to refresh an ability normally limited by uses (such as once per rest, once per session). </p><section id=\"secret-IRlwaXlRxPqtJ6eg\" class=\"secret\"><p><em>What god favors you as you fi ght against this usurpation? How does your renewed power reflect their influence?</em></p></section>"
         },
         "OWUM3eFiZrIn0Bjd": {
           "name": "Difilers Abound",
@@ -511,7 +484,6 @@
       "name": "Temple sacré",
       "description": "<p>Un temple animé mais soigneusement entretenu, offrant soins et offices réguliers, dirigé par un prêtre ou un séraphin.</p>",
       "impulses": "Connect the Mortal Realm with the Hallows Above, display the power of the divine, provide aid and succor to the faithful",
-      "effects": {},
       "items": {
         "hgHpS2k1sVxHKiG1": {
           "name": "A Place of Healing",
@@ -525,8 +497,7 @@
         },
         "uqV1mTkJmXJwMYue": {
           "name": "Divine Guidance",
-          "description": "<p>A PC who prays to a deity while in the Hallowed Temple can make an Instinct Roll to receive answers. If the god they beseech isn’t welcome in this temple, the roll is made with disadvantage.</p><ul><li><p><strong>Critical Success:</strong> The PC gains clear information. Additionally, they gain [[/r 1d4]] Hope, which can be distributed between the party if they share the vision and guidance they received. </p></li><li><p><strong>Success with Hope:</strong> The PC receives clear information. </p></li><li><p><strong>Success with Fear:</strong> The PC receives brief flashes of insight and an emotional impression conveying an answer. </p></li><li><p><strong>Any Failure:</strong> The PC receives only vague flashes. They can mark a Stress to receive one clear image without context.</p></li></ul><pre><code>What does it feel like as you are touched by this vision? What feeling lingers after the images have passed?</code></pre>",
-          "actions": {}
+          "description": "<p>A PC who prays to a deity while in the Hallowed Temple can make an Instinct Roll to receive answers. If the god they beseech isn’t welcome in this temple, the roll is made with disadvantage.</p><ul><li><p><strong>Critical Success:</strong> The PC gains clear information. Additionally, they gain [[/r 1d4]] Hope, which can be distributed between the party if they share the vision and guidance they received. </p></li><li><p><strong>Success with Hope:</strong> The PC receives clear information. </p></li><li><p><strong>Success with Fear:</strong> The PC receives brief flashes of insight and an emotional impression conveying an answer. </p></li><li><p><strong>Any Failure:</strong> The PC receives only vague flashes. They can mark a Stress to receive one clear image without context.</p></li></ul><pre><code>What does it feel like as you are touched by this vision? What feeling lingers after the images have passed?</code></pre>"
         },
         "vICfHK2urDQ2Jm8s": {
           "name": "Relentless Hope",
@@ -559,12 +530,10 @@
       "name": "Cité hantée",
       "description": "<p>Une cité abandonnée, hantée par les esprits agités des époques révolues.</p>",
       "impulses": "Misdirect and disorient, replay apocalypses both public and personal",
-      "effects": {},
       "items": {
         "h8Dv8pToiCVklPhv": {
           "name": "Buried Knowledge",
-          "description": "<p>The city has countless mysteries to unfold. A PC who seeks knowledge about the fallen city can make an Instinct or Knowledge Roll to learn about this place and discover (potentially haunted) loot. </p><ul><li><p><strong>Critical Success</strong>: Gain valuable information and a related useful item. </p></li><li><p><strong>Success with Hope:</strong> Gain valuable information.</p></li><li><p><strong>Success with Fear:</strong> Uncover vague or incomplete information.</p></li><li><p><strong>Any Failure:</strong> Mark a Stress to find a lead after an exhaustive search.</p></li></ul><section id=\"secret-b7Tkr2KzblSvwAPj\" class=\"secret\"><p><em>What greater secrets does the city contain? Why have so many ghosts lingered here? What doomed adventurers have met a bad fate here already?</em></p></section>",
-          "actions": {}
+          "description": "<p>The city has countless mysteries to unfold. A PC who seeks knowledge about the fallen city can make an Instinct or Knowledge Roll to learn about this place and discover (potentially haunted) loot. </p><ul><li><p><strong>Critical Success</strong>: Gain valuable information and a related useful item. </p></li><li><p><strong>Success with Hope:</strong> Gain valuable information.</p></li><li><p><strong>Success with Fear:</strong> Uncover vague or incomplete information.</p></li><li><p><strong>Any Failure:</strong> Mark a Stress to find a lead after an exhaustive search.</p></li></ul><section id=\"secret-b7Tkr2KzblSvwAPj\" class=\"secret\"><p><em>What greater secrets does the city contain? Why have so many ghosts lingered here? What doomed adventurers have met a bad fate here already?</em></p></section>"
         },
         "gRpkBU3CLJvDnB7I": {
           "name": "Ghostly Form",
@@ -578,8 +547,7 @@
         },
         "ZA2RzxH5FlnrcYLN": {
           "name": "Dead Ends",
-          "description": "<p>The ghosts of an earlier era manifest scenes from their bygone era, such as a street festival, a revolution, or a heist. These hauntings change the layout of the city around the PCs, blocking the way behind them, forcing a detour, or presenting them with a challenge, such as mistaking them for rival thieves during the heist.</p><section id=\"secret-ttpwol0cvVxPyK7e\" class=\"secret\"><p><em>What do the ghosts want from you? What do you need from them?</em></p></section>",
-          "actions": {}
+          "description": "<p>The ghosts of an earlier era manifest scenes from their bygone era, such as a street festival, a revolution, or a heist. These hauntings change the layout of the city around the PCs, blocking the way behind them, forcing a detour, or presenting them with a challenge, such as mistaking them for rival thieves during the heist.</p><section id=\"secret-ttpwol0cvVxPyK7e\" class=\"secret\"><p><em>What do the ghosts want from you? What do you need from them?</em></p></section>"
         },
         "i0FV2Djaq0vB57cq": {
           "name": "Apocalypse Then",
@@ -602,17 +570,14 @@
       "name": "Cour impériale",
       "description": "<p>Le domaine majestueux d’un puissant empire, orné avec faste de trésors volés.</p>",
       "impulses": "Justify and perpetuate imperial rule, seduce rivals with promises of power and comfort",
-      "effects": {},
       "items": {
         "OXUbWRt1Dj0vk7mW": {
           "name": "All Roads Lead Here",
-          "description": "<p>While in the Imperial Court, a PC has disadvantage on Presence Rolls made to take actions that don’t fit the imperial way of life or support the empire’s dominance. </p><section id=\"secret-P8G0DAghe8QgaSZV\" class=\"secret\"><p><em>How does the way language is used make even discussing alternative ways of living difficult? What obvious benefits for loyalty create friction when you try to discuss alternatives?</em></p></section>",
-          "actions": {}
+          "description": "<p>While in the Imperial Court, a PC has disadvantage on Presence Rolls made to take actions that don’t fit the imperial way of life or support the empire’s dominance. </p><section id=\"secret-P8G0DAghe8QgaSZV\" class=\"secret\"><p><em>How does the way language is used make even discussing alternative ways of living difficult? What obvious benefits for loyalty create friction when you try to discuss alternatives?</em></p></section>"
         },
         "LURReixasmMbiP2C": {
           "name": "Rival Vassals",
-          "description": "<p>The PCs can find imperial subjects, vassals, and supplicants in the court, each vying for favor, seeking proximity to power, exchanging favors for loyalty, and elevating their status above others’. Some might be desperate to undermine their rivals, while others might even be open to discussions that verge on sedition. </p><section id=\"secret-pDDW0dor0MhTdx4c\" class=\"secret\"><p><em>How do they benefit from vassalage and what has it cost them? What exploitation drives them to consider opposing the unstoppable?</em></p></section>",
-          "actions": {}
+          "description": "<p>The PCs can find imperial subjects, vassals, and supplicants in the court, each vying for favor, seeking proximity to power, exchanging favors for loyalty, and elevating their status above others’. Some might be desperate to undermine their rivals, while others might even be open to discussions that verge on sedition. </p><section id=\"secret-pDDW0dor0MhTdx4c\" class=\"secret\"><p><em>How do they benefit from vassalage and what has it cost them? What exploitation drives them to consider opposing the unstoppable?</em></p></section>"
         },
         "tm9FL5gJF7Oheu21": {
           "name": "The Gravity of Empire",
@@ -655,27 +620,22 @@
       "name": "Taverne locale",
       "description": "<p>Une taverne animée, véritable cœur social de la ville.</p>",
       "impulses": "Provide opportunities for adventurers, nurture community",
-      "effects": {},
       "items": {
         "7to5Zu0lNycExCQi": {
           "name": "What's the Talk of the Town?",
-          "description": "<p>A PC can ask the bartender, staff , or patrons about local events, rumors, and potential work with a Presence Roll. On a success, they can pick two of the below details to learn—or three if they critically succeed. On a failure, they can pick one and mark a Stress as the local carries on about something irrelevant. </p><ul><li><p>A fascinating rumor with a connection to a PC’s background</p></li><li><p>A promising job for the party involving a nearby threat or situation </p></li><li><p>Local folklore that relates to something they’ve seen</p></li><li><p>Town gossip that hints at a community problem</p></li></ul><section id=\"secret-x6IPMS6Z4MFBE65u\" class=\"secret\"><p><em>Who has what kind of information? What gossip do the locals start spreading about the PCs?</em></p></section>",
-          "actions": {}
+          "description": "<p>A PC can ask the bartender, staff , or patrons about local events, rumors, and potential work with a Presence Roll. On a success, they can pick two of the below details to learn—or three if they critically succeed. On a failure, they can pick one and mark a Stress as the local carries on about something irrelevant. </p><ul><li><p>A fascinating rumor with a connection to a PC’s background</p></li><li><p>A promising job for the party involving a nearby threat or situation </p></li><li><p>Local folklore that relates to something they’ve seen</p></li><li><p>Town gossip that hints at a community problem</p></li></ul><section id=\"secret-x6IPMS6Z4MFBE65u\" class=\"secret\"><p><em>Who has what kind of information? What gossip do the locals start spreading about the PCs?</em></p></section>"
         },
         "oLn3co1mN83OiFWo": {
           "name": "Sing For Your Supper",
-          "description": "<p>A PC can perform one time for the guests by making a Presence Roll. On a success, they earn <strong>[[/r 1d4]]</strong> handfuls of gold (<strong>[[/r 2d4]]</strong> if they critically succeed). On a failure, they mark a Stress.</p><section id=\"secret-vrH9YdQGP2sTa3cV\" class=\"secret\"><p><em>What piece do you perform? What does that piece mean to you? When’s the last time you performed it for a crowd?</em></p></section>",
-          "actions": {}
+          "description": "<p>A PC can perform one time for the guests by making a Presence Roll. On a success, they earn <strong>[[/r 1d4]]</strong> handfuls of gold (<strong>[[/r 2d4]]</strong> if they critically succeed). On a failure, they mark a Stress.</p><section id=\"secret-vrH9YdQGP2sTa3cV\" class=\"secret\"><p><em>What piece do you perform? What does that piece mean to you? When’s the last time you performed it for a crowd?</em></p></section>"
         },
         "cAbSo5VQHxJqJPKm": {
           "name": "Mysterious Stranger",
-          "description": "<p> Reveal a stranger concealing their identity, lurking in a shaded booth.</p><section id=\"secret-tgxS9TgbDCpI1kZC\" class=\"secret\"><p><em>What do they want? What’s their impression of the PCs? What mannerisms or accessories do they have?</em></p></section>",
-          "actions": {}
+          "description": "<p> Reveal a stranger concealing their identity, lurking in a shaded booth.</p><section id=\"secret-tgxS9TgbDCpI1kZC\" class=\"secret\"><p><em>What do they want? What’s their impression of the PCs? What mannerisms or accessories do they have?</em></p></section>"
         },
         "QPezCAC18vIc5xRC": {
           "name": "Someone Comes to Town",
-          "description": "<p>Introduce a signifi cant NPC who wants to hire the party for something or who relates to a PC’s background. </p><section id=\"secret-DB6Th0yGCjAsAZp6\" class=\"secret\"><p><em>Did they know the PCs were here? What do they want in this town?</em></p></section>",
-          "actions": {}
+          "description": "<p>Introduce a signifi cant NPC who wants to hire the party for something or who relates to a PC’s background. </p><section id=\"secret-DB6Th0yGCjAsAZp6\" class=\"secret\"><p><em>Did they know the PCs were here? What do they want in this town?</em></p></section>"
         },
         "H3LNvVrUbsAkgjni": {
           "name": "Bar Fight",
@@ -704,12 +664,10 @@
       "name": "Col de montagne",
       "description": "<p>Des sommets pierreux qui transpercent les nuages, traversés par un sentier sinueux aux innombrables lacets.</p>",
       "impulses": "Exact a chilling toll in supplies and stamina, reveal magical tampering, slow down travel",
-      "effects": {},
       "items": {
         "cIAMenvMXHPTpOFn": {
           "name": "Engraved Sigils",
-          "description": "<p>Large markings and engravings have been made in the mountainside. A PC with a relevant background or Experience identifi es them as weather magic increasing the power of the icy winds. A PC who succeeds on a Knowledge Roll can recall information about the sigils, potential information about their creators, and the knowledge of how to dispel them. If a PC critically succeeds, they recognize that the sigils are of a style created by ridgeborne enchanters and they gain advantage on a roll to dispel the sigils. </p><section id=\"secret-5FNK8Z7pIo0nEyCA\" class=\"secret\"><p><em>Who laid this enchantment? Are they nearby? Why did they want the weather to be more daunting?</em></p></section>",
-          "actions": {}
+          "description": "<p>Large markings and engravings have been made in the mountainside. A PC with a relevant background or Experience identifi es them as weather magic increasing the power of the icy winds. A PC who succeeds on a Knowledge Roll can recall information about the sigils, potential information about their creators, and the knowledge of how to dispel them. If a PC critically succeeds, they recognize that the sigils are of a style created by ridgeborne enchanters and they gain advantage on a roll to dispel the sigils. </p><section id=\"secret-5FNK8Z7pIo0nEyCA\" class=\"secret\"><p><em>Who laid this enchantment? Are they nearby? Why did they want the weather to be more daunting?</em></p></section>"
         },
         "jkm03DXYYajsRk2j": {
           "name": "Avalance",
@@ -723,8 +681,7 @@
         },
         "hkZVEduCWJFR0h2S": {
           "name": "Raptor Nest",
-          "description": "<p>When the PCs enter the raptors’ hunting grounds, two @UUID[Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K]{Giant Eagles} appear at Very Far range of a chosen PC, identifying the PCs as likely prey. </p><section id=\"secret-aU19zKlmhVBdS2oF\" class=\"secret\"><p><em>How long has it been since the eagles last found prey? Do they have eggs in their nest or unfl edged young?</em></p></section>",
-          "actions": {}
+          "description": "<p>When the PCs enter the raptors’ hunting grounds, two @UUID[Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K]{Giant Eagles} appear at Very Far range of a chosen PC, identifying the PCs as likely prey. </p><section id=\"secret-aU19zKlmhVBdS2oF\" class=\"secret\"><p><em>How long has it been since the eagles last found prey? Do they have eggs in their nest or unfl edged young?</em></p></section>"
         },
         "K8ld4m5yTA6WZwUs": {
           "name": "Icy Winds",
@@ -754,7 +711,6 @@
       "name": "Ossuaire du nécromancien",
       "description": "<p>Une crypte poussiéreuse renfermant une bibliothèque, des couloirs tortueux et d’innombrables sarcophages, maculée du sang des envahisseurs malchanceux.</p>",
       "impulses": "Confound intruders, delve into secrets best left buried, manifest unlife, unleash a tide of undead",
-      "effects": {},
       "items": {
         "SJo1Pw0fE4vKnisr": {
           "name": "No Place for the Living",
@@ -768,8 +724,7 @@
         },
         "Egi337jsYlldHzEH": {
           "name": "Centuries of Knowledge",
-          "description": "<p>A PC can investigate the library and laboratory and make a Knowledge Roll to learn information related to arcana, local history, and the Necromancer’s plans. </p><section id=\"secret-HAWRKErLm6NSqzHc\" class=\"secret\"><p><em>What are the names of the tomes? What project is the necromancer working on and what does it communicate about their plans?</em></p></section>",
-          "actions": {}
+          "description": "<p>A PC can investigate the library and laboratory and make a Knowledge Roll to learn information related to arcana, local history, and the Necromancer’s plans. </p><section id=\"secret-HAWRKErLm6NSqzHc\" class=\"secret\"><p><em>What are the names of the tomes? What project is the necromancer working on and what does it communicate about their plans?</em></p></section>"
         },
         "asSGMUdf4gG4PO8F": {
           "name": "Skeletal Burst",
@@ -812,27 +767,22 @@
       "name": "Ville avant-poste",
       "description": "<p>Une petite ville en lisière d’une nation ou d’une région, proche d’un donjon, de tombeaux ou d’autres lieux d’aventure.</p>",
       "impulses": "Drive the desperate to certain doom, profi t off  of ragged hope",
-      "effects": {},
       "items": {
         "whN2Ztn2wMqD7uW3": {
           "name": "Rumors Abound",
-          "description": "<p>Gossip is the fastest-traveling currency in the realm. A PC can inquire about major events by making a Presence Roll. What they learn depends on the outcome of their roll, based on the following criteria: </p><ul><li><p><strong>Critical Success:</strong> Learn about two major events. The PC can ask one follow-up question about one of the rumors and get a truthful (if not always complete) answer. </p></li><li><p><strong>Success with Hope:</strong> Learn about two events, at least one of which is relevant to the character’s background. </p></li><li><p><strong>Success with Fear:</strong> Learn an alarming rumor related to the character’s background. </p></li><li><p><strong>Any Failure:</strong> The locals respond poorly to their inquiries. The PC must mark a Stress to learn one relevant rumor.</p></li></ul><section id=\"secret-IRa0gzmTR2psynpd\" class=\"secret\"><p><em>What news do the PCs have that they could pass along to curious travelers? What do the locals think about these events?</em></p></section>",
-          "actions": {}
+          "description": "<p>Gossip is the fastest-traveling currency in the realm. A PC can inquire about major events by making a Presence Roll. What they learn depends on the outcome of their roll, based on the following criteria: </p><ul><li><p><strong>Critical Success:</strong> Learn about two major events. The PC can ask one follow-up question about one of the rumors and get a truthful (if not always complete) answer. </p></li><li><p><strong>Success with Hope:</strong> Learn about two events, at least one of which is relevant to the character’s background. </p></li><li><p><strong>Success with Fear:</strong> Learn an alarming rumor related to the character’s background. </p></li><li><p><strong>Any Failure:</strong> The locals respond poorly to their inquiries. The PC must mark a Stress to learn one relevant rumor.</p></li></ul><section id=\"secret-IRa0gzmTR2psynpd\" class=\"secret\"><p><em>What news do the PCs have that they could pass along to curious travelers? What do the locals think about these events?</em></p></section>"
         },
         "nhf2TK7HSkuAgIi8": {
           "name": "Society of the Broken Compass",
-          "description": "<p>An adventuring society maintains a chapterhouse here, where heroes trade boasts and rumors, drink to their imagined successes, and scheme to undermine their rivals. </p><section id=\"secret-dqbYBpMMEMIe3Woh\" class=\"secret\"><p><em>What boasts do the adventurers here make and which do you think are true?</em></p></section>",
-          "actions": {}
+          "description": "<p>An adventuring society maintains a chapterhouse here, where heroes trade boasts and rumors, drink to their imagined successes, and scheme to undermine their rivals. </p><section id=\"secret-dqbYBpMMEMIe3Woh\" class=\"secret\"><p><em>What boasts do the adventurers here make and which do you think are true?</em></p></section>"
         },
         "cPozA1iT4NLwsWqB": {
           "name": "Rival Party",
-          "description": "<p>Another adventuring party is here, seeking the same treasure or leads as the PCs. </p><section id=\"secret-1CvOSOAzIzFqPzXt\" class=\"secret\"><p><em>Which PC has a connection to one of the rival party members? Do they approach the PC fi rst or do they wait for the PC to move?</em></p></section>",
-          "actions": {}
+          "description": "<p>Another adventuring party is here, seeking the same treasure or leads as the PCs. </p><section id=\"secret-1CvOSOAzIzFqPzXt\" class=\"secret\"><p><em>Which PC has a connection to one of the rival party members? Do they approach the PC fi rst or do they wait for the PC to move?</em></p></section>"
         },
         "uxu8YrvYVxP3Qc2y": {
           "name": "It'd Be a Shame If Something Happened to Your Store",
-          "description": "<p>The PCs witness as agents of a local crime boss shake down a general goods store. </p><section id=\"secret-QbURC6tIeF3hLLT6\" class=\"secret\"><p><em>What trouble does it cause if the PCs intervene?</em></p></section>",
-          "actions": {}
+          "description": "<p>The PCs witness as agents of a local crime boss shake down a general goods store. </p><section id=\"secret-QbURC6tIeF3hLLT6\" class=\"secret\"><p><em>What trouble does it cause if the PCs intervene?</em></p></section>"
         },
         "21tdueq5Wgvj3vG4": {
           "name": "Wrong Place, Wrong Time",
@@ -858,17 +808,14 @@
       "name": "Bataille rangée",
       "description": "<p>Un combat titanesque opposant deux grandes forces armées.</p>",
       "impulses": "Seize people, land, and wealth, spill blood for greed and glory",
-      "effects": {},
       "items": {
         "HG9GwIZoCDcqOEOc": {
           "name": "Pitched Battle",
-          "description": "<p>Traversing a battlefield during an active combat is extremely dangerous. A PC must succeed on an Agility Roll to move at all, and can only go up to Close range on a success. If an adversary is within Melee range of them, they must mark a Stress to make an Agility Roll to move. </p><section id=\"secret-c0pwA8OrITyfhrCX\" class=\"secret\"><p><em>Do the combatants mistake you for the enemy or consider you interlopers? Can you tell the diff erence between friend and foe in the fray?</em></p></section>",
-          "actions": {}
+          "description": "<p>Traversing a battlefield during an active combat is extremely dangerous. A PC must succeed on an Agility Roll to move at all, and can only go up to Close range on a success. If an adversary is within Melee range of them, they must mark a Stress to make an Agility Roll to move. </p><section id=\"secret-c0pwA8OrITyfhrCX\" class=\"secret\"><p><em>Do the combatants mistake you for the enemy or consider you interlopers? Can you tell the diff erence between friend and foe in the fray?</em></p></section>"
         },
         "fnvOiHKsd34EaLqG": {
           "name": "Raze and Pillage",
-          "description": "<p>The attacking force raises the stakes by lighting a fire, stealing a valuable asset, kidnapping an important person, or killing the populace. </p><section id=\"secret-5JBRdq8QJcmurvLp\" class=\"secret\"><p><em>What is valuable here? Who is most vulnerable?</em></p></section>",
-          "actions": {}
+          "description": "<p>The attacking force raises the stakes by lighting a fire, stealing a valuable asset, kidnapping an important person, or killing the populace. </p><section id=\"secret-5JBRdq8QJcmurvLp\" class=\"secret\"><p><em>What is valuable here? Who is most vulnerable?</em></p></section>"
         },
         "r9kkodHghWm01mje": {
           "name": "War Magic",
@@ -882,8 +829,7 @@
         },
         "ZAIvH5CfhehW48EY": {
           "name": "Reinforcements",
-          "description": "<p>Summon a @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF]{Knight of the Realm}, a number of Tier 3 Minions equal to the number of PCs, and two adversaries of your choice within Far range of a chosen PC as reinforcements. The Knight of the Realm immediately takes the spotlight. </p><section id=\"secret-ZNhg3daBKekzABSQ\" class=\"secret\"><p><em>Who are they targeting first? What formation do they take?</em></p></section>",
-          "actions": {}
+          "description": "<p>Summon a @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF]{Knight of the Realm}, a number of Tier 3 Minions equal to the number of PCs, and two adversaries of your choice within Far range of a chosen PC as reinforcements. The Knight of the Realm immediately takes the spotlight. </p><section id=\"secret-ZNhg3daBKekzABSQ\" class=\"secret\"><p><em>Who are they targeting first? What formation do they take?</em></p></section>"
         }
       },
       "potentialAdversaries": {
@@ -899,7 +845,6 @@
       "name": "Rivière déchaînée",
       "description": "<p>Une rivière au courant impétueux, sans pont pour la franchir, assez profonde pour emporter quiconque s’y risque.</p>",
       "impulses": "Bar crossing, carry away the unready, divide the land",
-      "effects": {},
       "items": {
         "4ILX7BCinmsGqrJM": {
           "name": "Dangerous Crossing",

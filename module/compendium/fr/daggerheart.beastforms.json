@@ -203,8 +203,7 @@
           "name": "Beastform Transformation",
           "description": "<p>Pick a Tier 1 Beastform option and become a larger, more powerful version of that creature. While you’re in this form, you retain all traits and features from the original form and gain the following bonuses:</p><ul><li>A +6 bonus to the damage rolls</li><li>A +1 bonus to the trait used by this form</li><li>A +2 bonus to evasion</li></ul>"
         }
-      },
-      "advantageOn": {}
+      }
     },
     "Legendary Hybrid": {
       "name": "Hybride légendaire",
@@ -214,8 +213,7 @@
           "name": "Beastform Transformation",
           "description": "<p>To transform into this creature, <strong>mark an additional Stress</strong>. Choose any two Beastform options from Tiers 1–2. Choose a total of four advantages and two features from those options.</p>"
         }
-      },
-      "advantageOn": {}
+      }
     },
     "Massive Behemoth": {
       "name": "Colosse massif",
@@ -315,8 +313,7 @@
           "name": "Beastform Transformation",
           "description": "<p>Pick a Tier 1 or Tier 2 Beastform option and become a larger, more powerful version of that creature. While you’re in this form, you retain all traits and features from the original form and gain the the following bonuses:</p><ul><li>A +9 bonus to damage rolls</li><li>A +2 bonus to the trait used by this form</li><li>A +3 bonus to Evasion</li><li>Your damage die increases by one size (d6 becomes d8, d8 becomes d10 etc.)</li></ul>"
         }
-      },
-      "advantageOn": {}
+      }
     },
     "Mythic Hybrid": {
       "name": "Hybride mythique",
@@ -326,8 +323,7 @@
           "name": "Beastform Transformation",
           "description": "<p>To transform into this creature, <strong>mark 2 additional Stress</strong>. Choose any three Beastform options from Tiers 1–3. Choose a total of five advantages and three features from those options.</p>"
         }
-      },
-      "advantageOn": {}
+      }
     },
     "Nimble Grazer": {
       "name": "Brouteur agile",
@@ -503,7 +499,6 @@
     "Agile": {
       "name": "Agile",
       "description": "<p>Votre déplacement est silencieux, et vous pouvez <strong>dépenser un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dés.</p>",
-      "effects": {},
       "actions": {
         "4yQ56hSL5LBkzrV6": {
           "name": "Spend Hope",
@@ -513,9 +508,7 @@
     },
     "Aquatic": {
       "name": "Aquatique",
-      "description": "<p>Vous pouvez respirer et vous déplacer naturellement sous l’eau.</p>",
-      "effects": {},
-      "actions": {}
+      "description": "<p>Vous pouvez respirer et vous déplacer naturellement sous l’eau.</p>"
     },
     "Armored Shell": {
       "name": "Carapace blindée",
@@ -540,7 +533,6 @@
     "Bird's-Eye View": {
       "name": "Vue d’oiseau",
       "description": "<p>Vous pouvez voler à volonté. Une fois par repos, tant que vous êtes en vol, vous pouvez poser au MJ une question sur la scène en contrebas sans lancer de dé. La première fois qu’un personnage agit sur cette information, il bénéficie de l’avantage.</p>",
-      "effects": {},
       "actions": {
         "JRCE5826Yhh09aaI": {
           "name": "Ask Question",
@@ -551,7 +543,6 @@
     "Cannonball": {
       "name": "Boulet de canon",
       "description": "<p><strong>Cochez un Stress</strong> pour permettre à un allié de vous lancer sur un adversaire. L’allié effectue un jet d’attaque utilisant Agilité ou Force (au choix) contre une cible à portée Courte. En cas de succès, la cible subit <strong>d12+2</strong> dégâts physiques selon la Maîtrise du lanceur. Vous pouvez <strong>dépenser un Espoir</strong> pour toucher une deuxième cible à portée Très courte de la première. La deuxième cible subit la moitié des dégâts infligés à la première cible.</p>",
-      "effects": {},
       "actions": {
         "5Vxm8LyBHE1GYbsv": {
           "name": "Cannonball",
@@ -565,21 +556,15 @@
     },
     "Carrier": {
       "name": "Porteur",
-      "description": "<p>Vous pouvez transporter jusqu’à deux alliés consentants lorsque vous vous déplacez.</p>",
-      "effects": {},
-      "actions": {}
+      "description": "<p>Vous pouvez transporter jusqu’à deux alliés consentants lorsque vous vous déplacez.</p>"
     },
     "Companion": {
       "name": "Compagnon",
-      "description": "<p>Lorsque vous Aidez un allié, vous pouvez lancer un <strong>d8</strong> comme dé d’avantage.</p>",
-      "effects": {},
-      "actions": {}
+      "description": "<p>Lorsque vous Aidez un allié, vous pouvez lancer un <strong>d8</strong> comme dé d’avantage.</p>"
     },
     "Deadly Raptor": {
       "name": "Rapace mortel",
-      "description": "<p>Vous pouvez voler à volonté et vous déplacer jusqu'à la portée Longe dans le cadre de votre action. Lorsque vous vous déplacez en ligne droite jusqu'à la portée de Mêlée  d'une cible depuis au moins la portée Courte et que vous effectuez une attaque contre cette cible dans la même action, vous pouvez relancer tous les dés de dégâts qui ont obtenu un résultat inférieur à votre Maîtrise.</p>",
-      "effects": {},
-      "actions": {}
+      "description": "<p>Vous pouvez voler à volonté et vous déplacer jusqu'à la portée Longe dans le cadre de votre action. Lorsque vous vous déplacez en ligne droite jusqu'à la portée de Mêlée  d'une cible depuis au moins la portée Courte et que vous effectuez une attaque contre cette cible dans la même action, vous pouvez relancer tous les dés de dégâts qui ont obtenu un résultat inférieur à votre Maîtrise.</p>"
     },
     "Demolish": {
       "name": "Démolition",
@@ -600,7 +585,6 @@
     "Devastating Strikes": {
       "name": "Coups dévastateurs",
       "description": "<p>Lorsque vous infligez des dégâts Graves à une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à cocher un Point de Vie supplémentaire.</p>",
-      "effects": {},
       "actions": {
         "Il2C9zALU6a1gGrg": {
           "name": "Mark Stress",
@@ -611,7 +595,6 @@
     "Elusive Prey": {
       "name": "Proie insaisissable",
       "description": "<p>Lorsque qu’un jet d’attaque contre vous réussit, vous pouvez <strong>cocher un Stress</strong> et lancer un <strong>d4</strong>. Ajoutez le résultat à votre Esquive contre cette attaque.</p>",
-      "effects": {},
       "actions": {
         "9lvrqQKTEB3NRwvM": {
           "name": "Mark Stress",
@@ -622,7 +605,6 @@
     "Fleet": {
       "name": "Rapide",
       "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dé.</p>",
-      "effects": {},
       "actions": {
         "pn5p2ocVvVPzDyAX": {
           "name": "Move",
@@ -632,9 +614,7 @@
     },
     "Fragile": {
       "name": "Fragile",
-      "description": "<p>Lorsque vous subissez des dégâts Majeurs ou Graves, vous sortez de votre Forme bestiale.</p>",
-      "effects": {},
-      "actions": {}
+      "description": "<p>Lorsque vous subissez des dégâts Majeurs ou Graves, vous sortez de votre Forme bestiale.</p>"
     },
     "Hobbling Strike": {
       "name": "Coup estropiant",
@@ -660,14 +640,11 @@
           "name": "Hollow Bones",
           "description": "<p>You gain a −2 penalty to your damage thresholds.</p>"
         }
-      },
-      "actions": {}
+      }
     },
     "Massive Stride": {
       "name": "Foulée massive",
-      "description": "<p>Vous pouvez vous déplacer jusqu’à portée Longue sans lancer de dés. Vous ignorez les terrains difficiles (à la discrétion du MJ) grâce à votre taille.</p>",
-      "effects": {},
-      "actions": {}
+      "description": "<p>Vous pouvez vous déplacer jusqu’à portée Longue sans lancer de dés. Vous ignorez les terrains difficiles (à la discrétion du MJ) grâce à votre taille.</p>"
     },
     "Ocean Master": {
       "name": "Maître des océans",
@@ -687,9 +664,7 @@
     },
     "Pack Hunting": {
       "name": "Chasse en meute",
-      "description": "<p>Lorsque vous réussissez une attaque contre la même cible qu’un allié ayant agi immédiatement avant vous, ajoutez un <strong>d8</strong> à votre jet de dégâts.</p>",
-      "effects": {},
-      "actions": {}
+      "description": "<p>Lorsque vous réussissez une attaque contre la même cible qu’un allié ayant agi immédiatement avant vous, ajoutez un <strong>d8</strong> à votre jet de dégâts.</p>"
     },
     "Physical Defense": {
       "name": "Défense physique",
@@ -699,13 +674,11 @@
           "name": "Physical Defense",
           "description": "<p>You gain a +3 bonus to your damage thresholds.</p>"
         }
-      },
-      "actions": {}
+      }
     },
     "Rampage": {
       "name": "Carnage",
       "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez lancer un d10 et ajouter le résultat au jet de dégâts. De plus, avant de faire un jet d’attaque, vous pouvez <strong>cocher un Stress</strong> pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>",
-      "effects": {},
       "actions": {
         "N7IoOHpqcvcJNsJQ": {
           "name": "Gain Proficiency",
@@ -753,8 +726,7 @@
           "name": "Thick Hide",
           "description": "<p>You gain a +2 bonus to your damage thresholds.</p>"
         }
-      },
-      "actions": {}
+      }
     },
     "Trample": {
       "name": "Piétinement",
@@ -780,13 +752,11 @@
           "name": "Undaunted",
           "description": "<p>You gain a +2 bonus to all your damage thresholds.</p>"
         }
-      },
-      "actions": {}
+      }
     },
     "Unyielding": {
       "name": "Inébranlable",
       "description": "<p>Lorsque vous devez cocher un emplacement d’armure, lancez un <strong>d6</strong>. Sur un résultat de 5 ou plus, réduisez la gravité d’un seuil sans cocher d’emplacement d’armure.</p>",
-      "effects": {},
       "actions": {
         "hiGZCQpdTVqE5W4B": {
           "name": "Roll d6",
@@ -845,7 +815,6 @@
     "Warning Hiss": {
       "name": "Sifflement d’avertissement",
       "description": "<p><strong>Cochez un Stress</strong> pour forcer un nombre illimité de cibles à portée de Mêlée à reculer jusqu’à portée Très courte.</p>",
-      "effects": {},
       "actions": {
         "D9YmUP1aeiCzNxcC": {
           "name": "Mark Stress",
