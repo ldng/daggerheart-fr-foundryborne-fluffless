@@ -61,6 +61,7 @@ const urls = {
     url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/items/weapons",
     mapping: {
       description: "system.description",
+      atkName: "system.attack.name",
       effects: {
         path: "effects",
         converter: "effects",
@@ -203,6 +204,11 @@ export const generateFiles = async () => {
             !isTranslationKey(fileContent.system[key])
           )
             result.entries[fileContent.name][key] = fileContent.system[key];
+        }
+
+        // attack
+        if (fileContent.system?.attack?.name && !isTranslationKey(fileContent.system.attack.name)) {
+          result.entries[fileContent.name].atkName = fileContent.system.attack.name;
         }
 
         // effects

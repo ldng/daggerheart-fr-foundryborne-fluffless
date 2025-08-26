@@ -24,13 +24,14 @@
       "name": "Fouisseur acide",
       "description": "<p>Un insecte de la taille d'un cheval, doté de griffes pour creuser et d'un sang acide.</p>",
       "motivesAndTactics": "Creuser, traîner, se nourrir, repositionner",
+      "atkName": "Griffes",
       "items": {
         "MFmGN6Tbf5GYxrQ9": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Burrower can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "ctXYwil2D1zfsekT": {
-          "name": "Earth Eruption",
+          "name": "Éruption terrestre",
           "description": "<p><strong>Mark a Stress</strong> to have the Burrower burst out of the ground. All creatures within Very Close range must succeed on an Agility Reaction Roll or be knocked over, making them Vulnerable until they next act.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "4ppSeiTdbqnMzWAs": {
@@ -40,7 +41,7 @@
           }
         },
         "UpFsnlbZkyvM2Ftv": {
-          "name": "Spit Acid",
+          "name": "Crachat acide",
           "description": "<p>Make an attack against all targets in front of the Burrower within Close range. Targets the Burrower succeeds against take <strong>2d6</strong> physical damage and must mark an Armor Slot without receiving its benefi ts (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP and you gain a Fear.</p><p>@Template[type:inFront|range:c]</p>",
           "actions": {
             "yd10HwK6Wa3OEvv2": {
@@ -50,7 +51,7 @@
           }
         },
         "aNIVT5LKhwLyjKpI": {
-          "name": "Acid Bath",
+          "name": "Bain acide",
           "description": "<p>When the Burrower takes Severe damage, all creatures within Close range are bathed in their acidic blood, taking <strong>1d10</strong> physical damage. This splash covers the ground within Very Close range with blood, and all creatures other than the Burrower who move through it take <strong>1d6</strong> physical damage.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "XbtTzOBvlTaxOKTy": {
@@ -74,9 +75,10 @@
       "name": "Papillon étincelant adulte",
       "description": "<p>Un insecte géant aux ailes et aux écailles scintillantes, se mouvant plus vite que l’œil ne peut suivre.</p>",
       "motivesAndTactics": "Ramasser des objets brillants, chasser, nicher, fondre sur les proies",
+      "atkName": "Coup d’aile",
       "items": {
         "fFOhhMl4SDUnYNNO": {
-          "name": "Relentless (4)",
+          "name": "Implacable (4)",
           "description": "<p>The Flickerfly can be spotlighted up to four times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "PrwC6RpsP12fPUwy": {
@@ -90,7 +92,7 @@
           }
         },
         "BuL6ndgaiJtjaM2T": {
-          "name": "Whirlwind",
+          "name": "Tourbillon",
           "description": "<p><strong>Spend a Fear</strong> to whirl, making an attack against all targets within Very Close range. Targets the Flickerfly succeeds against take <strong>3d8</strong> direct physical damage.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "RV1wKufKrMPN6MOo": {
@@ -100,7 +102,7 @@
           }
         },
         "bOTsfXr9yNIGkIzK": {
-          "name": "Mind Dance",
+          "name": "Tourbillon de l’esprit",
           "description": "<p><strong>Mark a Stress</strong> to create a magically dazzling display that grapples the minds of nearby foes. All targets within Close range must make an Instinct Reaction Roll. For each target who failed, you gain a Fear and the Flickerfl y learns one of the target’s fears.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "GNwsDlCabx3fiG4g": {
@@ -110,7 +112,7 @@
           }
         },
         "49cIxZRFiAM6jDva": {
-          "name": "Hallucinatory Breath",
+          "name": "Souffle hallucinatoire",
           "description": "<p>Countdown (Loop 1d6). When the Flickerfly takes damage for the first time, activate the countdown. When it triggers, the Flickerfly breathes hallucinatory gas on all targets in front of them up to Far range. Targets must make an Instinct Reaction Roll or be tormented by fearful hallucinations. Targets whose fears are known to the Flickerfl y have disadvantage on this roll. Targets who fail lose 2 Hope and take <strong>3d8+3</strong> direct magic damage.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "YOyKyKGTUEWkMmJe": {
@@ -120,7 +122,7 @@
           }
         },
         "KLdLRKoJHBJlHwYe": {
-          "name": "Uncanny Reflexes",
+          "name": "Réflexes surnaturels",
           "description": "<p>When the Flickerfly takes damage from an attack within Close range, you can mark a Stress to take half damage.</p>",
           "actions": {
             "FocbilGTpvUjlb7m": {
@@ -135,13 +137,14 @@
       "name": "Apprenti Assassin",
       "description": "<p>Un jeune apprenti désireux de faire ses preuves.</p>",
       "motivesAndTactics": "Agir de façon téméraire, tuer, prouver leur valeur, frimer",
+      "atkName": "Dague de lancer",
       "items": {
         "2yREz60uPY80tAa4": {
-          "name": "Minion (6)",
+          "name": "Sbire (6)",
           "description": "<p>The Assassin is defeated when they take any damage. For every 6 damage a PC deals to the Assassin, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "4wT7CmM1DJEPcraF": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Apprentice Assassins within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 4 physical damage each. Combine this damage.</p>",
           "actions": {
             "vgguNWz8vG8aoLXR": {
@@ -162,9 +165,10 @@
       "name": "Grand Nécromancien",
       "description": "<p>Un mage en décomposition, vêtu de sombres robes en lambeaux.</p>",
       "motivesAndTactics": "Corrompre, se décomposer, fuir pour revenir au combat, réssusciter",
+      "atkName": "Décharge nécrotique",
       "items": {
         "jNmMyq5QI2HNgffy": {
-          "name": "Dance Of Death",
+          "name": "Danse de la Mort",
           "description": "<p><strong>Mark a Stress</strong> to spotlight <strong>1d4</strong> allies. Attacks they make while spotlighted in this way deal half damage, or full damage if you spend a Fear.</p>",
           "actions": {
             "wi2DDvBhlg6sxQoc": {
@@ -174,7 +178,7 @@
           }
         },
         "4EECsXzHFG0RoIg0": {
-          "name": "Beam Of Decay",
+          "name": "Rayon de Décomposition",
           "description": "<p><strong>Mark 2 Stress</strong> to cause all targets within Far range to make a Strength Reaction Roll. Targets who fail take <strong>2d20+12</strong> magic damage and you gain a Fear. Targets who succeed take half damage. A target who marks 2 or more HP must also <strong>mark 2 Stress</strong> and becomes <em>Vulnerable</em> until they roll with Hope.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "vaXLESD4sRkQ3Ahn": {
@@ -188,7 +192,7 @@
           }
         },
         "XxXOrFovbCz9zFxR": {
-          "name": "Open the Gates of Death",
+          "name": "Ouvre les portes de la Mort",
           "description": "<p><strong>Spend a Fear</strong> to summon a @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{Zombie Legion}, which appears at Close range and immediately takes the spotlight.</p>",
           "actions": {
             "gZg3AkzCYUTExjE6": {
@@ -198,7 +202,7 @@
           }
         },
         "k4MSykLRoW3qp7Lk": {
-          "name": "Not Today, My Dears",
+          "name": "Pas aujourd'hui, mes Chers",
           "description": "<p>When the Necromancer has marked 7 or more of their HP, you can <strong>spend a Fear</strong> to have them teleport away to a safe location to recover. A PC who succeeds on an Instinct Roll can trace the teleportation magic to their destination.</p>",
           "actions": {
             "DX8WPeLVrRBB2CdM": {
@@ -208,7 +212,7 @@
           }
         },
         "FKcuCo0v2U7fVkqq": {
-          "name": "Your Life Is Mine",
+          "name": "Ta vie m'appartient",
           "description": "<p>Countdown (Loop 2d6). When the Necromancer has marked 6 or more of their HP, activate the countdown. When it triggers, deal <strong>2d10+6</strong> direct magic damage to a target within Close range. The Necromancer then <strong>clears a number of Stress or HP</strong> equal to the number of HP marked by the target from this attack.</p>",
           "actions": {
             "Gd70IsPckAFOw0ha": {
@@ -237,9 +241,10 @@
       "name": "Garde Archer",
       "description": "<p>Un grand garde portant un arc long et un carquois d’où dépassent des flèches aux couleurs de la colonie.</p>",
       "motivesAndTactics": "Arrêter, fermer les portes, survivre à la journée, immobiliser",
+      "atkName": "Arc long",
       "items": {
         "DMtd1EXQPlPaoRmV": {
-          "name": "Hobbling Shot",
+          "name": "Tir entravant",
           "description": "<p>Make an attack against a target within Far range. On a success, <strong>mark a Stress</strong> to deal <strong>1d12+3</strong> physical damage. If the target marks HP from this attack, they have disadvantage on Agility Rolls until they clear at least 1 HP.</p>",
           "actions": {
             "84rwldOFvTPrrHJJ": {
@@ -259,6 +264,7 @@
       "name": "Escouade d'archers",
       "description": "<p>Une troupe d’archers aguerris armés d'énormes arcs.</p>",
       "motivesAndTactics": "Restez groupés, survie, salve de tir",
+      "atkName": "Arc long",
       "effects": {
         "bq8hTzQoCXmA3xad": {
           "name": "Horde",
@@ -271,7 +277,7 @@
           "description": "<p>When the Squadron has marked half or more of their HP, their standard attack deals <strong>1d6+3</strong> physical damage instead.</p>"
         },
         "Wuf5y9tJ88BwzLv2": {
-          "name": "Focused Volley",
+          "name": "Salve ciblée",
           "description": "<p><strong>Spend a Fear</strong> to target a point within Far range. Make an attack with advantage against all targets within Close range of that point. Targets the Squadron succeeds against take <strong>1d10+4</strong> physical damage.</p><p>@Template[type:circle|range:c]</p>",
           "actions": {
             "uG7Hl2DqaT69aNs1": {
@@ -281,7 +287,7 @@
           }
         },
         "ayGHTtyjSuIR4BrV": {
-          "name": "Supressing Fire",
+          "name": "Tir de suppression",
           "description": "<p><strong>Mark a Stress</strong> to target a point within Far range. Until the next roll with Fear, a creature who moves within Close range of that point must make an Agility Reaction Roll. On a failure, they take <strong>2d6+3</strong> physical damage. On a success, they take half damage.</p><p>@Template[type:circle|range:c]</p>",
           "actions": {
             "mH6mmJIMM1fwzePt": {
@@ -296,9 +302,10 @@
       "name": "Assassin empoisonneur",
       "description": "<p>Un gredin rusé, expert en poisons et en embuscades.</p>",
       "motivesAndTactics": "Anticiper, être payé, tuer, empoisonner nourriture et eau",
+      "atkName": "Dague de lancer empoisonnée",
       "items": {
         "Fz2lnUEeBxsDpx0G": {
-          "name": "Grindletooth Venom",
+          "name": "Venin Croquemâchoire",
           "description": "<p>Targets who mark HP from the Assassin’s attacks are Vulnerable until they clear a HP.</p>",
           "actions": {
             "L83tU1TgmqoH9SSn": {
@@ -308,7 +315,7 @@
           }
         },
         "of6g4piugKzTI4dv": {
-          "name": "Assassin Poisoner",
+          "name": "Assassin empoisonneur",
           "description": "<p>The Assassin has advantage on attacks if they are <em>Hidden</em>.</p>"
         },
         "lAmiK8wVxjyHwKlp": {
@@ -333,13 +340,14 @@
       "name": "Boite de Bataille",
       "description": "<p>Un construct en forme de cube, portant une rune différente sur chacune de ses six faces.</p>",
       "motivesAndTactics": "Changer de tactique, piétiner ses ennemis, attendre incognito",
+      "atkName": "Claque",
       "items": {
         "RSovCwuGrZ1mk5py": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Box can be spotlighted up to two times times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "ZqfLMjVkbUwDw4p6": {
-          "name": "Randomized Tactics",
+          "name": "Tactiques aléatoires",
           "description": "<p>Mark a Stress and roll a <strong>d6</strong>. The Box uses the corresponding move:</p><ol><li><p><strong>Mana Beam</strong></p></li><li><p><strong>Fire Jets</strong></p></li><li><p><strong>Trample</strong></p></li><li><p><strong>Shocking Gas</strong></p></li><li><p><strong>Stunning Clap</strong></p></li><li><p><strong>Psionic Whine</strong></p></li></ol>",
           "actions": {
             "FX9jwg5ZNjAWnti3": {
@@ -349,7 +357,7 @@
           }
         },
         "lqyN4CQop53BzarW": {
-          "name": "Mana Beam",
+          "name": "Rayon de Mana",
           "description": "<p>The Box fires a searing beam. Make an attack against a target within Far range. On a success, deal <strong>2d10+2</strong> magic damage. </p>",
           "actions": {
             "Co09oXMw0yBjGaws": {
@@ -359,7 +367,7 @@
           }
         },
         "IHQoqt39T772FVMs": {
-          "name": "Fire Jets",
+          "name": "Jets de feu",
           "description": "<p>The Box shoots into the air, spinning and releasing jets of flame. Make an attack against all targets within Close range. Targets the Box succeeds against take <strong>2d8</strong> physical damage.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "hRAKaOdzQXLYBNVV": {
@@ -369,7 +377,7 @@
           }
         },
         "XtnByqUr9AuYU9Ip": {
-          "name": "Trample",
+          "name": "Piétiner",
           "description": "<p>The Box rockets around erratically. Make an attack against all PCs within Close range. Targets the Box succeeds against take <strong>1d6+5</strong> physical damage and are Vulnerable until their next roll with Hope. </p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "IOgPMu12Xnn33TfG": {
@@ -379,7 +387,7 @@
           }
         },
         "3bPURmuwQs06fThQ": {
-          "name": "Shocking Gas",
+          "name": "Gaz asphyxiant",
           "description": "<p>The Box sprays out a silver gas sparking with lightning. All targets within Close range must succeed on a Finesse Reaction Roll or mark 3 Stress. </p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "ky4OMl558J5wCbDp": {
@@ -389,7 +397,7 @@
           }
         },
         "ijIaKjroxq3xZd9Z": {
-          "name": "Stunning Clap",
+          "name": "Claque assourdissante",
           "description": "<p>The Box leaps and their sides clap, creating a small sonic boom. All targets within Very Close range must succeed on a Strength Reaction Roll or become <em>Vulnerable</em> until the cube is defeated.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "LQtopkrtSlCQ5MAr": {
@@ -399,7 +407,7 @@
           }
         },
         "JCue4ko61bjhedXv": {
-          "name": "Psionic Whine",
+          "name": "Sifflement Psionique",
           "description": "<p>The Box releases a cluster of mechanical bees whose buzz rattles mortal minds. All targets within Close range must succeed on a Presence Reaction Roll or take <strong>2d4+9</strong> direct magic damage.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "3R3pGOUj4rHaUzPK": {
@@ -409,7 +417,7 @@
           }
         },
         "ITzpRJr2jWK0Ksmp": {
-          "name": "Overcharge",
+          "name": "Surcharge",
           "description": "<p>Before rolling damage for the Box’s attack, you can <strong>mark a Stress</strong> to add a <strong>d6</strong> to the damage roll. Additionally, you gain a Fear.</p>",
           "actions": {
             "3XOvKoYz4CqMNrU9": {
@@ -419,7 +427,7 @@
           }
         },
         "YvfzPyJbbv2ia6Yp": {
-          "name": "Death Quake",
+          "name": "Séisme mortel",
           "description": "<p>When the Box marks their last HP, the magic powering them ruptures in an explosion of force. All targets within Close range must succeed on an Instinct Reaction Roll or take <strong>2d8+1</strong> magic damage</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "oCpv4zi9jtEpo0K1": {
@@ -440,13 +448,14 @@
       "name": "Ours",
       "description": "<p>Un gros ours à la fourrure épaisse et aux puissantes griffes.</p>",
       "motivesAndTactics": "Grimper, défendre son territoire, assommer, traquer",
+      "atkName": "Griffes",
       "items": {
         "2fXzhh2qil8dw3vw": {
-          "name": "Overwhelming Force",
+          "name": "Force écrasante",
           "description": "<p>Targets who mark HP from the Bear’s standard attack are knocked back to Very Close range.</p>"
         },
         "zgR0MEqyobKp2yXr": {
-          "name": "Bite",
+          "name": "Morsure",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Melee range. On a success, deal <strong>3d4+10</strong> physical damage and the target is <em>Restrained</em> until they break free with a successful Strength Roll.</p>",
           "actions": {
             "PXL3e51eBYZ4O2lb": {
@@ -456,7 +465,7 @@
           }
         },
         "4hJbq9WCwJn78frt": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Bear makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -475,9 +484,10 @@
       "name": "Garde armé",
       "description": "<p>Un garde en armure, portant une épée et un bouclier aux couleurs de la colonie.</p>",
       "motivesAndTactics": "Arrêter, fermer les portes, survivre à la journée, immobiliser",
+      "atkName": "Épée longue",
       "items": {
         "qEn4baWgkjKtmILp": {
-          "name": "Shield Wall",
+          "name": "Mur de bouclier",
           "description": "<p>A creature who tries to move within Very Close range of the Guard must succeed on an Agility Roll. If additional Bladed Guards are standing in a line alongside the f i rst, and each is within Melee range of another guard in the line, the Diffi  culty increases by the total number of guards in that line.</p>",
           "actions": {
             "3lbeEeJdjzPn0MoG": {
@@ -487,7 +497,7 @@
           }
         },
         "9gizFt9ovKL05DXu": {
-          "name": "Detain",
+          "name": "Détenir",
           "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>mark a Stress</strong> to Restrain the target until they break free with a successful attack, Finesse Roll, or Strength Roll.</p>",
           "actions": {
             "TK5R00afB1RIA6gp": {
@@ -508,13 +518,14 @@
       "name": "Zombie robuste",
       "description": "<p>Un cadavre massif, bouffi par la décomposition et furieux.</p>",
       "motivesAndTactics": "Écraser, détruire, lancer des débris, frapper",
+      "atkName": "Frapper",
       "items": {
         "yBaLF9DwPH2GSRKf": {
-          "name": "Slow",
+          "name": "Lent",
           "description": "<p>When you spotlight the Zombie and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Zombie and they have a token on their stat block, clear the token and they can act.</p>"
         },
         "LP7xVLMTkJsmiIvl": {
-          "name": "Rend Asunder",
+          "name": "Déchirer en morceaux",
           "description": "<p>Make a standard attack with advantage against a target the Zombie has <em>Restrained</em>. On a success, the attack deals direct damage.</p>",
           "actions": {
             "qCcWw60cPZnEWbpG": {
@@ -524,7 +535,7 @@
           }
         },
         "69reUZ5tv3splqyO": {
-          "name": "Rip and Tear",
+          "name": "Déchirer et lacérer",
           "description": "<p>When the Zombies makes a successful standard attack, you can <strong>mark a Stress</strong> to temporarily Restrain the target and force them to mark 2 Stress.</p>",
           "actions": {
             "xV1z3dk9c7jIkk7v": {
@@ -547,9 +558,10 @@
       "name": "Ogre des cavernes",
       "description": "<p>Un géant humanoïde pour qui toute vie intelligente n’est qu’un festin.</p>",
       "motivesAndTactics": "Arracher des têtes d’un coup de dents, festoyer, déchirer des membres, piétiner, lancer des ennemis",
+      "atkName": "Massue",
       "items": {
         "ynuyMl1sMQYINfcQ": {
-          "name": "Ramp Up",
+          "name": "Monter en puissance",
           "description": "<p>You must <strong>spend a Fear</strong> to spotlight the Ogre. While spotlighted, they can make their standard attack against all targets within range.</p>",
           "actions": {
             "UoZ6vXRXvWYjpJpZ": {
@@ -559,11 +571,11 @@
           }
         },
         "szu5YYQ6klkDbqAT": {
-          "name": "Bone Breaker",
+          "name": "Briseur d’os",
           "description": "<p>The Ogre’s attacks deal direct damage.</p>"
         },
         "zGvaBYJPOOnQVQEn": {
-          "name": "Hail of Boulders",
+          "name": "Pluie de rochers",
           "description": "<p><strong>Mark a Stress</strong> to pick up heavy objects and throw them at all targets in front of the Ogre within Far range. Make an attack against these targets. Targets the Ogre succeeds against take <strong>1d10+2</strong> physical damage. If they succeed against more than one target, you gain a Fear.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "3p1qfHy5uHe4H2hB": {
@@ -577,7 +589,7 @@
           }
         },
         "Qxkddj6nQc4RDExW": {
-          "name": "Rampaging Fury",
+          "name": "Fureur dévastatrice",
           "description": "<p>When the Ogre marks 2 or more HP, they can rampage. Move the Ogre to a point within Close range and deal <strong>2d6+3</strong> direct physical damage to all targets in their path.</p>",
           "actions": {
             "PtTu9bnCJKMySBSV": {
@@ -597,9 +609,10 @@
       "name": "Crâne du Chaos",
       "description": "<p>A floating humanoid skull animated by scintillating magic.</p>",
       "motivesAndTactics": "Cackle, dévorer la magie, serve creator",
+      "atkName": "Energy Blast",
       "items": {
         "m6uPm4vujrUjSFPw": {
-          "name": "Levitation",
+          "name": "Lévitation",
           "description": "<p>The Skull levitates several feet off the ground and can’t be <em>Restrained</em>.</p>"
         },
         "LNVlf1BeqC3XyTrV": {
@@ -632,13 +645,14 @@
       "name": "Conscrit",
       "description": "<p>Un civil mal entraîné, enrôlé de force dans la guerre.</p>",
       "motivesAndTactics": "Suivre les ordres, se regrouper, survivre",
+      "atkName": "Lances",
       "items": {
         "DgzY4TV3FrxDvhhY": {
-          "name": "Minion (6)",
+          "name": "Sbire (6)",
           "description": "<p>The Conscript is defeated when they take any damage. For every 6 damage a PC deals to the Conscript, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "MWfKUGzT1YBmLvpn": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Conscripts within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 6 physical damage each. Combine this damage.</p>",
           "actions": {
             "cbAvPSIhwBMBTI3D": {
@@ -653,17 +667,18 @@
       "name": "Construct",
       "description": "<p>Un être grossièrement humanoïde de pierre et d’acier, assemblé et animé par la magie.</p>",
       "motivesAndTactics": "Détruire l'environnement, servir son créateur, détruire sa cible, piétiner les groupes",
+      "atkName": "Coup de poing",
       "items": {
         "y3oUmDLGkcSjOO5Q": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Construct can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "p4HLIkiM3HsglRoA": {
-          "name": "Weak Structure",
+          "name": "Structure faible",
           "description": "<p>When the Construct marks HP from physical damage, they must mark an additional HP.</p>"
         },
         "93m085bEaKFzvEWT": {
-          "name": "Trample",
+          "name": "Piétiner",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets in the Construct’s path when they move. Targets the Construct succeeds against take <strong>1d8</strong> physical damage.</p>",
           "actions": {
             "OswphW4Z1B5oa4ts": {
@@ -673,7 +688,7 @@
           }
         },
         "EF6YIDjQ0liFubGA": {
-          "name": "Overload",
+          "name": "Surcharger",
           "description": "<p>Before rolling damage for the Construct’s attack, you can <strong>mark a Stress</strong> to gain a +10 bonus to the damage roll. The Construct can then take the spotlight again.</p>",
           "actions": {
             "xYACTiZzApmCXXmf": {
@@ -683,7 +698,7 @@
           }
         },
         "UlGLuV1L33tDWkli": {
-          "name": "Death Quake",
+          "name": "Séisme mortel",
           "description": "<p>When the Construct marks their last HP, the magic powering them ruptures in an explosion of force. Make an attack with advantage against all targets within Very Close range. Targets the Construct succeeds against take <strong>1d12+2</strong> magic damage.</p>",
           "actions": {
             "fkIWRdcGPgHgm6VC": {
@@ -698,9 +713,10 @@
       "name": "Courtisane",
       "description": "<p>Une manipulatrice accomplie et maître des arts sociaux.</p>",
       "motivesAndTactics": "Séduire, manipuler, s’assurer des clients",
+      "atkName": "Dague",
       "items": {
         "rSMUPC5GhR982ifg": {
-          "name": "Searing Glance",
+          "name": "Regard brûlant",
           "description": "<p>When a PC within Close range makes a Presence Roll, you can <strong>mark a Stress</strong> to cast a gaze toward the aftermath. On the target’s failure, they must mark 2 Stress and are <em>Vulnerable</em> until the scene ends or they succeed on a social action against the Courtesan. On the target’s success, they must mark a Stress.</p>",
           "actions": {
             "dRtDCrAPLc1GYqBs": {
@@ -725,9 +741,10 @@
       "name": "Courtier",
       "description": "<p>Une mondaine ambitieuse et richement vêtue.</p>",
       "motivesAndTactics": "Discrediter, se faire bien voir, manipuler, stratagème",
+      "atkName": "Dagues",
       "items": {
         "LYNaKEYcYMgvF4Rf": {
-          "name": "Mockery",
+          "name": "Moquerie",
           "description": "<p><strong>Mark a Stress</strong> to say something mocking and force a target within Close range to make a Presence Reaction Roll (14) to see if they can save face. On a failure, the target must mark 2 Stress and is Vulnerable until the scene ends.</p>",
           "actions": {
             "Yi3rvjj0Umqt5Z8j": {
@@ -737,7 +754,7 @@
           }
         },
         "Ux42ELBBuSYwm4yW": {
-          "name": "Scapegoat",
+          "name": "Bouc émissaire",
           "description": "<p><strong>Spend a Fear</strong> and target a PC. The Courtier convinces a crowd or prominent individual that the target is the cause of their current conflict or misfortune.</p>",
           "actions": {
             "IwuFowlcXyjvfOxp": {
@@ -758,9 +775,10 @@
       "name": "Cultiste",
       "description": "<p>Un mage aguerri maniant l’ombre et la peur.</p>",
       "motivesAndTactics": "S’attirer les faveurs, entraver les ennemis, révéler des savoirs",
+      "atkName": "Bâton runique",
       "items": {
         "kCffzM8rX8NEr9d2": {
-          "name": "Enervating Blast",
+          "name": "Décharge affaiblissante",
           "description": "<p><strong>Spend a Fear</strong> to make a standard attack against a target within range. On a success, the target must mark a Stress.</p>",
           "actions": {
             "TQv3o9sRnlDNbPyu": {
@@ -770,7 +788,7 @@
           }
         },
         "IHWDn097sRgjlZXO": {
-          "name": "Shroud of the Fallen",
+          "name": "Voile des Déchus",
           "description": "<p><strong>Mark a Stress</strong> to wrap an ally within Close range in a shroud of Protection until the Adept marks their last HP. While Protected, the target has resistance to all damage.</p>",
           "actions": {
             "8yRj7EpEI4PlKNhl": {
@@ -780,7 +798,7 @@
           }
         },
         "JpSrduK3vjd9h098": {
-          "name": "Shadow Shackles",
+          "name": "Chaînes d’ombre",
           "description": "<p><strong>Spend a Fear</strong> and choose a point within Far range. All targets within Close range of that point are <em>Restrained</em> in smoky chains until they break free with a successful Strength or Instinct Roll. A target Restrained by this feature must spend a Hope to make an action roll.</p><p>@Template[type:circle|range:c]</p>",
           "actions": {
             "g4RDHrY0AEYXjH52": {
@@ -790,7 +808,7 @@
           }
         },
         "x6FbcrfOscb3er6P": {
-          "name": "Fear Is Fuel",
+          "name": "La peur est mon carburant",
           "description": "<p> Twice per scene, when a PC rolls a failure with Fear, clear a Stress.</p>",
           "actions": {
             "3tibqB97ooJesxf0": {
@@ -815,9 +833,10 @@
       "name": "Croc du culte",
       "description": "<p>Tueur professionnel devenu cultiste.</p>",
       "motivesAndTactics": "Capturer des sacrifices, isoler ses proies, grimper dans la hiérarchie",
+      "atkName": "Long couteau",
       "items": {
         "vX5FHwLvFjuc4JC1": {
-          "name": "Shadow's Embrace",
+          "name": "Etreinte des Ombres",
           "description": "<p>The Fang can climb and walk on vertical surfaces. <strong>Mark a Stress</strong> to move from one shadow to another within Far range.</p>",
           "actions": {
             "hjuqvsMB7KNLNvjg": {
@@ -827,7 +846,7 @@
           }
         },
         "ohASSruBxcvuItIK": {
-          "name": "Pick Off the Straggler",
+          "name": "Éliminer le traînard",
           "description": "<p><strong>Mark a Stress</strong> to cause a target within Melee range to make an Instinct Reaction Roll. On a failure, the target must mark 2 Stress and is teleported with the Fang to a shadow within Far range, making them temporarily Vulnerable. On a success, the target must mark a Stress.</p>",
           "actions": {
             "QjQ04SAwfjrxliNI": {
@@ -842,13 +861,14 @@
       "name": "Cultiste initié",
       "description": "<p>Un cultiste de bas rang en robes simples, avide de pouvoir.</p>",
       "motivesAndTactics": "Suivre les ordres, gagner en puissance, chercher du savoir interdit",
+      "atkName": "Dague rituelle",
       "items": {
         "oYoMjSd4OKLWUxlP": {
-          "name": "Minion (6)",
+          "name": "Sbire (6)",
           "description": "<p>The Initiate is defeated when they take any damage. For every 6 damage a PC deals to the Initiate, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "WP6xQtYzouPEFr82": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Cult Initiates within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 5 physical damage each. Combine this damage.</p>",
           "actions": {
             "EH1preaTWBD4rOvx": {
@@ -863,9 +883,10 @@
       "name": "Protecteur des racines",
       "description": "<p>A burly vegetable-person with grasping vines.</p>",
       "motivesAndTactics": "Embuscade, saisir, protéger, assommer",
+      "atkName": "Vignes",
       "items": {
         "0DSCzAFXy0hV4afJ": {
-          "name": "Ground Slam",
+          "name": "Frappe au sol",
           "description": "<p>Slam the ground, knocking all targets within Very Close range back to Far range. Each target knocked back this way must mark a Stress.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "55hCZsJQhJNcZ0lX": {
@@ -875,7 +896,7 @@
           }
         },
         "rreGFW5TbhUoZf2T": {
-          "name": "Grab and Drag",
+          "name": "Saisir et traîner",
           "description": "<p>Make an attack against a target within Close range. On a success, <strong>spend a Fear</strong> to pull them into Melee range, deal <strong>1d6+2</strong> physical damage, and <em>Restrain</em> them until the Defender takes Severe damage.</p>",
           "actions": {
             "nQ3vXrrKBizZoaDt": {
@@ -895,17 +916,18 @@
       "name": "Démon de l'Avarice",
       "description": "<p>Une créature royale et monstrueuse, voilée, portant des cornes circulaires parées de trésors.</p>",
       "motivesAndTactics": "Dévorer, attiser la cupidité, semer la discorde",
+      "atkName": "Gueule affamée",
       "items": {
         "qoQinutpe4Itohp0": {
-          "name": "Money Talks",
+          "name": "L’argent parle",
           "description": "<p>Attacks against the Demon are made with disadvantage unless the attacker spends a handful of gold. This Demon starts with a number of handfuls equal to the number of PCs. When a target marks HP from the Demon’s standard attack, they can spend a handful of gold instead of marking HP (1 handful per HP). Add a handful of gold to the Demon for each handful of gold spent by PCs on this feature.</p>"
         },
         "ILocyy5hvyQXXjhs": {
-          "name": "Number Must Go Up",
+          "name": "Le nombre doit augmenter",
           "description": "<p>Add a bonus to the Demon’s attack rolls equal to the number of handfuls of gold they have.</p>"
         },
         "BKgv2D1IdI813R8k": {
-          "name": "Money Is Time",
+          "name": "Le temps, c'est de l'argent",
           "description": "<p><strong>Spend 3 handfuls of gold (or a Fear)</strong> to spotlight [[/r 1d4+1]] allies.</p>"
         }
       },
@@ -920,13 +942,14 @@
       "name": "Démon du Désespoir",
       "description": "<p>Une créature démoniaque drapée dans une cape, aux longs membres, suintant des ombres.</p>",
       "motivesAndTactics": "Rendre la peur contagieuse, se tenir dans l'ombre, saper la détermination",
+      "atkName": "Éclair de Miasme",
       "items": {
         "2ESeh4tPhr6DI5ty": {
-          "name": "Depths of Despair",
+          "name": "Profondeurs du Désespoir",
           "description": "<p>The Demon deals double damage to PCs with 0 Hope.</p>"
         },
         "FC8PIf4BVkhmoJX8": {
-          "name": "Your Struggle is Pointless",
+          "name": "Votre combat est inutile",
           "description": "<p><strong>Spend a Fear</strong> to weigh down the spirits of all PCs within Far range. All targets affected replace their Hope Die with a <strong>d8</strong> until they roll a success with Hope or their next rest.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "n0RYO05pROFU6ov3": {
@@ -936,7 +959,7 @@
           }
         },
         "dlMdfUjy2GaqgeOJ": {
-          "name": "Your Friends Will Fail You",
+          "name": "Vos amis vous trahiront",
           "description": "<p>When a PC fails with Fear, you can <strong>mark a Stress</strong> to cause all other PCs within Close range to lose a Hope.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "urrp8SCFgqbmSTvm": {
@@ -946,7 +969,7 @@
           }
         },
         "7qjx1c4C1fUfvXnu": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Demon makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -961,9 +984,10 @@
       "name": "Démon d'Hubris",
       "description": "<p>Un démon d’une beauté parfaite et d’une cruauté infinie, portant une lance étincelante et des robes élégantes.</p>",
       "motivesAndTactics": "Arrogance, victoire prématurée, montrer sa supériorité",
+      "atkName": "Lance parfaite",
       "items": {
         "kgPZs8Vx1FpQi2g1": {
-          "name": "Terrifying",
+          "name": "Terrifiant",
           "description": "<p>When the Demon makes a successful attack, all PCs within Far range must lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "v3XbljQeHEyfuSXz": {
@@ -973,7 +997,7 @@
           }
         },
         "r5EvkhhvvfNv8wZe": {
-          "name": "Double or Nothing",
+          "name": "Double ou rien",
           "description": "<p>When a PC within Far range fails a roll, they can choose to reroll their Fear Die and take the new result. If they still fail, they mark 2 Stress and the Demon clears a Stress.</p>",
           "actions": {
             "nNfWqBgysVPtFh4w": {
@@ -983,7 +1007,7 @@
           }
         },
         "Y3W44ifKIcoYpONN": {
-          "name": "Unparalleled Skill",
+          "name": "Talent sans égal",
           "description": "<p><strong>Mark a Stress</strong> to deal the Demon’s standard attack damage to a target within Close range.</p>",
           "actions": {
             "MYOD2VAfdVC6hMCs": {
@@ -993,7 +1017,7 @@
           }
         },
         "6BKWOTuxQWJd5RP5": {
-          "name": "The Root of Villainy",
+          "name": "La racine du mal",
           "description": "<p><strong>Spend a Fear</strong> to spotlight two other Demons within Far range.</p>",
           "actions": {
             "ozGST8UY2MJnrd3w": {
@@ -1003,7 +1027,7 @@
           }
         },
         "FLp1dPSJz1ezY0gD": {
-          "name": "You Pale in Comparison",
+          "name": "Tu es pâle à côté",
           "description": "<p>When a PC fails a roll within Close range of the Demon, they must mark a Stress.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "kuCPWb9cu3pZdAhh": {
@@ -1024,13 +1048,14 @@
       "name": "Démon de la Jalousie",
       "description": "<p>Créature capricieuse aux membres frêles et aux désirs insatiables.</p>",
       "motivesAndTactics": "S’associer au succès des autres, s’approprier ce qui appartient à autrui, garder rancune",
+      "atkName": "Assaut psychique",
       "items": {
         "m8qmsssYQ3uFHkil": {
-          "name": "Unprotected Mind",
+          "name": "Esprit sans protection",
           "description": "<p> The Demon’s standard attack deals direct damage.</p>"
         },
         "KVyhgMJSSHTwRISA": {
-          "name": "My Turn",
+          "name": "Mon tour",
           "description": "<p>When the Demon marks HP from an attack, <strong>spend a number of Fear equal to the HP marked by the Demon</strong> to cause the attacker to mark the same number of HP.</p>"
         },
         "pSAupMWw1eYqm84z": {
@@ -1044,7 +1069,7 @@
           }
         },
         "589tCxFc8KZ3rdzP": {
-          "name": "What's Yours Is Mine",
+          "name": "Ce qui est à toi est à moi",
           "description": "<p>When a PC takes Severe damage within Very Close range of the Demon, you can <strong>spend a Fear</strong> to cause the target to make a Finesse Reaction Roll. On a failure, the Demon seizes one item or consumable of their choice from the target’s inventory.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "3cGZ2CofM9HUlELH": {
@@ -1065,13 +1090,14 @@
       "name": "Démon de la Colère",
       "description": "<p>Un démon massif aux poings gros comme des rochers, animé par une rage sans fin.</p>",
       "motivesAndTactics": "Attiser la colère, impressionner ses rivaux, semer le chaos",
+      "atkName": "Poings",
       "items": {
         "QDrOLKVWVjUnDPK3": {
-          "name": "Anger Unrelenting",
+          "name": "Colère implacable",
           "description": "<p>The Demon’s attacks deal direct damage.</p>"
         },
         "a33PW8UkziliowlR": {
-          "name": "Battle Lust",
+          "name": "Soif de combat",
           "description": "<p><strong>Spend a Fear</strong> to boil the blood of all PCs within Far range. They use a d20 as their Fear Die until the end of the scene.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "V142qYppCGJn8OiN": {
@@ -1081,7 +1107,7 @@
           }
         },
         "DjGydqLXT4rDa7Av": {
-          "name": "Retalliation",
+          "name": "Riposte",
           "description": "<p>When the Demon takes damage from an attack within Close range, you can <strong>mark a Stress</strong> to make a standard attack against the attacker.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "hxrdtBm4dYN7KGZm": {
@@ -1091,7 +1117,7 @@
           }
         },
         "2F75BO0xEU8Zlj7T": {
-          "name": "Blood and Souls",
+          "name": "Du sang et des Âmes",
           "description": "<p>Countdown (Loop 6). Activate the first time an attack is made within sight of the Demon. It ticks down when a PC takes a violent action. When it triggers, summon [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Minor Demons}, who appear at Close range.</p>"
         }
       },
@@ -1106,6 +1132,7 @@
       "name": "Meute de Chiens Démoniaques",
       "description": "<p>Des chiens démoniaques, irradiant un feu infernal.</p>",
       "motivesAndTactics": "Effrayer, dévorer la chair, satisafaire ses maitres",
+      "atkName": "Griffes et crocs",
       "effects": {
         "dPZ7PwvTERjtG92P": {
           "name": "Horde",
@@ -1118,7 +1145,7 @@
           "description": "<p>When the Pack has marked half or more of their HP, their standard attack deals <strong>2d4+1</strong> physical damage instead.</p>"
         },
         "WEbHwamS5ZBphiKq": {
-          "name": "Dreadhowl",
+          "name": "Hurlement de Terreur",
           "description": "<p><strong>Mark a Stress</strong> to make all targets within Very Close range lose a Hope. If a target is not able to lose a Hope, they must instead mark 2 Stress.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "XyLlX9RWSxciZ7oV": {
@@ -1128,7 +1155,7 @@
           }
         },
         "3mOBJE5c3cP2cGP1": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Pack makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -1143,13 +1170,14 @@
       "name": "Chauve-souris redoutable",
       "description": "<p>Une créature à grandes ailes, éternellement dévouée à son maître vampire.</p>",
       "motivesAndTactics": "attaque en piquée, se cacher, protéger le chef",
+      "atkName": "Griffes et dents",
       "items": {
         "gx22MpD8fWoi8klZ": {
-          "name": "Flying",
+          "name": "Volant",
           "description": "<p>While flying, the Bat gains a +3 bonus to their Difficulty.</p>"
         },
         "o69lipskvBwGVhe4": {
-          "name": "Screech",
+          "name": "Cri strident",
           "description": "<p><strong>Mark a Stress</strong> to send a high-pitch screech out toward all targets in front of the Bat within Far range. Those targets must mark <strong>1d4</strong> Stress.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "2ILfoiBoMyBCtBsL": {
@@ -1159,7 +1187,7 @@
           }
         },
         "BQPGgbNzKbNkGDJb": {
-          "name": "Guardian",
+          "name": "Gardienne",
           "description": "<p>When an allied Vampire marks HP, you can <strong>mark a Stress</strong> to fly into Melee range of the attacker and make an attack with advantage against them. On a success, deal <strong>2d6+2</strong> physical damage.</p>",
           "actions": {
             "wW7WGisUBzyxjsH2": {
@@ -1180,9 +1208,10 @@
       "name": "Loup terrifiant",
       "description": "<p>AUn grand loup aux dents menaçantes, rarement rencontré seul.</p>",
       "motivesAndTactics": "Défendre son territoire, harceler, protéger le groupe, encercler, filer",
+      "atkName": "Griffes",
       "items": {
         "wQXEnMqrl2jo91oy": {
-          "name": "Pack tactics",
+          "name": "Tactique de bande",
           "description": "<p>If the Wolf makes a successful standard attack and another Dire Wolf is within Melee range of the target, deal <strong>1d6+5</strong> physical damage instead of their standard damage and you gain a Fear.</p>",
           "actions": {
             "FFQvt3sMfuwXxIrf": {
@@ -1192,7 +1221,7 @@
           }
         },
         "85XrqDvLP30YOO43": {
-          "name": "Hobbling Strike",
+          "name": "Frappe entravante",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Melee range. On a success, deal <strong>3d4+10</strong> direct physical damage and make them <em>Vulnerable</em> until they clear at least 1 HP.</p>",
           "actions": {
             "Tvizq1jEfG8FyfNc": {
@@ -1213,9 +1242,10 @@
       "name": "Dryad",
       "description": "<p>Un esprit de la nature ayant la forme d'un arbre humanoïde.</p>",
       "motivesAndTactics": "Commander, cultivate, drive out, preserve the forest",
+      "atkName": "Arc court Piège mortel",
       "items": {
         "i9HbArl09dX2BvzY": {
-          "name": "Bramble Patch",
+          "name": "Zone de ronces",
           "description": "<p><strong>Mark a Stress</strong> to target a point within Far range. Create a patch of thorns that covers an area within Close range of that point. All targets within that area take <strong>2d6+2</strong> physical damage when they act. A target must succeed on a Finesse Roll or deal more than 20 damage to the Dryad with an attack to leave the area.</p><p>@Template[type:circle|range:c]</p>",
           "actions": {
             "iCJdIs57hfh5Cb0u": {
@@ -1229,7 +1259,7 @@
           }
         },
         "yKWQLL3qsEZlQjyb": {
-          "name": "Grow Saplings",
+          "name": "Faire pousser des arbustes",
           "description": "<p><strong>Spend a Fear</strong> to grow three @UUID[Compendium.daggerheart.adversaries.Actor.o63nS0k3wHu6EgKP]{Treant Sapling Minions}, who appear at Close range and immediately take the spotlight.</p>",
           "actions": {
             "84Q2b0zIY9c7Yhho": {
@@ -1239,7 +1269,7 @@
           }
         },
         "z4JbqiHuxrWy6Cpu": {
-          "name": "We Are All One",
+          "name": "Nous ne faisons qu'un",
           "description": "<p>When an ally dies within Close range, you can spend a Fear to clear 2 HP and 2 Stress as the fallen ally’s life force is returned to the forest.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "SrhuW3mfOuqg1ys6": {
@@ -1260,6 +1290,7 @@
       "name": "Anguilles Électriques",
       "description": "<p>Un essaim d’anguilles qui encerclent et électrocutent.</p>",
       "motivesAndTactics": "Éviter les prédateurs plus gros, électrifier les proies, déchiqueter",
+      "atkName": "Morsure Électrisante",
       "effects": {
         "xoal60Ed3Ih7saBJ": {
           "name": "Horde",
@@ -1272,7 +1303,7 @@
           "description": "<p>When the Eels have marked half or more of their HP, their standard attack deals <strong>2d4+1</strong> physical damage instead.</p>"
         },
         "u5NL1eUJeAkIEpgt": {
-          "name": "Paralyzing Shock",
+          "name": "Choc paralysant",
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. You gain a Fear for each target that marks HP.</p>",
           "actions": {
             "L4Rpg7fnFuxpD3im": {
@@ -1287,13 +1318,14 @@
       "name": "Étincelle Élémentaire",
       "description": "<p>Une petite flamme élémentaire flamboyante.</p>",
       "motivesAndTactics": "Projeter, dévorer, grossir",
+      "atkName": "Rafale de feu",
       "items": {
         "ZwQ2W90hoMe3KFxk": {
-          "name": "Minion (9)",
+          "name": "Sbire (9)",
           "description": "<p>The Elemental is defeated when they take any damage. For every 9 damage a PC deals to the Elemental, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "13OraSLq2YjpZqbm": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Elemental Sparks within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 5 physical damage each. Combine this damage.</p>",
           "actions": {
             "vXHZVb0Y7Hqu3uso": {
@@ -1308,9 +1340,10 @@
       "name": "Soldat d'Elite",
       "description": "<p>Un écuyer en armure ou un roturier aguerri cherchant à s’élever.</p>",
       "motivesAndTactics": "Gagner la gloire, maintenir l’ordre, forger des alliances",
+      "atkName": "Lance",
       "items": {
         "ojiIZHBd0sMLxSUE": {
-          "name": "Reinforce",
+          "name": "Renforcer",
           "description": "<p><strong>Mark a Stress</strong> to move into Melee range of an ally and make a standard attack against a target within Very Close range. On a success, deal <strong>2d10+2</strong> physical damage and the ally can clear a Stress.</p>",
           "actions": {
             "XquYMA2xJZUKSmXQ": {
@@ -1320,7 +1353,7 @@
           }
         },
         "zcfyEY29yWqJtZbl": {
-          "name": "Vassal's Loyalty",
+          "name": "Loyauté du vassal",
           "description": "<p>When the Soldier is within Very Close range of a knight or other noble who would take damage, you can mark a Stress to move into Melee range of them and take the damage instead.</p>",
           "actions": {
             "dwpQNx63V6hL1mXZ": {
@@ -1335,17 +1368,18 @@
       "name": "Expérience ratée",
       "description": "<p>Une expérience nécromantique ratée, laissant la créature difforme et gauche.</p>",
       "motivesAndTactics": "Dévorer, chasser, traquer",
+      "atkName": " Griffes et morsure",
       "items": {
         "nCIGFPFOKzyznL0O": {
-          "name": "Warped Fortitude",
+          "name": "Robustesse pervertie",
           "description": "<p>The Experiment is resistant to physical damage.</p>"
         },
         "1fE6xo8yIOmZkGNE": {
-          "name": "Overwhelm",
+          "name": "Submerger",
           "description": "<p>When a target the Experiment attacks has other adversaries within Very Close range, the Experiment deals double damage.</p>"
         },
         "g0h3Zo6xqgfSlyxi": {
-          "name": "Lurching Lunge",
+          "name": "Ruée chancelante",
           "description": "<p><strong>Mark a Stress</strong> to spotlight the Experiment as an additional GM move instead of spending Fear.</p>",
           "actions": {
             "i3FANnO1t9AzJdTp": {
@@ -1366,13 +1400,14 @@
       "name": "Soldats d’Elite Déchus",
       "description": "<p>Une âme maudite liée à la volonté des Déchus.</p>",
       "motivesAndTactics": "Écraser, dominer, mériter un répit, punir",
+      "atkName": "Hâche maudite",
       "items": {
         "yvyAJTEyCDsDXgkb": {
-          "name": "Minion (12)",
+          "name": "Sbire (12)",
           "description": "<p>The Shock Troop is defeated when they take any damage. For every 12 damage a PC deals to the Shock Troop, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "eW1Z3TTGlgvbgdCD": {
-          "name": "Aura of Doom",
+          "name": "Aura Funeste",
           "description": "<p>When a PC marks HP from an attack by the Shock Troop, they lose a Hope.</p>",
           "actions": {
             "HcGa2nD0WziA0lFP": {
@@ -1382,7 +1417,7 @@
           }
         },
         "gC4whvt2r9Tfso9Y": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Fallen Shock Troops within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 12 physical damage each. Combine this damage.</p>",
           "actions": {
             "QHNRSEQmqOcaoXq4": {
@@ -1397,6 +1432,7 @@
       "name": "Sorcier déchu",
       "description": "<p>Un puissant mage lié par les pactes qu’il a conclus de son vivant.</p>",
       "motivesAndTactics": "Acquérir, décourager, dominer, tourmenter",
+      "atkName": "Bâton corrompu",
       "items": {
         "s15sNyb3JYMzBLIU": {
           "name": "Conflagration",
@@ -1409,7 +1445,7 @@
           }
         },
         "ecp9o8t1dQFXGsse": {
-          "name": "Nightmare Tableau",
+          "name": "Tableau cauchemardesque",
           "description": "<p><strong>Mark a Stress</strong> to trap a target within Far range in a powerful illusion of their worst fears. While trapped, the target is <em>Restrained</em> and <em>Vulnerable</em> until they break free, ending both conditions, with a successful Instinct Roll.</p>",
           "actions": {
             "mXWOpXcYALYqicTw": {
@@ -1419,11 +1455,11 @@
           }
         },
         "C74czwNeWF5vS1DZ": {
-          "name": "Slippery",
+          "name": "Insaisissable",
           "description": "<p>When the Sorcerer takes damage from an attack, they can teleport up to Far range.</p>"
         },
         "gwSgBhkcekCGvXxz": {
-          "name": "Shackles of Guilt",
+          "name": "Chaînes de la culpabilité",
           "description": "<p>Countdown (Loop 2d6). When the Sorcerer is in the spotlight for the first time, activate the countdown. When it triggers, all targets within Far range become Vulnerable and must mark a Stress as they relive their greatest regrets. A target can break free from their regret with a successful Presence or Strength Roll. When a PC fails to break free, they lose a Hope.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "11mqihmiBK41aoDm": {
@@ -1448,13 +1484,14 @@
       "name": "Seigneur de guerre déchu : Briseur de royaumes",
       "description": "<p><em>A Fallen God, wreathed in rage and resentment, bearing millennia of experience in breaking heroes’ spirits.</em></p>",
       "motivesAndTactics": "Corrompre, dominer, punir, briser les faibles",
+      "atkName": "Fouet barbelé",
       "items": {
         "feb6vTfDsi1yQLpn": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Realm-Breaker can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "onaJxgnUtf0ZDyD4": {
-          "name": "Firespite Plate Armor",
+          "name": "Armure de plaques Feu-Vengeur",
           "description": "<p>When the Realm-Breaker takes damage, reduce it by <strong>2d10</strong>.</p>",
           "actions": {
             "djEIhnCsuCUdwC0m": {
@@ -1464,7 +1501,7 @@
           }
         },
         "PVLjJaQLH3LK3svk": {
-          "name": "Tormenting Lash",
+          "name": "Fouet de la Tourmente",
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. When a target uses armor to reduce damage from this attack, they must mark 2 Armor Slots.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "zMVhUekP8pcyQGFR": {
@@ -1474,7 +1511,7 @@
           }
         },
         "48tIwFQr64IQ5LaY": {
-          "name": "All-Consuming Rage",
+          "name": "Rage dévorante",
           "description": "<p>Countdown (Decreasing 8). When the Realm-Breaker is in the spotlight for the first time, activate the countdown.</p><p>When it triggers, create a torrent of incarnate rage that rends flesh from bone. All targets within Far range must make a Presence Reaction Roll. Targets who fail take <strong>2d6+10</strong> direct magic damage. Targets who succeed take half damage. For each HP marked from this damage, summon a @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Fallen Shock Troop} within Very Close range of the target who marked that HP. If the countdown ever decreases its maximum value to 0, the Realm-Breaker marks their remaining HP and all targets within Far range must mark all remaining HP and make a death move.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "58JxEuvnjaAlgs3E": {
@@ -1488,7 +1525,7 @@
           }
         },
         "v74W0MUqVi9vPUEw": {
-          "name": "Doombringer",
+          "name": "Porteur de Ruine",
           "description": "<p>When a target marks HP from an attack by the Realm-Breaker, all PCs within Far range of the target must lose a Hope.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "WEBPJCbXfBeyHFJ4": {
@@ -1498,7 +1535,7 @@
           }
         },
         "RscRTl8U8u6WcwAB": {
-          "name": "I Have Never Known Defeat",
+          "name": "Je n'ai jamais connu la défaite",
           "description": "<p>When the Realm-Breaker marks their last HP, replace them with the @UUID[Compendium.daggerheart.adversaries.Actor.RXkZTwBRi4dJ3JE5]{Fallen Warlord: Undefeated Champion} and immediately spotlight them.</p>"
         }
       },
@@ -1521,13 +1558,14 @@
       "name": "Seigneur de Guerre Déchu : Champion Invaincu",
       "description": "<p><em>Celui que seuls les plus redoutés ont une chance de craindre.</em></p>",
       "motivesAndTactics": "Distribuer une mort impitoyable, punir les défiants, assurer la victoire à tout prix",
+      "atkName": "Épée Brise-cœur",
       "items": {
         "ct5vhSsNP25arggo": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Undefeated Champion can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "zypNlBVfuaHVw1M4": {
-          "name": "Faltering Armor",
+          "name": "Armure Faiblissante",
           "description": "<p>When the Undefeated Champion takes damage, reduce it by <strong>1d10</strong>.</p>",
           "actions": {
             "REOzNvunSAU3UcEx": {
@@ -1537,7 +1575,7 @@
           }
         },
         "t8yOkGWmPgQ6EbIr": {
-          "name": "Shattering Strike",
+          "name": "Coup Fracassant",
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. PCs the Champion succeeds against lose a number of Hope equal to the HP they marked from this attack.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "t1GhGnEhNYyJ7p2U": {
@@ -1547,7 +1585,7 @@
           }
         },
         "AP7W9ruUCdTHO69S": {
-          "name": "Endless Legions",
+          "name": "Légions sans fin",
           "description": "<p><strong>Spend a Fear</strong> to summon a number of @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Fallen Shock Troops} equal to twice the number of PCs. The Shock Troops appear at Far range.</p>",
           "actions": {
             "hGMzqw00JTlYfHYy": {
@@ -1557,7 +1595,7 @@
           }
         },
         "55P7ZijSbQeVHCw4": {
-          "name": "Circle of Defilement",
+          "name": "Cercle de Souillure",
           "description": "<p>Countdown (1d8). When the Undefeated Champion is in the spotlight for the fi rst time, activate the countdown. When it triggers, activate a magical circle covering an area within Far range of the Champion. A target within that area is Vulnerable until they leave the circle. The circle can be removed by dealing Severe damage to the Undefeated Champion.</p>",
           "actions": {
             "oRenRHpOIjRqYNUG": {
@@ -1571,11 +1609,11 @@
           }
         },
         "ReWtcLE5akrSauI1": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Undefeated Champion makes a successful attack against a PC, you gain a Fear.</p>"
         },
         "tQRotPLi3eokgUdM": {
-          "name": "Doombringer",
+          "name": "Porteur de Ruine",
           "description": "<p>When a target marks HP from an attack by the Undefeated Champion, all PCs within Far range of the target lose a Hope.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "liwKSCTmQqZasAf6": {
@@ -1604,13 +1642,14 @@
       "name": "Maître des bêtes géant",
       "description": "<p>Un guerrier vêtu de cuir, portant un fouet et un arc gigantesque.</p>",
       "motivesAndTactics": "Commander, gagner sa vie, manipuler, immobiliser, protéger les compagnons animaux",
+      "atkName": "Arc long",
       "items": {
         "oUuUwtHMJidzLN6q": {
-          "name": "Two as One",
+          "name": "Deux en un",
           "description": "<p>When the Beastmaster is spotlighted, you can also spotlight a Tier 1 animal adversary currently under their control.</p>"
         },
         "6ZrDjgnWufJohkp1": {
-          "name": "Pinning Strike",
+          "name": "Frappe immobilisante",
           "description": "<p>Make a standard attack against a target. On a success, you can <strong>mark a Stress</strong> to pin them to a nearby surface. The pinned target is <em>Restrained</em> until they break free with a successful Finesse or Strength Roll.</p>",
           "actions": {
             "ErwQgU4dwBcmZIBX": {
@@ -1620,7 +1659,7 @@
           }
         },
         "w1oHm0NoEavQgUzl": {
-          "name": "Deadly Companion",
+          "name": "Compagnon mortel",
           "description": "<p>Twice per scene, summon a Bear, Dire Wolf, or similar Tier 1 animal adversary under the Beastmaster’s control. The adversary appears at Close range and is immediately spotlighted.</p>",
           "actions": {
             "eSRUMqpQDPRG9leg": {
@@ -1641,9 +1680,10 @@
       "name": "Géant Bagarreur",
       "description": "<p>Un géant particulièrement musclé, maniant un marteau de guerre plus grand qu’un humain.</p>",
       "motivesAndTactics": "Gagner sa vie, submerger, écraser, faire tomber",
+      "atkName": "Marteau de guerre",
       "items": {
         "ro8AtBdgklyyuydK": {
-          "name": "Battering Ram",
+          "name": "Bélier",
           "description": "<p><strong>Mark a Stress</strong> to have the Brawler charge at an inanimate object within Close range they could feasibly smash (such as a wall, cart, or market stand) and destroy it. All targets within Very Close range of the object must succeed on an Agility Reaction Roll or take <strong>2d4+3</strong> physical damage from the shrapnel.</p><p>@Template[type:circle|range:vc]</p>",
           "actions": {
             "zns57MqnZ6M1d4r0": {
@@ -1653,7 +1693,7 @@
           }
         },
         "kKBbEAffbHxmHo15": {
-          "name": "Bloody Reprisal",
+          "name": "Représailles sanglantes",
           "description": "<p>When the Brawler marks 2 or more HP from an attack within Very Close range, you can make a standard attack against the attacker. On a success, the Brawler deals <strong>2d6+15</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "D53yjFXoP5uFXe9M": {
@@ -1663,7 +1703,7 @@
           }
         },
         "B0EniYxyLvjJSqYb": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Brawler makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -1678,13 +1718,14 @@
       "name": "Aigle géant",
       "description": "<p>Un rapace gigantesque aux serres couvertes de sang.</p>",
       "motivesAndTactics": "Chasser sa proie, rester mobile, frapper avec précision",
+      "atkName": "Griffes et bec",
       "items": {
         "wdNrstuoh4MFShYG": {
-          "name": "Flight",
+          "name": "Vol",
           "description": "<p>While flying, the Eagle gains a +3 bonus to their Difficulty.</p>"
         },
         "MabIQE1Kjn60j08J": {
-          "name": "Deadly Dive",
+          "name": "Piqué Mortel",
           "description": "<p><strong>Mark a Stress</strong> to attack a target within Far range. On a success, deal <strong>2d10+2</strong> physical damage and knock the target over, making them <em>Vulnerable</em> until they next act.</p>",
           "actions": {
             "KwsxjI3jBzmxgkPu": {
@@ -1694,7 +1735,7 @@
           }
         },
         "NEOQ0E9AGSSIDm4v": {
-          "name": "Take Off",
+          "name": "Décollage",
           "description": "<p>Make an attack against a target within Very Close range. On a success, deal <strong>2d4+3</strong> physical damage and the target must succeed on an Agility Reaction Roll or become temporarily Restrained within the Eagle’s massive talons. If the target is Restrained, the Eagle immediately lifts into the air to Very Far range above the battlefi eld while holding them. </p>",
           "actions": {
             "NtgA9EQPF2Rdb9KK": {
@@ -1704,7 +1745,7 @@
           }
         },
         "jY0ynjYvbS6E3NgJ": {
-          "name": "Deadly Drop",
+          "name": "Lâcher mortel",
           "description": "<p>While flying, the Eagle can drop a Restrained target they are holding. When dropped, the target is no longer Restrained but starts falling. If their fall isn’t prevented during the PCs’ next action, the target takes <strong>2d20</strong> physical damage when they land.</p>",
           "actions": {
             "1tO018UgL0VG51ti": {
@@ -1719,6 +1760,7 @@
       "name": "Moustique géant",
       "description": "<p>Des dizaines de moustiques de la taille d’un poing, formant un essaim protecteur.</p>",
       "motivesAndTactics": "S'envoler, harceler, voler du sang",
+      "atkName": "Proboscis",
       "effects": {
         "dQgcYTz5vmV25Y6G": {
           "name": "Horde",
@@ -1731,11 +1773,11 @@
           "description": "<p>When the Mosquitoes have marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>"
         },
         "gxYV6iTMM1S9Vv5v": {
-          "name": "Flying",
+          "name": "Volant",
           "description": "<p>While flying, the Mosquitoes have a +2 bonus to their Difficulty.</p>"
         },
         "BTlMLjG65KQs0Jk2": {
-          "name": "Bloodsucker",
+          "name": "Suceur de sang",
           "description": "<p>When the Mosquitoes’ attack causes a target to mark HP, you can <strong>mark a Stress</strong> to force the target to mark an additional HP.</p>",
           "actions": {
             "7ee6IhkKYDehjLmg": {
@@ -1756,13 +1798,14 @@
       "name": "Rat géant",
       "description": "<p>Un rongeur de taille féline, doué pour le pillage et la survie.</p>",
       "motivesAndTactics": "Creuser, affamé, fouiller, épuiser",
+      "atkName": "Griffes et morsure",
       "items": {
         "v3AcLcWrXy2rtW4Z": {
-          "name": "Minion (3)",
+          "name": "Sbire (3)",
           "description": "<p>The Rat is defeated when they take any damage. For every 3 damage a PC deals to the Rat, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "fsaBlCjTdq1jM23G": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Giant Rats within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 1 physical damage each. Combine this damage.</p>",
           "actions": {
             "q8chow47nQLR9qeF": {
@@ -1783,13 +1826,14 @@
       "name": "Novice géant",
       "description": "<p>Un géant combattant dans une armure qui n’est pas la sienne.</p>",
       "motivesAndTactics": "Frapper, gagner sa vie, submerger, terrifier",
+      "atkName": "Marteau de guerre",
       "items": {
         "OB05ek8TQpauEjCQ": {
-          "name": "Minion (7)",
+          "name": "Sbire (7)",
           "description": "<p>The Recruit is defeated when they take any damage. For every 7 damage a PC deals to the Recruit, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "FMgB28X1LammRInU": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Giant Recruits within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 5 physical damage each. Combine this damage.</p>",
           "actions": {
             "DjbPQowW1OdBD9Zn": {
@@ -1804,9 +1848,10 @@
       "name": "Scorpion géant",
       "description": "<p>Un insecte de la taille d’un humain, doté de griffes accérées et d’une queue venimeuse.</p>",
       "motivesAndTactics": "Embuscade, se nourrir, aggriper, poison",
+      "atkName": "Pinces",
       "items": {
         "4ct6XEXiTBFQKvXW": {
-          "name": "Double Strike",
+          "name": "Coup double",
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against two targets within Melee range.</p>",
           "actions": {
             "PJbZ4ibLPle9BBRv": {
@@ -1816,7 +1861,7 @@
           }
         },
         "lANiDkxxth2sGacT": {
-          "name": "Venomous Stinger",
+          "name": "Dard venimeux",
           "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>spend a Fear</strong> to deal <strong>1d4+4</strong> physical damage and Poison them until their next rest or they succeed on a Knowledge Roll (16). While Poisoned, the target must roll a <strong>d6</strong> before they make an action roll. On a result of 4 or lower, they must mark a Stress. </p>",
           "actions": {
             "ZkcplnqoMP7dH9F4": {
@@ -1826,7 +1871,7 @@
           }
         },
         "TmDpAY5t3PjhEv9K": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Scorpion makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -1841,9 +1886,10 @@
       "name": "Serpent de verre",
       "description": "<p>Un serpent transparent à tête énorme, qui trace un sillage d’éclats de verre à chacun de ses déplacements.</p>",
       "motivesAndTactics": "Grimper, se nourrir, garder ses distances, effrayer",
+      "atkName": "Crocs de verre",
       "items": {
         "Efa6t9Ow8b1DRyZV": {
-          "name": "Armor-Shredding Shards",
+          "name": "Éclats déchiqueteurs d’armure",
           "description": "<p>On a successful attack within Melee range against the Snake, the attacker must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
           "actions": {
             "H1nUSOudbtha1lnC": {
@@ -1853,7 +1899,7 @@
           }
         },
         "Ro9XCeXsTOT9SXyo": {
-          "name": "Spinning Serpent",
+          "name": "Serpent tournoyant",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the Snake succeeds against take <strong>1d6+1</strong> physical damage.</p>",
           "actions": {
             "2UzeQYL5HeyF3zwh": {
@@ -1863,7 +1909,7 @@
           }
         },
         "LR5XHauNtWcl18CY": {
-          "name": "Spitter",
+          "name": "Crache‑venin",
           "description": "<p><strong>Spend a Fear</strong> to introduce a <strong>d6</strong> Spitter Die. When the Snake is in the spotlight, roll this die. On a result of 5 or higher, all targets in front of the Snake within Far range must succeed on an Agility Reaction Roll or take <strong>1d4</strong> physical damage. The Snake can take the spotlight a second time this GM turn.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "yx5fjMLLwSnvSbqs": {
@@ -1886,13 +1932,14 @@
       "name": "Gorgon",
       "description": "<p>Un humanoïde écailleux à tête de serpent, portant un arc doré, furieux que son repos ait été perturbé.</p>",
       "motivesAndTactics": "Coincer, frapper et fuir, pétrifier, se venger",
+      "atkName": "Arc court du soleil ardent",
       "items": {
         "OqE6hBijxAkn5gIm": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Gorgon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "NepVGKOo1lHYjA1F": {
-          "name": "Sunsear Arrows",
+          "name": "Flèches du soleil ardent",
           "description": "<p>When the Gorgon makes a successful standard attack, the target Glows until the end of the scene and can’t become <em>Hidden</em>. Attack rolls made against a Glowing target have advantage.</p>",
           "actions": {
             "fnTd5BjBAK46vRRk": {
@@ -1902,7 +1949,7 @@
           }
         },
         "9SO2ov36lFH2YV0S": {
-          "name": "Crown of Serpents",
+          "name": "Couronne de serpents",
           "description": "<p>Make an attack roll against a target within Melee range using the Gorgon’s protective snakes. On a success, mark a Stress to deal <strong>2d10+4</strong> physical damage and the target must mark a Stress.</p>",
           "actions": {
             "ryfj8eiYYNGJPtBg": {
@@ -1912,7 +1959,7 @@
           }
         },
         "047o6OtNlUwLG1H1": {
-          "name": "Petrifying Gaze",
+          "name": "Regard pétrifiant",
           "description": "<p>When the Gorgon takes damage from an attack within Close range, you can <strong>spend a Fear</strong> to force the attacker to make an Instinct Reaction Roll. On a failure, they begin to turn to stone, marking a HP and starting a Petrification Countdown (4). This countdown ticks down when the Gorgon is attacked. When it triggers, the target must make a death move. If the Gorgon is defeated, all petrification countdowns end.</p>",
           "actions": {
             "ySkX0wOpEFqtgeD9": {
@@ -1922,7 +1969,7 @@
           }
         },
         "IRIaFxFughjXVu0Y": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Gorgon makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -1937,9 +1984,10 @@
       "name": "Élémentaie de terre supérieur",
       "description": "<p>Un éboulement vivant de rochers et de poussière, aussi vaste qu’une maison.</p>",
       "motivesAndTactics": "Avalanche, renverser, assommer",
+      "atkName": "Poing en roche",
       "items": {
         "Lrgpyfc067a2JHCF": {
-          "name": "Slow",
+          "name": "Lent",
           "description": "<p>When you spotlight the Elemental and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Elemental and they have a token on their stat block, clear the token and they can act.</p>"
         },
         "NnCkXIuATO0s3tSR": {
@@ -1953,11 +2001,11 @@
           }
         },
         "PVdHySLhIJ8uDrmg": {
-          "name": "Immovable Object",
+          "name": "Objet fixe",
           "description": "<p>An attack that would move the Elemental moves them two fewer ranges (for example, Far becomes Very Close). When the Elemental takes physical damage, reduce it by 7.</p>"
         },
         "q45DiEFlXqcXZ5hv": {
-          "name": "Rockslide",
+          "name": "Éboulement",
           "description": "<p><strong>Mark a Stress</strong> to create a rockslide that buries the land in front of Elemental within Close range with rockfall. All targets in this area must make an Agility Reaction Roll (19). Targets who fail take <strong>2d12+5</strong> physical damage and become Vulnerable until their next roll with Hope. Targets who succeed take half damage.</p><p>@Template[type:inFront|range:c]</p>",
           "actions": {
             "eLGIC3kVjLo8FEvy": {
@@ -1967,7 +2015,7 @@
           }
         },
         "ag7t5EW358M0qiSL": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>"
         }
       }
@@ -1976,9 +2024,10 @@
       "name": "Élémentaie de l'Eau supérieur",
       "description": "<p>Une énorme vague vivante qui s’abat sur ses ennemis.</p>",
       "motivesAndTactics": "Inonder, disperser, noyer",
+      "atkName": "Vague percutante",
       "items": {
         "B8ZrtRCZrwwwWJOE": {
-          "name": "Water Jet",
+          "name": "Jet d'eau",
           "description": "<p><strong>Mark a Stress</strong> to attack a target within Very Close range. On a success, deal <strong>2d4+7</strong> physical damage and the target’s next action has disadvantage. On a failure, the target must mark a Stress.</p>",
           "actions": {
             "Gk5tcqshtwP4JsKS": {
@@ -1988,7 +2037,7 @@
           }
         },
         "bcwFQeuU6ZfIGjau": {
-          "name": "Drowning Embrace",
+          "name": "Étreinte noyante",
           "description": "<p><strong>Spend a Fear</strong> to make an attack against all targets within Very Close range. Targets the Elemental succeeds against become <em>Restrained</em> and <em>Vulnerable</em> as they begin drowning. A target can break free, ending both conditions, with a successful Strength or Instinct Roll.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "ooYbiLrYjoWXIfe9": {
@@ -1998,7 +2047,7 @@
           }
         },
         "BGE42W1XPd0vpimR": {
-          "name": "High Tide",
+          "name": "Marée haute",
           "description": "<p>When the Elemental makes a successful standard attack, you can <strong>mark a Stress</strong> to knock the target back to Close range.</p>",
           "actions": {
             "MXSyEGbaHeFgyOsB": {
@@ -2013,13 +2062,14 @@
       "name": "Slime vert",
       "description": "<p>Une masse mouvante de slime vert translucide.</p>",
       "motivesAndTactics": "Camouflage, dévorer et se multiplier, se faufiler, envelopper",
+      "atkName": "Tentacule visqueux",
       "items": {
         "DquXi9yCNsPAFEmK": {
-          "name": "Slow",
+          "name": "Lent",
           "description": "<p>When you spotlight the Ooze and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Ooze and they have a token on their stat block, clear the token and they can act.</p>"
         },
         "gJWoUSTGwVsJwPmK": {
-          "name": "Acidic Form",
+          "name": "Corps acide",
           "description": "<p>When the Ooze makes a successful attack, the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
           "actions": {
             "nU4xpjruOvskcmiA": {
@@ -2029,7 +2079,7 @@
           }
         },
         "Sm9Sk4mSvcq6PkmR": {
-          "name": "Envelop",
+          "name": "Envelopper",
           "description": "<p>Make a standard attack against a target within Melee range. On a success, the Ooze envelops them and the target must mark 2 Stress. The target must mark an additional Stress when they make an action roll. If the Ooze takes Severe damage, the target is freed.</p>",
           "actions": {
             "fSxq0AL6YwZs7OAH": {
@@ -2039,7 +2089,7 @@
           }
         },
         "qNhrEK2YF8e3ljU6": {
-          "name": "Split",
+          "name": "Se séparer",
           "description": "<p>When the Ooze has 3 or more HP marked, you can <strong>spend a Fear</strong> to split them into two @UUID[Compendium.daggerheart.adversaries.Actor.aLkLFuVoKz2NLoBK]{Tiny Green Oozes} (with no marked HP or Stress). Immediately spotlight both of them.</p>",
           "actions": {
             "s5mLw6DRGd76MLcC": {
@@ -2060,13 +2110,14 @@
       "name": "Archer sacré",
       "description": "<p>Spirit soldiers with sanctified bows.</p>",
       "motivesAndTactics": "Concentrer les tirs, obéir, se repositionner, salve",
+      "atkName": "Arc long sacré",
       "items": {
         "FGJTAeL38zTVd4fA": {
-          "name": "Punish the Guilty",
+          "name": "Punir le coupable",
           "description": "<p>The Archer deals double damage to targets marked Guilty by a High Seraph.</p>"
         },
         "Ye35DuZroQfeFoNw": {
-          "name": "Divine Volley",
+          "name": "Salve divine",
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against up to three targets.</p>",
           "actions": {
             "pQLfy0I6sZhgAoIm": {
@@ -2081,13 +2132,14 @@
       "name": "Soldat sacré",
       "description": "<p>Âmes des dévots, portées et armées par le divin.</p>",
       "motivesAndTactics": "Obéir, déjouer les plans, punir, déferler",
+      "atkName": "Épée et bouclier",
       "items": {
         "3QmaqgI6imRUvb7M": {
-          "name": "Minion (13)",
+          "name": "Sbire (13)",
           "description": "<p>The Soldier is defeated when they take any damage. For every 13 damage a PC deals to the Soldier, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "6CvDtMEazJ35y2AA": {
-          "name": "Divine Flight",
+          "name": "Vol divin",
           "description": "<p>While the Soldier is flying, <strong>spend a Fear</strong> to move up to Far range instead of Close range before taking an action.</p>",
           "actions": {
             "aCRmnQ5n7FrbQykj": {
@@ -2097,7 +2149,7 @@
           }
         },
         "ZpypjDbaurs1YSFb": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Hallowed Soldiers within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 10 physical damage each. Combine this damage.</p>",
           "actions": {
             "eo7J0v1B5zPHul1M": {
@@ -2112,9 +2164,10 @@
       "name": "Tirailleur",
       "description": "<p>A nimble fighter armed with javelins.</p>",
       "motivesAndTactics": "Flanquer, harceler, kite, profit",
+      "atkName": "Javeline",
       "items": {
         "t9Fa5jKLhvjD8Ar2": {
-          "name": "Maintain Distance",
+          "name": "Mainteninr ses distances",
           "description": "<p>After making a standard attack, the Harrier can move anywhere within Far range.</p>"
         },
         "v8TMp5ATyAjrmJJM": {
@@ -2138,9 +2191,10 @@
       "name": "Chef de la garde",
       "description": "<p>Un garde aguerri muni d’une masse, d’un sifflet et d’une voix tonitruante.</p>",
       "motivesAndTactics": "Arrêter, fermer les portes, immobiliser, chercher la gloire",
+      "atkName": "Masse d'arme",
       "items": {
         "SsgN2qSYpQLR43Cz": {
-          "name": "Rally Guards",
+          "name": "Rallier la Garde",
           "description": "<p><strong>Spend 2 Fear</strong> to spotlight the Head Guard and up to <strong>2d4</strong> allies within Far range.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "lI0lnRb3xrUjqIYX": {
@@ -2150,11 +2204,11 @@
           }
         },
         "YeJ7eJVCKsRxG8mk": {
-          "name": "On My Signal",
+          "name": "A mon Signal",
           "description": "<p>Countdown (5). When the Head Guard is in the spotlight for the fi rst time, activate the countdown. It ticks down when a PC makes an attack roll. When it triggers, all Archer Guards within Far range make a standard attack with advantage against the nearest target within their range. If any attacks succeed on the same target, combine their damage.</p><p>@Template[type:emanation|range:f]</p>"
         },
         "sd2OlhLchyoqeKke": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Head Guard makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -2173,9 +2227,10 @@
       "name": "Head Vampire",
       "description": "<p>Un mort-vivant envoutant, vêtu de somptueux habits aristocratiques.</p>",
       "motivesAndTactics": "Créer des esclaves, charmer, commander, voler, intimider",
+      "atkName": "Rapière",
       "items": {
         "c30Cc5mofs2arb9j": {
-          "name": "Terrifying",
+          "name": "Terrifiant",
           "description": "<p>When the Vampire makes a successful attack, all PCs within Far range lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "Rf2ZL3EjCzudonRb": {
@@ -2185,7 +2240,7 @@
           }
         },
         "1RfqKn7gYbWbSl0A": {
-          "name": "Look into My Eyes",
+          "name": "Regarde dans mes yeux",
           "description": "<p>A creature who moves into Melee range of the Vampire must make an Instinct Reaction Roll. On a failure, you gain <strong>[[/r 1d4]]</strong> Fear.</p>",
           "actions": {
             "lOgkZTR1hybc6bnJ": {
@@ -2205,7 +2260,7 @@
           }
         },
         "IWtpuQCuV82lOSry": {
-          "name": "The Hunt Is On",
+          "name": "La chasse est ouverte",
           "description": "<p><strong>Spend 2 Fear</strong> to summon [[/r 1d4]] @UUID[Compendium.daggerheart.adversaries.Actor.WWyUp6Mxl1S3KYUG]{Vampires}, who appear at Far range and immediately take the spotlight.</p>",
           "actions": {
             "5Q6RMUTiauKw0tDj": {
@@ -2215,7 +2270,7 @@
           }
         },
         "6FsQf339qGHnz3ZF": {
-          "name": "Lifesuck",
+          "name": "Drain de vie",
           "description": "<p>When the Vampire is spotlighted, roll a <strong>d8</strong>. On a result of 6 or higher, all targets within Very Close range must mark a HP.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "DA8qT2omBcG4oryX": {
@@ -2236,13 +2291,14 @@
       "name": "Haut Seraphin",
       "description": "<p>Un champion divin, à la tête d’une horde sacrée de guerriers exécutant la volonté de leur dieu.</p>",
       "motivesAndTactics": "Enforce dogma, voler, prononcer un jugement, frappe divine",
+      "atkName": "Épée sacrée",
       "items": {
         "jUu058IZwt4u2goM": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Seraph can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "2AB3ouMpy2wWnGQm": {
-          "name": "Divine Flight",
+          "name": "Vol divin",
           "description": "<p>While the Seraph is flying, <strong>spend a Fear</strong> to move up to Far range instead of Close range before taking an action.</p>",
           "actions": {
             "ZgspQLiGhuKURA1T": {
@@ -2252,7 +2308,7 @@
           }
         },
         "FilEB21L5q9XxKE1": {
-          "name": "Judgement",
+          "name": "Jugement",
           "description": "<p><strong>Spend a Fear</strong> to make a target Guilty in the eyes of the Seraph’s god until the Seraph is defeated. While Guilty, the target doesn’t gain Hope on a result with Hope. When the Seraph succeeds on a standard attack against a Guilty target, they deal Severe damage instead of their standard damage. The Seraph can only mark one target at a time.</p>",
           "actions": {
             "ErGJWtFIXFPgKtek": {
@@ -2262,7 +2318,7 @@
           }
         },
         "Vrb8dIJcOJ3ClwO5": {
-          "name": "God Rays",
+          "name": "Rayons divins",
           "description": "<p><strong>Mark a Stress</strong> to reflect a sliver of divinity as a searing beam of light that hits up to twenty targets within Very Far range. Targets must make a Presence Reaction Roll, with disadvantage if they are marked Guilty. Targets who fail take <strong>4d6+12</strong> magic damage. Targets who succeed take half damage.</p>",
           "actions": {
             "HwC75gazlN0k30AL": {
@@ -2272,7 +2328,7 @@
           }
         },
         "9LpLXpQBfQryJA60": {
-          "name": "We Are One",
+          "name": "Nous ne sommes qu'un",
           "description": "<p>Once per scene, <strong>spend a Fear</strong> to spotlight all other adversaries within Far range. Attacks they make while spotlighted in this way deal half damage.</p>",
           "actions": {
             "j6DmU9dtob5QStxY": {
@@ -2293,13 +2349,14 @@
       "name": "Énorme Slime Vert",
       "description": "<p>Une masse d’acide vert translucide, dépassant la taille de la plupart des humains.</p>",
       "motivesAndTactics": "Camouflage, se faufiler, envelopper, se multiplier",
+      "atkName": "Tentacule visqueux",
       "items": {
         "k9VopaGHqefLVfUq": {
-          "name": "Slow",
+          "name": "Lent",
           "description": "<p>When you spotlight the Ooze and they don’t have a token on their stat block, they can’t act yet. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Ooze and they have a token on their stat block, clear the token and they can act.</p>"
         },
         "BQsVuuwFYByKwesR": {
-          "name": "Acidic Form",
+          "name": "Corps acide",
           "description": "<p>When the Ooze makes a successful attack, the target must mark an Armor Slot without receiving its benefi ts (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
           "actions": {
             "gtT2oHSyZg9OHHJD": {
@@ -2309,7 +2366,7 @@
           }
         },
         "pfXYuH7rtsyVjSXh": {
-          "name": "Envelop",
+          "name": "Envelopper",
           "description": "<p>Make an attack against a target within Melee range. On a success, the Ooze Envelops them and the target must mark 2 Stress. While Enveloped, the target must mark an additional Stress every time they make an action roll. When the Ooze takes Severe damage, all Enveloped targets are freed and the condition is cleared.</p>",
           "actions": {
             "hQBYPagz5yuTcCQq": {
@@ -2319,7 +2376,7 @@
           }
         },
         "Mq90kFBM5ix2pzzh": {
-          "name": "Split",
+          "name": "Se séparer",
           "description": "<p>When the Ooze has 4 or more HP marked, you can <strong>spend a Fear</strong> to split them into two @UUID[Compendium.daggerheart.adversaries.Actor.SHXedd9zZPVfUgUa]{Green Oozes}(with no marked HP or Stress). Immediately spotlight both of them.</p>",
           "actions": {
             "iQsYAqpUFvJslRDr": {
@@ -2340,13 +2397,14 @@
       "name": "Hydre",
       "description": "<p>Une bête écailleuse, quadrupède, aux multiples têtes au long cou, chacune garnie de crocs menaçants.</p>",
       "motivesAndTactics": "Dévorer, se régénérer, terrifier",
+      "atkName": "Morsure",
       "items": {
         "Lg40vTEegQh2He7A": {
-          "name": "Many-Headed Menace",
+          "name": "Menace aux nombreuses têtes",
           "description": "<p>The Hydra begins with three heads and can have up to five. When the Hydra takes Major or greater damage, they lose a head.</p>"
         },
         "nwIjDjpLGfuXNYvA": {
-          "name": "Relentless (X)",
+          "name": "Implacable (X)",
           "description": "<p>The Hydra can be spotlighted X times per GM turn, where X is the Hydra’s number of heads. Spend Fear as usual to spotlight them.</p>"
         },
         "b2KflqWoOxHMQf97": {
@@ -2360,7 +2418,7 @@
           }
         },
         "bCeCu8M25izOAsuY": {
-          "name": "Terrifying Chorus",
+          "name": "Chœur terrifiant",
           "description": "<p>All PCs within Far range lose 2 Hope.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "nJxpFR4Ul0e2RrL4": {
@@ -2370,7 +2428,7 @@
           }
         },
         "sJzjcRBgYRp5f53E": {
-          "name": "Magical Weakness",
+          "name": "Vulnérable à la magie",
           "description": "<p>When the Hydra takes magic damage, they become Dazed until the next roll with Fear. While Dazed, they can’t use their Regeneration action but are immune to magic damage.</p>",
           "actions": {
             "heAkvOuQG1EJmVbb": {
@@ -2385,13 +2443,14 @@
       "name": "Bandit au couteau dentelé",
       "description": "<p>Un criminel rusé, vêtu d’une cape, portant l’un des couteaux emblématiques du gang.</p>",
       "motivesAndTactics": "Fuir, profit, voler, masquer sa fuite",
+      "atkName": "Dagues",
       "items": {
         "5VPb3OJDv6Q5150r": {
-          "name": "Climber",
+          "name": "Grimpeur",
           "description": "<p>The Bandit climbs just as easily as they run.</p>"
         },
         "V7haVmSLm6vTeffc": {
-          "name": "From Above",
+          "name": "Du dessus",
           "description": "<p>When the Bandit succeeds on a standard attack from above a target, they deal <strong>1d10+1</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "X7xdCLY7ySMpaTHe": {
@@ -2412,9 +2471,10 @@
       "name": "Ensorceleur au Couteau Dentelé",
       "description": "<p>Un bandit portant un bâton et une cape ornée d’artefacts magiques, utilisant des malédictions pour tourmenter ses ennemis.</p>",
       "motivesAndTactics": "Commander, jeter un sort, profit",
+      "atkName": "Bâton",
       "items": {
         "Bl8L0RCGOgVUzuXo": {
-          "name": "Curse",
+          "name": "Malédiction",
           "description": "<p>Choose a target within Far range and temporarily Curse them. While the target is Cursed, you can <strong>mark a Stress</strong> when that target rolls with Hope to make the roll be with Fear instead.</p>",
           "actions": {
             "yzjCJyfGzZrEd0G3": {
@@ -2424,7 +2484,7 @@
           }
         },
         "d8uVdKpTm9yw6TZS": {
-          "name": "Chaotic Flux",
+          "name": "Flux Chaotique",
           "description": "<p>Make an attack against up to three targets within Very Close range. <strong>Mark a Stress</strong> to deal <strong>2d6+3</strong> magic damage to targets the Hexer succeeded against.</p>",
           "actions": {
             "HmvmqoMli6oC2y2a": {
@@ -2444,13 +2504,14 @@
       "name": "Briseur de genoux au couteau dentelé",
       "description": "<p>Un brute imposante, brandissant une lourde massue.</p>",
       "motivesAndTactics": "Aggriper, intimider, profit, voler",
+      "atkName": "Massue",
       "items": {
         "vipYd2zMFs0i4Ock": {
-          "name": "I've Got 'Em",
+          "name": "J'les ai",
           "description": "<p>Creatures <em>Restrained</em> by the Kneebreaker take double damage from attacks by other adversaries.</p>"
         },
         "Sa4Nt0eoDjirBKGf": {
-          "name": "Hold Them Down",
+          "name": "Maintenez les au sol",
           "description": "<p>Make an attack against a target within Melee range. On a success, the target takes no damage but is Restrained and <em>Vulnerable</em>. The target can break free, clearing both conditions, with a successful Strength Roll or is freed automatically if the Kneebreaker takes Major or greater damage.</p>",
           "actions": {
             "uMNSQzNPVPhHT34T": {
@@ -2475,13 +2536,14 @@
       "name": "Sbire au couteau dentelé",
       "description": "<p>Un voleur vêtu simplement, armé de petits poignards, désireux de faire ses preuves.</p>",
       "motivesAndTactics": "Fuir, profit, masquer sa fuite",
+      "atkName": "Dagues",
       "items": {
         "hfP30YIlYDW9wkHe": {
-          "name": "Minion (3)",
+          "name": "Sbire (3)",
           "description": "<p>The Lackey is defeated when they take any damage. For every 3 damage a PC deals to the Lackey, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "1k5TmQIAunM7Bv32": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Jagged Knife Lackeys within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 2 physical damage each. Combine this damage.</p>",
           "actions": {
             "aoQDb2m32NDxE6ZP": {
@@ -2502,9 +2564,10 @@
       "name": "Lieutenant au couteau dentelé",
       "description": "<p>Un bandit expérimenté vêtu de cuirs de qualité, doté d’une voix puissante et d’un regard rusé.</p>",
       "motivesAndTactics": "Intimider, commander, profit, renforcer",
+      "atkName": "Javeline",
       "items": {
         "LIAbel7pMzAHpgF3": {
-          "name": "Tactician",
+          "name": "Tacticien",
           "description": "<p>When you spotlight the Lieutenant, <strong>mark a Stress</strong> to also spotlight two allies within Close range.</p>",
           "actions": {
             "IfMFU67g4sfhSYtm": {
@@ -2514,7 +2577,7 @@
           }
         },
         "Mo91w4ccffcmBPt5": {
-          "name": "More Where That Came From",
+          "name": "Et ce n’est pas fini",
           "description": "<p>Summon three Jagged Knife Lackeys, who appear at Far range.</p>"
         },
         "qe94UdLZb0p3Gvxj": {
@@ -2528,7 +2591,7 @@
           }
         },
         "uelnRgGStjJ27VtO": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Lieutenant makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -2542,9 +2605,10 @@
       "name": "Ombre au couteau dentelé",
       "description": "<p>Un vaurien agile, armé d’un couteau cruel et usant de magie des ombres pour isoler ses cibles.</p>",
       "motivesAndTactics": "Embuscade, dissimuler, diviser, profit",
+      "atkName": "Dagues",
       "items": {
         "dhycdSd4NYdPOYbP": {
-          "name": "Backstab",
+          "name": "Planter un couteau dans le dos",
           "description": "<p>When the Shadow succeeds on a standard attack that has advantage, they deal 1d6+6 physical damage instead of their standard damage.</p>",
           "actions": {
             "6G5Dasl1pP8pfYkZ": {
@@ -2554,7 +2618,7 @@
           }
         },
         "ILIogeKbYioPutRw": {
-          "name": "Cloaked",
+          "name": "Caché",
           "description": "<p>Become <em>Hidden</em> until after the Shadow’s next attack. Attacks made while Hidden from this feature have advantage.</p>",
           "actions": {
             "s0X44RPg5hA8lVax": {
@@ -2575,9 +2639,10 @@
       "name": "Tireur au couteau dentelé",
       "description": "<p>Un bandit élancé attaquant à couvert avec un arc court.</p>",
       "motivesAndTactics": "Embuscade, dissimulation, profit, repositionnement",
+      "atkName": "Arc court",
       "items": {
         "adPXzpvLREjN3len": {
-          "name": "Unseen Strike",
+          "name": "Frappe furtive",
           "description": "<p>If the Sniper is <em>Hidden</em> when they make a successful standard attack against a target, they deal <strong>1d10+4</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "2eX7P0wSfbKKu8dJ": {
@@ -2597,13 +2662,14 @@
       "name": "Jeune Papillon étincelant",
       "description": "<p>Un insecte de la taille d'un cheval aux ailes et aux écailles scintillantes, se mouvant plus vite que l’œil ne peut suivre.</p>",
       "motivesAndTactics": "Ramasser des objets brillants, chasser, fondre sur les proies",
+      "atkName": "Coup d’aile",
       "items": {
         "6SnqNCeSEY7Q2tSI": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Flickerfly can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "PHHEvM6IDFFZ8LSl": {
-          "name": "Peerless Accuracy",
+          "name": "Précision Inégalée",
           "description": "<p>Before the Flickerfly makes an attack, roll a d6. On a result of 4 or higher, the target’s Evasion is halved against this attack.</p>",
           "actions": {
             "RrKQktP8MI4YQR5k": {
@@ -2613,7 +2679,7 @@
           }
         },
         "Bt7MqMkPpPpzWksK": {
-          "name": "Mind Dance",
+          "name": "Tourbillon de l’esprit",
           "description": "<p><strong>Mark a Stress</strong> to create a magically dazzling display that grapples the minds of nearby foes. All targets within Close range must make an Instinct Reaction Roll. For each target who failed, you gain a Fear and the Flickerfl y learns one of the target’s fears.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "0wL3ieMrXEb2gcxe": {
@@ -2623,7 +2689,7 @@
           }
         },
         "EjfM83eVCdcVGC3c": {
-          "name": "Hallucinatory Breath",
+          "name": "Souffle hallucinatoire",
           "description": "<p>Countdown (Loop 1d6). When the Flickerfl y takes damage for the fi rst time, activate the countdown. When it triggers, the Flickerfly breathes hallucinatory gas on all targets in front of them up to Far range. Targets must succeed on an Instinct Reaction Roll or be tormented by fearful hallucinations. Targets whose fears are known to the Flickerfl y have disadvantage on this roll. Targets who fail must mark a Stress and lose a Hope.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "USEkCakSzYcZbBwY": {
@@ -2638,17 +2704,18 @@
       "name": "Chevalier de la Couronne",
       "description": "<p>Un guerrier décoré portant une armure lourde et monté sur un puissant destrier.</p>",
       "motivesAndTactics": "Poursuivre, chercher la gloire, montrer sa domination",
+      "atkName": "Épée longue",
       "items": {
         "5ag5tOemPJToOoUq": {
           "name": "Chevalier",
           "description": "<p>While the Knight is on a mount, they gain a +2 bonus to their Difficulty. When they take Severe damage, they’re knocked from their mount and lose this benefit until they’re next spotlighted.</p>"
         },
         "ErWO4lqni81aRo7k": {
-          "name": "Heavily Armored",
+          "name": "Armure lourde",
           "description": "<p> When the Knight takes physical damage, reduce it by 3.</p>"
         },
         "djKDZawLnGF1zkbY": {
-          "name": "Cavalry Charge",
+          "name": "Charge de cavalerie",
           "description": "<p>If the Knight is mounted, move up to Far range and make a standard attack against a target. On a success, deal <strong>2d8+4</strong> physical damage and the target must mark a Stress.</p>",
           "actions": {
             "Mb079uPkaZgpo9y3": {
@@ -2658,7 +2725,7 @@
           }
         },
         "RoxNNIn0m9rHQDH8": {
-          "name": "For the Realm!",
+          "name": "Pour la Couronne !",
           "description": "<p><strong>Mark a Stress</strong> to spotlight <strong>[[/r 1d4+1]]</strong> allies. Attacks they make while spotlighted in this way deal half damage.</p>",
           "actions": {
             "V5fLHHdTOita6u9f": {
@@ -2687,17 +2754,18 @@
       "name": "Kraken",
       "description": "<p>Une bête légendaire des mers, plus grande que le plus imposant des galions, aux tentacules couverts de ventouses et à la gueule terrifiante.</p>",
       "motivesAndTactics": "Dévorer, broyer, noyer, agripper",
+      "atkName": "Tentacules",
       "items": {
         "1YxbPc8C0X64w1JN": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Kraken can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "z01hq9CKFTupyRwT": {
-          "name": "Many Tentacles",
+          "name": "Multiples tentacules",
           "description": "<p>While the Kraken has 7 or fewer marked HP, they can make their standard attack against two targets within range.</p>"
         },
         "vz2BWhispgR7mSWF": {
-          "name": "Grapple and Drown",
+          "name": "Étreindre et noyer",
           "description": "<p>Make an attack roll against a target within Close range. On a success, <strong>mark a Stress</strong> to grab them with a tentacle and drag them beneath the water. The target is <em>Restrained</em> and <em>Vulnerable</em> until they break free with a successful Strength Roll or the Kraken takes Major or greater damage. While <em>Restrained</em> and <em>Vulnerable</em> in this way, a target must mark a Stress when they make an action roll.</p>",
           "actions": {
             "SX2Y4OapGEawl17j": {
@@ -2707,7 +2775,7 @@
           }
         },
         "eksa3E2ecBgdib6h": {
-          "name": "Boiling Blast",
+          "name": "Jet bouillant",
           "description": "<p><strong>Spend a Fear</strong> to spew a line of boiling water at any number of targets in a line up to Far range. All targets must succeed on an Agility Reaction Roll or take <strong>4d6+9</strong> physical damage. If a target marks an Armor Slot to reduce the damage, they must also mark a Stress.</p><p>@Template[type:ray|range:f]</p>",
           "actions": {
             "pHZUiZRSj4FuG0uK": {
@@ -2717,7 +2785,7 @@
           }
         },
         "m4aybzb8tXWHelDU": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p> When the Kraken makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -2732,9 +2800,10 @@
       "name": "Voleur masqué",
       "description": "<p>Un voleur rusé, doté d’une agilité acrobatique et d’un goût prononcé pour le dramatique.</p>",
       "motivesAndTactics": "S'évader, se cacher, dérober, profit",
+      "atkName": "Épée de taille",
       "items": {
         "Cgk36WXthA9LwOYb": {
-          "name": "Quick Hands",
+          "name": "Mains rapides",
           "description": "<p>Make an attack against a target within Melee range. On a success, deal <strong>1d8+2</strong> physical damage and the Thief steals one item or consumable from the target’s inventory.</p>",
           "actions": {
             "33xlM2ph77SSUfBs": {
@@ -2744,7 +2813,7 @@
           }
         },
         "tP2DD751nOLxFVps": {
-          "name": "Escape Plan",
+          "name": "Plan d'évasion",
           "description": "<p><strong>Mark a Stress</strong> to reveal a snare trap set anywhere on the battlefi eld by the Thief. All targets within Very Close range of the trap must succeed on an Agility Reaction Roll (13) or be pulled off  their feet and suspended upside down. A target is Restrained and Vulnerable until they break free, ending both conditions, with a successful Finesse or Strength Roll (13).</p><p>@Template[type:rect|range:c]</p>",
           "actions": {
             "sq0q1l2Go4GduR3B": {
@@ -2765,13 +2834,14 @@
       "name": "Maitre Assassin",
       "description": "<p>Un tueur aguerri à la voix menaçante et à la lame mortelle.</p>",
       "motivesAndTactics": "Embuscade, s'en sortir vivant, tuer, se préparer à tous les scénarios",
+      "atkName": "Dague dentelée",
       "items": {
         "Pb3qWLBJmpOmoKq0": {
-          "name": "Won't See it Coming",
+          "name": "Tu ne le verras pas venir",
           "description": "<p> The Assassin deals direct damage while they’re <em>Hidden</em>.</p>"
         },
         "za6Qr0CjI9Kb4I0U": {
-          "name": "Strike as One",
+          "name": "Frapper d’un seul élan",
           "description": "<p><strong>Mark a Stress</strong> to spotlight a number of other Assassins equal to the Assassin’s unmarked Stress.</p>",
           "actions": {
             "vKRDbD07bqR317Zv": {
@@ -2781,7 +2851,7 @@
           }
         },
         "s0WcpK43WN2ptqNc": {
-          "name": "The Subtle Blade",
+          "name": "La lame subtile",
           "description": "<p>When the Assassin successfully makes a standard attack against a <em>Vulnerable</em> target, you can <strong>spend a Fear</strong> to deal Severe damage instead of their standard damage.</p>",
           "actions": {
             "tYkZ9BwjlOg61BhE": {
@@ -2791,7 +2861,7 @@
           }
         },
         "PcNgHScmTd9l3exN": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p> When the Assassin makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -2810,13 +2880,14 @@
       "name": "Marchand",
       "description": "<p>Un marchand raffiné, toujours à l’affût du profit.</p>",
       "motivesAndTactics": "Acheter bas et vendre haut, créer de la demande, gonfler les prix, chercher le profit",
+      "atkName": "Gourdin",
       "items": {
         "3Fwj28UxUcdMifoi": {
-          "name": "Preferential Treatment",
+          "name": "Favoritisme",
           "description": "<p>A PC who succeeds on a Presence Roll against the Merchant gains a discount on purchases. A PC who fails on a Presence Roll against the Merchant must pay more and has disadvantage on future Presence Rolls against the Merchant.</p>"
         },
         "Ksdgov6mYg7Og2ys": {
-          "name": "The Runaround",
+          "name": "Le tourbillon",
           "description": "<p>When a PC rolls a 14 or lower on a Presence Roll made against the Merchant, they must mark a Stress.</p>",
           "actions": {
             "sTHDvAggf1nUX4Ai": {
@@ -2837,9 +2908,10 @@
       "name": "Baron marchand",
       "description": "<p>Un marchand accompli à la tête d’une importante organisation.</p>",
       "motivesAndTactics": "Abuser de son pouvoir, rassembler des ressources, mobiliser ses sbires",
+      "atkName": "Rapière",
       "items": {
         "7dxToUpxOyISXXde": {
-          "name": "Everyone Has a Price",
+          "name": "Tout le monde a un prix",
           "description": "<p><strong>Spend a Fear</strong> to offer a target a dangerous bargain for something they want or need. If used on a PC, they must make a Presence Reaction Roll (17). On a failure, they must mark 2 Stress or take the deal.</p>",
           "actions": {
             "T7N9rDCaB5VOm6AY": {
@@ -2849,7 +2921,7 @@
           }
         },
         "QnDvERcyaq3XLCjF": {
-          "name": "The Best Muscle Money Can Buy",
+          "name": "Les meilleurs muscles que l’argent puisse offrir",
           "description": "<p>Once per scene, <strong>mark a Stress</strong> to summon 1d4+1 Tier 1 adversaries, who appear at Far range, to enforce the Baron’s will.</p>",
           "actions": {
             "9NA6vgfsv0y2tX9v": {
@@ -2874,13 +2946,14 @@
       "name": "Élémentaire du Chaos mineur",
       "description": "<p>Une masse étincelante de magie incontrôlable.</p>",
       "motivesAndTactics": "Anéantir, déstabiliser, se métamorphoser",
+      "atkName": "Onde de distorsion",
       "items": {
         "4Rw5KC5klRseiLvn": {
-          "name": "Arcane Form",
+          "name": "Forme arcanique",
           "description": "<p>The Elemental is resistant to magic damage.</p>"
         },
         "oAxhAawgcK7DAdpa": {
-          "name": "Sickening Flux",
+          "name": "Flux nauséabond",
           "description": "<p><strong>Mark a HP</strong> to force all targets within Close range to mark a Stress and become <em>Vulnerable</em> until their next rest or they clear a HP.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "g4CVwjDeJgTJ2oCw": {
@@ -2890,7 +2963,7 @@
           }
         },
         "updQuIK8sybf4YmW": {
-          "name": "Remake Reality",
+          "name": "Remodeler la réalité",
           "description": "<p><strong>Spend a Fear</strong> to transform the area within Very Close range into a different biome. All targets within this area take <strong>2d6+3</strong> direct magic damage.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "QzuQIAtSrgz9Zd5V": {
@@ -2900,11 +2973,11 @@
           }
         },
         "dnVB2DxbpYtwt0S0": {
-          "name": "Magical Reflection",
+          "name": "Réflection magique",
           "description": "<p>When the Elemental takes damage from an attack within Close range, deal an amount of damage to the attacker equal to half the damage they dealt.</p>"
         },
         "JqRfb0IZ3aJrVazI": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Elemental makes a successful attack against a PC, you gain a Fear.</p>"
         }
       }
@@ -2913,13 +2986,14 @@
       "name": "Démon mineur",
       "description": "<p>Une créature d’un rouge profond, issue des Cercles Inférieurs, dévorée par la colère envers tous les mortels.</p>",
       "motivesAndTactics": "Comportement erratique, regrouper les cibles, se délecter de la douleur, tourmenter",
+      "atkName": "Griffes",
       "items": {
         "4xoydX3YwsLujuaI": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Demon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "kD9kO92V7t3IqZu8": {
-          "name": "All Must fall",
+          "name": "Tous tomberont",
           "description": "<p>When a PC rolls a failure with Fear while within Close range of the Demon, they lose a Hope.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "XQ7QebA0iGvMti4A": {
@@ -2929,7 +3003,7 @@
           }
         },
         "lA7vcvS7oGT9NTSy": {
-          "name": "Hellfire",
+          "name": "Feu de l'enfer",
           "description": "<p><strong>Spend a Fear</strong> to rain down hellfire within Far range. All targets within the area must make an Agility Reaction Roll. Targets who fail take <strong>1d20+3</strong> magic damage. Targets who succeed take half damage.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "nOzLQ0NJzeB3vKiV": {
@@ -2939,7 +3013,7 @@
           }
         },
         "bpLBGTW1DmXPgIcx": {
-          "name": "Reaper",
+          "name": "Faucheur",
           "description": "<p>Before rolling damage for the Demon’s attack, you can <strong>mark a Stress</strong> to gain a bonus to the damage roll equal to the Demon’s current number of marked HP.</p>",
           "actions": {
             "vZq3iaJrMzLYbqQN": {
@@ -2949,7 +3023,7 @@
           }
         },
         "w400aHTlADxDihpt": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Demon makes a successful attack against a PC, you gain a Fear.</p>"
         }
       }
@@ -2958,9 +3032,10 @@
       "name": "Élementaire de feu mineur",
       "description": "<p>Une flamme vivante de la taille d’un grand feu de joie.</p>",
       "motivesAndTactics": "Encercler les ennemis, grandir, intimider, provoquer des incendies",
+      "atkName": "Explosion élémentaire",
       "items": {
         "c1jcZZD616J5Y4Mb": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Elemental can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "7AXE86WNd68OySkD": {
@@ -2984,7 +3059,7 @@
           }
         },
         "3u6wvKPJAS2v5nWV": {
-          "name": "Consume Kindling",
+          "name": "Consumer le petit bois",
           "description": "<p>Three times per scene, when the Elemental moves onto objects that are highly flammable, consume them to clear a HP or a Stress.</p>",
           "actions": {
             "CTWSVVisdgJgF7pd": {
@@ -2998,7 +3073,7 @@
           }
         },
         "kssnXljBaV31iX58": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p> When the Elemental makes a successful attack against a PC, you gain a Fear.</p>"
         }
       }
@@ -3007,13 +3082,14 @@
       "name": "Jeune Tréant",
       "description": "<p>Un jeune arbre ambulant se dressant pour défendre sa forêt.</p>",
       "motivesAndTactics": "Écraser, submerger, protéger",
+      "atkName": "Branche griffue",
       "items": {
         "gOgqATDRzPP7Jzbh": {
-          "name": "Minion (5)",
+          "name": "Sbire (5)",
           "description": "<p>The Treant is defeated when they take any damage. For every 5 damage a PC deals to the Treant, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "K08WlZwGqzEo4idT": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Minor Treants within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 4 physical damage each. Combine this damage.</p>",
           "actions": {
             "xTMNAHcoErKuR6TZ": {
@@ -3028,9 +3104,10 @@
       "name": "Broyeur Minotaure",
       "description": "<p>Un firbolg massif à tête de taureau, au tempérament vif.</p>",
       "motivesAndTactics": "Dévorer, encorner, naviguer, maitriser, poursuivre",
+      "atkName": "Hâche de guerre",
       "items": {
         "RxTetAI1hmmxzJTg": {
-          "name": "Ramp Up",
+          "name": "Monter en puissance",
           "description": "<p>You must <strong>spend a Fear</strong> to spotlight the Minotaur. While spotlighted, they can make their standard attack against all targets within range.</p>",
           "actions": {
             "oVGqHl82zSjnlym3": {
@@ -3040,7 +3117,7 @@
           }
         },
         "b2QvDYOq1nreI2uD": {
-          "name": "Charging Bull",
+          "name": "Taureau qui charge",
           "description": "<p><strong>Mark a Stress</strong> to charge through a group within Close range and make an attack against all targets in the Minotaur’s path. Targets the Minotaur succeeds against take <strong>2d6+8</strong> physical damage and are knocked back to Very Far range. If a target is knocked into a solid object or another creature, they take an extra <strong>1d6</strong> damage (combine the damage).</p>",
           "actions": {
             "8fgkb7U2pxNyiHrB": {
@@ -3054,7 +3131,7 @@
           }
         },
         "WxbHcbaeb6L7g8qN": {
-          "name": "Gore",
+          "name": "Encorner",
           "description": "<p>Make an attack against a target within Very Close range, moving the Minotaur into Melee range of them. On a success, deal <strong>2d8</strong> direct physical damage.</p>",
           "actions": {
             "3yqz7Gj34KBWMjwt": {
@@ -3069,13 +3146,14 @@
       "name": "Monarque",
       "description": "<p>The sovereign ruler of a nation, wreathed in the privilege of tradition and wielding unmatched power in their domain.</p>",
       "motivesAndTactics": "Controler ses vassaux, destruire ses rivaux, Façonner sa postérité",
+      "atkName": "Marteau de guerre",
       "items": {
         "iYHCYTJzZbw5f0pF": {
-          "name": "Execute Them",
+          "name": "Exécutez les",
           "description": "<p><strong>Spend a Fear</strong> per PC in the party to have the group condemned for crimes real or imagined. A PC who succeeds on a Presence Roll can demand trial by combat or another special form of trial.</p>"
         },
         "9K7C1PR4Q6QrUjjb": {
-          "name": "Crownsguard",
+          "name": "Gardien de la Couronne",
           "description": "<p>Once per scene, <strong>mark a Stress</strong> to summon six Tier 3 Minions, who appear at Close range to enforce the Monarch’s will.</p>",
           "actions": {
             "OJyqqCi0npye34y2": {
@@ -3110,9 +3188,10 @@
       "name": "Chasseur mortel",
       "description": "<p>Une silhouette mort-vivante vêtue d’un lourd manteau de cuir, aux yeux scrutateurs et à l’allure cruellement désinvolte.</p>",
       "motivesAndTactics": "Dévorer, chasser, traquer",
+      "atkName": "Lacérer la chair",
       "items": {
         "cID8rYBYealYs7mO": {
-          "name": "Terrifying",
+          "name": "Terrifiant",
           "description": "<p>When the Hunter makes a successful attack, all PCs within Far range lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "9T1g3FH38cnCRG8k": {
@@ -3132,7 +3211,7 @@
           }
         },
         "5AQTqW1GDidHfU3a": {
-          "name": "Inevitable Death",
+          "name": "Mort inéluctable",
           "description": "<p><strong>Mark a Stress</strong> to spotlight <strong>1d4</strong> allies. Attacks they make while spotlighted in this way deal half damage.</p>",
           "actions": {
             "wxOfNoEogH1EU0Jb": {
@@ -3142,7 +3221,7 @@
           }
         },
         "IOCG3J20wUHvyvvh": {
-          "name": "Rampage",
+          "name": "Fureur",
           "description": "<p>Countdown (Loop 1d6). When the Hunter is in the spotlight for the fi rst time, activate the countdown. When it triggers, move the Hunter in a straight line to a point within Far range and make an attack against all targets in their path. Targets the Hunter succeeds against take <strong>2d8+2</strong> physical damage.</p><p>@Template[type:ray|range:f]</p>",
           "actions": {
             "JGGTfZWI65nywjSu": {
@@ -3165,15 +3244,17 @@
     },
     "Oak Treant": {
       "name": "Tréant Chène",
-      "description": "<p>Un arbre anilé, ancien et robuste.</p>"
+      "description": "<p>Un arbre anilé, ancien et robuste.</p>",
+      "atkName": "Attack"
     },
     "Oracle of Doom": {
       "name": "Oracle de la Mort",
       "description": "<p>A towering immortal and incarnation of fate, cursed to only see bad outcomes.</p>",
       "motivesAndTactics": "Changer l'environment, condamner, décourager, abandonner",
+      "atkName": "Attaque psychique",
       "items": {
         "mKSk2GBYLoATQlVT": {
-          "name": "Terrifying",
+          "name": "Terrifiant",
           "description": "<p>When the Oracle makes a successful attack, all PCs within Far range lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "VjdSO1lAdTIAlofM": {
@@ -3183,7 +3264,7 @@
           }
         },
         "8xbzF3kIC6vPF9ya": {
-          "name": "Walls Closing In",
+          "name": "Les murs se rapprochent",
           "description": "<p>When a creature rolls a failure while within Very Far range of the Oracle, they must mark a Stress.</p>",
           "actions": {
             "u9iEsvV5ktvOxNp5": {
@@ -3193,7 +3274,7 @@
           }
         },
         "QoFecwKWBFzrk4Wp": {
-          "name": "Pronounce Fate",
+          "name": "Prononcer le destin",
           "description": "<p><strong>Spend a Fear</strong> to present a target within Far range with a vision of their personal nightmare. The target must make a Knowledge Reaction Roll. On a failure, they lose all Hope and take <strong>2d20+4</strong> direct magic damage. On a success, they take half damage and lose a Hope.</p>",
           "actions": {
             "IiSgpy6Axfqo9f9V": {
@@ -3203,7 +3284,7 @@
           }
         },
         "A4yI2RENCuLk6mg9": {
-          "name": "Summon Tormentors",
+          "name": "Invoquer des Tourmenteurs",
           "description": "<p>Once per day, <strong>spend 2 Fear</strong> to summon <strong>2d4</strong> Tier 2 or below Minions relevant to one of the PC’s personal nightmares. They appear at Close range relative to that PC.</p>",
           "actions": {
             "71UnFo3CBBPtbao3": {
@@ -3213,11 +3294,11 @@
           }
         },
         "IPoWZmSQ2kgWek5T": {
-          "name": "Ominous Knowledge",
+          "name": "Savoir menaçant",
           "description": "<p>When the Oracle sees a mortal creature, they instantly know one of their personal nightmares.</p>"
         },
         "kuxTMjy8lOmNSa8e": {
-          "name": "Vengeful Fate",
+          "name": "Destin vengeur",
           "description": "<p>When the Oracle marks HP from an attack within Very Close range, you can <strong>mark a Stress</strong> to knock the attacker back to Far range and deal <strong>2d10+4</strong> physical damage.</p>",
           "actions": {
             "vJ7kARKL5H87T1BY": {
@@ -3238,13 +3319,14 @@
       "name": "Abomination des Royaumes Extérieurs",
       "description": "<p>Une parodie chaotique de la vie, toujours changeante.</p>",
       "motivesAndTactics": "Demolir, dévorer, saper",
+      "atkName": "Pseudopode massif",
       "items": {
         "yGeHxe8Loe21QSgH": {
-          "name": "Chaotic Form",
+          "name": "Forme chaotique",
           "description": "<p>When the Abomination attacks, roll <strong>2d4</strong> and use the result as their attack modifi er.</p>"
         },
         "CoWjh12FkhDGYIie": {
-          "name": "Disorienting Presence",
+          "name": "Aura déstabilisante",
           "description": "<p>When a target takes damage from the Abomination, they must make an Instinct Reaction Roll. On a failure, they gain disadvantage on their next action roll and you gain a Fear.</p>",
           "actions": {
             "4diIu0AzPjitQ94k": {
@@ -3254,7 +3336,7 @@
           }
         },
         "K3MQO1I42nmfM2F2": {
-          "name": "Reality Quake",
+          "name": "Tremblement de réalité",
           "description": "<p><strong>Spend a Fear</strong> to rattle the edges of reality within Far range of the Abomination. All targets within that area must succeed on a Knowledge Reaction Roll or become Unstuck from reality until the end of the scene. When an Unstuck target spends Hope or marks Armor Slots, HP, or Stress, they must double the amount spent or marked.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "7apNSLz8m7sxyLhU": {
@@ -3264,7 +3346,7 @@
           }
         },
         "u9dR2Qh3swHZalXj": {
-          "name": "Unreal Form",
+          "name": "Forme irréelle",
           "description": "<p>When the Abomination takes damage, reduce it by <strong>1d20</strong>. If the Abomination marks 1 or fewer Hit Points from a successful attack against them, you gain a Fear.</p>",
           "actions": {
             "ohpbyDEgSTVJ7qaF": {
@@ -3279,9 +3361,10 @@
       "name": "Corrupteur des Royaumes Extérieurs",
       "description": "<p>Une masse changeante et informe, semblant faite de lumière chromatique.</p>",
       "motivesAndTactics": "Confuse, distraire, submerger",
+      "atkName": "Pseudopod corrosif",
       "items": {
         "Z4R768thOzKWzqOo": {
-          "name": "Will-Shattering Touch",
+          "name": "Toucher qui brise la volonté",
           "description": "<p>When a PC takes damage from the Corrupter, they lose a Hope.</p>",
           "actions": {
             "q2PUiGoUQqsMghtW": {
@@ -3291,7 +3374,7 @@
           }
         },
         "gBLVvHbyekmIUITD": {
-          "name": "Disgorge Realiy Flotsam",
+          "name": "Régurgiter les débris de la réalité",
           "description": "<p><strong>Mark a Stress</strong> to spew partially digested portions of consumed realities at all targets within Close range. Targets must succeed on a Knowledge Reaction Roll or mark 2 Stress.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "6vX6VHpXX7OiGSWH": {
@@ -3306,13 +3389,14 @@
       "name": "Esclave des Royaumes Extérieurs",
       "description": "<p>Une forme vaguement humanoïde dépouillée de mémoire et d’identité.</p>",
       "motivesAndTactics": "Détruire, dégouter, désorienter, intimider",
+      "atkName": "Griffes et dents",
       "items": {
         "1jaA64hZ2OMdSPYK": {
-          "name": "Minion (13)",
+          "name": "Sbire (13)",
           "description": "<p>The Thrall is defeated when they take any damage. For every 13 damage a PC deals to the Thrall, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "7DWNmxZvp1Fm3aq3": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Outer Realm Thralls within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 11 physical damage each. Combine this damage.</p>",
           "actions": {
             "tvQetauskZoHDR5y": {
@@ -3327,17 +3411,18 @@
       "name": "Zombie géant en morceaux",
       "description": "<p>Une masse titanesque de corps animés, avec des bras de la taille d’un torse et des poings gigantesques.</p>",
       "motivesAndTactics": "Absorber des cadavres, frapper de manière désordonnée, affamé, terrifier",
+      "atkName": "Des bras",
       "items": {
         "rEJ1kAfhHQZWhrZj": {
           "name": "Destructible",
           "description": "<p>When the Zombie takes Major or greater damage, they mark an additional HP.</p>"
         },
         "0fn7rVLwBnyCyvTA": {
-          "name": "Flailing Limbs",
+          "name": "Membres qui s’agitent",
           "description": "<p>When the Zombie makes a standard attack, they can attack all targets within Very Close range.</p><p>@Template[type:emanation|range:vc]</p>"
         },
         "gw1Z2VazlRXYCiCK": {
-          "name": "Another for the Pile",
+          "name": "Un de plus pour le tas",
           "description": "<p>When the Zombie is within Very Close range of a corpse, they can incorporate it into themselves, clearing a HP and a Stress.</p>",
           "actions": {
             "PfaFRZKFnHGg6mU4": {
@@ -3347,7 +3432,7 @@
           }
         },
         "uTtQwNg46NAjgzuD": {
-          "name": "Tormented Screams",
+          "name": "Cris tourmentés",
           "description": "<p><strong>Mark a Stress</strong> to cause all PCs within Far range to make a Presence Reaction Roll (13). Targets who fail lose a Hope and you gain a Fear for each. Targets who succeed must mark a Stress.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "2NYC0D7wkBNrUAKl": {
@@ -3370,9 +3455,10 @@
       "name": "Zombie Perfectionné",
       "description": "<p>Un zombie gigantesque et musclé, doté d’une force et d’une habileté infusées par la magie.</p>",
       "motivesAndTactics": "Dévorer, traquer, mutiler, terrifier",
+      "atkName": "Grande hâche",
       "items": {
         "xyz5d7QISdB5X5ey": {
-          "name": "Terrifying",
+          "name": "Terrifiant",
           "description": "<p>When the Zombie makes a successful attack, all PCs within Far range lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "dquYnt5qiHZfnyD9": {
@@ -3382,11 +3468,11 @@
           }
         },
         "0viJMAsPBNLq2azj": {
-          "name": "Fearsome Presence",
+          "name": "Présence effrayante",
           "description": "<p>PCs can’t spend Hope to use features against the Zombie.</p>"
         },
         "CKy2r6FguyTSO9Fm": {
-          "name": "Perfect Strike",
+          "name": "Coup parfait",
           "description": "<p><strong>Mark a Stress </strong>to make a standard attack against all targets within Very Close range. Targets the Zombie succeeds against are <em>Vulnerable</em> until their next rest.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "un9btM1mN53JHIgV": {
@@ -3396,7 +3482,7 @@
           }
         },
         "hWxjmdc1O5J1otLM": {
-          "name": "Skilled Opportunist",
+          "name": "Opportuniste habile",
           "description": "<p>When another adversary deals damage to a target within Very Close range of the Zombie, you can <strong>spend a Fear</strong> to add the Zombie’s standard attack damage to the damage roll.</p>",
           "actions": {
             "To2z7XQItxcMxKBp": {
@@ -3411,13 +3497,14 @@
       "name": "Noble mineur",
       "description": "<p>A richly dressed and adorned aristocrat brimming with hubris.</p>",
       "motivesAndTactics": "Abuser de son pouvoir, rassembler des ressources, mobiliser ses sbires",
+      "atkName": "Rapière",
       "items": {
         "Jbq36nElH6RDacLU": {
-          "name": "My Land, My Rules",
+          "name": "Ma terre,mes règless",
           "description": "<p> All social actions made against the Noble on their land have disadvantage.</p>"
         },
         "ebdAPBso5ROmdFNO": {
-          "name": "Guards, Seize Them!",
+          "name": "Gardes, attrapez les !",
           "description": "<p>Once per scene, <strong>mark a Stress</strong> to summon <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy]{Bladed Guards}, who appear at Far range to enforce the Noble’s will.</p>",
           "actions": {
             "cUKwhq1imsTVru8D": {
@@ -3427,7 +3514,7 @@
           }
         },
         "xN09fSsg33nURqpk": {
-          "name": "Exile",
+          "name": "Exil",
           "description": "<p><strong>Spend a Fear</strong> and target a PC. The Noble proclaims that the target and their allies are exiled from the noble’s territory. While exiled, the target and their allies have disadvantage during social situations within the Noble’s domain.</p>",
           "actions": {
             "dAHzRxf0iztyc1mI": {
@@ -3448,9 +3535,10 @@
       "name": "Capitaine Pirate",
       "description": "<p>Un pirate charismatique arborant un chapeau imposant, avide de pillages et de razzias.</p>",
       "motivesAndTactics": "Commander, make ’em walk the plank, piller, raid",
+      "atkName": "Coutelas",
       "items": {
         "PsMA3x6giL8tixbf": {
-          "name": "Swashbuckler",
+          "name": "Bretteur",
           "description": "<p>When the Captain marks 2 or fewer HP from an attack within Melee range, the attacker must mark a Stress.</p>",
           "actions": {
             "xYphrI8GtMHHuT9a": {
@@ -3460,7 +3548,7 @@
           }
         },
         "WGEGO0DSOs5cF0EL": {
-          "name": "Reinforcements",
+          "name": "Renforts",
           "description": "<p>Once per scene, <strong>mark a Stress</strong> to summon a Pirate Raiders Horde, which appears at Far range.</p>",
           "actions": {
             "NlgIp0KrmZoS27Xy": {
@@ -3470,7 +3558,7 @@
           }
         },
         "brHnMc0TDiWVT4U6": {
-          "name": "No Quarter",
+          "name": "Pas de quartiers",
           "description": "<p><strong>Spend a Fear</strong> to choose a target who has three or more Pirates within Melee range of them. The Captain leads the Pirates in hurling threats and promises of a watery grave. The target must make a Presence Reaction Roll. On a failure, the target marks <strong>1d4+1</strong> Stress. On a success, they must mark a Stress.</p>",
           "actions": {
             "h2vM7jDTeFttVJKN": {
@@ -3480,7 +3568,7 @@
           }
         },
         "V4EcsqMd70BTrDNu": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Captain makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -3499,6 +3587,7 @@
       "name": "Pirates maraudeurs",
       "description": "<p>Des forbans des mers avançant en meute destructrice.</p>",
       "motivesAndTactics": "Se regrouper, piller, raid",
+      "atkName": "Cutlass",
       "effects": {
         "OU05YZwFQffawtna": {
           "name": "Horde",
@@ -3511,7 +3600,7 @@
           "description": "<p>When the Raiders have marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>"
         },
         "N401rF937fLXMuMA": {
-          "name": "Swashbuckler",
+          "name": "Bretteur",
           "description": "<p>When the Raiders mark 2 or fewer HP from an attack within Melee range, the attacker must mark a Stress.</p>",
           "actions": {
             "ejadA9jjMnVNVczS": {
@@ -3532,9 +3621,10 @@
       "name": "Dur à cuire Pirate",
       "description": "<p>Un pirate aux muscles noueux et tatoués, doté de poings gros comme des melons.</p>",
       "motivesAndTactics": "Piller, raid, fracasser, terroriser",
+      "atkName": "Poings massifs",
       "items": {
         "Zz5ITZOmPdtoLaUH": {
-          "name": "Swashbuckler",
+          "name": "Bretteur",
           "description": "<p>When the Tough marks 2 or fewer HP from an attack within Melee range, the attacker must mark a Stress.</p>",
           "actions": {
             "xg3K78wfOhg8oCd3": {
@@ -3544,7 +3634,7 @@
           }
         },
         "uzlxE1Cxm9GGmrNs": {
-          "name": "Clear the Decks",
+          "name": "Nettoyer le pont",
           "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>mark a Stress</strong> to move into Melee range of the target, dealing <strong>3d4</strong> physical damage and knocking the target back to Close range.</p>",
           "actions": {
             "uJl1NJQ55yd9oCwz": {
@@ -3565,13 +3655,14 @@
       "name": "Slime rouge",
       "description": "<p>Un monticule mouvant de slime rouge translucide en flammes.</p>",
       "motivesAndTactics": "Camouflage, dévorer et se multiplier, enflammer, déclencher des incendies",
+      "atkName": "Tentacule visqueux",
       "items": {
         "QGQTLWXIMMLUvm7c": {
-          "name": "Creeping Fire",
+          "name": "Feu rampant",
           "description": "<p>The Ooze can only move within Very Close range as their normal movement. They light any flammable object they touch on fi re.</p>"
         },
         "JU9uVwZSM0ItnZRq": {
-          "name": "Ignite",
+          "name": "Enflammer",
           "description": "<p>Make an attack against a target within Very Close range. On a success, the target takes <strong>1d8</strong> magic damage and is Ignited until they’re extinguished with a successful Finesse Roll (14). While Ignited, the target takes <strong>1d4</strong> magic damage when they make an action roll.</p>",
           "actions": {
             "b4g8XUIKLhxDlUPy": {
@@ -3585,7 +3676,7 @@
           }
         },
         "M9gAcPrgKfSg9Tjb": {
-          "name": "Split",
+          "name": "Se séparer",
           "description": "<p>When the Ooze has 3 or more HP marked, you can <strong>spend a Fear</strong> to split them into two @UUID[Compendium.daggerheart.adversaries.Actor.1fkLQXVtmILqfJ44]{Tiny Red Oozes} (with no marked HP or Stress). Immediately spotlight both of them.</p>",
           "actions": {
             "dw6Juw8mriH7sg0e": {
@@ -3606,13 +3697,14 @@
       "name": "Zombie pourri",
       "description": "<p>Un cadavre en décomposition avançant vers sa proie.</p>",
       "motivesAndTactics": "Manger de la chair, affamé, mutiler, encercler",
+      "atkName": "Morsure",
       "items": {
         "cwV1kNkNrrrHWEwX": {
-          "name": "Minion (3)",
+          "name": "Sbire (3)",
           "description": "<p>The Zombie is defeated when they take any damage. For every 3 damage a PC deals to the Zombie, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "R9vrwFNl5BD1YXJo": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Rotted Zombies within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 2 physical damage each. Combine this damage.</p>",
           "actions": {
             "DJBNtd3hWjwsjPwq": {
@@ -3627,9 +3719,10 @@
       "name": "Conseiller royal",
       "description": "<p>Un courtisan de haut rang bénéficiant de l’attention de la noblesse locale.</p>",
       "motivesAndTactics": "Chercher à se faire bien voir, falsifier des preuves, stratagème",
+      "atkName": "Bâton",
       "items": {
         "XFpF0FfTdqCjbHHF": {
-          "name": "Devastating Retort",
+          "name": "Riposte dévastatrice",
           "description": "<p>A PC who rolls less than 17 on an action roll targeting the Advisor must mark a Stress.</p>",
           "actions": {
             "gtM7UPq6xHgJHPPp": {
@@ -3639,7 +3732,7 @@
           }
         },
         "lG6vMc0zUbijpvCM": {
-          "name": "Bend Ears",
+          "name": "Faire la conversation",
           "description": "<p><strong>Mark a Stress</strong> to influence an NPC within Melee range with whispered words. That target’s opinion on one matter shifts toward the Advisor’s preference unless it is in direct opposition to the target’s motives.</p>",
           "actions": {
             "JNFTnARlTAKermLx": {
@@ -3649,7 +3742,7 @@
           }
         },
         "iwNrNBbvm3RMgSw5": {
-          "name": "Scapegoat",
+          "name": "Bouc émissaire",
           "description": "<p><strong>Spend a Fear</strong> to convince a crowd or notable individual that one person or group is responsible for some problem facing the target. The target becomes hostile to the scapegoat until convinced of their innocence with a successful Presence Roll (17).</p><p>[[/dr trait=presence difficulty=17]]</p>",
           "actions": {
             "6oaHwUVWTmF362vI": {
@@ -3674,6 +3767,7 @@
       "name": "Gardien des secrets",
       "description": "<p>Un dirigeant clandestin disposant d’un lien direct avec les Dieux Déchus.</p>",
       "motivesAndTactics": "Amasser beaucoup de pouvoir, comploter, prendre les commandes",
+      "atkName": "Bâton couvert de runes",
       "items": {
         "WLnguxRo9egh2hfX": {
           "name": "Seize Your Moment",
@@ -3686,7 +3780,7 @@
           }
         },
         "O5Nn1Slv8RJJpNeT": {
-          "name": "Our Master's Will",
+          "name": "La volonté de notre maitre",
           "description": "<p>When you spotlight an ally within Far range, <strong>mark a Stress</strong> to gain a Fear.</p>",
           "actions": {
             "MUdqLSRIpEEk1Ujc": {
@@ -3696,7 +3790,7 @@
           }
         },
         "4L7aM9NDLbjvuwI3": {
-          "name": "Summoning Ritual",
+          "name": "Rituel d'invocation",
           "description": "<p>Countdown (6). When the Secret-Keeper is in the spotlight for the first time, activate the countdown. When they mark HP, tick down this countdown by the number of HP marked. When it triggers, summon a @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Minor Demon} who appears at Close range.</p>",
           "actions": {
             "PrShdg9N3MfeZaJc": {
@@ -3710,7 +3804,7 @@
           }
         },
         "Q28NPuSMccjzykib": {
-          "name": "Fallen Hounds",
+          "name": "Chiens damnés",
           "description": "<p>Once per scene, when the SecretKeeper marks 2 or more HP, you can <strong>mark a Stress</strong> to summon a @UUID[Compendium.daggerheart.adversaries.Actor.NoRZ1PqB8N5wcIw0]{Demonic Hound Pack}, which appears at Close range and is immediately spotlighted.</p>",
           "actions": {
             "JBuQUJhif2A7IlJd": {
@@ -3735,13 +3829,14 @@
       "name": "Mercenaire",
       "description": "<p>Un mercenaire armé tentant sa chance.</p>",
       "motivesAndTactics": "Charger, lacérer, submerger, profit",
+      "atkName": "Épée longue",
       "items": {
         "nLlbuGTKAvsFRnUB": {
-          "name": "Minion (4)",
+          "name": "Sbire (4)",
           "description": "<p>The Sellsword is defeated when they take any damage. For every 4 damage a PC deals to the Sellsword, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "CQZQiEiRH70Br5Ge": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Sellswords within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 3 physical damage each. Combine this damage.</p>",
           "actions": {
             "ghgFZskDiizJDjcn": {
@@ -3756,13 +3851,14 @@
       "name": "Zombie titubant",
       "description": "<p>Un cadavre animé, titubant, poussé uniquement par la faim.</p>",
       "motivesAndTactics": "Dévorer, affamé, submerger l’ennemi, lacérer la chair",
+      "atkName": "Morsure",
       "items": {
         "IpUWqXjwP2Lp5Zhs": {
-          "name": "Too Many to Handle",
+          "name": "Impossible à contenir",
           "description": "<p>When the Zombie is within Melee range of a creature and at least one other Zombie is within Close range, all attacks against that creature have advantage.</p>"
         },
         "iiOjamlZIuhpDC8W": {
-          "name": "Horrifying",
+          "name": "Terrifiant",
           "description": "<p>Targets who mark HP from the Zombie’s attacks must also mark a Stress.</p>",
           "actions": {
             "JUw16Jag9uTfBmKZ": {
@@ -3777,9 +3873,10 @@
       "name": "Requin",
       "description": "<p>Un grand prédateur marin, toujours en mouvement.</p>",
       "motivesAndTactics": "Trouver du sang, isoler ses proies, cibler le plus faible",
+      "atkName": "Gueule pleine de dents",
       "items": {
         "w46d3D2gXUIJh2GH": {
-          "name": "Terrifying",
+          "name": "Terrifiant",
           "description": "<p>When the Shark makes a successful attack, all PCs within Far range lose a Hope and you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "NoEb6qR3ktIu9kRJ": {
@@ -3789,7 +3886,7 @@
           }
         },
         "zT4AOW20LPlDoncy": {
-          "name": "Rending Bite",
+          "name": "Morsure déchirante",
           "description": "<p>When the Shark makes a successful attack, the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
           "actions": {
             "a0gC7uWycUB2NgKS": {
@@ -3799,7 +3896,7 @@
           }
         },
         "LBKPfi8XktBAwbrt": {
-          "name": "Blood in the Water",
+          "name": "Du sang dans l'eau",
           "description": "<p>When a creature within Close range of the Shark marks HP from another creature’s attack, you can <strong>mark a Stress</strong> to immediately spotlight the Shark, moving them into Melee range of the target and making a standard attack.</p>",
           "actions": {
             "sE9KRd9siZeYHPhb": {
@@ -3814,9 +3911,10 @@
       "name": "Sirène",
       "description": "<p>Un être mi-humain, mi‑poisson, aux écailles scintillantes et à la voix irrésistible.</p>",
       "motivesAndTactics": "Dévorer, attirer les proies, subjuguer par le chant",
+      "atkName": "Morsure d’une mâchoire déformée",
       "items": {
         "Zc3PFPTgKRX03Fx6": {
-          "name": "Captive Audience",
+          "name": "Audience captivée",
           "description": "<p>If the Siren makes a standard attack against a target Entranced by their song, the attack deals <strong>2d10+1</strong> damage instead of their standard damage.</p>",
           "actions": {
             "FxWbdt0hRNv2k9Pm": {
@@ -3826,7 +3924,7 @@
           }
         },
         "Ks3HpB4W1l5FqR7p": {
-          "name": "Enchanting Song",
+          "name": "Chanson envoûtante",
           "description": "<p><strong>Spend a Fear</strong> to sing a song that affects all targets within Close range. Targets must succeed on an Instinct Reaction Roll or become Entranced until they mark 2 Stress. Other Sirens within Close range of the target can <strong>mark a Stress</strong> to each add a +1 bonus to the Difficulty of the reaction roll. While Entranced, a target can’t act and is <em>Vulnerable</em>.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "FY8K8Nsg0TKAWok8": {
@@ -3847,13 +3945,14 @@
       "name": "Archer Squelette",
       "description": "<p>Un squelette fragile, équipé d’un arc court et de flèches.</p>",
       "motivesAndTactics": "Perforer les cibles distraites, faire le mort, voleur de peau",
+      "atkName": "Arc court",
       "items": {
         "6mL2FQ9pQdfoDNzG": {
-          "name": "Opportunist",
+          "name": "Opportuniste",
           "description": "<p>When two or more adversaries are within Very Close range of a creature, all damage the Archer deals to that creature is doubled.</p>"
         },
         "4w20xpEo6L1fgro3": {
-          "name": "Deadly Shot",
+          "name": "Tir mortel",
           "description": "<p>Make an attack against a Vulnerable target within Far range. On a success, <strong>mark a Stress</strong> to deal <strong>3d4+8</strong> physical damage.</p>",
           "actions": {
             "nKmxl3D7g4p7Zcub": {
@@ -3868,13 +3967,14 @@
       "name": "Squelette Fouilleur",
       "description": "<p>Un tas d’os qui s’entrechoquent.</p>",
       "motivesAndTactics": "Se désagréger, submerger, faire le mort, voleur de peau",
+      "atkName": "Griffes d’os",
       "items": {
         "g9GQ9cMPNETxKXOz": {
-          "name": "Minion (4)",
+          "name": "Sbire (4)",
           "description": "<p>The Dredge is defeated when they take any damage. For every 4 damage a PC deals to the Dredge, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "wl9KKEpVWDBu62hU": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Dredges within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 1 physical damage each. Combine this damage.</p>",
           "actions": {
             "Sz55uB8xkoNytLwJ": {
@@ -3889,9 +3989,10 @@
       "name": "Chevalier squelette",
       "description": "<p>Un grand squelette en armure avec une énorme épée.</p>",
       "motivesAndTactics": "Abattre les vivants, voleur de peau, semer le chaos",
+      "atkName": "Grande épée rouillée",
       "items": {
         "OZKEz4eK9h7zCbuf": {
-          "name": "Terrifying",
+          "name": "Terrifiant",
           "description": "<p>When the Knight makes a successful attack, all PCs within Close range lose a Hope and you gain a Fear.</p>",
           "actions": {
             "9EiPNrGzwLtuf9g0": {
@@ -3901,7 +4002,7 @@
           }
         },
         "WdVLwy9RNkVlZnCL": {
-          "name": "Cut to the Bone",
+          "name": "Trancher jusqu’à l’os",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the Knight succeeds against take <strong>1d8+2</strong> physical damage and must mark a Stress.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "vMv4monku9LOSxUZ": {
@@ -3911,7 +4012,7 @@
           }
         },
         "STesKV2KB61PlwCh": {
-          "name": "Dig Two Graves",
+          "name": "Creuser deux tombes",
           "description": "<p>When the Knight is defeated, they make an attack against a target within Very Close range (prioritizing the creature who killed them). On a success, the target takes <strong>1d4+8</strong> physical damage and loses <strong>1d4</strong> Hope.</p>",
           "actions": {
             "NtGhAVVOJF6ZGBRv": {
@@ -3926,13 +4027,14 @@
       "name": "Guerrier squelette",
       "description": "<p>Un squelette couvert de terre, armé d’une lame rouillée.</p>",
       "motivesAndTactics": "Feindre la mort, se regrouper, voleur de peau",
+      "atkName": "Epée",
       "items": {
         "ouvJweENF1kLYcOT": {
-          "name": "Only Bones",
+          "name": "Juste des os",
           "description": "<p>The Warrior is resistant to physical damage.</p>"
         },
         "hYl31ThCmZdc0MFa": {
-          "name": "Won't Stay Dead",
+          "name": "Refuse de rester mort",
           "description": "<p>When the Warrior is defeated, you can spotlight them and roll a <strong>d6</strong>. On a result of 6, if there are other adversaries on the battlefi eld, the Warrior re-forms with no marked HP.</p>",
           "actions": {
             "QnuFrptj8oARaA3i": {
@@ -3947,9 +4049,10 @@
       "name": "Archer Spectral",
       "description": "<p>Un guerrier fantomatique avec un arc éthéré, figé tant que sa proie est à sa merci.</p>",
       "motivesAndTactics": "Passer à travers les murs, rester en retrait, revivre d’anciens combats",
+      "atkName": "Arc long",
       "items": {
         "qvJRjKrdr6MG05iJ": {
-          "name": "Ghost",
+          "name": "Fantôme",
           "description": "<p>The Archer has resistance to physical damage. <strong>Mark a Stress</strong> to move up to Close range through solid objects.</p>",
           "actions": {
             "kkKfo1gwetxB3tFQ": {
@@ -3959,7 +4062,7 @@
           }
         },
         "0h4IVmCgWXyQngAw": {
-          "name": "Pick Your Target",
+          "name": "Choisis ta cible",
           "description": "<p><strong>Spend a Fear</strong> to make an attack within Far range against a PC who is within Very Close range of at least two other PCs. On a success, the target takes <strong>2d8+12</strong> physical damage.</p>",
           "actions": {
             "KahJnM94QQfy6oMK": {
@@ -3980,9 +4083,10 @@
       "name": "Capitaine Spectral",
       "description": "<p>Un commandant spectral menant ses troupes au-delà de la mort.</p>",
       "motivesAndTactics": "Passer à travers les murs, rallier les troupes, revivre d’anciens combats",
+      "atkName": "Arc long",
       "items": {
         "JU93RyfAB5XhZ6FN": {
-          "name": "Ghost",
+          "name": "Fantôme",
           "description": "<p>The Captain has resistance to physical damage. <strong>Mark a Stress</strong> to move up to Close range through solid objects.</p>",
           "actions": {
             "k7RuXErgCsEBmhmk": {
@@ -3992,7 +4096,7 @@
           }
         },
         "7YVe4DfEWMNLXNvu": {
-          "name": "Unending Battle",
+          "name": "Bataille sans fin",
           "description": "<p><strong>Spend 2 Fear</strong> to return up to [[/r 1d4+1]] defeated Spectral allies to the battle at the points where they first appeared (with no marked HP or Stress).</p>",
           "actions": {
             "eHmbN4aPLUuEoDQt": {
@@ -4002,7 +4106,7 @@
           }
         },
         "X0vtV30ACVVZ6NfF": {
-          "name": "Hold Fast",
+          "name": "Tenez bon",
           "description": "<p>When the Captain’s Spectral allies are forced to make a reaction roll, you can <strong>mark a Stress</strong> to give those allies a +2 bonus to the roll.</p>",
           "actions": {
             "aRg1bcPGUn69GPyB": {
@@ -4012,7 +4116,7 @@
           }
         },
         "b9wn9oVMne8E1OYx": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Captain makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -4027,9 +4131,10 @@
       "name": "Gardien Spectral",
       "description": "<p>Un combattant spectral armé de lances et d’épées, enchaîné par le devoir.</p>",
       "motivesAndTactics": "Passer à travers les murs, protéger le trésor, revivre d’anciens combats",
+      "atkName": "Lance",
       "items": {
         "x3g1lM5S1W7DAKIc": {
-          "name": "Ghost",
+          "name": "Fantôme",
           "description": "<p>The Guardian has resistance to physical damage. <strong>Mark a Stress</strong> to move up to Close range through solid objects.</p>",
           "actions": {
             "X1JlwWqyYHjahbpA": {
@@ -4039,7 +4144,7 @@
           }
         },
         "L48tQmj5O3s2pjBn": {
-          "name": "Ghost Blade",
+          "name": "Lame Spectrale",
           "description": "<p><strong>Spend a Fear</strong> to make an attack against a target within Very Close range. On a success, deal <strong>2d10+6</strong> physical damage and the target must mark a Stress.</p>",
           "actions": {
             "AdfULyYsj9YPcCj6": {
@@ -4060,9 +4165,10 @@
       "name": "Épéiste arcanique",
       "description": "<p>Un mercenair combinant maniement de l'épée et magie pour des résultats mortels.</p>",
       "motivesAndTactics": "Projeter, commander, endurer",
+      "atkName": "Épée longue améliorée",
       "items": {
         "BwuoAv3EWT0m1apk": {
-          "name": "Arcane Steel",
+          "name": "Acier arcanique",
           "description": "<p>Damage dealt by the Spellblade’s standard attack is considered both physical and magic.</p>"
         },
         "a76dNCrcoZOH1RRT": {
@@ -4086,7 +4192,7 @@
           }
         },
         "P9nD5K2ztkZGo2I8": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Spellblade makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -4101,9 +4207,10 @@
       "name": "Espion",
       "description": "<p>Un espion aguerri, toujours au bon endroit pour glaner des secret.</p>",
       "motivesAndTactics": "Frapper et fuir, changer d’apparence, écouter aux portes",
+      "atkName": "Dague",
       "items": {
         "csCWQuSqic5ckHeO": {
-          "name": "Gathering Secrets",
+          "name": "Reccueillir des secrets",
           "description": "<p><strong>Spend a Fear</strong> to describe how the Spy knows a secret about a PC in the scene.</p>",
           "actions": {
             "iq5KzP5hgA4377fO": {
@@ -4113,7 +4220,7 @@
           }
         },
         "UvgVDn0YjISLdKE4": {
-          "name": "Fly on the Wall",
+          "name": "Observateur discret",
           "description": "<p>When a PC or group is discussing something sensitive, you can <strong>mark a Stress</strong> to reveal that the Spy is present in the scene, observing them. If the Spy escapes the scene to report their findings, you gain <strong>1d4</strong> Fear.</p>",
           "actions": {
             "Ml8nt7SPNFc2iQno": {
@@ -4138,9 +4245,10 @@
       "name": "Chevalier-Cerf",
       "description": "<p>Un chevalier aux immenses bois majestueux, portant une armure faite de ronces acérées.</p>",
       "motivesAndTactics": "Isoler, manipuler, protéger la forêt, éliminer les indésirables",
+      "atkName": "Épée de ronces",
       "items": {
         "3Na2mDfKFB5Hqbqu": {
-          "name": "From Above",
+          "name": "Du dessus",
           "description": "<p>When the Knight succeeds on a standard attack from above a target, they deal <strong>3d12+3</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "PZNJgyomR7MK2xUP": {
@@ -4150,7 +4258,7 @@
           }
         },
         "CYaSykD9BUxpiOxg": {
-          "name": "Blade of the Forest",
+          "name": "Épée de la forêt",
           "description": "<p><strong>Spend a Fear</strong> to make an attack against all targets within Very Close range. Targets the Knight succeeds against take physical damage equal to <strong>[[/r 3d4]]</strong> + the target’s Major threshold.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "xPSVwVVOC5gc2KTi": {
@@ -4160,7 +4268,7 @@
           }
         },
         "1LHHdn4ToSwSznuP": {
-          "name": "Thorny Armor",
+          "name": "Armure de Ronces",
           "description": "<p>When the Knight takes damage from an attack within Melee range, you can <strong>mark a Stress</strong> to deal <strong>1d10+5</strong> physical damage to the attacker.</p>",
           "actions": {
             "b5KO7xpWspZS0swK": {
@@ -4181,13 +4289,14 @@
       "name": "Spectre de pierre",
       "description": "<p>Un chasseur rôdeur, tel un lion de montagne rampant, avec un corps de pierre gris ardoise.</p>",
       "motivesAndTactics": "Défendre le territoire, isoler ses proies, traquer",
+      "atkName": "Griffes et morsure",
       "items": {
         "SL5JOOefJEeWJCSz": {
-          "name": "Stonestrider",
+          "name": "Marche-pierre",
           "description": "<p>The Stonewraith can move through stone and earth as easily as air. While within stone or earth, they are Hidden and immune to all damage.</p>"
         },
         "tQgxiSS48TJ3X1Dl": {
-          "name": "Rocky Ambush",
+          "name": "Embuscade rocheuse",
           "description": "<p>While <em>Hidden</em>, <strong>mark a Stress</strong> to leap into Melee range with a target within Very Close range. The target must succeed on an Agility or Instinct Reaction Roll (15) or take <strong>2d8</strong> physical damage and become temporarily Restrained.</p>",
           "actions": {
             "E8C2Nd4mwcGTXoXb": {
@@ -4197,7 +4306,7 @@
           }
         },
         "9Z0i0uURfBMVIapJ": {
-          "name": "Avalance Roar",
+          "name": "Rugissement de la montagne",
           "description": "<p><strong>Spend a Fear</strong> to roar while within a cave and cause a cave-in. All targets within Close range must succeed on an Agility Reaction Roll (14) or take <strong>2d10</strong> physical damage. The rubble can be cleared with a Progress Countdown (8).</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "4UGEEuK9XY8leCBV": {
@@ -4207,7 +4316,7 @@
           }
         },
         "faM1UzclP0X3ZrkJ": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Stonewraith makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -4222,6 +4331,7 @@
       "name": "Colonie de Rats",
       "description": "<p>Une masse grouillante de rongeurs ordinaires se mouvant à l’unisson comme une vague vorace.</p>",
       "motivesAndTactics": "Dévorer, obscure, déferler",
+      "atkName": "Griffes",
       "effects": {
         "FOV6AzngiR0PZyuN": {
           "name": "Horde",
@@ -4234,7 +4344,7 @@
           "description": "<p>When the Swarm has marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>"
         },
         "0O6ckwZE34RBnjpB": {
-          "name": "In Your Face",
+          "name": "Dans ta gueule",
           "description": "<p>All targets within Melee range have disadvantage on attacks against targets other than the Swarm.</p>"
         }
       }
@@ -4243,9 +4353,10 @@
       "name": "Soldat sylvestre",
       "description": "<p>Un guerrier féerique vêtu d’armure faite de feuilles et d’écorce.</p>",
       "motivesAndTactics": "Embuscade, se cacher, submerger, protéger, filer",
+      "atkName": "Scythe",
       "items": {
         "uo5DbPuQQ018Pyfd": {
-          "name": "Pack tactics",
+          "name": "Tactique de bande",
           "description": "<p>If the Soldier makes a standard attack and another Sylvan Soldier is within Melee range of the target, deal <strong>1d8+5</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "dmlz83o2JOAoGiuK": {
@@ -4255,7 +4366,7 @@
           }
         },
         "phtxvgptyvT3WoeK": {
-          "name": "Forest Control",
+          "name": "Contrôle de la forêt",
           "description": "<p><strong>Spend a Fear</strong> to pull down a tree within Close range. A creature hit by the tree must succeed on an Agility Reaction Roll (15) or take <strong>1d10</strong> physical damage.</p>",
           "actions": {
             "UyL02IaAO3m8LgWI": {
@@ -4265,7 +4376,7 @@
           }
         },
         "1dmKoSnV82sLc8xZ": {
-          "name": "Blend In",
+          "name": "Se fondre",
           "description": "<p>When the Soldier makes a successful attack, you can <strong>mark a Stress</strong> to become Hidden until the Soldier’s next attack or a PC succeeds on an Instinct Roll (14) to find them.</p>",
           "actions": {
             "l32BjO9J0jFvD0Zy": {
@@ -4286,6 +4397,7 @@
       "name": "Colonie de Ronces Enchevêtrantes",
       "description": "<p>Un amas de chardons roulants animés et suceurs de sang, chacun gros comme une grosse courge.</p>",
       "motivesAndTactics": "Digérer, enchevêtrer, immobiliser",
+      "atkName": "Épines",
       "effects": {
         "ki4vrzrFcEYtGeJu": {
           "name": "Horde",
@@ -4298,7 +4410,7 @@
           "description": "<p>When the Swarm has marked half or more of their HP, their standard attack deals <strong>1d4+2</strong> physical damage instead.</p>"
         },
         "2HlelvCZA00izcQa": {
-          "name": "Crush",
+          "name": "Écraser",
           "description": "<p><strong>Mark a Stress</strong> to deal <strong>2d6+8</strong> direct physical damage to a target with 3 or more bramble tokens.</p>",
           "actions": {
             "CiA4K6py0eW6eihU": {
@@ -4308,7 +4420,7 @@
           }
         },
         "JRSGc3ozDnKCAvCj": {
-          "name": "Encumber",
+          "name": "Encombrer",
           "description": "<p>When the Swarm succeeds on an attack, give the target a bramble token. If a target has any bramble tokens, they are Restrained. If a target has 3 or more bramble tokens, they are also Vulnerable. All bramble tokens can be removed by succeeding on a Finesse Roll (12 + the number of bramble tokens) or dealing Major or greater damage to the Swarm. If bramble tokens are removed from a target using a Finesse Roll, a number of Tangle Bramble Minions spawn within Melee range equal to the number of tokens removed.</p>",
           "actions": {
             "Cdw2XxA5NhAQhQse": {
@@ -4328,13 +4440,14 @@
       "name": "Enchevêtrement de ronces",
       "description": "<p>Un buisson roulant animé, assoiffé de sang.</p>",
       "motivesAndTactics": "Combiner, drainer, enchevêtrer",
+      "atkName": "Ronces",
       "items": {
         "jH1VMpj4dCUhKVCJ": {
-          "name": "Minion (4)",
+          "name": "Sbire (4)",
           "description": "<p>The Bramble is defeated when they take any damage. For every 4 damage a PC deals to the Tangle Bramble, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "WiobzuyvJ46zfsOv": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Tangle Brambles within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 2 physical damage each. Combine this damage.</p>",
           "actions": {
             "ZC5pKIb9N82vgMWu": {
@@ -4344,7 +4457,7 @@
           }
         },
         "KBMf7oBfFSHoafKN": {
-          "name": "Drain and Multiply",
+          "name": "Drainer et se mutiplier",
           "description": "<p>When an attack from the Bramble causes a target to mark HP and there are three or more Tangle Bramble Minions within Close range, you can combine the Minions into a @UUID[Compendium.daggerheart.adversaries.Actor.PKSXFuaIHUCoH63A]{Tangle Bramble Swarm Horde}. The Horde’s HP is equal to the number of Minions combined.</p>"
         }
       }
@@ -4353,9 +4466,10 @@
       "name": "Petit slime vert",
       "description": "<p>Un petit monticule mouvant de slime vert translucide.</p>",
       "motivesAndTactics": "Camouflage, se faufiler",
+      "atkName": "Tentacule visqueux",
       "items": {
         "WpOh5kHHx7lcTvEY": {
-          "name": "Acidic Form",
+          "name": "Corps acide",
           "description": "<p>When the Ooze makes a successful attack, the target must mark an Armor Slot without receiving its benefi ts (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
           "actions": {
             "HfK0u0c7NRppuF1Q": {
@@ -4370,9 +4484,10 @@
       "name": "Petit slime rouge",
       "description": "<p>Une petite masse mouvante de gelée translucide rouge flamboyante</p>",
       "motivesAndTactics": "Incendie, camouflage",
+      "atkName": "Tentacule de gelée",
       "items": {
         "zsUMP2qNmNpVHwk0": {
-          "name": "Burning",
+          "name": "Brûlant",
           "description": "<p>When a creature within Melee range deals damage to the Ooze, they take <strong>1d6</strong> direct magic damage.</p>",
           "actions": {
             "cHaEnBwinVKmoS9s": {
@@ -4387,13 +4502,14 @@
       "name": "Jeune arbre Tréant",
       "description": "<p>Un jeune arbre animé et conscient.</p>",
       "motivesAndTactics": "Blend in, preserver la forêt, assommer, encercler",
+      "atkName": "Branches",
       "items": {
         "OlJpLaFanzspeShi": {
-          "name": "Minion (6)",
+          "name": "Sbire (6)",
           "description": "<p>The Sapling is defeated when they take any damage. For every 6 damage a PC deals to the Sapling, defeat an additional Minion within range the attack would succeed against.</p>"
         },
         "fh8ehANkVOnxEKVa": {
-          "name": "Group Attack",
+          "name": "Attaque de groupe",
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Treant Saplings within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 8 physical damage each. Combine this damage.</p>",
           "actions": {
             "euP8VA4wvfsCpwN1": {
@@ -4408,9 +4524,10 @@
       "name": "Vampire",
       "description": "<p>Un mort-vivant intelligent aux lèvres tachées de sang et au sourire de prédateur.</p>",
       "motivesAndTactics": "Morsure, charmer, tromper, se nourrir, intimider",
+      "atkName": "Rapière",
       "items": {
         "X0VgwJbK2n3mez0p": {
-          "name": "Draining Bite",
+          "name": "Morsure drainante",
           "description": "<p>Make an attack against a target within Melee range. On a success, deal <strong>5d4</strong> physical damage. A target who marks HP from this attack loses a Hope and must mark a Stress. The Vampire then clears a HP.</p>",
           "actions": {
             "GxJ7oxrrFp7VsybV": {
@@ -4420,7 +4537,7 @@
           }
         },
         "DKVB4rbX2M1CCVM7": {
-          "name": "Mistform",
+          "name": "Forme brumeuse",
           "description": "<p>When the Vampire takes physical damage, you can <strong>spend a Fear</strong> to take half damage.</p>",
           "actions": {
             "TDu6DplfPluwInhi": {
@@ -4441,13 +4558,14 @@
       "name": "Geôlier Gardien du Coffre",
       "description": "<p>Un automate carré, couvert de poussière, avec de lourdes portes métalliques battantes sur le torse.</p>",
       "motivesAndTactics": "Emporter, piéger, protéger, assommer",
+      "atkName": "Coup de corps",
       "items": {
         "YiF0i85DeRoP4lEs": {
-          "name": "Blocking Shield",
+          "name": "Bouclier protecteur",
           "description": "<p>Creatures within Melee range of the Gaoler have disadvantage on attack rolls against them. Creatures trapped inside the Gaoler are immune to this feature.</p>"
         },
         "VlHp8RjHy7MK8rqC": {
-          "name": "Lock Up",
+          "name": "Enfermer",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Very Close range. On a success, the target is <em>Restrained</em> within the Gaoler until freed with a successful Strength Roll (18). While <em>Restrained</em>, the target can only attack the Gaoler. </p>",
           "actions": {
             "NawX2Kuk4GXI5loW": {
@@ -4462,13 +4580,14 @@
       "name": "Sentinelle Gardien du Coffre",
       "description": "<p>Un automate doré couvert de poussière, aux membres carrés et doté d’une énorme masse en guise de main.</p>",
       "motivesAndTactics": "Détruire à tout prix, anéantir, protéger",
+      "atkName": "Masse magique",
       "items": {
         "eXgcX8stbsTetuoU": {
-          "name": "Kinetic Slam",
+          "name": "Frappe cinétique",
           "description": "<p>Targets who take damage from the Sentinel’s standard attack are knocked back to Very Close range.</p>"
         },
         "DLspoIclNJcTB3YJ": {
-          "name": "Box In",
+          "name": "Coincer",
           "description": "<p><strong>Mark a Stress</strong> to choose a target within Very Close range to focus on. That target has disadvantage on attack rolls when they’re within Very Close range of the Sentinel. The Sentinel can only focus on one target at a time.</p>",
           "actions": {
             "4RQnBu4kcUs3PcPH": {
@@ -4478,7 +4597,7 @@
           }
         },
         "LVFZ4AfVhS6Q9hRy": {
-          "name": "Mana Bolt",
+          "name": "Éclair de mana",
           "description": "<p><strong>Spend a Fear</strong> to lob explosive magic at a point within Far range. All targets within Very Close range of that point must make an Agility Reaction Roll. Targets who fail take <strong>2d8+20</strong> magic damage and are knocked back to Close range. Targets who succeed take half damage and aren’t knocked back.</p><p>@Template[type:circle|range:vc]</p>",
           "actions": {
             "mI9i9iwrM48NjzeE": {
@@ -4488,7 +4607,7 @@
           }
         },
         "N4446BxubUanUQHH": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Sentinel makes a successful attack against a PC, you gain a Fear.</p>"
         }
       }
@@ -4497,13 +4616,14 @@
       "name": "Tourelle Gardien du Coffre",
       "description": "<p>Une imposante tourelle vivante dotée d’une armure renforcée et de douze pattes mécaniques à pistons.</p>",
       "motivesAndTactics": "Concentrer les tirs, boucler, marquer, protéger",
+      "atkName": "Canon Magitech",
       "items": {
         "TwVkBln6URoPHvlC": {
-          "name": "Slow Firing",
+          "name": "Tir lent",
           "description": "<p>When you spotlight the Turret and they don’t have a token on their stat block, they can’t make a standard attack. Place a token on their stat block and describe what they’re preparing to do. When you spotlight the Turret and they have a token on their stat block, clear the token and they can attack.</p>"
         },
         "uwAr6wR4k7ppI2cW": {
-          "name": "Mark Target",
+          "name": "Marquer sa cible",
           "description": "<p><strong>Spend a Fear</strong> to Mark a target within Far range until the Turret is destroyed or the Marked target becomes Hidden. While the target is Marked, their Evasion is halved.</p>",
           "actions": {
             "1SfYAIIr5znuHCKX": {
@@ -4513,7 +4633,7 @@
           }
         },
         "G7qZ9RHPyNns3axX": {
-          "name": "Concentrate Fire",
+          "name": "Tir concentré",
           "description": "<p>When another adversary deals damage to a target within Far range of the Turret, you can <strong>mark a Stress</strong> to add the Turret’s standard attack damage to the damage roll.</p>",
           "actions": {
             "3cqPKBRtwxtLwDpN": {
@@ -4523,7 +4643,7 @@
           }
         },
         "ALDtQci3ktq9cajU": {
-          "name": "Detonation",
+          "name": "Détonation",
           "description": "<p>When the Turret is destroyed, they explode. All targets within Close range must make an Agility Reaction Roll. Targets who fail take <strong>3d20</strong> physical damage. Targets who succeed take half damage.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "i1PZ9ddYdOOs2xSb": {
@@ -4538,13 +4658,14 @@
       "name": "Dragon volcanique : Tyran de cendres",
       "description": "<p><em>Aucun ennemi n’a jamais eu l’insolence de blesser ainsi le dragon. Alors que la lave se retire, ils sont réduits en cendres, comme les anciens adversaires du dragon.</em></p>",
       "motivesAndTactics": "Étouffer, voler, intimider, tuer ou être tué",
+      "atkName": "Griffes et dents",
       "items": {
         "saz3Vr0xgfAl10tU": {
-          "name": "Relentless (4)",
+          "name": "Implacable (4)",
           "description": "<p>The Ashen Tyrant can be spotlighted up to four times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "8d4bCyFvNq3NymUK": {
-          "name": "Cornered",
+          "name": "Acculé",
           "description": "<p><strong>Mark a Stress</strong> instead of spending a Fear to spotlight the Ashen Tyrant.</p>",
           "actions": {
             "nIBoqkOFWx0vpbnj": {
@@ -4554,11 +4675,11 @@
           }
         },
         "jOojMjb779Kea1ZV": {
-          "name": "Injured Wings",
+          "name": "Ailes blessées",
           "description": "<p>While flying, the Ashen Tyrant gains a +1 bonus to their Difficulty.</p>"
         },
         "LeOYwp1GhN59NIHa": {
-          "name": "Ashes to Ashes",
+          "name": "Des cendres aux cendres",
           "description": "<p>When a PC rolls a failure while within Close range of the Ashen Tyrant, they lose a Hope and you gain a Fear. If the PC can’t lose a Hope, they must mark a HP.</p>",
           "actions": {
             "q6gbeIrGMII6IeiM": {
@@ -4568,7 +4689,7 @@
           }
         },
         "AXhSVGL33i0j6DAw": {
-          "name": "Desperate Rampage",
+          "name": "Fureur désespérée",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Close range. Targets the Ashen Tyrant succeeds against take <strong>2d20+2</strong> physical damage, are knocked back to Close range of where they were, and must mark a Stress.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "3glUQAcsLBcCumnS": {
@@ -4578,7 +4699,7 @@
           }
         },
         "ggCol5LQ2ZpeQjly": {
-          "name": "Ashen Cloud",
+          "name": "Nuage de cendres",
           "description": "<p><strong>Spend a Fear</strong> to smash the ground and kick up ash within Far range. While within the ash cloud, a target has disadvantage on action rolls. The ash cloud clears the next time an adversary is spotlighted.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "UrD4A68IBJgyfvvt": {
@@ -4588,7 +4709,7 @@
           }
         },
         "uWiyaJPXcoW06pOM": {
-          "name": "Apocalyptic Thrasing",
+          "name": "Déchaînement apocalyptique",
           "description": "<p>Countdown (1d12). <strong>Spend a Fear</strong> to activate. It ticks down when a PC rolls with Fear.</p><p>When it triggers, the Ashen Tyrant thrashes about, causing environmental damage (such as an earthquake, avalanche, or collapsing walls). All targets within Far range must make a Strength Reaction Roll. Targets who fail take 2d10+10 physical damage and are Restrained by the rubble until they break free with a successful Strength Roll. Targets who succeed take half damage. If the Ashen Tyrant is defeated while this countdown is active, trigger the countdown immediately as the destruction caused by their death throes.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "V6gTCvCcUXf3oKwF": {
@@ -4613,17 +4734,18 @@
       "name": "Dragon volcanique : Fléau de lave",
       "description": "<p><em>Furieux de ses blessures, le dragon se transforme en une coulée de lave.</em></p>",
       "motivesAndTactics": "Arroser de lave, incinérer, repousser les envahisseurs, se repositionner",
+      "atkName": "Griffes recouvertes de lave",
       "items": {
         "DVtxHnbvNDz2POSD": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Molten Scourge can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "Tw3PBsg0Vo74N3pm": {
-          "name": "Cracked Scales",
+          "name": "Écailles fissurées",
           "description": "<p>When the Molten Scourge takes damage, roll a number of d6s equal to HP marked. For each result of 4 or higher, you gain a Fear.</p>"
         },
         "bpjpHxf6tj4i3H4r": {
-          "name": "Shattering Might",
+          "name": "Puissance fracassante",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Very Close range. On a success, the target takes <strong>4d8+1</strong> physical damage, loses a Hope, and is knocked back to Close range. The Molten Scourge clears a Stress.</p>",
           "actions": {
             "YNw3E6309te5JPoM": {
@@ -4633,7 +4755,7 @@
           }
         },
         "NuksKUrbf4yj4vR2": {
-          "name": "Eruption",
+          "name": "Éruption",
           "description": "<p><strong>Spend a Fear</strong> to erupt lava from beneath the Molten Scourge’s scales, filling the area within Very Close range with molten lava. All targets in that area must succeed on an Agility Reaction Roll or take <strong>4d6+6</strong> physical damage and be knocked back to Close range. This area remains lava. When a creature other than the Molten Scourge enters that area or acts while inside of it, they must mark 6 HP.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "OpwKa8tQQoaEIZiS": {
@@ -4643,7 +4765,7 @@
           }
         },
         "2mK8kxfp2WBUeBri": {
-          "name": "Volcanic Breath",
+          "name": "Souffle Volcanique",
           "description": "<p>When the Molten Scourge takes Major damage, roll a <strong>d10</strong>. On a result of 8 or higher, the Molten Scourge breathes a flow of lava in front of them within Far range. All targets in that area must make an Agility Reaction Roll. Targets who fail take <strong>2d10+4</strong> physical damage, mark <strong>1d4</strong> Stress, and are Vulnerable until they clear a Stress. Targets who succeed take half damage and must mark a Stress.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "OhrssSQhmciZt1Rm": {
@@ -4657,7 +4779,7 @@
           }
         },
         "3VdQdUDULZCQPvLZ": {
-          "name": "Lava Splash",
+          "name": "Éclaboussure de lave",
           "description": "<p>When the Molten Scourge takes Severe damage from an attack within Very Close range, molten blood gushes from the wound and deals <strong>2d10+4</strong> direct physical damage to the attacker.</p>",
           "actions": {
             "WtrAv8peQ71OBoO1": {
@@ -4667,7 +4789,7 @@
           }
         },
         "qYFoyDSdZ5X2h245": {
-          "name": "Ashen Vengeance",
+          "name": "Vengeance de cendre",
           "description": "<p>When the Molten Scourge marks their last HP, replace them with the @UUID[Compendium.daggerheart.adversaries.Actor.pMuXGCSOQaxpi5tb]{Ashen Tyrant} and immediately spotlight them.</p>"
         }
       },
@@ -4682,17 +4804,18 @@
       "name": "Dragon volcanique : Prédateur d'obsidienne",
       "description": "<p><em>Une créature ailée massive aux écailles d’obsidienne et aux griffes d’une acuité incroyable.</em></p>",
       "motivesAndTactics": "Defendre son repaire, attaque en piquée, voler, chasser, intimider",
+      "atkName": "Griffes d'obsidienne",
       "items": {
         "hnr2drwGFJAXRJLo": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>When the Molten Scourge marks their last HP, replace them with the Ashen Tyrant and immediately spotlight them.</p>"
         },
         "oN5za5NKi2qAXJ0e": {
-          "name": "Flying",
+          "name": "Volant",
           "description": "<p> While flying, the Obsidian Predator gains a +3 bonus to their Difficulty.</p>"
         },
         "rh4cZ8EKTUmZ7Y6T": {
-          "name": "Obsidian Scales",
+          "name": "Écaillesd d'Obsidienne",
           "description": "<p>The Obsidian Predator is resistant to physical damage.</p>"
         },
         "8bMOItTuL7PfAYcJ": {
@@ -4706,7 +4829,7 @@
           }
         },
         "5wLxyaWJuUhkx1EX": {
-          "name": "Dive-Bomb",
+          "name": "Attaque en piquée",
           "description": "<p>If the Obsidian Predator is flying, mark a <strong>Stress</strong> to choose a point within Far range. Move to that point and make an attack against all targets within Very Close range. Targets the Obsidian Predator succeeds against take <strong>2d10+6</strong> physical damage and must mark a Stress and lose a Hope.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "OpAT9nxlbgvnhdBg": {
@@ -4731,6 +4854,7 @@
       "name": "Mage de guerre",
       "description": "<p>A battle-hardened mage trained in destructive magic.</p>",
       "motivesAndTactics": "Developper de nouveaux sorts, chercher le pouvoir, disperser les rangs",
+      "atkName": "Bâton",
       "items": {
         "PUUz48dsObawcSgp": {
           "name": "Battle Teleport",
@@ -4743,7 +4867,7 @@
           }
         },
         "dI2MGjC7NFAru1Gd": {
-          "name": "Refresh Warding Sphere",
+          "name": "Renouveler la sphère de protection",
           "description": "<p><strong>Mark a Stress</strong> to refresh the Wizard’s “Warding Sphere” reaction.</p>",
           "actions": {
             "FCuksmAGRC4061zm": {
@@ -4753,7 +4877,7 @@
           }
         },
         "PnQ0m0FLnpht7oE4": {
-          "name": "Eruption",
+          "name": "Éruption",
           "description": "<p><strong>Spend a Fear</strong> and choose a point within Far range. A Very Close area around that point erupts into impassable terrain. All targets within that area must make an Agility Reaction Roll (14). Targets who fail take <strong>2d10</strong> physical damage and are thrown out of the area. Targets who succeed take half damage and aren’t moved.</p><p>@Template[type:circle|range:vc]</p>",
           "actions": {
             "vnMq4NuQO6GYxWhM": {
@@ -4763,7 +4887,7 @@
           }
         },
         "s2luvEVxJLZmOrdh": {
-          "name": "Arcane Artillery",
+          "name": "Artillerie arcanique",
           "description": "<p><strong>Spend a Fear</strong> to unleash a precise hail of magical blasts. All targets in the scene must make an Agility Reaction Roll. Targets who fail take <strong>2d12</strong> magic damage. Targets who succeed take half damage.</p>",
           "actions": {
             "DFHR8LtvjZjHP6BL": {
@@ -4773,7 +4897,7 @@
           }
         },
         "9cPigHRcUfJC9gD8": {
-          "name": "Warding Sphere",
+          "name": "Sphère de protection",
           "description": "<p>When the Wizard takes damage from an attack within Close range, deal <strong>2d6</strong> magic damage to the attacker. This reaction can’t be used again until the Wizard refreshes it with their “Refresh Warding Sphere” action.</p>",
           "actions": {
             "2fHrpaZW9toi6nin": {
@@ -4798,6 +4922,7 @@
       "name": "Maitre d'armes",
       "description": "<p>A master-at-arms wielding a sword twice their size.</p>",
       "motivesAndTactics": "Agir en premier, cibler le plus faible, intimider",
+      "atkName": "Claymore",
       "items": {
         "tyGgOqQzDSIypoMz": {
           "name": "Goading Strike",
@@ -4810,7 +4935,7 @@
           }
         },
         "UsC0vtOBbf9Kut4v": {
-          "name": "Adrenaline Burst",
+          "name": "Coup d'Adrenaline",
           "description": "<p>Once per scene, spend a Fear to clear 2 HP and 2 Stress.</p>",
           "actions": {
             "WQ067ZFiG2QMBo2n": {
@@ -4820,7 +4945,7 @@
           }
         },
         "oYNVPQOy5oQli5Il": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Weaponmaster makes a successful attack against a PC, you gain a Fear.</p>"
         }
       }
@@ -4829,9 +4954,10 @@
       "name": "Jeune Dryad",
       "description": "<p>Un être-arbre impérial, à la tête des défenses de sa forêt.</p>",
       "motivesAndTactics": "Commander, nourrir, élaguer les indésirables",
+      "atkName": "Scythe",
       "items": {
         "lXhVuh31S2N4NVPG": {
-          "name": "Voice of the Forest",
+          "name": "Voix de la forêt",
           "description": "<p><strong>Mark a Stress</strong> to spotlight <strong>1d4</strong> allies within range of a target they can attack without moving. On a success, their attacks deal half damage.</p>",
           "actions": {
             "0VOUNQKNjwlLhnRW": {
@@ -4841,7 +4967,7 @@
           }
         },
         "i8NoUGUTNY2C5NhC": {
-          "name": "Thorny Cage",
+          "name": "Cage de ronces",
           "description": "<p><strong>Spend a Fear</strong> to form a cage around a target within Very Close range and Restrain them until they’re freed with a successful Strength Roll. When a creature makes an action roll against the cage, they must mark a Stress. </p>",
           "actions": {
             "cXOjhfMgKh2yD1mc": {
@@ -4851,7 +4977,7 @@
           }
         },
         "4f79icB7Dd1xLEZQ": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Dryad makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -4866,13 +4992,14 @@
       "name": "Jeune dragon de glace",
       "description": "<p>Un dragon bleu glacier aux quatre membres puissants et aux ailes imprégnées de givre.</p>",
       "motivesAndTactics": "Avalanches, défendre son antre, voler, geler, protéger ce qui lui appartient, mutiler",
+      "atkName": "Griffes et morsure",
       "items": {
         "lsHoXHZ452axhyEr": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Dragon can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "UHptE40G4tLBvKTN": {
-          "name": "Rend and Crush",
+          "name": "Déchirer et broyer",
           "description": "<p>If a target damaged by the Dragon doesn’t mark an Armor Slot to reduce the damage, they must mark a Stress.</p>",
           "actions": {
             "dHoMdLfAl6UKjXRP": {
@@ -4882,11 +5009,11 @@
           }
         },
         "JkazCieIEBNqytiy": {
-          "name": "No Hope",
+          "name": "Sans espoir",
           "description": "<p>When a PC rolls with Fear while within Far range of the Dragon, they lose a Hope.</p>"
         },
         "QV2ytK4b1VWF71OS": {
-          "name": "Blizzard Breath",
+          "name": "Souffle hivernal",
           "description": "<p><strong>Spend 2 Fear</strong> to release an icy whorl in front of the Dragon within Close range. All targets in this area must make an Agility Reaction Roll. Targets who fail take <strong>4d6+5</strong> magic damage and are Restrained by ice until they break free with a successful Strength Roll. Targets who succeed must mark 2 Stress or take half damage.</p><p>@Template[type:inFront|range:c]</p>",
           "actions": {
             "CBecTlgyUBFxgoi5": {
@@ -4896,7 +5023,7 @@
           }
         },
         "CcRTxCDCJskiu3fI": {
-          "name": "Avalance",
+          "name": "Avalanche",
           "description": "<p><strong>Spend a Fear</strong> to have the Dragon unleash a huge downfall of snow and ice, covering all other creatures within Far range. All targets within this area must succeed on an Instinct Reaction Roll or be buried in snow and rocks, becoming <em>Vulnerable</em> until they dig themselves out from the debris. For each PC that fails the reaction roll, you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "G9LjoXShkCcgx8EC": {
@@ -4906,7 +5033,7 @@
           }
         },
         "nXZHOfcYvjg3YMNU": {
-          "name": "Frozen Scales",
+          "name": "Écailles de givre",
           "description": "<p>When a creature makes a successful attack against the Dragon from within Very Close range, they must mark a Stress and become Chilled until their next rest or they clear a Stress. While they are Chilled, they have disadvantage on attack rolls.</p>",
           "actions": {
             "QZMpj1qEWI6Er7q2": {
@@ -4916,7 +5043,7 @@
           }
         },
         "QHdJgT2fvwqquyf7": {
-          "name": "Momentum",
+          "name": "Élan",
           "description": "<p>When the Dragon makes a successful attack against a PC, you gain a Fear.</p>"
         }
       },
@@ -4931,6 +5058,7 @@
       "name": "Legion Zombie",
       "description": "<p>Une grande meute de morts-vivants, encore redoutables malgré leur chair en décomposition.</p>",
       "motivesAndTactics": "Dévorer le cerveau, déchiqueter la chair, encercler",
+      "atkName": "Tentacules",
       "effects": {
         "9D6SteWlhbfMPhvt": {
           "name": "Horde",
@@ -4943,15 +5071,15 @@
           "description": "<p>When the Legion has marked half or more of their HP, their standard attack deals <strong>2d6+5</strong> physical damage instead.</p>"
         },
         "o1qQhASA882Fn9HN": {
-          "name": "Unyielding",
+          "name": "Inflexible",
           "description": "<p>The Legion has resistance to physical damage.</p>"
         },
         "fCYLZKeTn0YSpVDI": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Legion can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "d5Vilu9cUub1O6TD": {
-          "name": "Overwhelm",
+          "name": "Submerger",
           "description": "<p>When the Legion takes Minor damage from an attack within Melee range, you can <strong>mark a Stress</strong> to make a standard attack with advantage against the attacker.</p>",
           "actions": {
             "TJ9DhHRuqK5X5Zx5": {
@@ -4966,6 +5094,7 @@
       "name": "Meute de Zombie",
       "description": "<p>Un groupe de cadavres titubants se déplaçant instinctivement ensemble.</p>",
       "motivesAndTactics": "Dévorer la chair, affamé, mutiler",
+      "atkName": "Morsure",
       "effects": {
         "aWWZTlNS9zYoUay7": {
           "name": "Horde",
@@ -4978,7 +5107,7 @@
           "description": "<p>When the Zombies have marked half or more of their HP, their standard attack deals <strong>1d4+2</strong> physical damage instead.</p>"
         },
         "jQmltra0ovHE33Nx": {
-          "name": "Overwhelm",
+          "name": "Submerger",
           "description": "<p>When the Zombies mark HP from an attack within Melee range, you can <strong>mark a Stress</strong> to make a standard attack against the attacker.</p>",
           "actions": {
             "0Im5AEgp8gJaVJHh": {
