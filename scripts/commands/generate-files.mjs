@@ -156,9 +156,7 @@ export const generateFiles = async () => {
       // Fetch the compendium folders
       const filesResponse = await fetch(config.url, {
         cache: "no-store",
-        headers: {
-          "Cache-Control": "no-cache",
-        },
+        headers: { "Cache-Control": "no-cache" },
       });
       const files = await filesResponse.json();
 
@@ -178,116 +176,166 @@ export const generateFiles = async () => {
         // Fetch the file
         const filesResponse = await fetch(file.download_url, {
           cache: "no-store",
-          headers: {
-            "Cache-Control": "no-cache",
-          },
+          headers: { "Cache-Control": "no-cache" },
         });
         const fileContent = await filesResponse.json();
 
-        // Parse the file
+        // Parse folders
         if (fileContent.type == "Item" || fileContent.type == "Actor") {
-          result["folders"][fileContent.name] = fileContent.name;
-        } else {
-          result["entries"][fileContent.name] = {};
+          result.folders[fileContent.name] = fileContent.name;
+          continue;
+        }
 
-          // name
-          if (fileContent.name) {
-            result["entries"][fileContent.name]["name"] = fileContent.name;
-          }
+        // Parse entries
+        result.entries[fileContent.name] = {};
 
-          // Plain keys
-          const plainKeys = ["description", "motivesAndTactics", "examples", "impulses"];
-          for (const key of plainKeys) {
-            if (
-              Object.hasOwn(fileContent.system ?? {}, key) &&
-              !fileContent.system[key].startsWith("DAGGERHEART.")
-            )
-              result["entries"][fileContent.name][key] = fileContent.system[key];
-          }
+        // name
+        if (fileContent.name) {
+          if (!isTranslationKey(fileContent.name))
+            result.entries[fileContent.name].name = fileContent.name;
+        }
 
-          // effects
-          if (fileContent.effects) {
-            const effects = {};
-            fileContent.effects.forEach((effect) => {
-              effects[effect._id] = {
-                name: effect.name,
-                description: effect.description,
-              };
-            });
-            result["entries"][fileContent.name]["effects"] = effects;
-          }
+        // Plain keys
+        const plainKeys = ["description", "motivesAndTactics", "examples", "impulses"];
+        for (const key of plainKeys) {
+          if (
+            Object.hasOwn(fileContent.system ?? {}, key) &&
+            !isTranslationKey(fileContent.system[key])
+          )
+            result.entries[fileContent.name][key] = fileContent.system[key];
+        }
 
-          // items
-          if (fileContent.items) {
-            const items = {};
-            fileContent.items.forEach((item) => {
-              items[item._id] = {
-                name: item.name,
+        // effects
+        if (fileContent.effects) {
+          const effects = {};
+
+          fileContent.effects.forEach((effect) => {
+            const tempEffect = {
+              ...(!isTranslationKey(effect.name) && { name: effect.name }),
+              ...(!isTranslationKey(effect.description) && { description: effect.description }),
+            };
+            if (Object.keys(tempEffect).length) effects[effect._id] = { ...tempEffect };
+          });
+
+          if (Object.keys(effects).length) result.entries[fileContent.name].effects = effects;
+        }
+
+        // items
+        if (fileContent.items) {
+          const items = {};
+
+          fileContent.items.forEach((item) => {
+            const tempItem = {
+              ...(!isTranslationKey(item.name) && { name: item.name }),
+              ...(!isTranslationKey(item.system.description) && {
                 description: item.system.description,
-              };
-              if (item.system.actions) {
-                const actions = {};
-                Object.values(item.system.actions).forEach((action) => {
-                  actions[action._id] = {
-                    name: action.name,
+              }),
+            };
+            if (Object.keys(tempItem).length) items[item._id] = { ...tempItem };
+
+            if (item.system.actions) {
+              const actions = {};
+              Object.values(item.system.actions).forEach((action) => {
+                const tempAction = {
+                  ...(!isTranslationKey(action.name) && { name: action.name }),
+                  ...(!isTranslationKey(action.description) && {
                     description: action.description,
-                  };
-                });
-                items[item._id]["actions"] = actions;
-              }
-            });
-            result["entries"][fileContent.name]["items"] = items;
-          }
-
-          // actions
-          if (fileContent.system?.actions) {
-            const actions = {};
-            Object.values(fileContent.system.actions).forEach((action) => {
-              actions[action._id] = {
-                name: action.name,
-                description: action.description,
-              };
-            });
-            result["entries"][fileContent.name]["actions"] = actions;
-          }
-
-          // experiences
-          if (fileContent.system?.experiences) {
-            const experiences = {};
-            Object.keys(fileContent.system.experiences).forEach((experienceKey) => {
-              experiences[experienceKey] = {
-                name: fileContent.system.experiences[experienceKey].name,
-                description: fileContent.system.experiences[experienceKey].description,
-              };
-            });
-            result["entries"][fileContent.name]["experiences"] = experiences;
-          }
-
-          // advantageOn
-          if (fileContent.system?.advantageOn) {
-            const beastformAdvantageOn = {};
-            Object.keys(fileContent.system.advantageOn).forEach((advantageKey) => {
-              beastformAdvantageOn[advantageKey] = {
-                value: fileContent.system.advantageOn[advantageKey].value,
-              };
-            });
-            result["entries"][fileContent.name]["advantageOn"] = beastformAdvantageOn;
-          }
-
-          // potentialAdversaries
-          if (fileContent.system?.potentialAdversaries) {
-            const potentialAdversaries = {};
-            Object.keys(fileContent.system.potentialAdversaries).forEach(
-              (potentialAdversariesKey) => {
-                potentialAdversaries[potentialAdversariesKey] = {
-                  label: fileContent.system.potentialAdversaries[potentialAdversariesKey].label,
+                  }),
                 };
-              },
-            );
-            result["entries"][fileContent.name]["potentialAdversaries"] = potentialAdversaries;
-          }
+                if (Object.keys(tempAction).length) actions[action._id] = { ...tempAction };
+              });
+              if (Object.keys(actions).length) {
+                if (!items[item._id]) items[item._id] = {};
+                items[item._id].actions = actions;
+              }
+            }
+          });
+
+          if (Object.keys(items).length) result.entries[fileContent.name].items = items;
+        }
+
+        // actions
+        if (fileContent.system?.actions) {
+          const actions = {};
+
+          Object.values(fileContent.system.actions).forEach((action) => {
+            const tempAction = {
+              ...(!isTranslationKey(action.name) && { name: action.name }),
+              ...(!isTranslationKey(action.description) && {
+                description: action.description,
+              }),
+            };
+            if (Object.keys(tempAction).length) actions[action._id] = { ...tempAction };
+          });
+
+          if (Object.keys(actions).length) result.entries[fileContent.name].actions = actions;
+        }
+
+        // experiences
+        if (fileContent.system?.experiences) {
+          const experiences = {};
+
+          Object.keys(fileContent.system.experiences).forEach((experienceKey) => {
+            const tempExperience = {
+              ...(!isTranslationKey(fileContent.system.experiences[experienceKey].name) && {
+                name: fileContent.system.experiences[experienceKey].name,
+              }),
+              ...(!isTranslationKey(fileContent.system.experiences[experienceKey].description) && {
+                description: fileContent.system.experiences[experienceKey].description,
+              }),
+            };
+            if (Object.keys(tempExperience).length)
+              experiences[experienceKey] = { ...tempExperience };
+          });
+
+          if (Object.keys(experiences).length)
+            result.entries[fileContent.name].experiences = experiences;
+        }
+
+        // advantageOn
+        if (fileContent.system?.advantageOn) {
+          const beastformAdvantageOn = {};
+
+          Object.keys(fileContent.system.advantageOn).forEach((advantageKey) => {
+            const tempAdvantage = {
+              ...(!isTranslationKey(fileContent.system.advantageOn[advantageKey].value) && {
+                value: fileContent.system.advantageOn[advantageKey].value,
+              }),
+            };
+            if (Object.keys(tempAdvantage).length)
+              beastformAdvantageOn[advantageKey] = { ...tempAdvantage };
+          });
+
+          if (Object.keys(beastformAdvantageOn).length)
+            result.entries[fileContent.name]["advantageOn"] = beastformAdvantageOn;
+        }
+
+        // potentialAdversaries
+        if (fileContent.system?.potentialAdversaries) {
+          const potentialAdversaries = {};
+
+          Object.keys(fileContent.system.potentialAdversaries).forEach(
+            (potentialAdversariesKey) => {
+              const tempPotentialAdversary = {
+                ...(!isTranslationKey(
+                  fileContent.system.potentialAdversaries[potentialAdversariesKey].label,
+                ) && {
+                  label: fileContent.system.potentialAdversaries[potentialAdversariesKey].label,
+                }),
+              };
+              if (Object.keys(tempPotentialAdversary).length)
+                potentialAdversaries[potentialAdversariesKey] = { ...tempPotentialAdversary };
+            },
+          );
+
+          if (Object.keys(potentialAdversaries).length)
+            result.entries[fileContent.name]["potentialAdversaries"] = potentialAdversaries;
         }
       }
+
+      // Remove empty folders and entries
+      if (!Object.keys(result.folders).length) delete result.folders;
+      if (!Object.keys(result.entries).length) delete result.entries;
 
       // Write the result to a file in the scripts repository.
       await mkdir(compendiumPath, { recursive: true });
@@ -297,4 +345,17 @@ export const generateFiles = async () => {
   } catch (error) {
     console.error("❌ Error:", error);
   }
+};
+
+/* -------------------------------------------- */
+/*  Utilities
+/* -------------------------------------------- */
+
+/**
+ * Check if a string is a translation key by testing if it starts with "DAGGERHEART."
+ * @param {string} value  The string to test.
+ * @returns {boolean}
+ */
+const isTranslationKey = (value) => {
+  return typeof value === "string" && value.trim().startsWith("DAGGERHEART.");
 };
