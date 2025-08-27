@@ -21,31 +21,31 @@
   "entries": {
     "Advanced Chainmail Armor": {
       "name": "Cotte de mailles avancée",
-      "description": "-1 à l'Esquive",
+      "description": "-1 en Esquive",
       "effects": {
         "qlzHOAnpBYzosQxK": {
           "name": "Lourd",
-          "description": "-1 à l'Esquive"
+          "description": "-1 en Esquive"
         }
       }
     },
     "Advanced Full Plate Armor": {
       "name": "Harnois avancée",
-      "description": "−2 à l'Esquive ; −1 à l'Agilité",
+      "description": "−2 en Esquive ; −1 en Agilité",
       "effects": {
         "awdHgEaM54G3emOU": {
           "name": "Très Lourd",
-          "description": "−2 à l'Esquive ; −1 à l'Agilité"
+          "description": "−2 en Esquive ; −1 en Agilité"
         }
       }
     },
     "Advanced Gambeson Armor": {
       "name": "Armure gambison avancée",
-      "description": "+1 à l'Esquive",
+      "description": "+1 en Esquive",
       "effects": {
         "Fq9Q93IHCchhfSss": {
           "name": "Flexible",
-          "description": "+1 à l'Esquive"
+          "description": "+1 en Esquive"
         }
       }
     },
@@ -85,11 +85,11 @@
     },
     "Chainmail Armor": {
       "name": "Cotte de mailles",
-      "description": "-1 à l'Esquive",
+      "description": "-1 en Esquive",
       "effects": {
         "ZfO5NjpqEIzZVlPq": {
           "name": "Lourd",
-          "description": "-1 à l'Esquive"
+          "description": "-1 en Esquive"
         }
       }
     },
@@ -108,18 +108,18 @@
       "description": "Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress.",
       "actions": {
         "J1MCpcfXByKaSSgx": {
-          "name": "Imprenable",
+          "name": "Impénétrable",
           "description": "Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress."
         }
       }
     },
     "Dunamis Silkchain": {
       "name": "Chaîne de soie dunamis",
-      "description": "Cochez un emplacement d’armure pour lancer un d4 et ajouter le résultat à votre bonus d’Esquive contre une attaque imminente.",
+      "description": "Lorsque vous cochez un emplacement d’armure, lancez un d4 et ajoutez son résultat comme bonus à votre Esquive contre une attaque imminente.",
       "actions": {
         "8PD5JQuS05IA6HJT": {
-          "name": "Ralentissement",
-          "description": "Cochez un emplacement d’armure pour lancer un d4 et ajouter le résultat à votre bonus d’Esquive contre une attaque imminente."
+          "name": "Ralentir",
+          "description": "Lorsque vous cochez un emplacement d’armure, lancez un d4 et ajoutez son résultat comme bonus à votre Esquive contre une attaque imminente."
         }
       }
     },
@@ -135,11 +135,11 @@
     },
     "Emberwoven Armor": {
       "name": "Armure tissée de braises",
-      "description": "Lorsqu’un adversaire vous attaque à portée de mêlée, il doit cocher un Stress.",
+      "description": "Lorsqu'un adversaire vous attaque à portée de mêlée, il marque un Stress.",
       "actions": {
         "L8mHf4A8SylyxsMH": {
-          "name": "Brûlante",
-          "description": "Lorsqu’un adversaire vous attaque à portée de mêlée, il doit cocher un Stress."
+          "name": "Brûler",
+          "description": "Lorsqu'un adversaire vous attaque à portée de mêlée, il marque un Stress."
         }
       }
     },
@@ -155,21 +155,21 @@
     },
     "Full Plate Armor": {
       "name": "Harnois",
-      "description": "-2 à l'Esquive ; −1 à l'Agilité",
+      "description": "-2 en Esquive ; −1 en Agilité",
       "effects": {
         "mfKMW9SX3Mnos1nY": {
           "name": "Très Lourd",
-          "description": "-2 à l'Esquive ; −1 à l'Agilité"
+          "description": "-2 en Esquive ; −1 en Agilité"
         }
       }
     },
     "Gambeson Armor": {
       "name": "Armure gambison",
-      "description": "+1 à l'Esquive",
+      "description": "+1 en Esquive",
       "effects": {
         "v1FNEsypRF5W6vVc": {
           "name": "Flexible",
-          "description": "+1 à l'Esquive"
+          "description": "+1 en Esquive"
         }
       }
     },
@@ -178,38 +178,38 @@
       "description": "Avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure.",
       "actions": {
         "IzM88FIxQ35P5VB2": {
-          "name": "Résistant",
+          "name": "Résister",
           "description": "Avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure."
         }
       }
     },
     "Improved Chainmail Armor": {
       "name": "Cotte de mailles améliorée",
-      "description": "-1 à l'Esquive",
+      "description": "-1 en Esquive",
       "effects": {
         "JHupzYULxdQzFzuj": {
           "name": "Lourd",
-          "description": "-1 à l'Esquive"
+          "description": "-1 en Esquive"
         }
       }
     },
     "Improved Full Plate Armor": {
       "name": "Harnois améliorée",
-      "description": "−2 à l'Esquive ; −1 à l'Agilité",
+      "description": "−2 en Esquive ; −1 en Agilité",
       "effects": {
         "wstJ1aKKtmXgCwxB": {
           "name": "Très Lourd",
-          "description": "−2 à l'Esquive ; −1 à l'Agilité"
+          "description": "−2 en Esquive ; −1 en Agilité"
         }
       }
     },
     "Improved Gambeson Armor": {
       "name": "Armure gambison améliorée",
-      "description": "+1 à l'Esquive",
+      "description": "+1 en Esquive",
       "effects": {
         "BFwU3ErPaajUSMUz": {
           "name": "Flexible",
-          "description": "+1 à l'Esquive"
+          "description": "+1 en Esquive"
         }
       }
     },
@@ -233,31 +233,31 @@
     },
     "Legendary Chainmail Armor": {
       "name": "Cotte de mailles légendaire",
-      "description": "-1 à l'Esquive",
+      "description": "-1 en Esquive",
       "effects": {
         "8Oa6Y375X8UpcPph": {
           "name": "Lourd",
-          "description": "-1 à l'Esquive"
+          "description": "-1 en Esquive"
         }
       }
     },
     "Legendary Full Plate Armor": {
       "name": "Harnois légendaire",
-      "description": "−2 à l'Esquive ; −1 à l'Agilité",
+      "description": "−2 en Esquive ; −1 en Agilité",
       "effects": {
         "zvzkRX2Uevemmbz4": {
           "name": "Très Lourd",
-          "description": "−2 à l'Esquive ; −1 à l'Agilité"
+          "description": "−2 en Esquive ; −1 en Agilité"
         }
       }
     },
     "Legendary Gambeson Armor": {
       "name": "Armure gambison légendaire",
-      "description": "+1 à l'Esquive",
+      "description": "+1 en Esquive",
       "effects": {
         "3AUNxBoj7mp1ziJQ": {
           "name": "Flexible",
-          "description": "+1 à l'Esquive"
+          "description": "+1 en Esquive"
         }
       }
     },
@@ -280,7 +280,7 @@
       "description": "Lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place.",
       "actions": {
         "QRTnCYxJfuJHdnyV": {
-          "name": "Plein d’Espoir",
+          "name": "Espérer",
           "description": "Lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place."
         }
       }
@@ -290,7 +290,7 @@
       "description": "Chaque fois que vous cochez un emplacement d’armure, vous devez également cocher un Stress.",
       "actions": {
         "37KLF2bim9nRdPTU": {
-          "name": "Douloureux",
+          "name": "Douleur",
           "description": "Chaque fois que vous cochez un emplacement d’armure, vous devez également cocher un Stress."
         }
       }
@@ -300,18 +300,18 @@
       "description": "Lorsqu’une attaque vous vise, vous pouvez cocher un emplacement d’armure pour que le jet d’attaque contre vous soit effectué avec un désavantage.",
       "actions": {
         "Nn33zCIcWe6LQMDH": {
-          "name": "Fuyant",
+          "name": "Se décaler",
           "description": "Lorsqu’une attaque vous vise, vous pouvez cocher un emplacement d’armure pour que le jet d’attaque contre vous soit effectué avec un désavantage."
         }
       }
     },
     "Savior Chainmail": {
       "name": "Cotte de mailles du sauveur",
-      "description": "−1 à tous les traits de personnage et à l’Esquive.",
+      "description": "−1 à tous les traits de personnage et en Esquive.",
       "effects": {
         "rkrqlwqtR9REgRx7": {
           "name": "Difficile",
-          "description": "−1 à tous les traits de personnage et à l’Esquive."
+          "description": "−1 à tous les traits de personnage et en Esquive."
         }
       }
     },
@@ -340,7 +340,7 @@
       "description": "Cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge.",
       "actions": {
         "sY3W5JYspN5Du5ag": {
-          "name": "Recherche de la vérité",
+          "name": "Perspicace",
           "description": "Cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge."
         }
       }

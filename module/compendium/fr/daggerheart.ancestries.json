@@ -177,11 +177,11 @@
     },
     "Endurance": {
       "name": "Endurance",
-      "description": "<p>Vous gagnez un emplacement de Point de vie supplémentaire lors de la création du personnage.</p>",
+      "description": "<p>Vous gagnez un emplacement de Point de vie supplémentaire à la création du personnage.</p>",
       "effects": {
         "db8W2Q0Qty84XV0x": {
           "name": "De base",
-          "description": "<p>Gagnez un emplacement de Point de Vie supplémentaire lors de la création de personnage.</p>"
+          "description": "<p>Gagnez un emplacement de Point de Vie supplémentaire à la création de personnage.</p>"
         }
       }
     },
@@ -210,18 +210,18 @@
       "description": "<p>Effectuez un <strong>Jet d'Instinct (12)</strong> pour utiliser votre réseau mycélien afin de communiquer avec vos ancêtres. Si vous réussissez, vous pouvez communiquer quelle que soit la distance.</p>",
       "actions": {
         "ZYfigAyUdDUteczO": {
-          "name": "Communicate",
+          "name": "Communiquer",
           "description": ""
         }
       }
     },
     "High Stamina": {
       "name": "Endurance élevée",
-      "description": "<p>Gagnez un emplacement de Stress supplémentaire lors de la création du personnage.</p>",
+      "description": "<p>Gagnez un emplacement de Stress supplémentaire à la création de votre personnage.</p>",
       "effects": {
         "Xl3TsKUJcl6vi1ly": {
-          "name": "High Stamina",
-          "description": "<p>Gain an additional Stress slot at character creation.</p>"
+          "name": "Endurance élevée",
+          "description": "<p>Gagnez un emplacement de Stress supplémentaire à la création de votre personnage.</p>"
         }
       }
     },
@@ -274,34 +274,34 @@
       "description": "<p>Au début de chaque session, tous les membres de votre groupe gagnent un Espoir.</p>",
       "actions": {
         "8sK3t73bFkpb999C": {
-          "name": "Gain Hope",
+          "name": "Gagner 1 Espoir",
           "description": ""
         }
       }
     },
     "Natural Climber": {
-      "name": "Grimpeur né",
-      "description": "<p>Vous bénéficiez d'un avantage sur les jets d'agilité impliquant l'équilibre et l'escalade.</p>",
+      "name": "Grimpeur naturel",
+      "description": "<p>Vous bénéficiez d'un avantage aux Jets d’Agilité impliquant l’équilibre ou l’escalade.</p>",
       "effects": {
         "HQeQH9gUfrjlWWcg": {
-          "name": "Natural Climber",
-          "description": "<p>You have advantage on Agility Rolls that involve balancing and climbing.</p>"
+          "name": "Grimpeur naturel",
+          "description": "<p>Vous bénéficiez d'un avantage aux Jets d’Agilité impliquant l’équilibre ou l’escalade.</p>"
         }
       }
     },
     "Nimble": {
       "name": "Agile",
-      "description": "<p>Gagnez un bonus permanent de +1 à votre Évasion à la création de votre personnage.</p>",
+      "description": "<p>Gagnez un bonus permanent de +1 à votre Esquive à la création de votre personnage.</p>",
       "effects": {
         "zaxVYqKzUYDJ3SDq": {
-          "name": "Nimble",
-          "description": "<p>Gain a permanent +1 bonus to your Evasion at character creation.</p>"
+          "name": "Agile",
+          "description": "<p>Gagnez un bonus permanent de +1 à votre Esquive à la création de votre personnage.</p>"
         }
       }
     },
     "Purposeful Design": {
       "name": "Conception réfléchie",
-      "description": "<p>Décidez qui vous a créé et dans quel but. Lors de la création de votre personnage, choisissez l'une de vos expériences qui correspond le mieux à cet objectif et obtenez un bonus permanent de +1 pour celle-ci.</p>"
+      "description": "<p>Décidez qui vous a créé et dans quel but. à la création de votre personnage, choisissez l'une de vos expériences qui correspond le mieux à cet objectif et obtenez un bonus permanent de +1 pour celle-ci.</p>"
     },
     "Quick Reactions": {
       "name": "Réactions rapides",
@@ -334,28 +334,28 @@
       }
     },
     "Retracting Claws": {
-      "name": "Griffes rétractiles",
+      "name": "Griffes rétractables",
       "description": "<p>Effectuez un <strong>Jet d'Agilité</strong> pour griffer une cible en Mêlée. En cas de succès, elle devient temporairement Vulnérables.</p>",
       "effects": {
         "pO76svFkmWmZ6LjC": {
-          "name": "Retractable Claws",
+          "name": "Griffes rétractables",
           "description": ""
         }
       },
       "actions": {
         "LcFhDb3sJk8sraAc": {
-          "name": "Scratch",
+          "name": "Griffer",
           "description": ""
         }
       }
     },
     "Scales": {
       "name": "Écailles",
-      "description": "<p>Vos écailles vous protègent naturellement. Lorsque vous subissez des dégâts importants, vous pouvez <strong>cocher un stress</strong> pour gagner 1 point de vie.</p>",
+      "description": "<p>Vos écailles vous protègent naturellement. Lorsque vous devriez subir des dégâts Graves, vous pouvez <strong>cocher un stress</strong> pour cocher 1 Point de Vie de moins.</p>",
       "effects": {
         "b6Pkwwk7pgBeeUTe": {
-          "name": "Base",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">When you would take Severe damage, you can </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">mark a Stress</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> to mark 1 fewer Hit Points.</span></p>"
+          "name": "De base",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Lorsque vous devriez subir des dégâts Graves, vous pouvez </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">cocher un stress</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> pour cocher 1 Point de Vie de moins.</span></p>"
         }
       }
     },
@@ -364,8 +364,8 @@
       "description": "<p>Gagnez un bonus à vos seuils de dégâts égal à votre Maîtrise.</p>",
       "effects": {
         "41uiZKXzSSomf9YD": {
-          "name": "Shell",
-          "description": "<p>Gain a bonus to your damage thresholds equal to your Proficiency.</p>"
+          "name": "Carapace",
+          "description": "<p>Gagnez un bonus à vos seuils de dégâts égal à votre Maîtrise.</p>"
         }
       }
     },
@@ -382,8 +382,8 @@
       "description": "<p>Lorsque vous subissez des dégâts mineurs, vous pouvez <strong>cocher 2 Stress</strong> au lieu de cocher un point de vie.</p>",
       "effects": {
         "4Lc40mNnRInTKMC5": {
-          "name": "Thick Skin",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">When you take Minor damage, you can </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">mark 2 Stress</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> instead of marking a Hit Point.</span></p>"
+          "name": "Peau épaisse",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Lorsque vous subissez des dégâts mineurs, vous pouvez </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">cocher 2 Stress</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> au lieu de cocher un point de vie.</span></p>"
         }
       }
     },
@@ -392,8 +392,8 @@
       "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour empaler la cible avec vos défenses, infligeant ainsi <strong>1d6</strong> points de dégâts supplémentaires.</p>",
       "effects": {
         "klEyAxQa5YHXVnrl": {
-          "name": "Tusks",
-          "description": "<p>You <span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">gore the target with your tusks, dealing an extra </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">1d6</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> damage on this attack.</span></p>"
+          "name": "Défenses",
+          "description": "<p>Vous <span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">empalez la cible avec vos défenses, infligeant </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">1d6</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> dégâts supplémentaires.</span></p>"
         }
       },
       "actions": {
@@ -415,11 +415,11 @@
     },
     "Wings": {
       "name": "Ailes",
-      "description": "<p>Vous pouvez voler. Pendant que vous volez, vous pouvez <strong>cocher un Stress</strong> après qu'un adversaire vous ait attaqué afin d'obtenir un bonus de +2 à votre esquive contre cette attaque.</p>",
+      "description": "<p>Vous pouvez voler. Pendant que vous volez, vous pouvez <strong>cocher un Stress</strong> après qu'un adversaire vous ait attaqué pour gagner un bonus de +2 à votre Esquive contre cette attaque.</p>",
       "effects": {
         "zD3xVdwkEQi2ivOn": {
-          "name": "Wings",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You to gain a +2 bonus to your Evasion against the Adversary's attack.</span></p>"
+          "name": "Ailes",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +2 à votre Esquive contre l’attaque de l’adversaire.</span></p>"
         }
       },
       "actions": {

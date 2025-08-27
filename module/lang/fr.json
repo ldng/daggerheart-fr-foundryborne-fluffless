@@ -169,7 +169,7 @@
         },
         "faith": "Foi",
         "levelUp": "Vous pouvez monter de niveau",
-        "maxEvasionBonus": "Bonus à l'Esquive max",
+        "maxEvasionBonus": "Bonus en Esquive max",
         "maxHPBonus": "Bonus aux PV max",
         "pronouns": "Pronoms",
         "story": {
@@ -610,21 +610,21 @@
         },
         "difficult": {
           "name": "Difficile",
-          "description": "-1 à tous les traits de personnage et à l'Esquive",
+          "description": "-1 à tous les traits de personnage et en Esquive",
           "effects": {
             "difficult": {
               "name": "Difficile",
-              "description": "-1 à tous les traits de personnage et à l'Esquive"
+              "description": "-1 à tous les traits de personnage et en Esquive"
             }
           }
         },
         "flexible": {
           "name": "Flexible",
-          "description": "+1 à l'Esquive",
+          "description": "+1 en Esquive",
           "effects": {
             "flexible": {
               "name": "Flexible",
-              "description": "+1 à l'Esquive"
+              "description": "+1 en Esquive"
             }
           }
         },
@@ -650,11 +650,11 @@
         },
         "heavy": {
           "name": "Lourd",
-          "description": "-1 à l'Esquive",
+          "description": "-1 en Esquive",
           "effects": {
             "heavy": {
               "name": "Lourd",
-              "description": "-1 à l'Esquive"
+              "description": "-1 en Esquive"
             }
           }
         },
@@ -670,11 +670,11 @@
         },
         "impenetrable": {
           "name": "Impénétrable",
-          "description": "Une fois par repos court, lorsque vous devriez cocher votre dernier PV, vous pouvez cocher un Stress à la place.",
+          "description": "Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress.",
           "actions": {
             "impenetrable": {
               "name": "Impénétrable",
-              "description": "Une fois par repos court, lorsque vous devriez cocher votre dernier PV, vous pouvez cocher un Stress à la place."
+              "description": "Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress."
             }
           }
         },
@@ -709,11 +709,11 @@
           }
         },
         "quiet": {
-          "name": "Silencieux",
+          "name": "Discret",
           "description": "Vous gagnez un bonus de +2 aux jets que vous faites pour vous déplacer silencieusement.",
           "actions": {
             "quiet": {
-              "name": "Silence",
+              "name": "Discret",
               "description": "Vous gagnez un bonus de +2 aux jets que vous faites pour vous déplacer silencieusement."
             }
           }
@@ -746,51 +746,51 @@
         },
         "sharp": {
           "name": "Tranchant",
-          "description": "En cas d'attaque réussie contre une cible à portée de mêlée, ajoutez un d4 au jet de dégâts.",
+          "description": "Lorsqu’une attaque réussie touche une cible à portée de mêlée, ajoutez un d4 au jet de dégâts.",
           "effects": {
             "sharp": {
               "name": "Tranchant",
-              "description": "En cas d'attaque réussie contre une cible à portée de mêlée, ajoutez un d4 au jet de dégâts."
+              "description": "Lorsqu’une attaque réussie touche une cible à portée de mêlée, ajoutez un d4 au jet de dégâts."
             }
           }
         },
         "shifting": {
-          "name": "Changeant",
+          "name": "Décalage",
           "description": "Lorsque vous êtes ciblé par une attaque, vous pouvez cocher un Emplacement d'Armure pour donner un désavantage au jet d'attaque contre vous.",
           "actions": {
             "shift": {
-              "name": "Changer",
+              "name": "Se décaler",
               "description": "Lorsque vous êtes ciblé par une attaque, vous pouvez cocher un Emplacement d'Armure pour donner un désavantage au jet d'attaque contre vous."
             }
           }
         },
         "timeslowing": {
-          "name": "Ralentissement du temps",
+          "name": "Ralentissement",
           "description": "Lorsque vous cochez un emplacement d’armure, lancez un d4 et ajoutez son résultat comme bonus à votre Esquive contre une attaque imminente.",
           "actions": {
             "slowTime": {
-              "name": "Temps ralenti",
+              "name": "Ralentir",
               "description": "Lorsque vous cochez un emplacement d’armure, lancez un d4 et ajoutez son résultat comme bonus à votre Esquive contre une attaque imminente."
             }
           }
         },
         "truthseeking": {
-          "name": "Véridique",
-          "description": "Cette armure brille lorsqu'une autre créature à portée Courte ment.",
+          "name": "Perspicacité",
+          "description": "Cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge.",
           "actions": {
             "truthseeking": {
-              "name": "Véridique",
-              "description": "Cette armure brille lorsqu'une autre créature à portée Courte ment."
+              "name": "Perspicace",
+              "description": "Cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge."
             }
           }
         },
         "veryHeavy": {
           "name": "Très lourd",
-          "description": "-2 à l'Esquive ; -1 à l'Agilité",
+          "description": "-2 en Esquive ; -1 en Agilité",
           "effects": {
             "veryHeavy": {
               "name": "Très lourd",
-              "description": "-2 à l'Esquive ; -1 à l'Agilité"
+              "description": "-2 en Esquive ; -1 en Agilité"
             }
           }
         },
@@ -1095,11 +1095,11 @@
           }
         },
         "brutal": {
-          "name": "Brutale",
+          "name": "Brutal",
           "description": "Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.",
           "actions": {
             "addDamage": {
-              "name": "Brutale",
+              "name": "Brutal",
               "description": "Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire."
             }
           }
@@ -1109,7 +1109,7 @@
           "description": "Lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress.",
           "actions": {
             "burn": {
-              "name": "Brûlure",
+              "name": "Brûler",
               "description": "Lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress."
             }
           }
@@ -1178,7 +1178,7 @@
         },
         "destructive": {
           "name": "Destructeur",
-          "description": "-1 à l'Agilité ; en cas de réussite d'une attaque, tous les adversaires à portée Très courte doivent cocher 1 Stress.",
+          "description": "-1 en Agilité ; en cas de réussite d'une attaque, tous les adversaires à portée Très courte doivent cocher 1 Stress.",
           "actions": {
             "attack": {
               "name": "Détruire",
@@ -1188,7 +1188,7 @@
           "effects": {
             "agility": {
               "name": "Destructeur",
-              "description": "-1 à l'Agilité"
+              "description": "-1 en Agilité"
             }
           }
         },
@@ -1274,11 +1274,11 @@
         },
         "heavy": {
           "name": "Lourd",
-          "description": "-1 à l'Esquive",
+          "description": "-1 en Esquive",
           "effects": {
             "heavy": {
               "name": "Lourd",
-              "description": "-1 à l'Esquive"
+              "description": "-1 en Esquive"
             }
           }
         },
@@ -1293,11 +1293,11 @@
           }
         },
         "hot": {
-          "name": "Brûlant",
+          "name": "Embrasement",
           "description": "Cette arme tranche à travers les matériaux solides.",
           "actions": {
             "hot": {
-              "name": "Brûlant",
+              "name": "S’embraser",
               "description": "Cette arme tranche à travers les matériaux solides."
             }
           }
@@ -1354,11 +1354,11 @@
         },
         "massive": {
           "name": "Massive",
-          "description": "-1 à l'Esquive ; en cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas.",
+          "description": "-1 en Esquive ; en cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas.",
           "effects": {
             "massive": {
               "name": "Massive",
-              "description": "-1 à l'Esquive ; en cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas."
+              "description": "-1 en Esquive ; en cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas."
             }
           }
         },

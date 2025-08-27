@@ -84,7 +84,7 @@
     },
     "Bloodstone": {
       "name": "Pierre de sang",
-      "description": "<p>Vous pouvez fixer cette pierre à une arme qui ne possède pas déjà une spécificité. L’arme gagne la spécificité suivante.</p><p><strong>Brutale</strong> : Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.</p>"
+      "description": "<p>Vous pouvez fixer cette pierre à une arme qui ne possède pas déjà une spécificité. L’arme gagne la spécificité suivante.</p><p><strong>Brutal</strong> : Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.</p>"
     },
     "Bolster Relic": {
       "name": "Relique de renforcement",

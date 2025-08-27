@@ -1763,13 +1763,13 @@
       "atkName": "Attaque",
       "actions": {
         "KRjyYdwb8WgPhDVt": {
-          "name": "Brûler",
+          "name": "S’embraser",
           "description": "Cette arme tranche à travers les matériaux solides."
         }
       }
     },
     "Talon Blades": {
-      "name": "Lame de serres",
+      "name": "Lames-serres",
       "description": "",
       "atkName": "Attaque"
     },
