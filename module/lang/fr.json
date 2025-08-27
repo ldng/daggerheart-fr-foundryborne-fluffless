@@ -2020,7 +2020,7 @@
       "Armor": {
         "baseScore": "Score de base",
         "baseThresholds": {
-          "base": "Seuils de base",
+          "base": "Seuils de mineur",
           "major": "Seuil majeur",
           "severe": "Seuil grave"
         }
