@@ -532,11 +532,11 @@
     },
     "Bird's-Eye View": {
       "name": "Vue d’oiseau",
-      "description": "<p>Vous pouvez voler à volonté. Une fois par repos, tant que vous êtes en vol, vous pouvez poser au MJ une question sur la scène en contrebas sans lancer de dé. La première fois qu’un personnage agit sur cette information, il bénéficie de l’avantage.</p>",
+      "description": "<p>Vous pouvez voler à volonté. Une fois par repos, tant que vous êtes en vol, vous pouvez poser au MJ une question sur la scène en contrebas sans lancer de dé. La première fois qu’un personnage effectue un jet pour agir en fonction de cette information, il a l’avantage sur ce jet.</p>",
       "actions": {
         "JRCE5826Yhh09aaI": {
-          "name": "Ask Question",
-          "description": "<p>Once per rest while you are airborne, you can ask the GM a question about the scene below you without needing to roll. The first time a character makes a roll to act on this information, they gain advantage on the roll.</p>"
+          "name": "Poser une question",
+          "description": "<p>Une fois par repos, tant que vous êtes en vol, vous pouvez poser au MJ une question sur la scène en contrebas sans lancer de dé. La première fois qu’un personnage effectue un jet pour agir en fonction de cette information, il a l’avantage sur ce jet.</p>"
         }
       }
     },
@@ -545,12 +545,12 @@
       "description": "<p><strong>Cochez un Stress</strong> pour permettre à un allié de vous lancer sur un adversaire. L’allié effectue un jet d’attaque utilisant Agilité ou Force (au choix) contre une cible à portée Courte. En cas de succès, la cible subit <strong>d12+2</strong> dégâts physiques selon la Maîtrise du lanceur. Vous pouvez <strong>dépenser un Espoir</strong> pour toucher une deuxième cible à portée Très courte de la première. La deuxième cible subit la moitié des dégâts infligés à la première cible.</p>",
       "actions": {
         "5Vxm8LyBHE1GYbsv": {
-          "name": "Cannonball",
-          "description": "<p><strong>Mark a Stress</strong> to allow an ally to throw or launch you at an adversary. To do so, the ally makes an attack roll using Agility or Strength (their choice) against a target within Close range. On a success, the adversary takes <strong>d12+2</strong> physical damage using the thrower’s Proficiency.</p>"
+          "name": "Boulet de canon",
+          "description": "<p><strong>Cochez un Stress</strong> pour permettre à un allié de vous lancer sur un adversaire. L’allié effectue un jet d’attaque utilisant Agilité ou Force (au choix) contre une cible à portée Courte. En cas de succès, la cible subit <strong>d12+2</strong> dégâts physiques selon la Maîtrise du lanceur.</p>"
         },
         "QCQzArBrajYi2D2I": {
           "name": "Dépenser un Espoir",
-          "description": "<p>You can <strong>spend a Hope</strong> to target an additional adversary within Very Close range of the first. The second target takes half the damage dealt to the first target.</p>"
+          "description": "<p>Vous pouvez <strong>dépenser un Espoir</strong> pour toucher une deuxième cible à portée Très courte de la première. La deuxième cible subit la moitié des dégâts infligés à la première cible.</p>"
         }
       }
     },
@@ -571,14 +571,14 @@
       "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer en ligne droite jusqu’à portée Longue et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+10</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p><p>@Template[type:ray|range:f]</p>",
       "effects": {
         "FXdFgEgqVl5gIWJS": {
-          "name": "Demolished",
+          "name": "Démolition",
           "description": ""
         }
       },
       "actions": {
         "5SXMT39vrZoK7GBM": {
           "name": "Attaque",
-          "description": "<p>Spend a Hope to move up to Far range in a straight line and make an attack against all targets within Melee range of the line. Targets you succeed against take d8+10 physical damage using your Proficiency and are temporarily Vulnerable.</p>"
+          "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer en ligne droite jusqu’à portée Longue et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+10</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p>"
         }
       }
     },
@@ -587,8 +587,8 @@
       "description": "<p>Lorsque vous infligez des dégâts Graves à une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à cocher un Point de Vie supplémentaire.</p>",
       "actions": {
         "Il2C9zALU6a1gGrg": {
-          "name": "Mark Stress",
-          "description": "<p>When you deal Severe damage to a target within Melee range, you can <strong>mark a Stress</strong> to force them to mark an additional Hit Point.</p>"
+          "name": "Cocher un Stress",
+          "description": "<p>Lorsque vous infligez des dégâts Graves à une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à cocher un Point de Vie supplémentaire.</p>"
         }
       }
     },
@@ -597,18 +597,18 @@
       "description": "<p>Lorsque qu’un jet d’attaque contre vous réussit, vous pouvez <strong>cocher un Stress</strong> et lancer un <strong>d4</strong>. Ajoutez le résultat à votre Esquive contre cette attaque.</p>",
       "actions": {
         "9lvrqQKTEB3NRwvM": {
-          "name": "Mark Stress",
+          "name": "Cocher un Stress",
           "description": ""
         }
       }
     },
     "Fleet": {
-      "name": "Rapide",
+      "name": "Vif",
       "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dé.</p>",
       "actions": {
         "pn5p2ocVvVPzDyAX": {
-          "name": "Move",
-          "description": "<p><strong>Spend a Hope</strong> to move up to Far range without rolling.</p>"
+          "name": "Se déplacer",
+          "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dé.</p>"
         }
       }
     },
@@ -621,13 +621,13 @@
       "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour rendre la cible temporairement <em>Vulnérable</em>.</p>",
       "effects": {
         "2kKkV9zhfvqA2vlt": {
-          "name": "Hobbling Strike",
+          "name": "Coup estropiant",
           "description": ""
         }
       },
       "actions": {
         "p8DESOMGA6dLwEMz": {
-          "name": "Mark Stress",
+          "name": "Cocher un Stress",
           "description": ""
         }
       }
@@ -637,8 +637,8 @@
       "description": "<p>Vous subissez une pénalité de −2 à vos seuils de dégâts.</p>",
       "effects": {
         "RM8wHu5GIF6zfF7V": {
-          "name": "Hollow Bones",
-          "description": "<p>You gain a −2 penalty to your damage thresholds.</p>"
+          "name": "Os creux",
+          "description": "<p>Vous subissez une pénalité de −2 à vos seuils de dégâts.</p>"
         }
       }
     },
@@ -651,14 +651,14 @@
       "description": "<p>Vous pouvez respirer et vous déplacer naturellement sous l’eau. Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez l'<em>Entraver</em> temporairement.</p>",
       "effects": {
         "6GBczj8REkDmgX2Q": {
-          "name": "Ocean Master",
+          "name": "Maître des océans",
           "description": ""
         }
       },
       "actions": {
         "ge2koBRj4snhIzDA": {
-          "name": "Restrain",
-          "description": "<p>When you succeed on an attack against a target within Melee range, you can temporarily <em>Restrain</em> them.</p>"
+          "name": "Entraver",
+          "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez l'<em>Entraver</em> temporairement.</p>"
         }
       }
     },
@@ -671,8 +671,8 @@
       "description": "<p>Vous gagnez un bonus de +3 à vos seuils de dégâts.</p>",
       "effects": {
         "hs9vWE92QQQx15ET": {
-          "name": "Physical Defense",
-          "description": "<p>You gain a +3 bonus to your damage thresholds.</p>"
+          "name": "Défense physique",
+          "description": "<p>Vous gagnez un bonus de +3 à vos seuils de dégâts.</p>"
         }
       }
     },
@@ -681,8 +681,8 @@
       "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez lancer un d10 et ajouter le résultat au jet de dégâts. De plus, avant de faire un jet d’attaque, vous pouvez <strong>cocher un Stress</strong> pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>",
       "actions": {
         "N7IoOHpqcvcJNsJQ": {
-          "name": "Gain Proficiency",
-          "description": "<p>Before you make an attack roll, you can mark a Stress to gain a +1 bonus to your Proficiency for that attack.</p>"
+          "name": "Gain de Maîtrise",
+          "description": "<p>Avant de faire un jet d’attaque, vous pouvez cocher un Stress pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>"
         }
       }
     },
@@ -691,30 +691,30 @@
       "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour l’attraper dans vos crocs, la rendant temporairement <em>Entravée</em> et <em>Vulnérable</em>.</p>",
       "effects": {
         "y3EsJuInxE7juNXT": {
-          "name": "Snapping Strike",
+          "name": "Frappe fulgurante",
           "description": ""
         }
       },
       "actions": {
         "ib94yYJ1HA0dm0VC": {
           "name": "Dépenser un Espoir",
-          "description": "<p>When you succeed on an attack against a target within Melee range, you can <strong>spend a Hope</strong> to clamp that opponent in your jaws, making them temporarily <em>Restrained</em> and <em>Vulnerable</em>.</p>"
+          "description": "<pLorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour l’attraper dans vos crocs, la rendant temporairement <em>Entravée</em> et <em>Vulnérable</em>.</p>"
         }
       }
     },
     "Takedown": {
-      "name": "Abattage",
+      "name": "Mise à terre",
       "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer à portée de Mêlée d’une cible et effectuer un jet d’attaque contre elle. En cas de succès, vous gagnez un bonus de +2 à votre Maîtrise pour cette attaque et la cible doit cocher un Stress.</p>",
       "effects": {
         "hE6ciIusvKEtUQ8U": {
-          "name": "Takedown",
+          "name": "Mise à terre",
           "description": ""
         }
       },
       "actions": {
         "DKorr1QzvtBz7d9y": {
           "name": "Attaque",
-          "description": "<p><strong>Mark a Stress</strong> to move into Melee range of a target and make an attack roll against them. On a success, you gain a +2 bonus to your Proficiency for this attack and the target must mark a Stress.</p>"
+          "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer à portée de Mêlée d’une cible et effectuer un jet d’attaque contre elle. En cas de succès, vous gagnez un bonus de +2 à votre Maîtrise pour cette attaque et la cible doit cocher un Stress.</p>"
         }
       }
     },
@@ -723,8 +723,8 @@
       "description": "<p>Vous gagnez un bonus de +2 à vos seuils de dégâts.</p>",
       "effects": {
         "ZoUJy8EOm9mVXuAw": {
-          "name": "Thick Hide",
-          "description": "<p>You gain a +2 bonus to your damage thresholds.</p>"
+          "name": "Peau épaisse",
+          "description": "<p>Vous gagnez un bonus de +2 à vos seuils de dégâts.</p>"
         }
       }
     },
@@ -733,14 +733,14 @@
       "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer en ligne droite jusqu’à portée Courte et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+1</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p><p>@Template[type:ray|range:close]</p>",
       "effects": {
         "LkekG4IngVW9rFjI": {
-          "name": "Trampled",
+          "name": "Piétiner",
           "description": ""
         }
       },
       "actions": {
         "YCOTIv9IVEKpumbJ": {
           "name": "Attaque",
-          "description": "<p><strong>Mark a Stress</strong> to move up to Close range in a straight line and make an attack against all targets within Melee range of the line. Targets you succeed against take d8+1 physical damage using your Proficiency and are temporarily <em>Vulnerable</em>.</p>"
+          "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer en ligne droite jusqu’à portée Courte et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+1</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p>"
         }
       }
     },
@@ -749,18 +749,18 @@
       "description": "<p>Vous gagnez un bonus de +2 à tous vos seuils de dégâts.</p>",
       "effects": {
         "wVoUVQJ2Ik7CiUuV": {
-          "name": "Undaunted",
-          "description": "<p>You gain a +2 bonus to all your damage thresholds.</p>"
+          "name": "Intrépide",
+          "description": "<p>Vous gagnez un bonus de +2 à tous vos seuils de dégâts.</p>"
         }
       }
     },
     "Unyielding": {
       "name": "Inébranlable",
-      "description": "<p>Lorsque vous devez cocher un emplacement d’armure, lancez un <strong>d6</strong>. Sur un résultat de 5 ou plus, réduisez la gravité d’un seuil sans cocher d’emplacement d’armure.</p>",
+      "description": "<p>Lorsque vous devez cocher un emplacement d’armure, lancez <strong>1d6</strong>. Sur un résultat de 5 ou plus, réduisez la gravité d’un seuil sans cocher d’emplacement d’armure.</p>",
       "actions": {
         "hiGZCQpdTVqE5W4B": {
-          "name": "Roll d6",
-          "description": "<p>When you would mark an Armor Slot, roll a <strong>d6</strong>. On a result of 5 or higher, reduce the severity by one threshold without marking an Armor Slot.</p>"
+          "name": "Lancer 1d6",
+          "description": "<p>Lorsque vous devez cocher un emplacement d’armure, lancez <strong>1d6</strong>. Sur un résultat de 5 ou plus, réduisez la gravité d’un seuil sans cocher d’emplacement d’armure.</p>"
         }
       }
     },
@@ -769,13 +769,13 @@
       "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, la cible devient temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>",
       "effects": {
         "TTyAKKoUCoYXSMs4": {
-          "name": "Poisoned",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">A Poisoned creature takes </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"><strong>1d10</strong></span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> direct physical damage each time they act.</span></p>"
+          "name": "Empoisonné",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Une créature empoisonnée subit </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"><strong>1d10</strong></span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> dégâts physiques directs à chaque fois qu’elle agit.</span></p>"
         }
       },
       "actions": {
         "eow90DYK6cUWOk7g": {
-          "name": "Poison",
+          "name": "Empoisonner",
           "description": ""
         }
       }
@@ -785,30 +785,30 @@
       "description": "<p>Effectuez une attaque contre un nombre illimité de cibles à portée Très courte. En cas de succès, la cible est temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>",
       "effects": {
         "1iQPj96LqUNkRaxE": {
-          "name": "Poisoned",
-          "description": "<p>A Poisoned creature takes <strong>1d10</strong> physical direct damage each time they act.</p>"
+          "name": "Empoisonné",
+          "description": "<p>Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>"
         }
       },
       "actions": {
         "igRoXxgaTT9tBQS7": {
           "name": "Attaque",
-          "description": "<p>Make an attack against any number of targets within Very Close range. On a success, a target is temporarily Poisoned. A Poisoned creature takes <strong>1d10</strong> physical direct damage each time they act.</p>"
+          "description": "<p>Effectuez une attaque contre un nombre illimité de cibles à portée Très courte. En cas de succès, la cible est temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>"
         }
       }
     },
     "Vicious Maul": {
-      "name": "Frappe vicieuse",
+      "name": "Lacération vicieuse",
       "description": "<p>Lorsque vous réussissez une attaque contre une cible, vous pouvez <strong>dépenser un Espoir</strong> pour la rendre temporairement Vulnérable et obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>",
       "effects": {
         "MIAh9XNwDXGDktCm": {
-          "name": "Mauled",
+          "name": "Lacéré",
           "description": ""
         }
       },
       "actions": {
         "Cc53vyYz5ggKdIbx": {
           "name": "Dépenser un Espoir",
-          "description": "<p>When you succeed on an attack against a target within Melee range, you can <strong>spend a Hope</strong> to clamp that opponent in your jaws, making them temporarily Restrained and Vulnerable.</p>"
+          "description": "<p>Lorsque vous réussissez une attaque contre une cible, vous pouvez <strong>dépenser un Espoir</strong> pour la rendre temporairement Vulnérable et obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>"
         }
       }
     },
@@ -817,23 +817,23 @@
       "description": "<p><strong>Cochez un Stress</strong> pour forcer un nombre illimité de cibles à portée de Mêlée à reculer jusqu’à portée Très courte.</p>",
       "actions": {
         "D9YmUP1aeiCzNxcC": {
-          "name": "Mark Stress",
-          "description": "<p><strong>Mark a Stress</strong> to force any number of targets within Melee range to move back to Very Close range.</p>"
+          "name": "Cocher un Stress",
+          "description": "<p><strong>Cochez un Stress</strong> pour forcer un nombre illimité de cibles à portée de Mêlée à reculer jusqu’à portée Très courte.</p>"
         }
       }
     },
     "Webslinger": {
-      "name": "Tisse-toile",
+      "name": "Tisseur de toiles",
       "description": "<p>Vous pouvez créer une toile solide utile pour l’aventure et le combat. La toile peut supporter une créature. Vous pouvez temporairement <em>Entraver</em> une cible à portée Courte en réussissant un jet de Finesse contre elle.</p>",
       "effects": {
         "cBJueH89gNvvDKfQ": {
-          "name": "Webslinger",
+          "name": "Tisseur de toiles",
           "description": ""
         }
       },
       "actions": {
         "vRU6xutkp3VYxZ0i": {
-          "name": "Restrain",
+          "name": "Entraver",
           "description": ""
         }
       }

@@ -1,51 +1,27 @@
 {
   "label": "Communautés",
   "mapping": {
-    "description": "system.description"
+    "description": "system.description",
+    "effects": {
+      "path": "effects",
+      "converter": "effects"
+    },
+    "actions": {
+      "path": "system.actions",
+      "converter": "actions"
+    }
   },
   "folders": {
     "Community Features": "Spécificités de Communauté"
   },
   "entries": {
-    "Know the Tide": {
-      "name": "Connaître la marée",
-      "description": "<p>vous percevez les flux et reflux de la vie. Lorsque vous faites un lancé de dé avec Peur, placez un jeton sur votre carte communautaire. Vous pouvez conserver un nombre de jetons égal à votre niveau. Avant d'effectuer un jet d'action, vous pouvez dépenser n'importe quel nombre de ces jetons pour obtenir un bonus de +1 au jet pour chaque jeton dépensé. À la fin de chaque session, retirez tous les jetons non dépensés.</p>"
-    },
-    "Nomadic Pack": {
-      "name": "Sac nomade",
-      "description": "<p>Ajoutez un sac nomade à votre inventaire. Une fois par session, vous pouvez dépenser un point d'espoir pour fouiller dans ce sac et en sortir un objet banal utile dans votre situation. Déterminez avec le MJ quel objet vous retirez du sac.</p>"
-    },
-    "Dedicated": {
-      "name": "Dévoué",
-      "description": "<p>Notez trois dictons ou valeurs que votre éducation vous a inculqués. Une fois par repos, lorsque vous décrivez comment vous incarnez l'un de ces principes à travers votre action actuelle, vous pouvez lancer un <strong>d20</strong> comme dé d'Espoir.</p>"
-    },
-    "Wanderborne": {
-      "name": "Voyageuse",
-      "description": "<p>Faire partie d’une communauté voyageuse signifie que vous avez vécu en nomade, renonçant à un foyer permanent et découvrant une grande variété de cultures.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"38ab3560-b379-4862-a54b-f68ee23ed464\">Contrairement à de nombreuses communautés définies par leur lieu d’origine, les voyageurs se définissent par leur mode de vie itinérant. En raison de leurs migrations fréquentes, ils accordent moins de valeur à l’accumulation de biens matériels, préférant acquérir des informations, des compétences et des relations. Si certains voyageurs sont unis par un idéal commun, tel qu’une religion ou un ensemble de valeurs politiques ou économiques, d’autres se rassemblent à la suite d’une tragédie partagée, comme la perte de leur foyer ou de leur terre. Quelle qu’en soit la raison, les dangers de la vie sur les routes et le choix de continuer à avancer ensemble font que les voyageurs sont réputés pour leur loyauté inébranlable.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"f8af6c80-2115-4d96-a1fc-3f425abafdd0\"><em>Les voyageurs sont souvent perçus comme impénétrables, magnanimes, enjoués, fiables, avisés et atypiques.</em></p></p>"
-    },
-    "Privilege": {
-      "name": "Privilège",
-      "description": "<p>Vous avez un avantage à vos jets lorsque vous fréquentez des nobles, négociez un prix ou tirez parti de votre réputation pour obtenir ce que vous voulez.</p>"
-    },
-    "Wildborne": {
-      "name": "Sylve",
-      "description": "<p>Faire partie d’une communauté Sylve signifie que vous avez vécu au cœur de la forêt.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"464fc297-99b7-420d-b160-66174eba215d\">Les communautés Sylves se caractérisent par leur dévouement à la préservation de leur territoire et beaucoup d'entre elles ont des liens religieux ou culturels très forts avec la faune qui les entoure. Cela se traduit par des avancées architecturales et technologiques uniques qui privilégient la durabilité plutôt que les résultats à court terme et à haut rendement. Les sociétés Sylves se caractérisent par l'intégration de leurs villages et de leurs villes dans l'environnement naturel et par le respect de la vie des plantes et des animaux. Certains construisent leurs habitations dans les branches des arbres, d'autres s'installent au sol, sous la canopée de la forêt. Il n'est pas rare que les Sylves restent reclus et cachés dans leurs maisons forestières.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"f30c9dcd-5b61-4997-b7a8-2b1684fb60b2\"><em>Les Sylves sont souvent robustes, loyaux, attentionnés, solitaires, sagaces et dynamiques.</em></p></p>"
-    },
     "Highborne": {
       "name": "Haute noblesse",
       "description": "<p>Faire partie d’une communauté de haute noblesse signifie que vous êtes habitué à une vie d'élégance, d'opulence et de prestige au sein des hautes sphères de la société.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"800c54a3-5285-410c-9307-feabfc88540e\">Traditionnellement, les membres d'une communauté de haute noblesse possèdent d'incroyables richesses matérielles. Bien que celles-ci puissent prendre diverses formes selon la communauté (or et autres minéraux, terres ou contrôle des moyens de production), ce statut s'accompagne toujours de pouvoir et d'influence. Les nobles accordent une grande importance aux titres et aux possessions, et la mobilité sociale est très faible au sein de leurs rangs. Les nobles contrôlent souvent le statut politique et économique des régions dans lesquelles ils vivent grâce à leur capacité à influencer les gens et l'économie grâce à leur fortune considérable. La santé et la sécurité des personnes moins aisées qui vivent dans ces régions dépendent souvent de la capacité de cette caste dirigeante à privilégier le bien-être de ses sujets plutôt que le profit.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"02c8011b-a6fa-4300-ace4-9c0640cf0a90\"><em>Les nobles sont souvent aimables, francs, intrigants, entreprenants, ostentatoires et inflexibles.</em></p></p>"
     },
-    "Steady": {
-      "name": "Pied sûr",
-      "description": "<p>Vous avez un avantage sur les jets pour franchir des falaises et des corniches dangereuses, vous déplacer dans des environnements difficiles et utiliser votre savoir en matière de survie.</p>"
-    },
-    "Well-Read": {
-      "name": "Cultivé",
-      "description": "<p>Vous avez un avantage sur les jets qui impliquent l’histoire, la culture ou la politique liée à personne ou un lieu éminent.</p>"
-    },
-    "Lightfoot": {
-      "name": "Pied léger",
-      "description": "<p>Vos mouvements sont naturellement silencieux. Vous avez un avantage sur les jets de bouger sans être entendu.</p>"
+    "Loreborne": {
+      "name": "Érudite",
+      "description": "<p>Faire partie d’une communauté érudite signifie que vous venez d’une société qui favorise les prouesses académiques ou politiques.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"f75f439e-df5b-4c3a-b8b4-b59c8c05ebb8\">Les communautés érudites accordent une grande importance au savoir, souvent sous la forme de préservation historique, d'avancées politiques, d'études scientifiques, de développement des compétences ou de compilation de traditions et de mythologies. La plupart des membres de ces communautés mènent leurs recherches dans des institutions construites dans des bastions de civilisation, tandis que quelques éclectiques s'épanouissent en recueillant des informations dans le monde naturel. Certains peuvent être isolationnistes, opérant dans de petites enclaves, écoles ou guildes et suivant leur propre éthique. D'autres exercent leur savoir à plus grande échelle, manœuvrant habilement sur la scène politique gouvernementale.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"b2a2e82d-a5de-43c7-b9b8-16b5bd8e5b8b\"><em>Les érudits sont souvent directs, éloquents, curieux, patients, enthousiastes et spirituels.</em></p></p>"
     },
     "Orderborne": {
       "name": "Gardienne de l'ordre",
@@ -55,22 +31,6 @@
       "name": "Montagnarde",
       "description": "<p>Faire partie d'une communauté montagnarde signifie que vous avez élu domicile sur les pics rocheux et les falaises abruptes des montagnes.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"55b3205f-c5c5-4e9d-a207-d0fbb550cd8f\">Ceux qui ont vécu dans les montagnes se considèrent souvent comme plus résistants que la plupart des gens, car ils ont prospéré dans l'un des terrains les plus dangereux de nombreux continents. Ces groupes sont doués pour s'adapter et ont développé des technologies et des équipements uniques. pour transporter des personnes et des marchandises sur des terrains difficiles. Ainsi, les Montagnards grandissent en escaladant et en grimpant, ce qui les rend robustes et déterminés. Les localités des Montagnards se présentent sous différentes formes : certaines villes sont creusées à flanc de falaise, d'autres construisent des châteaux en pierre, et d'autres encore vivent dans de petites maisons perchées sur des pics balayés par le vent. Les forces extérieures ont souvent du mal à attaquer les groupes de Montagnards, car les petites milices et les grandes forces militaires des montagnes savent tirer parti de leur position sur les hauteurs.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"4c5ba38a-812d-4231-930c-23c9fc5a24cf\"><em>Les Montagnards sont souvent audacieux, robustes, indomptables, loyaux, réservés et têtus.</em></p></p>"
     },
-    "Loreborne": {
-      "name": "Érudite",
-      "description": "<p>Faire partie d’une communauté érudite signifie que vous venez d’une société qui favorise les prouesses académiques ou politiques.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"f75f439e-df5b-4c3a-b8b4-b59c8c05ebb8\">Les communautés érudites accordent une grande importance au savoir, souvent sous la forme de préservation historique, d'avancées politiques, d'études scientifiques, de développement des compétences ou de compilation de traditions et de mythologies. La plupart des membres de ces communautés mènent leurs recherches dans des institutions construites dans des bastions de civilisation, tandis que quelques éclectiques s'épanouissent en recueillant des informations dans le monde naturel. Certains peuvent être isolationnistes, opérant dans de petites enclaves, écoles ou guildes et suivant leur propre éthique. D'autres exercent leur savoir à plus grande échelle, manœuvrant habilement sur la scène politique gouvernementale.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"b2a2e82d-a5de-43c7-b9b8-16b5bd8e5b8b\"><em>Les érudits sont souvent directs, éloquents, curieux, patients, enthousiastes et spirituels.</em></p></p>"
-    },
-    "Scoundrel": {
-      "name": "Scélérat",
-      "description": "<p>Vous bénéficiez d'un avantage lors de vos jets pour négocier avec des criminels, détecter des mensonges ou trouver un endroit sûr où vous cacher.</p>"
-    },
-    "Low-Light Living": {
-      "name": "Vie dans la pénombre",
-      "description": "<p>Lorsque vous vous trouvez dans une zone où la lumière est faible ou l’ombre épaisse, vous avez un avantage sur les jets pour vous cacher, enquêter ou percevoir des détails dans cette zone.</p>"
-    },
-    "Underborne": {
-      "name": "Souterraine",
-      "description": "<pFaire partie d’une communauté souterraine signifie que vous êtes issue d'une société vivant sous terre.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"46564ab7-2a3a-4033-a8a9-086d13dc5daf\">De nombreux natifs des souterrains vivent juste sous les villes et les villages d'autres communautés, tandis que certains vivent beaucoup plus profondément. Ces communautés vont de petits groupes familiaux vivant dans des terriers à d'immenses métropoles construites dans des cavernes rocheuses. Dans de nombreux endroits, les natifs des souterrains sont reconnus pour leur incroyable audace et leur habileté, qui leur permettent de réaliser de grands exploits architecturaux et techniques. Les natifs des souterrains sont régulièrement engagés pour leur bravoure, car même les moins téméraires d'entre eux ont probablement déjà rencontré de redoutables créatures souterraines, et apprendre à se débarrasser de ces créatures est une pratique courante dans ces sociétés. En raison des dangers de leur environnement, de nombreuses communautés natifs des souterrains ont développé des langages non verbaux uniques qui s'avèrent tout aussi utiles à la surface.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"49451b43-92e9-4a21-af72-316189cce38b\"><em>Les natifs des souterrains sont souvent posées, insaisissables, indomptables, innovantes, débrouillardes et sans prétention.</em></p></p>"
-    },
     "Seaborne": {
       "name": "Maritime",
       "description": "<p>Faire partie d'une communauté maritime signifie que vous vivez sur ou près d'une grande étendue d'eau.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"f74526d3-8864-4794-a556-b1922778a20b\">Les communautés maritimes sont construites, tant physiquement que culturellement, autour des mers et des océans qu'elles considèrent comme leur foyer. Certaines de ces communautés vivent le long du littoral et construisent des ports pour les habitants et les voyageurs. Ces ports servent de centres commerciaux, d'attractions touristiques ou simplement d'endroits sûrs où se reposer après des semaines de voyage. D'autres communautés maritimes vivent sur l'eau, dans de petits bateaux ou de grands navires, et considèrent que leur « foyer » est le navire et son équipage, plutôt qu'une terre ferme. Quelle que soit leur emplacement exact, les communautés maritimes sont étroitement liées aux marées océaniques et aux créatures qui les peuplent. Les marins apprennent à pêcher dès leur plus jeune âge et s'entraînent dès leur naissance à retenir leur souffle et à nager même dans les eaux les plus tumultueuses. Les membres de ces communautés sont très recherchés pour leurs compétences en navigation, et beaucoup deviennent capitaines de navires, que ce soit au sein de leur propre communauté, au service d'une autre ou même à la tête d'une puissante opération navale.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"024de014-6fce-43b9-b88b-3489275c5ab3\"><em>Les marins sont souvent francs, coopératifs, exubérants, féroces, résolus et aguerris.</em></p></p>"
@@ -78,6 +38,102 @@
     "Slyborne": {
       "name": "Sournoise",
       "description": "<p>Faire partie d’une communauté sournoise signifie que vous venez d’un groupe opérant en dehors des lois, regroupant toutes sortes de criminels, d’escrocs et d’arnaqueurs.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"f26534eb-503b-43ea-a768-8af00d09824e\">Les membres de ces communautés sont unis par des objectifs peu honorables et par l’ingéniosité dont ils font preuve pour les atteindre. Beaucoup possèdent une vaste gamme de compétences peu scrupuleuses : falsification, vol, contrebande, intimidation ou violence. Les sournois peuvent appartenir à toutes les couches sociales, qu’il s’agisse de riches influents ayant amassé fortune et pouvoir ou de miséreux sans un sou. Pour un regard extérieur, les sournois peuvent sembler n’être que des vauriens sans loyauté, mais leurs communautés possèdent certains des codes d’honneur les plus stricts et leur violation peut conduire à une fin terrifiante pour le contrevenant.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"9d607cb9-95df-4956-9794-d1e637683705\"><em>Les sournois sont souvent calculateurs, intelligents, redoutables, perspicaces, rusés et tenaces.</em></p></p>"
+    },
+    "Underborne": {
+      "name": "Souterraine",
+      "description": "<pFaire partie d’une communauté souterraine signifie que vous êtes issue d'une société vivant sous terre.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"46564ab7-2a3a-4033-a8a9-086d13dc5daf\">De nombreux natifs des souterrains vivent juste sous les villes et les villages d'autres communautés, tandis que certains vivent beaucoup plus profondément. Ces communautés vont de petits groupes familiaux vivant dans des terriers à d'immenses métropoles construites dans des cavernes rocheuses. Dans de nombreux endroits, les natifs des souterrains sont reconnus pour leur incroyable audace et leur habileté, qui leur permettent de réaliser de grands exploits architecturaux et techniques. Les natifs des souterrains sont régulièrement engagés pour leur bravoure, car même les moins téméraires d'entre eux ont probablement déjà rencontré de redoutables créatures souterraines, et apprendre à se débarrasser de ces créatures est une pratique courante dans ces sociétés. En raison des dangers de leur environnement, de nombreuses communautés natifs des souterrains ont développé des langages non verbaux uniques qui s'avèrent tout aussi utiles à la surface.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"49451b43-92e9-4a21-af72-316189cce38b\"><em>Les natifs des souterrains sont souvent posées, insaisissables, indomptables, innovantes, débrouillardes et sans prétention.</em></p></p>"
+    },
+    "Wanderborne": {
+      "name": "Voyageuse",
+      "description": "<p>Faire partie d’une communauté voyageuse signifie que vous avez vécu en nomade, renonçant à un foyer permanent et découvrant une grande variété de cultures.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"38ab3560-b379-4862-a54b-f68ee23ed464\">Contrairement à de nombreuses communautés définies par leur lieu d’origine, les voyageurs se définissent par leur mode de vie itinérant. En raison de leurs migrations fréquentes, ils accordent moins de valeur à l’accumulation de biens matériels, préférant acquérir des informations, des compétences et des relations. Si certains voyageurs sont unis par un idéal commun, tel qu’une religion ou un ensemble de valeurs politiques ou économiques, d’autres se rassemblent à la suite d’une tragédie partagée, comme la perte de leur foyer ou de leur terre. Quelle qu’en soit la raison, les dangers de la vie sur les routes et le choix de continuer à avancer ensemble font que les voyageurs sont réputés pour leur loyauté inébranlable.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"f8af6c80-2115-4d96-a1fc-3f425abafdd0\"><em>Les voyageurs sont souvent perçus comme impénétrables, magnanimes, enjoués, fiables, avisés et atypiques.</em></p></p>"
+    },
+    "Wildborne": {
+      "name": "Sylve",
+      "description": "<p>Faire partie d’une communauté Sylve signifie que vous avez vécu au cœur de la forêt.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"464fc297-99b7-420d-b160-66174eba215d\">Les communautés Sylves se caractérisent par leur dévouement à la préservation de leur territoire et beaucoup d'entre elles ont des liens religieux ou culturels très forts avec la faune qui les entoure. Cela se traduit par des avancées architecturales et technologiques uniques qui privilégient la durabilité plutôt que les résultats à court terme et à haut rendement. Les sociétés Sylves se caractérisent par l'intégration de leurs villages et de leurs villes dans l'environnement naturel et par le respect de la vie des plantes et des animaux. Certains construisent leurs habitations dans les branches des arbres, d'autres s'installent au sol, sous la canopée de la forêt. Il n'est pas rare que les Sylves restent reclus et cachés dans leurs maisons forestières.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"f30c9dcd-5b61-4997-b7a8-2b1684fb60b2\"><em>Les Sylves sont souvent robustes, loyaux, attentionnés, solitaires, sagaces et dynamiques.</em></p></p>"
+    },
+    "Dedicated": {
+      "name": "Dévoué",
+      "description": "<p>Notez trois dictons ou valeurs que votre éducation vous a inculqués. Une fois par repos, lorsque vous décrivez comment vous incarnez l'un de ces principes à travers votre action actuelle, vous pouvez lancer un <strong>d20</strong> comme dé d'Espoir.</p>",
+      "actions": {
+        "ZBVqSlsDUKf8uGrI": {
+          "name": "Use",
+          "description": "<p>Record three sayings or values your upbringing instilled in you. Once per rest, when you describe how you’re embodying one of these principles through your current action, you can roll a d20 as your Hope Die</p>"
+        }
+      }
+    },
+    "Know the Tide": {
+      "name": "Connaître la marée",
+      "description": "<p>vous percevez les flux et reflux de la vie. Lorsque vous faites un lancé de dé avec Peur, placez un jeton sur votre carte communautaire. Vous pouvez conserver un nombre de jetons égal à votre niveau. Avant d'effectuer un jet d'action, vous pouvez dépenser n'importe quel nombre de ces jetons pour obtenir un bonus de +1 au jet pour chaque jeton dépensé. À la fin de chaque session, retirez tous les jetons non dépensés.</p>"
+    },
+    "Lightfoot": {
+      "name": "Pied léger",
+      "description": "<p>Vos mouvements sont naturellement silencieux. Vous avez un avantage sur les jets de bouger sans être entendu.</p>",
+      "effects": {
+        "4my9X5XC3uwDSx7B": {
+          "name": "Lightfoot",
+          "description": ""
+        }
+      }
+    },
+    "Low-Light Living": {
+      "name": "Vie dans la pénombre",
+      "description": "<p>Lorsque vous vous trouvez dans une zone où la lumière est faible ou l’ombre épaisse, vous avez un avantage sur les jets pour vous cacher, enquêter ou percevoir des détails dans cette zone.</p>",
+      "effects": {
+        "pCp32u7UwqxCI4WW": {
+          "name": "Low-Light Living",
+          "description": ""
+        }
+      }
+    },
+    "Nomadic Pack": {
+      "name": "Sac nomade",
+      "description": "<p>Ajoutez un sac nomade à votre inventaire. Une fois par session, vous pouvez dépenser un point d'espoir pour fouiller dans ce sac et en sortir un objet banal utile dans votre situation. Déterminez avec le MJ quel objet vous retirez du sac.</p>",
+      "actions": {
+        "Jd9uVincqkIMAXgU": {
+          "name": "Pull Item",
+          "description": ""
+        }
+      }
+    },
+    "Privilege": {
+      "name": "Privilège",
+      "description": "<p>Vous avez un avantage à vos jets lorsque vous fréquentez des nobles, négociez un prix ou tirez parti de votre réputation pour obtenir ce que vous voulez.</p>",
+      "effects": {
+        "xgtjykfgvg142urA": {
+          "name": "Privilege",
+          "description": ""
+        }
+      }
+    },
+    "Scoundrel": {
+      "name": "Scélérat",
+      "description": "<p>Vous bénéficiez d'un avantage lors de vos jets pour négocier avec des criminels, détecter des mensonges ou trouver un endroit sûr où vous cacher.</p>",
+      "effects": {
+        "snkYmZ22Q8HHLY9M": {
+          "name": "Scoundrel",
+          "description": ""
+        }
+      }
+    },
+    "Steady": {
+      "name": "Pied sûr",
+      "description": "<p>Vous avez un avantage sur les jets pour franchir des falaises et des corniches dangereuses, vous déplacer dans des environnements difficiles et utiliser votre savoir en matière de survie.</p>",
+      "effects": {
+        "QDf9LD8Mhd0Cw0CB": {
+          "name": "Steady",
+          "description": ""
+        }
+      }
+    },
+    "Well-Read": {
+      "name": "Cultivé",
+      "description": "<p>Vous avez un avantage sur les jets qui impliquent l’histoire, la culture ou la politique liée à personne ou un lieu éminent.</p>",
+      "effects": {
+        "RwhxYOAAKKlYZiz0": {
+          "name": "Well-Read",
+          "description": ""
+        }
+      }
     }
   }
 }
