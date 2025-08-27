@@ -1,3 +1,4 @@
+import { checkbox } from "@inquirer/prompts";
 import { mkdir } from "node:fs/promises";
 import { write } from "bun";
 
@@ -203,13 +204,32 @@ const keysToTranslate = {
 /* -------------------------------------------- */
 
 /**
- * Get and parse all URLS to create matching babele files.
+ * Get and parse all selected packs to create a matching babele files.
  * These files are meant to be translated.
  */
 export const generateFiles = async () => {
+  // Clear terminal
+  console.clear();
+
+  // Wait to confirm the packs selection
+  const packs = await checkbox({
+    message: "Sélectionnez les packs à traiter",
+    choices: Object.entries(remotePacks).reduce((acc, [key, value]) => {
+      acc.push({ name: value.label, value: key, checked: true });
+      return acc;
+    }, []),
+    pageSize: 20,
+    required: true,
+  });
+
+  // Filter only selected packs
+  const selectedPacks = Object.fromEntries(
+    Object.entries(remotePacks).filter(([key]) => packs.includes(key)),
+  );
+
   try {
     console.log("🧠 Fetching compendium folders from Github, this can take a minute or two...");
-    for (const [name, config] of Object.entries(remotePacks)) {
+    for (const [name, config] of Object.entries(selectedPacks)) {
       // Fetch the the pack
       const filesResponse = await fetch(config.url, {
         cache: "no-store",
@@ -279,13 +299,14 @@ const extractTranslations = (source, mapping) => {
 
   for (const [key, path] of Object.entries(mapping)) {
     if (typeof path === "string") {
-      // Simple key: "description" -> "system.description"
+      // Simple key
       const value = getNestedValue(source, path);
+      // Filtering out keys with a value matching a system translation key
       if (value !== undefined && !isTranslationKey(value)) {
         result[key] = value;
       }
     } else if (typeof path === "object") {
-      // Parse key to get output key and source path
+      // Parse the key to get the output key and the source path
       const [outputKey, sourcePath] = key.includes(":") ? key.split(":") : [key, key];
       const sourceData = getNestedValue(source, sourcePath);
 
@@ -293,7 +314,7 @@ const extractTranslations = (source, mapping) => {
         const extracted = {};
 
         if (Array.isArray(sourceData)) {
-          // For arrays (effects, items)
+          // Arrays
           sourceData.forEach((item) => {
             const itemResult = extractTranslations(item, path);
             if (Object.keys(itemResult).length) {
@@ -301,7 +322,7 @@ const extractTranslations = (source, mapping) => {
             }
           });
         } else {
-          // For objects (actions, experiences, advantageOn, etc.)
+          // Objects
           Object.entries(sourceData).forEach(([itemKey, item]) => {
             const itemResult = extractTranslations(item, path);
             if (Object.keys(itemResult).length) {
@@ -310,6 +331,7 @@ const extractTranslations = (source, mapping) => {
           });
         }
 
+        // Only store not empty objects (keys maybe absent because their values are translation keys)
         if (Object.keys(extracted).length) {
           result[outputKey] = extracted;
         }
