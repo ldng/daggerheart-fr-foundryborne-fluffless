@@ -9,7 +9,7 @@ import { write } from "bun";
 /* -------------------------------------------- */
 
 /**
- * Path to generated compendium.
+ * Path to the generated compendium.
  * @type {string}
  */
 const compendiumPath = "scripts/compendium";
@@ -172,6 +172,10 @@ const remotePacks = {
       actions: converters.actions,
     },
   },
+  journals: {
+    url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/journals",
+    label: "Journals",
+  },
 };
 
 /* -------------------------------------------- */
@@ -199,6 +203,7 @@ const keysToTranslate = {
   "experiences:system.experiences": { name: "name", description: "description" },
   "advantageOn:system.advantageOn": { value: "value" },
   "potentialAdversaries:system.potentialAdversaries": { label: "label" },
+  "pages:pages": { name: "name", text: "text.content" },
 };
 
 /* -------------------------------------------- */
@@ -240,7 +245,7 @@ export const generateFiles = async () => {
       // Prepare the result object
       const result = {
         label: config.label,
-        mapping: config.mapping,
+        ...(config.mapping && { mapping: config.mapping }),
         folders: {},
         entries: {},
       };
