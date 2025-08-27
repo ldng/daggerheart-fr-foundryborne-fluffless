@@ -26,172 +26,172 @@
   "entries": {
     "Agile Scout": {
       "name": "Éclaireur agile",
-      "examples": "Fox, Mouse, Weasel, etc.",
+      "examples": "Renard, Souris, Belette, etc.",
       "effects": {
         "ehfx2SUKMiM6f5Pd": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "mtep5GS5Ruj6ZXk1": {
-          "value": "Deceive"
+          "value": "Déception"
         },
         "HtQHzK88eiFGP1sW": {
-          "value": "Locate"
+          "value": "Localisation"
         },
         "pq2OXeTmvgRVWTnM": {
-          "value": "Sneak"
+          "value": "Discrétion"
         }
       }
     },
     "Aquatic Predator": {
       "name": "Prédateur aquatique",
-      "examples": "Dolphin, Orca, Shark, etc.",
+      "examples": "Dauphin, Orque, Requin, etc.",
       "effects": {
         "7OTbmhQNtKhRAl59": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "1AcQrnvX9BKAWb0Y": {
-          "value": "Attack"
+          "value": "Attaque"
         },
         "BY5ht3SqyKw0dBr1": {
-          "value": "Swim"
+          "value": "Natation"
         },
         "4OW2JewIhcKpwzVE": {
-          "value": "Track"
+          "value": "Pistage"
         }
       }
     },
     "Aquatic Scout": {
       "name": "Éclaireur aquatique",
-      "examples": "Eel, Fish, Octopus, etc.",
+      "examples": "Anguille, Poisson, Poulpe, etc.",
       "effects": {
         "TsXyfEOCk0ma5tp9": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "OG0TnlIP9lKye1e9": {
-          "value": "Navigate"
+          "value": "Navigation"
         },
         "q3yvEjEGqK6o4AYw": {
-          "value": "Sneak"
+          "value": "Discrétion"
         },
         "RWK8rni8s7nYVP7I": {
-          "value": "Swim"
+          "value": "Natation"
         }
       }
     },
     "Armored Sentry": {
       "name": "Sentinelle blindée",
-      "examples": "Armadillo, Pangolin, Turtle, etc.",
+      "examples": "Tatou, Pangolin, Tortue, etc.",
       "effects": {
         "hd0uVl6ZZeyPJn9O": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "mX0DbTDuWAIpAGYq": {
-          "value": "Armadillo"
+          "value": "Tatou"
         },
         "0VGGQOhVOoNpZfdJ": {
           "value": "Pangolin"
         },
         "6v6bkfKevJrn3YHf": {
-          "value": "Turtle"
+          "value": "Tortue"
         }
       }
     },
     "Epic Aquatic Beast": {
       "name": "Bête aquatique épique",
-      "examples": "Giant Squid, Whale, etc.",
+      "examples": "Calmar géant, Baleine, etc.",
       "effects": {
         "zYUexUr2e3k4kzhw": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "DzjyAaegBTZSxhT4": {
-          "value": "Locate"
+          "value": "Localisation"
         },
         "rRDzTGkLNCbStmih": {
-          "value": "Protect"
+          "value": "Protecteur"
         },
         "0k26pAQLTjfEfviV": {
-          "value": "Scare"
+          "value": "Effrayant"
         },
         "zkEFnEqpAf4lqy5W": {
-          "value": "Track"
+          "value": "Pistage"
         }
       }
     },
     "Great Predator": {
       "name": "Grand prédateur",
-      "examples": "Dire Wolf, Velociraptor, Sabertooth Tiger, etc.",
+      "examples": "Loup redoutable, Vélociraptor, Tigre à dents de sabre, etc.",
       "effects": {
         "TFzvHClwIAQUFxyP": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "WvQYbcASMk0IwESy": {
-          "value": "Attack"
+          "value": "Attaque"
         },
         "Hzr7zL547nyrZyZK": {
-          "value": "Sneak"
+          "value": "Discrétion"
         },
         "3wDuhdlzs3gOJ9l9": {
-          "value": "Sprint"
+          "value": "Course"
         }
       }
     },
     "Great Winged Beast": {
       "name": "Grande bête ailée",
-      "examples": "Giant Eagle, Falcon, etc.",
+      "examples": "Aigle géant, Faucon, etc.",
       "effects": {
         "qGSm1QpICpxRZxLn": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "9J8GmsoqjBiXJLKE": {
-          "value": "Deceive"
+          "value": "Déception"
         },
         "MkD8mmiirYPqs0oA": {
-          "value": "Distract"
+          "value": "Distraire"
         },
         "qzud50ZkqNJgYhRH": {
-          "value": "Locate"
+          "value": "Localisation"
         }
       }
     },
     "Household Friend": {
       "name": "Ami domestique",
-      "examples": "Cat, Dog, Rabbit, etc.",
+      "examples": "Chat, Chien, Lapin, etc.",
       "effects": {
         "CzMAMg2q5gL15JrZ": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "CXfEZDZ96ajdn5aU": {
-          "value": "Climb"
+          "value": "Escalade"
         },
         "IojJaTrMIkT4xFSN": {
-          "value": "Locate"
+          "value": "Localisation"
         },
         "IwwGzrAig49bAy8y": {
-          "value": "Protect"
+          "value": "Protecteur"
         }
       }
     },
@@ -200,8 +200,8 @@
       "examples": "",
       "effects": {
         "cL4kH57pf2nGIxaK": {
-          "name": "Beastform Transformation",
-          "description": "<p>Pick a Tier 1 Beastform option and become a larger, more powerful version of that creature. While you’re in this form, you retain all traits and features from the original form and gain the following bonuses:</p><ul><li>A +6 bonus to the damage rolls</li><li>A +1 bonus to the trait used by this form</li><li>A +2 bonus to evasion</li></ul>"
+          "name": "Transformation en Forme bestiale",
+          "description": "<p>Choisissez une option de Forme bestiale de Rang 1 et devenez une version plus grande et plus puissante de cette créature. Tant que vous êtes dans cette forme, vous conservez tous les traits et spécificités de la forme d’origine et gagnez les bonus suivants :</p><ul><li>Un bonus de +6 à vos jets de dégâts</li><li>Un bonus de +1 au trait utilisé par cette forme</li><li>Un bonus de +2 à l’Esquive</li></ul>"
         }
       }
     },
@@ -210,98 +210,98 @@
       "examples": "",
       "effects": {
         "RbZKFWATkfLZm67j": {
-          "name": "Beastform Transformation",
-          "description": "<p>To transform into this creature, <strong>mark an additional Stress</strong>. Choose any two Beastform options from Tiers 1–2. Choose a total of four advantages and two features from those options.</p>"
+          "name": "Transformation en Forme bestiale",
+          "description": "<p>Pour vous transformer en cette créature, <strong>cochez un Stress supplémentaire</strong>. Choisissez deux options de Forme bestiale parmi les Rangs 1 à 2. Choisissez au total quatre avantages et deux spécificités parmi ces options.</p>"
         }
       }
     },
     "Massive Behemoth": {
       "name": "Colosse massif",
-      "examples": "Elephant, Mammoth, Rhinoceros, etc.",
+      "examples": "Éléphant, Mammouth, Rhinocéros, etc.",
       "effects": {
         "RR6ySJU5zaC7ws6A": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "4dxvlv6F3kjurgJg": {
-          "value": "Locate"
+          "value": "Localisation"
         },
         "WiskYFviMDpdKcR6": {
-          "value": "Protect"
+          "value": "Protecteur"
         },
         "AoFiYKVbPxGalK8Y": {
-          "value": "Scare"
+          "value": "Effrayant"
         },
         "TMzWo667tWr355c9": {
-          "value": "Sprint"
+          "value": "Course"
         }
       }
     },
     "Mighty Lizard": {
       "name": "Lézard puissant",
-      "examples": "Alligator, Crocodile, Gila Monster, etc.",
+      "examples": "Alligator, Crocodile, Monstre de Gila, etc.",
       "effects": {
         "d13EzuP8Co04Jk8K": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "f5tUBKOfwDQKPrYP": {
-          "value": "Attack"
+          "value": "Attaque"
         },
         "XS1zEu9IJ6ec0mZ0": {
-          "value": "Sneak"
+          "value": "Discrétion"
         },
         "K0hUzxErOc7t0myx": {
-          "value": "Track"
+          "value": "Pistage"
         }
       }
     },
     "Mighty Strider": {
-      "name": "Grande foulée",
-      "examples": "Camel, Horse, Zebra, etc.",
+      "name": "Foulée puissante",
+      "examples": "Chameau, Cheval, Zèbre, etc.",
       "effects": {
         "IWg2cWUdvucUOLAL": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "Az0LCAgV6NQMddlz": {
-          "value": "Leap"
+          "value": "Saut"
         },
         "6Povd6wfN4USSgbL": {
-          "value": "Navigate"
+          "value": "Navigation"
         },
         "wnHlu70U2vvDKNIo": {
-          "value": "Sprint"
+          "value": "Course"
         }
       }
     },
     "Mythic Aerial Hunter": {
       "name": "Chasseur aérien mythique",
-      "examples": "Dragon, Pterodactyl, Roc, Wyvern, etc.",
+      "examples": "Dragon, Ptéranodon, Roc, Vouivre, etc.",
       "effects": {
         "hnKnaOaswWJdaYmf": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "wqIBmWSIbwwJdB07": {
-          "value": "Attack"
+          "value": "Attaque"
         },
         "wUjIM4ohI1309Qmy": {
-          "value": "Deceive"
+          "value": "Déception"
         },
         "7YTz0VSytRCmpn3Y": {
-          "value": "Locate"
+          "value": "Localisation"
         },
         "YyyzVE5FOevDKvAP": {
-          "value": "Navigate"
+          "value": "Navigation"
         }
       }
     },
@@ -310,8 +310,8 @@
       "examples": "",
       "effects": {
         "vhwbPQ2YT64qD1t1": {
-          "name": "Beastform Transformation",
-          "description": "<p>Pick a Tier 1 or Tier 2 Beastform option and become a larger, more powerful version of that creature. While you’re in this form, you retain all traits and features from the original form and gain the the following bonuses:</p><ul><li>A +9 bonus to damage rolls</li><li>A +2 bonus to the trait used by this form</li><li>A +3 bonus to Evasion</li><li>Your damage die increases by one size (d6 becomes d8, d8 becomes d10 etc.)</li></ul>"
+          "name": "Transformation en Forme bestiale",
+          "description": "<p>Choisissez une option de Forme bestiale de Rang 1 ou 2 et devenez une version plus grande et plus puissante de cette créature. Tant que vous êtes dans cette forme, vous conservez tous les traits et spécificités de la forme d’origine et gagnez les bonus suivants :</p><ul><li>Un bonus de +9 à vos jets de dégâts</li><li>Un bonus de +2 au trait utilisé par cette forme</li><li>Un bonus de +3 à l’Esquive</li><li>Votre dé de dégâts augmente d’une taille (d6 devient d8, d8 devient d10, etc.)</li></ul>"
         }
       }
     },
@@ -320,179 +320,179 @@
       "examples": "",
       "effects": {
         "HutJQ9HGtr1Eoibp": {
-          "name": "Beastform Transformation",
-          "description": "<p>To transform into this creature, <strong>mark 2 additional Stress</strong>. Choose any three Beastform options from Tiers 1–3. Choose a total of five advantages and three features from those options.</p>"
+          "name": "Transformation en Forme bestiale",
+          "description": "<p>Pour vous transformer en cette créature, <strong>cochez 2 Stress supplémentaires</strong>. Choisissez trois options de Forme bestiale parmi les Rangs 1 à 3. Choisissez au total cinq avantages et trois spécificités parmi ces options.</p>"
         }
       }
     },
     "Nimble Grazer": {
       "name": "Brouteur agile",
-      "examples": "Deer, Gazelle, Goat, etc.",
+      "examples": "Cerf, Gazelle, Chèvre, etc.",
       "effects": {
         "lIbJFb5XQ98Eaauu": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "pZh7UYwWgdddKX77": {
-          "value": "Leap"
+          "value": "Saut"
         },
         "MVO36LtrjuSU4cAv": {
-          "value": "Sneak"
+          "value": "Discrétion"
         },
         "P9W2JIx0FJgQf6b6": {
-          "value": "Sprint"
+          "value": "Course"
         }
       }
     },
     "Pack Predator": {
-      "name": "Prédateur de la meute",
-      "examples": "Coyote, Hyena, Wolf, etc.",
+      "name": "Prédateur en meute",
+      "examples": "Coyote, Hyène, Loup, etc.",
       "effects": {
         "amuFS9LlEnzZnaIN": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "WwCjWpa7n6KcP3kY": {
-          "value": "Attack"
+          "value": "Attaque"
         },
         "oNzBOc2bkcb7CrQk": {
-          "value": "Sprint"
+          "value": "Course"
         },
         "wtz5CPetdNzXTyBA": {
-          "value": "Track"
+          "value": "Pistage"
         }
       }
     },
     "Pouncing Predator": {
       "name": "Prédateur bondissant",
-      "examples": "Cheetah, Lion, Panther, etc.",
+      "examples": "Guépard, Lion, Panthère, etc.",
       "effects": {
         "GSmW6nJ3kyIoEK2H": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "q5bjThxdJ1JAuX2r": {
-          "value": "Attack"
+          "value": "Attaque"
         },
         "paOxE0DUkqKYVbss": {
-          "value": "Climb"
+          "value": "Escalade"
         },
         "nDnJf1tiImA6ryyy": {
-          "value": "Sneak"
+          "value": "Discrétion"
         }
       }
     },
     "Powerful Beast": {
       "name": "Bête puissante",
-      "examples": "Bear, Bull, Moose, etc.",
+      "examples": "Ours, Taureau, Élan, etc.",
       "effects": {
         "AZGTvqzFVHa4wS1a": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "LhmE20iV5HBExx0A": {
-          "value": "Navigate"
+          "value": "Navigation"
         },
         "EP4KQJfmXWGomsVC": {
-          "value": "Protect"
+          "value": "Protecteur"
         },
         "lMMv1eTry3N6rZCx": {
-          "value": "Scare"
+          "value": "Effrayant"
         }
       }
     },
     "Stalking Arachnid": {
       "name": "Arachnide traqueur",
-      "examples": "Tarantula, Wolf Spider, etc.",
+      "examples": "Tarentule, Araignée-loup, etc.",
       "effects": {
         "YkZX2yc2X0QDFPBG": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "udIR54Etg9sx2XbM": {
-          "value": "Attack"
+          "value": "Attaque"
         },
         "6On5GDzLxq6bao36": {
-          "value": "Climb"
+          "value": "Escalade"
         },
         "IZjCaeEmcRBzGeDn": {
-          "value": "Sneak"
+          "value": "Discrétion"
         }
       }
     },
     "Striking Serpent": {
-      "name": "Serpent foudroyant",
-      "examples": "Cobra, Rattlesnake, Viper, etc.",
+      "name": "Serpent frappeur",
+      "examples": "Cobra, Serpent à sonnette, Vipère, etc.",
       "effects": {
         "qGhLojWa5430zRd1": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "5bQks8eptInw0g9i": {
-          "value": "Climb"
+          "value": "Escalade"
         },
         "j0mztP3MfVkA8KVL": {
-          "value": "Deceive"
+          "value": "Déception"
         },
         "yuIbmhAqfJmtzE6x": {
-          "value": "Sprint"
+          "value": "Course"
         }
       }
     },
     "Terrible Lizard": {
-      "name": "Lézard terrifiant",
-      "examples": "Brachiosaurus, Tyrannosaurus, etc.",
+      "name": "Dinomorphe",
+      "examples": "Brachiosaure, Tyrannosaure, etc.",
       "effects": {
         "qPtjZIkRVm68TGHN": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "onvcDZ0vtg88AjUn": {
-          "value": "Attack"
+          "value": "Attaque"
         },
         "poo5ToKvpeI1Kvr3": {
-          "value": "Deceive"
+          "value": "Déception"
         },
         "oPA8ogGHNDvxrJps": {
-          "value": "Scare"
+          "value": "Effrayant"
         },
         "BIdGziN8wJX0iaHQ": {
-          "value": "Track"
+          "value": "Pistage"
         }
       }
     },
     "Winged Beast": {
       "name": "Bête ailée",
-      "examples": "Hawk, Owl, Raven, etc.",
+      "examples": "Faucon, Hibou, Corbeau, etc.",
       "effects": {
         "Ln3atrxiqtPA0Wi6": {
-          "name": "Beastform Transformation",
+          "name": "Transformation en Forme bestiale",
           "description": ""
         }
       },
       "advantageOn": {
         "DgZ77yPVJqNq7rxY": {
-          "value": "Deceive"
+          "value": "Déception"
         },
         "HCH9ogsxcP0r3fU2": {
-          "value": "Locate"
+          "value": "Localisation"
         },
         "WST3bOmxoIeSHYqX": {
-          "value": "Scare"
+          "value": "Effrayant"
         }
       }
     },
@@ -501,7 +501,7 @@
       "description": "<p>Votre déplacement est silencieux, et vous pouvez <strong>dépenser un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dés.</p>",
       "actions": {
         "4yQ56hSL5LBkzrV6": {
-          "name": "Spend Hope",
+          "name": "Dépenser un Espoir",
           "description": ""
         }
       }
@@ -512,21 +512,21 @@
     },
     "Armored Shell": {
       "name": "Carapace blindée",
-      "description": "<p>Votre carapace durcie vous confère une résistance aux dégâts physiques. De plus, <strong>cochez un emplacement d’armure</strong> pour vous rétracter dans votre carapace. Tant que vous êtes dedans, les dégâts physiques sont réduits d’un montant égal à votre Score d’Armure (après résistance), mais vous ne pouvez effectuer aucune autre action sans sortir de cette forme.</p>",
+      "description": "<p>Votre carapace durcie vous confère une résistance aux dégâts physiques. De plus, <strong>cochez un emplacement d’armure</strong> pour vous rétracter dans votre carapace. Tant que vous êtes dans votre carapace, les dégâts physiques sont réduits d’un montant égal à votre score d’armure (après application des résistances), mais vous ne pouvez effectuer aucune autre action sans quitter cette forme.</p>",
       "effects": {
         "XFmEC0kDQJNrGbtr": {
-          "name": "Armored Shell",
-          "description": "<p>Your hardened exterior gives you resistance to physical damage.</p>"
+          "name": "Carapace blindée",
+          "description": "<p>Votre carapace durcie vous confère une résistance aux dégâts physiques</p>"
         },
         "OY3lEB3vuDKNLzxv": {
-          "name": "Retracted",
-          "description": "<p>While in your shell, physical damage is reduced by a number equal to your Armor Score (after applying resistance), but you can’t perform other actions without leaving this form.</p>"
+          "name": "Rétractable",
+          "description": "<p>Tant que vous êtes dans votre carapace, les dégâts physiques sont réduits d’un montant égal à votre score d’armure (après application des résistances), mais vous ne pouvez effectuer aucune autre action sans quitter cette forme.</p>"
         }
       },
       "actions": {
         "15XSCpCAZ2JLspmN": {
-          "name": "Retract",
-          "description": "<p><strong>Mark an Armor Slot</strong> to retract into your shell. While in your shell, physical damage is reduced by a number equal to your Armor Score (after applying resistance), but you can’t perform other actions without leaving this form.</p>"
+          "name": "Rétracter",
+          "description": "<p><strong>cochez un emplacement d’armure</strong> pour vous rétracter dans votre carapace. Tant que vous êtes dans votre carapace, les dégâts physiques sont réduits d’un montant égal à votre score d’armure (après application des résistances), mais vous ne pouvez effectuer aucune autre action sans quitter cette forme.</p>"
         }
       }
     },
@@ -549,7 +549,7 @@
           "description": "<p><strong>Mark a Stress</strong> to allow an ally to throw or launch you at an adversary. To do so, the ally makes an attack roll using Agility or Strength (their choice) against a target within Close range. On a success, the adversary takes <strong>d12+2</strong> physical damage using the thrower’s Proficiency.</p>"
         },
         "QCQzArBrajYi2D2I": {
-          "name": "Spend Hope",
+          "name": "Dépenser un Espoir",
           "description": "<p>You can <strong>spend a Hope</strong> to target an additional adversary within Very Close range of the first. The second target takes half the damage dealt to the first target.</p>"
         }
       }
@@ -577,7 +577,7 @@
       },
       "actions": {
         "5SXMT39vrZoK7GBM": {
-          "name": "Attack",
+          "name": "Attaque",
           "description": "<p>Spend a Hope to move up to Far range in a straight line and make an attack against all targets within Melee range of the line. Targets you succeed against take d8+10 physical damage using your Proficiency and are temporarily Vulnerable.</p>"
         }
       }
@@ -697,7 +697,7 @@
       },
       "actions": {
         "ib94yYJ1HA0dm0VC": {
-          "name": "Spend Hope",
+          "name": "Dépenser un Espoir",
           "description": "<p>When you succeed on an attack against a target within Melee range, you can <strong>spend a Hope</strong> to clamp that opponent in your jaws, making them temporarily <em>Restrained</em> and <em>Vulnerable</em>.</p>"
         }
       }
@@ -713,7 +713,7 @@
       },
       "actions": {
         "DKorr1QzvtBz7d9y": {
-          "name": "Attack",
+          "name": "Attaque",
           "description": "<p><strong>Mark a Stress</strong> to move into Melee range of a target and make an attack roll against them. On a success, you gain a +2 bonus to your Proficiency for this attack and the target must mark a Stress.</p>"
         }
       }
@@ -739,7 +739,7 @@
       },
       "actions": {
         "YCOTIv9IVEKpumbJ": {
-          "name": "Attack",
+          "name": "Attaque",
           "description": "<p><strong>Mark a Stress</strong> to move up to Close range in a straight line and make an attack against all targets within Melee range of the line. Targets you succeed against take d8+1 physical damage using your Proficiency and are temporarily <em>Vulnerable</em>.</p>"
         }
       }
@@ -791,7 +791,7 @@
       },
       "actions": {
         "igRoXxgaTT9tBQS7": {
-          "name": "Attack",
+          "name": "Attaque",
           "description": "<p>Make an attack against any number of targets within Very Close range. On a success, a target is temporarily Poisoned. A Poisoned creature takes <strong>1d10</strong> physical direct damage each time they act.</p>"
         }
       }
@@ -807,7 +807,7 @@
       },
       "actions": {
         "Cc53vyYz5ggKdIbx": {
-          "name": "Spend Hope",
+          "name": "Dépenser un Espoir",
           "description": "<p>When you succeed on an attack against a target within Melee range, you can <strong>spend a Hope</strong> to clamp that opponent in your jaws, making them temporarily Restrained and Vulnerable.</p>"
         }
       }

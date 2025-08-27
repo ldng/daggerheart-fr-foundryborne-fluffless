@@ -24,7 +24,7 @@
       "description": "-1 à l'Esquive",
       "effects": {
         "qlzHOAnpBYzosQxK": {
-          "name": "Lourde",
+          "name": "Lourd",
           "description": "-1 à l'Esquive"
         }
       }
@@ -34,7 +34,7 @@
       "description": "−2 à l'Esquive ; −1 à l'Agilité",
       "effects": {
         "awdHgEaM54G3emOU": {
-          "name": "Très lourde",
+          "name": "Très Lourd",
           "description": "−2 à l'Esquive ; −1 à l'Agilité"
         }
       }
@@ -88,7 +88,7 @@
       "description": "-1 à l'Esquive",
       "effects": {
         "ZfO5NjpqEIzZVlPq": {
-          "name": "Lourde",
+          "name": "Lourd",
           "description": "-1 à l'Esquive"
         }
       }
@@ -158,7 +158,7 @@
       "description": "-2 à l'Esquive ; −1 à l'Agilité",
       "effects": {
         "mfKMW9SX3Mnos1nY": {
-          "name": "Très lourde",
+          "name": "Très Lourd",
           "description": "-2 à l'Esquive ; −1 à l'Agilité"
         }
       }
@@ -178,7 +178,7 @@
       "description": "Avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure.",
       "actions": {
         "IzM88FIxQ35P5VB2": {
-          "name": "Résilient",
+          "name": "Résistant",
           "description": "Avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure."
         }
       }
@@ -188,7 +188,7 @@
       "description": "-1 à l'Esquive",
       "effects": {
         "JHupzYULxdQzFzuj": {
-          "name": "Lourde",
+          "name": "Lourd",
           "description": "-1 à l'Esquive"
         }
       }
@@ -198,7 +198,7 @@
       "description": "−2 à l'Esquive ; −1 à l'Agilité",
       "effects": {
         "wstJ1aKKtmXgCwxB": {
-          "name": "Très lourde",
+          "name": "Très Lourd",
           "description": "−2 à l'Esquive ; −1 à l'Agilité"
         }
       }
@@ -236,7 +236,7 @@
       "description": "-1 à l'Esquive",
       "effects": {
         "8Oa6Y375X8UpcPph": {
-          "name": "Lourde",
+          "name": "Lourd",
           "description": "-1 à l'Esquive"
         }
       }
@@ -246,7 +246,7 @@
       "description": "−2 à l'Esquive ; −1 à l'Agilité",
       "effects": {
         "zvzkRX2Uevemmbz4": {
-          "name": "Très lourde",
+          "name": "Très Lourd",
           "description": "−2 à l'Esquive ; −1 à l'Agilité"
         }
       }
@@ -280,7 +280,7 @@
       "description": "Lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place.",
       "actions": {
         "QRTnCYxJfuJHdnyV": {
-          "name": "Plein d’espoir",
+          "name": "Plein d’Espoir",
           "description": "Lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place."
         }
       }

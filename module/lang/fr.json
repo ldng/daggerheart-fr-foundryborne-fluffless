@@ -589,11 +589,11 @@
       },
       "ArmorFeature": {
         "burning": {
-          "name": "brûlant",
+          "name": "Brûlure",
           "description": "Lorsqu'un adversaire vous attaque à portée de mêlée, il marque un Stress.",
           "actions": {
             "burn": {
-              "name": "Brûlure",
+              "name": "Brûler",
               "description": "Lorsqu'un adversaire vous attaque à portée de mêlée, il marque un Stress."
             }
           }
@@ -619,11 +619,11 @@
           }
         },
         "flexible": {
-          "name": "Souple",
+          "name": "Flexible",
           "description": "+1 à l'Esquive",
           "effects": {
             "flexible": {
-              "name": "Souple",
+              "name": "Flexible",
               "description": "+1 à l'Esquive"
             }
           }
@@ -659,11 +659,11 @@
           }
         },
         "hopeful": {
-          "name": "Pleine d'Espoir",
+          "name": "Plein d'Espoir",
           "description": "Lorsque vous devriez dépenser un Espoir, vous pouvez cocher un Emplacement d'Armure à la place.",
           "actions": {
             "hope": {
-              "name": "Espoir",
+              "name": "Espérer",
               "description": "Lorsque vous devriez dépenser un Espoir, vous pouvez cocher un Emplacement d'Armure à la place."
             }
           }
@@ -713,7 +713,7 @@
           "description": "Vous gagnez un bonus de +2 aux jets que vous faites pour vous déplacer silencieusement.",
           "actions": {
             "quiet": {
-              "name": "Silencieux",
+              "name": "Silence",
               "description": "Vous gagnez un bonus de +2 aux jets que vous faites pour vous déplacer silencieusement."
             }
           }
@@ -739,7 +739,7 @@
           "description": "Avant de cocher votre dernier Emplacement d'Armure, jetez un d6. Sur un résultat de 6, réduisez la gravité d'un seuil sans cocher d'Emplacement d'Armure.",
           "actions": {
             "resilient": {
-              "name": "Résistant",
+              "name": "Résister",
               "description": "Avant de cocher votre dernier Emplacement d'Armure, jetez un d6. Sur un résultat de 6, réduisez la gravité d'un seuil sans cocher d'Emplacement d'Armure."
             }
           }
@@ -785,11 +785,11 @@
           }
         },
         "veryHeavy": {
-          "name": "Très lourde",
+          "name": "Très lourd",
           "description": "-2 à l'Esquive ; -1 à l'Agilité",
           "effects": {
             "veryHeavy": {
-              "name": "Très lourde",
+              "name": "Très lourd",
               "description": "-2 à l'Esquive ; -1 à l'Agilité"
             }
           }
@@ -1079,7 +1079,7 @@
           "description": "Cochez 1 ou plusieurs Stress pour toucher autant de cibles que possible dans la zone d'attaque.",
           "actions": {
             "bounce": {
-              "name": "Ricochet",
+              "name": "Ricocher",
               "description": "Cochez 1 ou plusieurs Stress pour toucher autant de cibles que possible dans la zone d'attaque."
             }
           }
@@ -1115,18 +1115,18 @@
           }
         },
         "charged": {
-          "name": "Chargée",
+          "name": "Chargé",
           "description": "Cochez 1 Stress pour gagner un bonus de +1 à votre Maîtrise lors d'une attaque avec l'arme principale.",
           "actions": {
             "markStress": {
-              "name": "Charge",
+              "name": "Charger",
               "description": "Cochez 1 Stress pour gagner un bonus de +1 à votre Maîtrise lors d'une attaque avec l'arme principale."
             }
           },
           "effects": {
             "charged": {
-              "name": "Chargée",
-              "description": "Gagnez un bonus de +1 à votre Maîtrise lors d'une attaque avec l'arme principale."
+              "name": "Chargé",
+              "description": "Cochez 1 Stress pour gagner un bonus de +1 à votre Maîtrise lors d'une attaque avec l'arme principale."
             }
           }
         },
@@ -1141,63 +1141,63 @@
           }
         },
         "cumbersome": {
-          "name": "Encombrante",
+          "name": "Encombrant",
           "description": "-1 en Finesse",
           "effects": {
             "cumbersome": {
-              "name": "Encombrante",
+              "name": "Encombrant",
               "description": "-1 en Finesse"
             }
           }
         },
         "deadly": {
-          "name": "Mortelle",
+          "name": "Mortel",
           "description": "Lorsque vous infligez des dégâts Graves, la cible doit cocher un PV supplémentaire.",
           "actions": {
             "extraDamage": {
-              "name": "Mortalité",
+              "name": "Mortel",
               "description": "Lorsque vous infligez des dégâts Graves, la cible doit cocher un Point de Vie supplémentaire."
             }
           }
         },
         "deflecting": {
-          "name": "Déviante",
+          "name": "Déviant",
           "description": "Quand on vous attaque, cochez un Emplacement d'Armure pour ajouter votre score d'Armure à votre Esquive contre cette attaque.",
           "actions": {
             "deflect": {
-              "name": "Déviation",
+              "name": "dévier",
               "description": "Quand on vous attaque, cochez un Emplacement d'Armure pour ajouter votre score d'Armure à votre Esquive contre cette attaque."
             }
           },
           "effects": {
             "deflecting": {
-              "name": "Déviante",
+              "name": "Déviant",
               "description": "Ajoute votre score d'Armure à votre Esquive contre l'attaque."
             }
           }
         },
         "destructive": {
-          "name": "Destructrice",
+          "name": "Destructeur",
           "description": "-1 à l'Agilité ; en cas de réussite d'une attaque, tous les adversaires à portée Très courte doivent cocher 1 Stress.",
           "actions": {
             "attack": {
-              "name": "Destruction",
+              "name": "Détruire",
               "description": "En cas de réussite d'une attaque, tous les adversaires à portée Très courte doivent cocher 1 Stress."
             }
           },
           "effects": {
             "agility": {
-              "name": "Destructrice",
+              "name": "Destructeur",
               "description": "-1 à l'Agilité"
             }
           }
         },
         "devastating": {
-          "name": "Dévastatrice",
+          "name": "Dévastation",
           "description": "Avant un jet d'attaque, vous pouvez cocher 1 Stress pour utiliser un d20 pour vos dégâts.",
           "actions": {
             "devastate": {
-              "name": "Dévastation",
+              "name": "Dévaster",
               "description": "Avant un jet d'attaque, vous pouvez cocher 1 Stress pour utiliser un d20 pour vos dégâts."
             }
           }
@@ -1213,17 +1213,17 @@
           }
         },
         "doubledUp": {
-          "name": "Doublée",
-          "description": "Lorsque vous faites une attaque avec l'arme principale, vous pouvez infliger des dégâts à une autre cible à portée Mêlée.",
+          "name": "Coup double",
+          "description": "Lorsque vous attaquez avec votre arme principale, vous pouvez infliger des dégâts à une autre cible à portée de mêlée.",
           "actions": {
             "doubleUp": {
-              "name": "Doublée",
+              "name": "Coup double",
               "description": "Lorsque vous faites une attaque avec l'arme principale, vous pouvez infliger des dégâts à une autre cible à portée Mêlée."
             }
           }
         },
         "dueling": {
-          "name": "De Duelliste",
+          "name": "Duelliste",
           "description": "S'il n'y a pas d'autres créatures à portée Courte de la cible, vous avez l'avantage sur votre jet d'attaque contre elle.",
           "actions": {
             "duel": {
@@ -1233,7 +1233,7 @@
           }
         },
         "eruptive": {
-          "name": "Éruptive",
+          "name": "Éruption",
           "description": "En cas de réussite d'une attaque à portée Mêlée, tous les autres adversaires à portée Très courte doivent réussir un jet de réaction (14) ou subir la moitié des dégâts.",
           "actions": {
             "erupt": {
@@ -1243,11 +1243,11 @@
           }
         },
         "grappling": {
-          "name": "D'accroche",
+          "name": "Accroché",
           "description": "En cas de réussite d'une attaque, vous pouvez dépenser un point d'Espoir pour Entraver la cible ou l'attirer à portée Mêlée.",
           "actions": {
             "grapple": {
-              "name": "Accroche",
+              "name": "Accrocher",
               "description": "En cas de réussite d'une attaque, vous pouvez dépenser un point d'Espoir pour Entraver la cible ou l'attirer à portée Mêlée."
             }
           }
@@ -1263,67 +1263,67 @@
           }
         },
         "healing": {
-          "name": "De Soin",
+          "name": "Guérison",
           "description": "Durant les temps de repos, efface automatiquement un Point de Vie.",
           "actions": {
             "heal": {
-              "name": "Soin",
+              "name": "Guérir",
               "description": "Durant les temps de repos, efface automatiquement un Point de Vie."
             }
           }
         },
         "heavy": {
-          "name": "Lourde",
+          "name": "Lourd",
           "description": "-1 à l'Esquive",
           "effects": {
             "heavy": {
-              "name": "Lourde",
+              "name": "Lourd",
               "description": "-1 à l'Esquive"
             }
           }
         },
         "hooked": {
-          "name": "Crochue",
-          "description": "En cas de réussite d'une attaque, vous pouvez attirer la cible à portée Mêlée.",
+          "name": "Accroché",
+          "description": "Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée.",
           "actions": {
             "hook": {
-              "name": "Crochet",
-              "description": "En cas de réussite d'une attaque, vous pouvez attirer la cible à portée Mêlée."
+              "name": "Accrocher",
+              "description": "Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée."
             }
           }
         },
         "hot": {
-          "name": "Ardente",
+          "name": "Brûlant",
           "description": "Cette arme tranche à travers les matériaux solides.",
           "actions": {
             "hot": {
-              "name": "Ardeur",
+              "name": "Brûlant",
               "description": "Cette arme tranche à travers les matériaux solides."
             }
           }
         },
         "invigorating": {
-          "name": "Vivifiante",
-          "description": "En cas de réussite d'une attaque, jetez un d4. Sur un 4, effacez 1 Stress.",
+          "name": "Revigorant",
+          "description": "Lors d'une attaque réussie, lancez un d4. Si le résultat est 4, supprimez un Stress.",
           "actions": {
             "invigorate": {
-              "name": "Vivification",
-              "description": "En cas de réussite d'une attaque, jetez un d4. Sur un 4, effacez 1 Stress."
+              "name": "Revigorer",
+              "description": "Lors d'une attaque réussie, lancez un d4. Si le résultat est 4, supprimez un Stress."
             }
           }
         },
         "lifestealing": {
-          "name": "Vampirique",
-          "description": "En cas de réussite d'une attaque, jetez un d6. Sur un 6, effacez 1 PV ou Stress.",
+          "name": "Vol de vie",
+          "description": "Sur une attaque réussie, lancez un d6. Sur un résultat de 6, gagnez un point de vie ou supprimez un Stress.",
           "actions": {
             "lifesteal": {
-              "name": "Vampirisme",
-              "description": "En cas de réussite d'une attaque, jetez un d6. Sur un 6, effacez 1 PV ou Stress."
+              "name": "Vol de vie",
+              "description": "Sur une attaque réussie, lancez un d6. Sur un résultat de 6, gagnez un point de vie ou supprimez un Stress."
             }
           }
         },
         "lockedOn": {
-          "name": "Assurée",
+          "name": "Assuré",
           "description": "En cas de réussite d'une attaque, votre prochaine attaque avec votre arme principale contre la même cible réussit automatiquement.",
           "actions": {
             "lockOn": {
@@ -1333,11 +1333,11 @@
           }
         },
         "long": {
-          "name": "Longue",
+          "name": "Longue portée",
           "description": "L'attaque de cette arme cible tous les adversaires sur une ligne à portée.",
           "actions": {
             "long": {
-              "name": "Allongée",
+              "name": "Longue portée",
               "description": "L'attaque de cette arme cible tous les adversaires sur une ligne à portée."
             }
           }
@@ -1373,49 +1373,49 @@
           }
         },
         "paired": {
-          "name": "Jumelée",
-          "description": "Ajoute 'Rang du personnage' + 1 aux dégâts de l'arme principale à portée Mêlée.",
+          "name": "Jumelé",
+          "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
           "actions": {
             "paired": {
-              "name": "Jumelée",
-              "description": "Ajoute 'Rang du personnage' + 1 aux dégâts de l'arme principale à portée Mêlée."
+              "name": "Jumeler",
+              "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée."
             }
           },
           "effects": {
             "paired": {
-              "name": "Jumelée",
-              "description": "Ajoute 'Rang du personnage' + 1 aux dégâts de l'arme principale à portée Mêlée."
+              "name": "Jumelé",
+              "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée."
             }
           }
         },
         "parry": {
-          "name": "De Parade",
+          "name": "Parade",
           "description": "Quand on vous attaque, jetez les dés de dégâts de cette arme. Si l'un des dés de dégâts de l'attaquant a la même valeur, les résultats correspondants sont défaussés du jet de dégâts de l'attaquant avant que les dégâts que vous subissez ne soient calculés.",
           "actions": {
             "parry": {
-              "name": "Parade",
+              "name": "Parer",
               "description": "Quand on vous attaque, jetez les dés de dégâts de cette arme. Si l'un des dés de dégâts de l'attaquant a la même valeur, les résultats correspondants sont défaussés du jet de dégâts de l'attaquant avant que les dégâts que vous subissez ne soient calculés."
             }
           }
         },
         "persuasive": {
-          "name": "Persuasive",
+          "name": "Persuasion",
           "description": "Avant de faire un jet de Présence, vous pouvez cocher 1 Stress pour gagner un bonus de +2 au résultat.",
           "actions": {
             "persuade": {
-              "name": "Persuasion",
+              "name": "Persuader",
               "description": "Avant de faire un jet de Présence, vous pouvez cocher 1 Stress pour gagner un bonus de +2 au résultat."
             }
           },
           "effects": {
             "persuasive": {
-              "name": "Persuasive",
+              "name": "Persuasion",
               "description": "Gagnez un bonus de +2 au jet de Présence."
             }
           }
         },
         "pompous": {
-          "name": "Pompeuse",
+          "name": "Pompeux",
           "description": "Vous devez avoir une Présence de 0 ou moins pour utiliser cette arme.",
           "actions": {
             "pompous": {
@@ -1425,21 +1425,21 @@
           }
         },
         "powerful": {
-          "name": "Puissante",
+          "name": "Puissant",
           "description": "En cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas.",
           "effects": {
             "powerful": {
-              "name": "Puissante",
+              "name": "Puissant",
               "description": "En cas de réussite d'une attaque, jetez un dé de dégâts supplémentaire et défaussez le résultat le plus bas."
             }
           }
         },
         "protective": {
-          "name": "Protectrice",
+          "name": "Protecteur",
           "description": "Ajoutez le rang de l'objet à votre score d'armure.",
           "effects": {
             "protective": {
-              "name": "Protectrice",
+              "name": "Protecteur",
               "description": "Ajoutez le rang de l'objet à votre score d'armure."
             }
           }
@@ -1466,11 +1466,11 @@
         },
         "reloading": {
           "name": "Rechargeable",
-          "description": "Après une attaque, jetez un d6. Sur un 1, vous devez cocher 1 Stress pour recharger cette arme avant de pouvoir tirer à nouveau.",
+          "description": "Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
           "actions": {
             "reload": {
               "name": "Recharger",
-              "description": "Après une attaque, jetez un d6. Sur un 1, vous devez cocher 1 Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
+              "description": "Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau."
             }
           }
         },
@@ -1485,82 +1485,82 @@
           }
         },
         "returning": {
-          "name": "De Renvoi",
-          "description": "Quand cette arme est lancée à sa portée, elle réapparaît dans votre main juste après l'attaque.",
+          "name": "Boomerang",
+          "description": "Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
           "actions": {
             "return": {
-              "name": "Renvoi",
-              "description": "Quand cette arme est lancée à sa portée, elle réapparaît dans votre main juste après l'attaque."
+              "name": "Boomerang",
+              "description": "Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque."
             }
           }
         },
         "scary": {
-          "name": "Effrayante",
-          "description": "En cas de réussite d'une attaque, la cible doit cocher 1 Stress.",
+          "name": "Effrayant",
+          "description": "Lors d'une attaque réussie, la cible doit cocher un Stress.",
           "actions": {
             "scare": {
-              "name": "Effroi",
-              "description": "En cas de réussite d'une attaque, la cible doit cocher 1 Stress."
+              "name": "Effrayer",
+              "description": "Lors d'une attaque réussie, la cible doit cocher un Stress."
             }
           }
         },
         "selfCorrecting": {
-          "name": "Auto-correctrice",
-          "description": "Quand vous obtenez un 1 sur un dé de dégâts, il inflige 6 dégâts à la place.",
+          "name": "Auto-correction",
+          "description": "Lorsque vous obtenez un 1 sur un dé de dégâts, celui-ci inflige 6 points de dégâts à la place.",
           "effects": {
             "selfCorrecting": {
-              "name": "Auto-correctrice",
-              "description": "Quand vous obtenez un 1 sur un dé de dégâts, il inflige 6 dégâts à la place."
+              "name": "Auto-correction",
+              "description": "Lorsque vous obtenez un 1 sur un dé de dégâts, celui-ci inflige 6 points de dégâts à la place."
             }
           }
         },
         "serrated": {
-          "name": "Dentelée",
-          "description": "Quand vous obtenez un 1 sur un dé de dégâts, il inflige 8 dégâts à la place.",
+          "name": "Dentelé",
+          "description": "Lorsque vous obtenez un 1 sur un dé de dégâts, il inflige 8 dégâts à la place.",
           "effects": {
             "serrated": {
-              "name": "Dentelée",
-              "description": "Quand vous obtenez un 1 sur un dé de dégâts, il inflige 8 dégâts à la place."
+              "name": "Dentelé",
+              "description": "Lorsque vous obtenez un 1 sur un dé de dégâts, il inflige 8 dégâts à la place."
             }
           }
         },
         "sharpwing": {
-          "name": "Ailépine",
-          "description": "Vos jets de dégâts reçoivent un bonus égal à votre Agilité.",
+          "name": "Aile acérée",
+          "description": "Gagnez un bonus à vos jets de dégâts égal à votre Agilité.",
           "effects": {
             "sharpwing": {
-              "name": "Ailépine",
-              "description": "Vos jets de dégâts reçoivent un bonus égal à votre Agilité."
+              "name": "Aile acérée",
+              "description": "Gagnez un bonus à vos jets de dégâts égal à votre Agilité."
             }
           }
         },
         "sheltering": {
-          "name": "Protectrice",
-          "description": "Quand vous cochez un Emplacement d'Armure, cela réduit les dégâts pour vous et tous les alliés à portée Mêlée ayant subi les mêmes dégâts.",
+          "name": "Abri",
+          "description": "Lorsque vous cochez un emplacement d’armure, vous réduisez les dégâts pour vous et pour tous les alliés à portée de Mêlée ayant subi les mêmes dégâts.",
           "actions": {
             "shelter": {
-              "name": "Abri",
-              "description": "Quand vous cochez un Emplacement d'Armure, cela réduit les dégâts pour vous et tous les alliés à portée Mêlée ayant subi les mêmes dégâts."
+              "name": "S'abriter",
+              "description": "Lorsque vous cochez un emplacement d’armure, vous réduisez les dégâts pour vous et pour tous les alliés à portée de Mêlée ayant subi les mêmes dégâts."
             }
           }
         },
         "startling": {
-          "name": "Saisissante",
-          "description": "Cochez 1 Stress pour donner un coup de fouet et forcer tous les adversaires à portée Mêlée à reculer à portée Courte.",
+          "name": "Saisissant",
+          "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
           "actions": {
             "startle": {
-              "name": "Saisissement",
-              "description": "Cochez 1 Stress pour donner un coup de fouet et forcer tous les adversaires à portée Mêlée à reculer à portée Courte."
+              "name": "Saisir",
+              "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte."
             }
           }
         },
         "timebending": {
-          "name": "Distordante",
-          "description": "Vous pouvez choisir la cible de votre attaque après votre jet d'attaque.",
+          "name": "Distorsion temporelle",
+          "description": "Vous choisissez la cible de votre attaque après avoir effectué votre jet d'attaque.",
           "actions": {
             "bendTime": {
               "name": "Distorsion Temporelle",
-              "description": "Vous pouvez choisir la cible de votre attaque après votre jet d'attaque."
+              "description": "Vous choisissez la cible de votre attaque après avoir effectué votre jet d'attaque."
             }
           }
         }

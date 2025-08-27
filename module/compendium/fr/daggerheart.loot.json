@@ -17,7 +17,7 @@
       "description": "<p>Vous pouvez fixer ce charme à une arme à portée de Mêlée. Trois fois par repos, vous pouvez activer le charme et attaquer une cible à portée Courte.</p>",
       "actions": {
         "nlAfmdgfHTmsOdPb": {
-          "name": "Activate",
+          "name": "Activer",
           "description": ""
         }
       }
@@ -35,13 +35,13 @@
       "description": "<p>Placez ce prisme à l’endroit de votre choix et activez-le. Tous les alliés à portée Courte gagnent un bonus de +1 à leurs Jets d’Incantation. Une fois activé, le prisme ne peut être déplacé. Lorsqu’il est désactivé, il ne peut être réutilisé avant votre prochain repos long.</p>",
       "effects": {
         "Ee3Z0PnyERiNFgjU": {
-          "name": "Arcane Prism",
+          "name": "Prisme arcanique",
           "description": ""
         }
       },
       "actions": {
         "QgBDJh0laEvOB94w": {
-          "name": "Activate",
+          "name": "Activer",
           "description": ""
         }
       }
@@ -51,8 +51,8 @@
       "description": "<p>Vous gagnez un bonus de +1 à votre Instinct. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "KmoJVnCQJUGyrZIk": {
-          "name": "Attune Relic",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Instinct.</span></p>"
+          "name": "Relique d’harmonisation",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Instinct.</span></p>"
         }
       }
     },
@@ -61,13 +61,13 @@
       "description": "<p>Vous pouvez convaincre ce petit sac de sable de devenir plus lourd ou plus léger avec un <code>[[/dr trait=\"presence\" difficulty=\"10\"]]</code> réussi. De plus, avec un <code>[[/dr trait=\"finesse\" difficulty=\"10\"]]</code> réussi, vous pouvez souffler un peu de sable au visage d’une cible pour la rendre temporairement Vulnérable.</p>",
       "effects": {
         "Ouq3xWzj5rf6olVs": {
-          "name": "Bag of Ficklesand",
+          "name": "Sac de sable capricieux",
           "description": ""
         }
       },
       "actions": {
         "vPXp3uifPTpZxcvt": {
-          "name": "Blow Sand",
+          "name": "Projeter du sable",
           "description": ""
         }
       }
@@ -77,7 +77,7 @@
       "description": "<p>Une fois par session, vous pouvez dépenser 5 Espoirs pour mener un Jet d’Équipe impliquant trois PJ au lieu de deux.</p>",
       "actions": {
         "SuaYNEUO9U9TIZWb": {
-          "name": "Use",
+          "name": "Utiliser",
           "description": ""
         }
       }
@@ -87,12 +87,12 @@
       "description": "<p>Vous pouvez fixer cette pierre à une arme qui ne possède pas déjà une spécificité. L’arme gagne la spécificité suivante.</p><p><strong>Brutale</strong> : Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.</p>"
     },
     "Bolster Relic": {
-      "name": "Relique du renfort",
+      "name": "Relique de renforcement",
       "description": "<p>Vous gagnez un bonus de +1 à votre Force. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "ByYXvJNr5YbXqn8I": {
-          "name": "Bolster Relic",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Strength.</span></p>"
+          "name": "Relique de renforcement",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Force.</span></p>"
         }
       }
     },
@@ -101,7 +101,7 @@
       "description": "<p>Une fois par repos long, vous pouvez ouvrir cette petite boîte et lancer un [[/r d12]]. Sur un résultat de 1–6, elle est vide. Sur 7–10, elle contient une consommation courante aléatoire. Sur 11–12, elle contient deux consommations courantes aléatoires.</p>",
       "actions": {
         "lt1iEma1OVUNZ77o": {
-          "name": "Open",
+          "name": "Ouvrir",
           "description": ""
         }
       }
@@ -111,7 +111,7 @@
       "description": "<p>Lorsque vous devriez cocher votre dernier Stress, lancez un [[/r d6]]. Sur un résultat de 5 ou plus, ne le cochez pas.</p>",
       "actions": {
         "wIlkGuUddWSUp4nN": {
-          "name": "Use",
+          "name": "Utiliser",
           "description": ""
         }
       }
@@ -121,18 +121,18 @@
       "description": "<p>Lorsque vous réussissez une attaque avec une flèche tirée de ce carquois, vous gagnez un bonus aux dégâts égal à votre rang actuel.</p>",
       "effects": {
         "0zebbOsyjkm9IqE6": {
-          "name": "Charging Quiver",
+          "name": "Carquois chargé",
           "description": ""
         }
       }
     },
     "Charm Relic": {
-      "name": "Relique du charme",
+      "name": "Relique de charme",
       "description": "<p>Vous gagnez un bonus de +1 à votre Présence. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "2yr8Ps6wvaG3b1qy": {
           "name": "Charm Relic",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Presence.</span></p>"
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Présence.</span></p>"
         }
       }
     },
@@ -145,12 +145,12 @@
       "description": "<p>Ce coffret peut contenir un petit animal Compagnon. Lorsqu’il est à l’intérieur, l’animal et le coffret sont immunisés contre tous les dégâts et effets néfastes.</p>"
     },
     "Control Relic": {
-      "name": "Relique du contrôle",
+      "name": "Relique de contrôle",
       "description": "<p>Vous gagnez un bonus de +1 à votre Finesse. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "OwjK2TqOizTiRGxD": {
-          "name": "Control Relic",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Finesse.</span></p>"
+          "name": "Relique de contrôle",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Finesse.</span></p>"
         }
       }
     },
@@ -159,7 +159,7 @@
       "description": "<p>Ce minuscule lutin se place dans le creux de votre oreille et murmure des conseils utiles pendant le combat. Une fois par repos court, vous pouvez obtenir l’avantage sur un Jet d’Attaque.</p>",
       "actions": {
         "saCkJzt1fb9GnEre": {
-          "name": "Listen",
+          "name": "Écouter",
           "description": ""
         }
       }
@@ -173,13 +173,13 @@
       "description": "<p>Une fois par repos long, vous pouvez activer cette amulette pour devenir Caché jusqu’à ce que vous bougiez. Tant que vous êtes Caché de cette manière, vous restez invisible même si un adversaire vient à l’endroit où il devrait normalement vous voir.</p>",
       "effects": {
         "YBkYjxU0Vn5JEsMK": {
-          "name": "Elusive Amulet",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You are Hidden until you move. While Hidden in this way, you remain unseen even if an adversary moves to where they would normally see you.</span></p>"
+          "name": "Amulette insaisissable",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous êtes Caché tant que vous ne bougiez pas. Tant que vous êtes Caché de cette manière, vous restez invisible même si un adversaire vient à l’endroit où il devrait normalement vous voir.</span></p>"
         }
       },
       "actions": {
         "vitnEzfU3gCzsRem": {
-          "name": "Activate",
+          "name": "Activer",
           "description": ""
         }
       }
@@ -189,12 +189,12 @@
       "description": "<p>Ce coffre magique semble vide. Lorsque vous prononcez un mot ou effectuez une action déclencheuse et l’ouvrez, vous pouvez voir les objets qu’il contient.</p>"
     },
     "Enlighten Relic": {
-      "name": "Relique de l’illumination",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Connaissance. Vous ne pouvez porter qu’une seule relique.</p>",
+      "name": "Relique d’illumination",
+      "description": "<p>Vous gagnez un bonus de +1 à votre Savoir. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "aWOGlmqC9l86GlFV": {
-          "name": "Enlighten Relic",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Knowledge.</span></p>"
+          "name": "Relique d’illumination",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Savoir.</span></p>"
         }
       }
     },
@@ -203,7 +203,7 @@
       "description": "<p>Vous pouvez répandre le contenu étrange de cette jarre pour produire instantanément du feu. Le contenu se régénère après un repos long.</p>",
       "actions": {
         "nzXMuxD8DpT1dMXF": {
-          "name": "Pour",
+          "name": "Verser",
           "description": ""
         }
       }
@@ -245,7 +245,7 @@
       "description": "<p>Activez cette pierre de la taille d’un caillou pour mémoriser l’apparence de quelqu’un que vous voyez. Dépensez un Espoir pour reproduire cette apparence sur vous comme une illusion.</p>",
       "actions": {
         "ATQgH12mufTOQLKs": {
-          "name": "Create Illusion",
+          "name": "Créer une illusion",
           "description": ""
         }
       }
@@ -255,7 +255,7 @@
       "description": "<p>En chutant, vous pouvez <strong>cocher un Stress</strong> pour déployer ce petit parachute et planer jusqu’au sol en sécurité.</p>",
       "actions": {
         "Adz50oihGEMJxbyA": {
-          "name": "Mark Stress",
+          "name": "Cocher un Stress",
           "description": ""
         }
       }
@@ -277,11 +277,11 @@
       "description": "<p>Pendant un repos long, si vous avez 6 Espoirs, vous pouvez en dépenser un pour imprégner ce médaillon de votre résolution abondante.</p><p>Lorsque vous n’avez plus d’Espoir, vous pouvez utiliser le médaillon pour en regagner immédiatement un. Le médaillon doit être à nouveau imprégné avant de pouvoir être réutilisé de cette manière.</p>",
       "actions": {
         "iwDm6P1ABr7vojGr": {
-          "name": "Imbue",
+          "name": "Imprégner",
           "description": ""
         },
         "xof31iSNIfxhbZH9": {
-          "name": "Use",
+          "name": "Utiliser",
           "description": ""
         }
       }
@@ -319,7 +319,7 @@
       "description": "<p>Lors d’une activité de repos, vous pouvez méditer sur un idéal ou un principe qui vous est cher et concentrer votre volonté dans cette chaîne.</p><p>Une fois par repos long, vous pouvez dépenser un Espoir pour lancer un d20 comme votre Dé d’Espoir pour les jets directement liés à ce principe.</p>",
       "actions": {
         "esnUuqMcvyOvI6PV": {
-          "name": "Use",
+          "name": "Utiliser",
           "description": ""
         }
       }
@@ -329,24 +329,24 @@
       "description": "<p>Si vous portez au moins une Plume de phénix lorsque vous tombez inconscient, vous gagnez un bonus de +1 au jet déterminant si vous gagnez une cicatrice.</p>"
     },
     "Piercing Arrows": {
-      "name": "Flèches perçantes",
+      "name": "Flèches perforantes",
       "description": "<p>Trois fois par repos, lorsque vous réussissez une attaque avec l’une de ces flèches, vous pouvez ajouter votre Maîtrise au jet de dégâts.</p>",
       "effects": {
         "lRfqfbwlfxzPbE6U": {
-          "name": "Piercing Arrows",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Add your Proficiency to the damage roll of this attack.</span></p>"
+          "name": "Flèches perforantes",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Ajouter votre Maîtrise au jet de dégâts.</span></p>"
         }
       },
       "actions": {
         "DW5AqEM0F8XaUqpn": {
-          "name": "Use",
+          "name": "Utiliser",
           "description": ""
         }
       }
     },
     "Piper Whistle": {
-      "name": "Sifflet du joueur",
-      "description": "<p>Ce sifflet artisanal émet un son distinctif. Lorsque vous soufflez dedans, son ton perçant peut être entendu dans un rayon de 1 mile.</p>"
+      "name": "Sifflet du joueur de flûte",
+      "description": "<p>Ce sifflet artisanal émet un son distinctif. Lorsque vous soufflez dedans, son ton perçant peut être entendu dans un rayon d’1,5 km.</p>"
     },
     "Portal Seed": {
       "name": "Graine de portail",
@@ -357,7 +357,7 @@
       "description": "<p>Pendant un repos, vous récupérez automatiquement un Stress.</p>",
       "actions": {
         "Xe0zhVbSzZLgX1nC": {
-          "name": "Take a nap",
+          "name": "Faire une sieste",
           "description": ""
         }
       }
@@ -367,7 +367,7 @@
       "description": "<p>Une fois par repos long, vous pouvez activer cet anneau après une attaque réussie contre vous pour réduire les dégâts de moitié.</p>",
       "actions": {
         "4swwe8SZeh2KyPtl": {
-          "name": "Activate",
+          "name": "Activer",
           "description": ""
         }
       }
@@ -377,13 +377,13 @@
       "description": "<p>Dépensez un Espoir pour activer cet anneau. Vos pas deviennent silencieux jusqu’à votre prochain repos.</p>",
       "effects": {
         "aCt3QjdeTREZAlEa": {
-          "name": "Ring of Silence",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Your footsteps are silent until your next rest.</span></p>"
+          "name": "Anneau de silence",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vos pas deviennent silencieux jusqu’à votre prochain repos.</span></p>"
         }
       },
       "actions": {
         "Y4mvuJ4tncrKhyjY": {
-          "name": "Activate",
+          "name": "Activer",
           "description": ""
         }
       }
@@ -393,7 +393,7 @@
       "description": "<p>Une fois par session, lorsque le MJ dépense une Peur, vous pouvez dépenser 4 Espoirs pour annuler ses effets.</p>",
       "actions": {
         "R92d0DSVEwmqNJhM": {
-          "name": "Use",
+          "name": "Utiliser",
           "description": ""
         }
       }
@@ -403,7 +403,7 @@
       "description": "<p>Une fois par repos long, vous pouvez <strong>dépenser 2 Espoirs</strong> pour rappeler une carte de domaine de votre Caveau sans payer son coût de rappel.</p>",
       "actions": {
         "YNRybKQC51muVHYH": {
-          "name": "Use",
+          "name": "Utiliser",
           "description": ""
         }
       }
@@ -413,7 +413,7 @@
       "description": "<p>Lorsque vous utilisez cette clé pour ouvrir une porte verrouillée, vous obtenez l’avantage au Jet de Finesse.</p>",
       "actions": {
         "lV6W9M1CX6N8jSpt": {
-          "name": "Use Key",
+          "name": "Utiliser une clé",
           "description": ""
         }
       }
@@ -423,12 +423,12 @@
       "description": "<p>Cette paire d’orbes permet à toute créature qui les tient de communiquer entre elles, quelle que soit la distance.</p>"
     },
     "Stride Relic": {
-      "name": "Relique de l’élan",
+      "name": "Relique de marche",
       "description": "<p>Vous gagnez un bonus de +1 à votre Agilité. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "7lHIbMyCDonSxSZf": {
-          "name": "Stride Relic",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain a +1 bonus to your Agility.</span></p>"
+          "name": "Relique de marche",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Agilité.</span></p>"
         }
       }
     },
@@ -445,21 +445,21 @@
       "description": "<p>Lors d’une activité de repos, vous pouvez cocher un Stress pour fabriquer une fiole de fumée sombre.</p>"
     },
     "Woven Net": {
-      "name": "Filet tissé",
+      "name": "Filet tressé",
       "description": "<p>Vous pouvez effectuer un Jet de Finesse avec ce filet pour piéger une petite créature. Une cible piégée peut se libérer avec un Jet d’Attaque réussi (16).</p>",
       "effects": {
         "KjAianGutrQuJNs3": {
-          "name": "Woven Net",
+          "name": "Filet tressé",
           "description": ""
         },
         "nY2UFMPZdoSUr6Ps": {
-          "name": "Woven Net",
+          "name": "Filet tressé",
           "description": ""
         }
       },
       "actions": {
         "yv0l43uUDB2gWFd1": {
-          "name": "Throw",
+          "name": "Lancer",
           "description": ""
         }
       }
