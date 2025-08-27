@@ -7,71 +7,91 @@ import { write } from "bun";
 /*  that have objetcs embedded in them.
 /* -------------------------------------------- */
 
-// Path to the compendium folder
+/**
+ * Path to generated compendium.
+ * @type {string}
+ */
 const compendiumPath = "scripts/compendium";
 
-// EN Compendium to fetch
-const urls = {
+/* -------------------------------------------- */
+
+/**
+ * Babele converters mapping.
+ * @type {Record<string, { path: string; converter: string }>}
+ */
+const converters = {
+  effects: {
+    path: "effects",
+    converter: "effects",
+  },
+  actions: {
+    path: "system.actions",
+    converter: "actions",
+  },
+  experiences: {
+    path: "system.experiences",
+    converter: "experiences",
+  },
+  items: {
+    path: "system.items",
+    converter: "items",
+  },
+  advantageOn: {
+    path: "system.advantageOn",
+    converter: "advantageOn",
+  },
+  potentialAdversaries: {
+    path: "system.potentialAdversaries",
+    converter: "potentialAdversaries",
+  },
+};
+
+/* -------------------------------------------- */
+
+/**
+ * List of VO Compendium and their mapping.
+ * @type {Record<
+ *   string,
+ *   { url: string; label: string; mapping: Partial<typeof converters> & Record<string, string> }
+ * >}
+ */
+const remotePacks = {
   armors: {
     url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/items/armors",
+    label: "Armors",
     mapping: {
       description: "system.description",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
     },
-    label: "Armors",
   },
   consumables: {
     url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/items/consumables",
+    label: "Consumables",
     mapping: {
       description: "system.description",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
     },
-    label: "Consumables",
   },
   loot: {
     url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/items/loot",
+    label: "Loots",
     mapping: {
       description: "system.description",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
     },
-    label: "Loots",
   },
   weapons: {
     url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/items/weapons",
+    label: "Weapons",
     mapping: {
       description: "system.description",
       atkName: "system.attack.name",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
     },
-    label: "Weapons",
   },
   adversaries: {
     url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/adversaries",
@@ -80,14 +100,8 @@ const urls = {
       description: "system.description",
       motivesAndTactics: "system.motivesAndTactics",
       atkName: "system.attack.name",
-      experiences: {
-        path: "system.experiences",
-        converter: "experiences",
-      },
-      items: {
-        path: "system.items",
-        converter: "items",
-      },
+      experiences: converters.experiences,
+      items: converters.items,
     },
   },
   beastforms: {
@@ -96,18 +110,9 @@ const urls = {
     mapping: {
       description: "system.description",
       examples: "system.examples",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
-      advantageOn: {
-        path: "system.advantageOn",
-        converter: "advantageOn",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
+      advantageOn: converters.advantageOn,
     },
   },
   domains: {
@@ -116,14 +121,8 @@ const urls = {
     mapping: {
       description: "system.description",
       examples: "system.examples",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
     },
   },
   environments: {
@@ -132,14 +131,8 @@ const urls = {
     mapping: {
       description: "system.description",
       examples: "system.examples",
-      items: {
-        path: "items",
-        converter: "items",
-      },
-      potentialAdversaries: {
-        path: "system.potentialAdversaries",
-        converter: "potentialAdversaries",
-      },
+      items: converters.items,
+      potentialAdversaries: converters.potentialAdversaries,
     },
   },
   ancestries: {
@@ -147,14 +140,8 @@ const urls = {
     label: "Ancestries",
     mapping: {
       description: "system.description",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
     },
   },
   classes: {
@@ -162,14 +149,8 @@ const urls = {
     label: "Classes",
     mapping: {
       description: "system.description",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
     },
   },
   communities: {
@@ -177,14 +158,8 @@ const urls = {
     label: "Communities",
     mapping: {
       description: "system.description",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
     },
   },
   subclasses: {
@@ -192,14 +167,8 @@ const urls = {
     label: "Subclasses",
     mapping: {
       description: "system.description",
-      effects: {
-        path: "effects",
-        converter: "effects",
-      },
-      actions: {
-        path: "system.actions",
-        converter: "actions",
-      },
+      effects: converters.effects,
+      actions: converters.actions,
     },
   },
 };
@@ -207,14 +176,41 @@ const urls = {
 /* -------------------------------------------- */
 
 /**
- * Get and parse all URLS to create matching babel files.
+ * /**
+ * List of keys and objects to be parsed and inlined in the resulting translation files.
+ * For objects, use "outputKey:sourcePath" format to specify where to find the data.
+ * @type {Record<string, string | Record<string, string | Object>>}
+ */
+const keysToTranslate = {
+  name: "name",
+  description: "system.description",
+  motivesAndTactics: "system.motivesAndTactics",
+  examples: "system.examples",
+  impulses: "system.impulses",
+  atkName: "system.attack.name",
+  "effects:effects": { name: "name", description: "description" },
+  "items:items": {
+    name: "name",
+    description: "system.description",
+    "actions:system.actions": { name: "name", description: "description" },
+  },
+  "actions:system.actions": { name: "name", description: "description" },
+  "experiences:system.experiences": { name: "name", description: "description" },
+  "advantageOn:system.advantageOn": { value: "value" },
+  "potentialAdversaries:system.potentialAdversaries": { label: "label" },
+};
+
+/* -------------------------------------------- */
+
+/**
+ * Get and parse all URLS to create matching babele files.
  * These files are meant to be translated.
  */
 export const generateFiles = async () => {
   try {
     console.log("🧠 Fetching compendium folders from Github, this can take a minute or two...");
-    for (const [name, config] of Object.entries(urls)) {
-      // Fetch the compendium folders
+    for (const [name, config] of Object.entries(remotePacks)) {
+      // Fetch the the pack
       const filesResponse = await fetch(config.url, {
         cache: "no-store",
         headers: { "Cache-Control": "no-cache" },
@@ -229,7 +225,7 @@ export const generateFiles = async () => {
         entries: {},
       };
 
-      // Process each folder
+      // Process each pack
       console.log(`➡️ Processing ${config.label}`);
       for (const file of files) {
         if (!file.download_url) continue;
@@ -248,154 +244,9 @@ export const generateFiles = async () => {
         }
 
         // Parse entries
-        result.entries[fileContent.name] = {};
-
-        // name
-        if (fileContent.name) {
-          if (!isTranslationKey(fileContent.name))
-            result.entries[fileContent.name].name = fileContent.name;
-        }
-
-        // Plain keys
-        const plainKeys = ["description", "motivesAndTactics", "examples", "impulses"];
-        for (const key of plainKeys) {
-          if (
-            Object.hasOwn(fileContent.system ?? {}, key) &&
-            !isTranslationKey(fileContent.system[key])
-          )
-            result.entries[fileContent.name][key] = fileContent.system[key];
-        }
-
-        // attack
-        if (fileContent.system?.attack?.name && !isTranslationKey(fileContent.system.attack.name)) {
-          result.entries[fileContent.name].atkName = fileContent.system.attack.name;
-        }
-
-        // effects
-        if (fileContent.effects) {
-          const effects = {};
-
-          fileContent.effects.forEach((effect) => {
-            const tempEffect = {
-              ...(!isTranslationKey(effect.name) && { name: effect.name }),
-              ...(!isTranslationKey(effect.description) && { description: effect.description }),
-            };
-            if (Object.keys(tempEffect).length) effects[effect._id] = { ...tempEffect };
-          });
-
-          if (Object.keys(effects).length) result.entries[fileContent.name].effects = effects;
-        }
-
-        // items
-        if (fileContent.items) {
-          const items = {};
-
-          fileContent.items.forEach((item) => {
-            const tempItem = {
-              ...(!isTranslationKey(item.name) && { name: item.name }),
-              ...(!isTranslationKey(item.system.description) && {
-                description: item.system.description,
-              }),
-            };
-            if (Object.keys(tempItem).length) items[item._id] = { ...tempItem };
-
-            if (item.system.actions) {
-              const actions = {};
-              Object.values(item.system.actions).forEach((action) => {
-                const tempAction = {
-                  ...(!isTranslationKey(action.name) && { name: action.name }),
-                  ...(!isTranslationKey(action.description) && {
-                    description: action.description,
-                  }),
-                };
-                if (Object.keys(tempAction).length) actions[action._id] = { ...tempAction };
-              });
-              if (Object.keys(actions).length) {
-                if (!items[item._id]) items[item._id] = {};
-                items[item._id].actions = actions;
-              }
-            }
-          });
-
-          if (Object.keys(items).length) result.entries[fileContent.name].items = items;
-        }
-
-        // actions
-        if (fileContent.system?.actions) {
-          const actions = {};
-
-          Object.values(fileContent.system.actions).forEach((action) => {
-            const tempAction = {
-              ...(!isTranslationKey(action.name) && { name: action.name }),
-              ...(!isTranslationKey(action.description) && {
-                description: action.description,
-              }),
-            };
-            if (Object.keys(tempAction).length) actions[action._id] = { ...tempAction };
-          });
-
-          if (Object.keys(actions).length) result.entries[fileContent.name].actions = actions;
-        }
-
-        // experiences
-        if (fileContent.system?.experiences) {
-          const experiences = {};
-
-          Object.keys(fileContent.system.experiences).forEach((experienceKey) => {
-            const tempExperience = {
-              ...(!isTranslationKey(fileContent.system.experiences[experienceKey].name) && {
-                name: fileContent.system.experiences[experienceKey].name,
-              }),
-              ...(!isTranslationKey(fileContent.system.experiences[experienceKey].description) && {
-                description: fileContent.system.experiences[experienceKey].description,
-              }),
-            };
-            if (Object.keys(tempExperience).length)
-              experiences[experienceKey] = { ...tempExperience };
-          });
-
-          if (Object.keys(experiences).length)
-            result.entries[fileContent.name].experiences = experiences;
-        }
-
-        // advantageOn
-        if (fileContent.system?.advantageOn) {
-          const beastformAdvantageOn = {};
-
-          Object.keys(fileContent.system.advantageOn).forEach((advantageKey) => {
-            const tempAdvantage = {
-              ...(!isTranslationKey(fileContent.system.advantageOn[advantageKey].value) && {
-                value: fileContent.system.advantageOn[advantageKey].value,
-              }),
-            };
-            if (Object.keys(tempAdvantage).length)
-              beastformAdvantageOn[advantageKey] = { ...tempAdvantage };
-          });
-
-          if (Object.keys(beastformAdvantageOn).length)
-            result.entries[fileContent.name]["advantageOn"] = beastformAdvantageOn;
-        }
-
-        // potentialAdversaries
-        if (fileContent.system?.potentialAdversaries) {
-          const potentialAdversaries = {};
-
-          Object.keys(fileContent.system.potentialAdversaries).forEach(
-            (potentialAdversariesKey) => {
-              const tempPotentialAdversary = {
-                ...(!isTranslationKey(
-                  fileContent.system.potentialAdversaries[potentialAdversariesKey].label,
-                ) && {
-                  label: fileContent.system.potentialAdversaries[potentialAdversariesKey].label,
-                }),
-              };
-              if (Object.keys(tempPotentialAdversary).length)
-                potentialAdversaries[potentialAdversariesKey] = { ...tempPotentialAdversary };
-            },
-          );
-
-          if (Object.keys(potentialAdversaries).length)
-            result.entries[fileContent.name]["potentialAdversaries"] = potentialAdversaries;
+        const entryTranslations = extractTranslations(fileContent, keysToTranslate);
+        if (Object.keys(entryTranslations).length) {
+          result.entries[fileContent.name] = entryTranslations;
         }
       }
 
@@ -415,6 +266,72 @@ export const generateFiles = async () => {
 
 /* -------------------------------------------- */
 /*  Utilities
+/* -------------------------------------------- */
+
+/**
+ * Recursively extracts translatable values from an object.
+ * @param {Object}          source   Source object (fileContent or sub-object)
+ * @param {Object | string} mapping  Key mapping to extract.
+ * @returns {Object} Object with translatable values.
+ */
+const extractTranslations = (source, mapping) => {
+  const result = {};
+
+  for (const [key, path] of Object.entries(mapping)) {
+    if (typeof path === "string") {
+      // Simple key: "description" -> "system.description"
+      const value = getNestedValue(source, path);
+      if (value !== undefined && !isTranslationKey(value)) {
+        result[key] = value;
+      }
+    } else if (typeof path === "object") {
+      // Parse key to get output key and source path
+      const [outputKey, sourcePath] = key.includes(":") ? key.split(":") : [key, key];
+      const sourceData = getNestedValue(source, sourcePath);
+
+      if (sourceData) {
+        const extracted = {};
+
+        if (Array.isArray(sourceData)) {
+          // For arrays (effects, items)
+          sourceData.forEach((item) => {
+            const itemResult = extractTranslations(item, path);
+            if (Object.keys(itemResult).length) {
+              extracted[item._id] = itemResult;
+            }
+          });
+        } else {
+          // For objects (actions, experiences, advantageOn, etc.)
+          Object.entries(sourceData).forEach(([itemKey, item]) => {
+            const itemResult = extractTranslations(item, path);
+            if (Object.keys(itemResult).length) {
+              extracted[itemKey] = itemResult;
+            }
+          });
+        }
+
+        if (Object.keys(extracted).length) {
+          result[outputKey] = extracted;
+        }
+      }
+    }
+  }
+
+  return result;
+};
+
+/* -------------------------------------------- */
+
+/**
+ * Gets a nested value from an object using dot notation.
+ * @param {Object} obj   Source object.
+ * @param {string} path  Path (dot notation).
+ * @returns {*} Found value or undefined.
+ */
+const getNestedValue = (obj, path) => {
+  return path.split(".").reduce((current, key) => current?.[key], obj);
+};
+
 /* -------------------------------------------- */
 
 /**

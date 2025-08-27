@@ -11,8 +11,18 @@ import { file, write } from "bun";
 /*  modify VF files.
 /* -------------------------------------------- */
 
-// Sources paths
+/**
+ * Path to source compendium.
+ * @type {string}
+ */
 const sourceCompendiumPath = resolve(process.cwd(), "scripts/compendium");
+
+/* -------------------------------------------- */
+
+/**
+ * Path to target compendium.
+ * @type {string}
+ */
 const targetCompendiumPath = resolve(process.cwd(), "module/compendium/fr");
 
 /* -------------------------------------------- */
