@@ -142,6 +142,66 @@ const urls = {
       },
     },
   },
+  ancestries: {
+    url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/ancestries",
+    label: "Ancestries",
+    mapping: {
+      description: "system.description",
+      effects: {
+        path: "effects",
+        converter: "effects",
+      },
+      actions: {
+        path: "system.actions",
+        converter: "actions",
+      },
+    },
+  },
+  classes: {
+    url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/classes",
+    label: "Classes",
+    mapping: {
+      description: "system.description",
+      effects: {
+        path: "effects",
+        converter: "effects",
+      },
+      actions: {
+        path: "system.actions",
+        converter: "actions",
+      },
+    },
+  },
+  communities: {
+    url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/communities",
+    label: "Communities",
+    mapping: {
+      description: "system.description",
+      effects: {
+        path: "effects",
+        converter: "effects",
+      },
+      actions: {
+        path: "system.actions",
+        converter: "actions",
+      },
+    },
+  },
+  subclasses: {
+    url: "https://api.github.com/repos/Foundryborne/daggerheart/contents/src/packs/subclasses",
+    label: "Subclasses",
+    mapping: {
+      description: "system.description",
+      effects: {
+        path: "effects",
+        converter: "effects",
+      },
+      actions: {
+        path: "system.actions",
+        converter: "actions",
+      },
+    },
+  },
 };
 
 /* -------------------------------------------- */
