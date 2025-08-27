@@ -209,7 +209,7 @@ const keysToTranslate = {
 /* -------------------------------------------- */
 
 /**
- * Get and parse all selected packs to create a matching babele files.
+ * Get and parse all selected packs to create matching babele files.
  * These files are meant to be translated.
  */
 export const generateFiles = async () => {
@@ -245,7 +245,7 @@ export const generateFiles = async () => {
       // Prepare the result object
       const result = {
         label: config.label,
-        ...(config.mapping && { mapping: config.mapping }),
+        mapping: config.mapping ?? {},
         folders: {},
         entries: {},
       };
@@ -275,7 +275,8 @@ export const generateFiles = async () => {
         }
       }
 
-      // Remove empty folders and entries
+      // Remove empty top-level obkect
+      if (!Object.keys(result.mapping).length) delete result.mapping;
       if (!Object.keys(result.folders).length) delete result.folders;
       if (!Object.keys(result.entries).length) delete result.entries;
 
@@ -295,7 +296,7 @@ export const generateFiles = async () => {
 
 /**
  * Recursively extracts translatable values from an object.
- * @param {Object}          source   Source object (fileContent or sub-object)
+ * @param {Object}          source   Source object.
  * @param {Object | string} mapping  Key mapping to extract.
  * @returns {Object} Object with translatable values.
  */
@@ -307,9 +308,7 @@ const extractTranslations = (source, mapping) => {
       // Simple key
       const value = getNestedValue(source, path);
       // Filtering out keys with a value matching a system translation key
-      if (value !== undefined && !isTranslationKey(value)) {
-        result[key] = value;
-      }
+      if (value !== undefined && !isTranslationKey(value)) result[key] = value;
     } else if (typeof path === "object") {
       // Parse the key to get the output key and the source path
       const [outputKey, sourcePath] = key.includes(":") ? key.split(":") : [key, key];
@@ -322,24 +321,18 @@ const extractTranslations = (source, mapping) => {
           // Arrays
           sourceData.forEach((item) => {
             const itemResult = extractTranslations(item, path);
-            if (Object.keys(itemResult).length) {
-              extracted[item._id] = itemResult;
-            }
+            if (Object.keys(itemResult).length) extracted[item._id] = itemResult;
           });
         } else {
           // Objects
           Object.entries(sourceData).forEach(([itemKey, item]) => {
             const itemResult = extractTranslations(item, path);
-            if (Object.keys(itemResult).length) {
-              extracted[itemKey] = itemResult;
-            }
+            if (Object.keys(itemResult).length) extracted[itemKey] = itemResult;
           });
         }
 
         // Only store not empty objects (keys maybe absent because their values are translation keys)
-        if (Object.keys(extracted).length) {
-          result[outputKey] = extracted;
-        }
+        if (Object.keys(extracted).length) result[outputKey] = extracted;
       }
     }
   }
