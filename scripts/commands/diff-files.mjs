@@ -160,6 +160,13 @@ function mergeObjects(source, target) {
   const result = {};
 
   for (const key in source) {
+    // Always retrieve the up to date "mapping" object
+    if (key === "mapping") {
+      result[key] = source[key];
+      if (JSON.stringify(source[key]) !== JSON.stringify(target[key])) changed = true;
+      continue;
+    }
+
     if (!Object.hasOwn(target, key)) {
       // Key is missing in target, add it
       result[key] = source[key];

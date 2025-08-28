@@ -8,6 +8,7 @@
 
 import { MODULE_ID, SETTINGS } from "./constants.mjs";
 import { registerSettings } from "./settings.mjs";
+const { getProperty, setProperty } = foundry.utils;
 
 /* -------------------------------------------- */
 /*  Foundry VTT Initialization
@@ -29,60 +30,78 @@ Hooks.once("init", () => {
     }
 
     game.babele.registerConverters({
-      actions: (value, translations) => {
+      // actions
+      actions: (actions, translations) => {
         if (!translations) return;
-        Object.keys(value).forEach((actionKey) => {
-          value[actionKey].name = translations[actionKey].name;
-          value[actionKey].description = translations[actionKey].description;
-        });
-        return value;
-      },
-      effects: (value, translations) => {
-        if (!translations) return;
-        value.map((effect) => {
-          effect.name = translations[effect._id].name;
-          effect.description = translations[effect._id].description;
-        });
-        return value;
-      },
-      experiences: (value, translations) => {
-        if (!translations) return;
-        Object.keys(value).forEach((experienceKey) => {
-          value[experienceKey].name = translations[experienceKey].name;
-          if (translations[experienceKey].description) {
-            value[experienceKey].description = translations[experienceKey].description;
-          }
-        });
-        return value;
-      },
-      items: (value, translations) => {
-        if (!translations) return;
-        value.map((item) => {
-          item.name = translations[item._id].name;
-          item.system.description = translations[item._id].description;
-
-          // The power of objects in objects in objects 🔥
-          Object.keys(item.system.actions).forEach((actionKey) => {
-            item.system.actions[actionKey].name = translations[item._id].actions[actionKey].name;
-            item.system.actions[actionKey].description =
-              translations[item._id].actions[actionKey].description;
+        for (const [key, action] of Object.entries(actions)) {
+          registerTranslations(action, translations[key], {
+            name: "name",
+            description: "description",
           });
-        });
-        return value;
+        }
       },
-      advantageOn: (value, translations) => {
+
+      // effects
+      effects: (effects, translations) => {
         if (!translations) return;
-        Object.keys(value).forEach((advantageKey) => {
-          value[advantageKey].value = translations[advantageKey].value;
-        });
-        return value;
+        for (const effect of effects) {
+          registerTranslations(effect, translations[effect._id], {
+            name: "name",
+            description: "description",
+          });
+        }
       },
-      potentialAdversaries: (value, translations) => {
+
+      // experiences
+      experiences: (experiences, translations) => {
         if (!translations) return;
-        Object.keys(value).forEach((potentialAdversariesKey) => {
-          value[potentialAdversariesKey].name = translations[potentialAdversariesKey].name;
-        });
-        return value;
+        for (const [key, experience] of Object.entries(experiences)) {
+          registerTranslations(experience, translations[key], {
+            name: "name",
+            description: "description",
+          });
+        }
+      },
+
+      // items
+      items: (items, translations) => {
+        if (!translations) return;
+        for (const item of items) {
+          registerTranslations(item, translations[item._id], {
+            name: "name",
+            "system.description": "description",
+          });
+
+          for (const effect of item.effects) {
+            registerTranslations(effect, translations[item._id]?.effects?.[effect._id], {
+              name: "name",
+              description: "description",
+            });
+          }
+
+          for (const [key, action] of Object.entries(item.system.actions)) {
+            registerTranslations(action, translations[item._id]?.actions?.[key], {
+              name: "name",
+              description: "description",
+            });
+          }
+        }
+      },
+
+      // advantageOn
+      advantageOn: (advantageOn, translations) => {
+        if (!translations) return;
+        for (const [key, advantage] of Object.entries(advantageOn)) {
+          registerTranslations(advantage, translations[key], { value: "value" });
+        }
+      },
+
+      // potentialAdversaries
+      potentialAdversaries: (potentialAdversaries, translations) => {
+        if (!translations) return;
+        for (const [key, adversary] of Object.entries(potentialAdversaries)) {
+          registerTranslations(adversary, translations[key], { label: "label" });
+        }
       },
     });
   }
@@ -117,3 +136,29 @@ Hooks.once("ready", async () => {
     await game.settings.set(MODULE_ID, SETTINGS.FIRST_STARTUP, false);
   }
 });
+
+/* -------------------------------------------- */
+/*  Utilities
+/* -------------------------------------------- */
+
+/**
+ * Assign translations to an object given a translation object and an object of translations keys.
+ * @param {Object}                 original  Original object that should be modifed.
+ * @param {Object}                 other     Object containing the translations.
+ * @param {Record<string, string>} keys      Object container the pair "original:other" keys.
+ */
+const registerTranslations = (original, other = {}, keys = {}) => {
+  if (!original || !other || !keys) return;
+
+  for (const [originalKey, otherKey] of Object.entries(keys)) {
+    // Get properties
+    const originalValue = getProperty(original, originalKey);
+    const otherValue = getProperty(other, otherKey);
+
+    // Keys should exist in both objects (not undefined or null)
+    if (originalValue == null || otherValue == null) return;
+
+    // Set the value of original with the value of other
+    setProperty(original, originalKey, otherValue);
+  }
+};

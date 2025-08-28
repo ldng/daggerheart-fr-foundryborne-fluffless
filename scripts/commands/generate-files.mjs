@@ -34,7 +34,7 @@ const converters = {
     converter: "experiences",
   },
   items: {
-    path: "system.items",
+    path: "items",
     converter: "items",
   },
   advantageOn: {
@@ -197,6 +197,7 @@ const keysToTranslate = {
   "items:items": {
     name: "name",
     description: "system.description",
+    "effects:effects": { name: "name", description: "description" },
     "actions:system.actions": { name: "name", description: "description" },
   },
   "actions:system.actions": { name: "name", description: "description" },
@@ -218,7 +219,7 @@ export const generateFiles = async () => {
 
   // Wait to confirm the packs selection
   const packs = await checkbox({
-    message: "Sélectionnez les packs à traiter",
+    message: " Sélectionnez les packs à traiter",
     choices: Object.entries(remotePacks).reduce((acc, [key, value]) => {
       acc.push({ name: value.label, value: key, checked: true });
       return acc;
@@ -275,7 +276,7 @@ export const generateFiles = async () => {
         }
       }
 
-      // Remove empty top-level obkect
+      // Remove empty top-level objects
       if (!Object.keys(result.mapping).length) delete result.mapping;
       if (!Object.keys(result.folders).length) delete result.folders;
       if (!Object.keys(result.entries).length) delete result.entries;
@@ -331,7 +332,7 @@ const extractTranslations = (source, mapping) => {
           });
         }
 
-        // Only store not empty objects (keys maybe absent because their values are translation keys)
+        // Only store not empty objects (keys may be absent because their values are translation keys)
         if (Object.keys(extracted).length) result[outputKey] = extracted;
       }
     }
