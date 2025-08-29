@@ -620,7 +620,7 @@
     },
     "Cloaking Blast": {
       "name": "Souffle occultant",
-      "description": "<p class=\"Body-Foundation\">Lorsque vous réussissez un <strong>Jet d’Incantation</strong> pour lancer un autre sort, vous pouvez <strong>dépenser un Espoir</strong> pour devenir <em>Caché</em>. Tant que vous êtes <em>Caché</em>, vous restez invisible si vous êtes immobile lorsqu’un adversaire arrive à l’endroit où il devrait normalement vous voir. Dès que vous vous déplacez dans ou à travers la ligne de vue d’un adversaire, ou que vous attaquez, vous cessez d’être <em>Caché</em>.</p>",
+      "description": "<p class=\"Body-Foundation\">Lorsque vous réussissez un <strong>Jet d’Incantation</strong> pour lancer un autre sort, vous pouvez <strong>dépenser un Espoir</strong> pour devenir <em>Dissimulé</em>. Tant que vous êtes <em>Dissimulé</em>, vous restez invisible si vous êtes immobile lorsqu’un adversaire arrive à l’endroit où il devrait normalement vous voir. Dès que vous vous déplacez dans ou à travers la ligne de vue d’un adversaire, ou que vous attaquez, vous cessez d’être <em>Dissimulé</em>.</p>",
       "effects": {
         "twCBqXytmRkMz0kV": {
           "name": "Cloaked",
@@ -2654,7 +2654,7 @@
     },
     "Veil of Night": {
       "name": "Voile nocturne",
-      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (13)</strong>. En cas de réussite, vous pouvez créer un rideau temporaire de ténèbres entre deux points à portée Longue. Vous êtes le seul à pouvoir voir à travers cette obscurité. Vous êtes considéré comme <em>Caché</em> par les adversaires situés de l’autre côté du voile, et vous avez l’avantage sur les attaques effectuées à travers l’obscurité. Le voile demeure jusqu’à ce que vous lanciez un autre sort.</p>",
+      "description": "<p class=\"Body-Foundation\">Effectuez un <strong>Jet d’Incantation (13)</strong>. En cas de réussite, vous pouvez créer un rideau temporaire de ténèbres entre deux points à portée Longue. Vous êtes le seul à pouvoir voir à travers cette obscurité. Vous êtes considéré comme <em>Dissimulé</em> par les adversaires situés de l’autre côté du voile, et vous avez l’avantage sur les attaques effectuées à travers l’obscurité. Le voile demeure jusqu’à ce que vous lanciez un autre sort.</p>",
       "effects": {
         "eSfBBZ7IP8qirLu7": {
           "name": "Veiled",

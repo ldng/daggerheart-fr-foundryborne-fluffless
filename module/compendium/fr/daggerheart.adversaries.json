@@ -9,7 +9,7 @@
       "converter": "experiences"
     },
     "items": {
-      "path": "system.items",
+      "path": "items",
       "converter": "items"
     }
   },
@@ -33,6 +33,12 @@
         "ctXYwil2D1zfsekT": {
           "name": "Éruption terrestre",
           "description": "<p><strong>Mark a Stress</strong> to have the Burrower burst out of the ground. All creatures within Very Close range must succeed on an Agility Reaction Roll or be knocked over, making them Vulnerable until they next act.</p><p>@Template[type:emanation|range:vc]</p>",
+          "effects": {
+            "9PsnogEPsp1OOK64": {
+              "name": "Earth Eruption",
+              "description": ""
+            }
+          },
           "actions": {
             "4ppSeiTdbqnMzWAs": {
               "name": "Roll Save",
@@ -84,6 +90,12 @@
         "PrwC6RpsP12fPUwy": {
           "name": "Never Misses",
           "description": "<p>When the Flickerfly makes an attack, the target’s Evasion is halved against the attack.</p>",
+          "effects": {
+            "ia0NUIOxE3RHb45P": {
+              "name": "Never Misses",
+              "description": "<p>When the Flickerfl y makes an attack, the target’s Evasion is halved against the attack.</p>"
+            }
+          },
           "actions": {
             "VRGPnDhDpReXUZZF": {
               "name": "Halve Evasion",
@@ -180,6 +192,12 @@
         "4EECsXzHFG0RoIg0": {
           "name": "Rayon de Décomposition",
           "description": "<p><strong>Mark 2 Stress</strong> to cause all targets within Far range to make a Strength Reaction Roll. Targets who fail take <strong>2d20+12</strong> magic damage and you gain a Fear. Targets who succeed take half damage. A target who marks 2 or more HP must also <strong>mark 2 Stress</strong> and becomes <em>Vulnerable</em> until they roll with Hope.</p><p>@Template[type:emanation|range:f]</p>",
+          "effects": {
+            "KGdf2eqcXkdigg0u": {
+              "name": "Beam Of Decay",
+              "description": "<p><em>Vulnerable</em> until you roll with Hope.</p>"
+            }
+          },
           "actions": {
             "vaXLESD4sRkQ3Ahn": {
               "name": "Roll Save",
@@ -246,6 +264,12 @@
         "DMtd1EXQPlPaoRmV": {
           "name": "Tir entravant",
           "description": "<p>Make an attack against a target within Far range. On a success, <strong>mark a Stress</strong> to deal <strong>1d12+3</strong> physical damage. If the target marks HP from this attack, they have disadvantage on Agility Rolls until they clear at least 1 HP.</p>",
+          "effects": {
+            "wGuxOLokMqdxVSOo": {
+              "name": "Hobbling Shot",
+              "description": "<p>You have disadvantage on Agility Rolls until you clear at least 1 HP.</p>"
+            }
+          },
           "actions": {
             "84rwldOFvTPrrHJJ": {
               "name": "Attack",
@@ -307,6 +331,12 @@
         "Fz2lnUEeBxsDpx0G": {
           "name": "Venin Croquemâchoire",
           "description": "<p>Targets who mark HP from the Assassin’s attacks are Vulnerable until they clear a HP.</p>",
+          "effects": {
+            "2iBVUGHtGW3I9VIj": {
+              "name": "Grindletooth Venom",
+              "description": "<p> <em>Vulnerable</em> until you clear a HP.</p>"
+            }
+          },
           "actions": {
             "L83tU1TgmqoH9SSn": {
               "name": "Apply Venom",
@@ -316,11 +346,23 @@
         },
         "of6g4piugKzTI4dv": {
           "name": "Assassin empoisonneur",
-          "description": "<p>The Assassin has advantage on attacks if they are <em>Hidden</em>.</p>"
+          "description": "<p>The Assassin has advantage on attacks if they are <em>Hidden</em>.</p>",
+          "effects": {
+            "qT5nh7OcQ6aGdiWS": {
+              "name": "Out of Nowhere",
+              "description": "<p>The Assassin has advantage on attacks if they are <em>Hidden.</em></p>"
+            }
+          }
         },
         "lAmiK8wVxjyHwKlp": {
           "name": "Fumigation",
           "description": "<p>Drop a smoke bomb that fi lls the air within Close range with smoke, Dizzying all targets in this area. Dizzied targets have disadvantage on their next action roll, then clear the condition.</p><p>@Template[type:emanation|range:c]</p>",
+          "effects": {
+            "yP4ot8VqS56RnxnE": {
+              "name": "Dizzy",
+              "description": "<p>Dizzied targets have disadvantage on their next action roll, then clear the condition.</p>"
+            }
+          },
           "actions": {
             "sp7RfJRQJsEUm09m": {
               "name": "Drop Bomb",
@@ -379,6 +421,12 @@
         "XtnByqUr9AuYU9Ip": {
           "name": "Piétiner",
           "description": "<p>The Box rockets around erratically. Make an attack against all PCs within Close range. Targets the Box succeeds against take <strong>1d6+5</strong> physical damage and are Vulnerable until their next roll with Hope. </p><p>@Template[type:emanation|range:c]</p>",
+          "effects": {
+            "9NQcCXMhjyBReJRd": {
+              "name": "TRampled",
+              "description": "<p><em>Vulnerable</em> until your next roll with Hope. </p>"
+            }
+          },
           "actions": {
             "IOgPMu12Xnn33TfG": {
               "name": "Attack",
@@ -399,6 +447,12 @@
         "ijIaKjroxq3xZd9Z": {
           "name": "Claque assourdissante",
           "description": "<p>The Box leaps and their sides clap, creating a small sonic boom. All targets within Very Close range must succeed on a Strength Reaction Roll or become <em>Vulnerable</em> until the cube is defeated.</p><p>@Template[type:emanation|range:vc]</p>",
+          "effects": {
+            "S7kJlhnV8Nexzi8l": {
+              "name": "Stunned",
+              "description": "<p><em>Vulnerable</em> until the cube is defeated. </p>"
+            }
+          },
           "actions": {
             "LQtopkrtSlCQ5MAr": {
               "name": "Roll Save",
@@ -457,6 +511,12 @@
         "zgR0MEqyobKp2yXr": {
           "name": "Morsure",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Melee range. On a success, deal <strong>3d4+10</strong> physical damage and the target is <em>Restrained</em> until they break free with a successful Strength Roll.</p>",
+          "effects": {
+            "U50Ccm9emMqAxma6": {
+              "name": "Bite",
+              "description": "<p>You are <em>Restrained</em> until you break free with a successful Strength Roll.</p>"
+            }
+          },
           "actions": {
             "PXL3e51eBYZ4O2lb": {
               "name": "Attack",
@@ -499,6 +559,12 @@
         "9gizFt9ovKL05DXu": {
           "name": "Détenir",
           "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>mark a Stress</strong> to Restrain the target until they break free with a successful attack, Finesse Roll, or Strength Roll.</p>",
+          "effects": {
+            "LmzztuktRkwOCy1a": {
+              "name": "Detain",
+              "description": "<p>You are <em>Restrained</em> until you break free with a successful attack, Finesse Roll, or Strength Roll.</p>"
+            }
+          },
           "actions": {
             "TK5R00afB1RIA6gp": {
               "name": "Attack",
@@ -537,6 +603,12 @@
         "69reUZ5tv3splqyO": {
           "name": "Déchirer et lacérer",
           "description": "<p>When the Zombies makes a successful standard attack, you can <strong>mark a Stress</strong> to temporarily Restrain the target and force them to mark 2 Stress.</p>",
+          "effects": {
+            "CjMrSdL6kgD8mKRQ": {
+              "name": "Rip and Tear",
+              "description": ""
+            }
+          },
           "actions": {
             "xV1z3dk9c7jIkk7v": {
               "name": "Damage",
@@ -617,7 +689,13 @@
         },
         "LNVlf1BeqC3XyTrV": {
           "name": "Wards",
-          "description": "<p> The Skull is resistant to magic damage.</p>"
+          "description": "<p> The Skull is resistant to magic damage.</p>",
+          "effects": {
+            "4rj6PM0AGrrlbxSc": {
+              "name": "Wards",
+              "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">The Skull is resistant to magic damage.</span></p>"
+            }
+          }
         },
         "Zn25zBr96y1hrmnr": {
           "name": "Magic Burst",
@@ -690,6 +768,12 @@
         "EF6YIDjQ0liFubGA": {
           "name": "Surcharger",
           "description": "<p>Before rolling damage for the Construct’s attack, you can <strong>mark a Stress</strong> to gain a +10 bonus to the damage roll. The Construct can then take the spotlight again.</p>",
+          "effects": {
+            "xkDIZk9u2ipDHvOL": {
+              "name": "Overload",
+              "description": "<p>Gain a +10 bonus to the damage roll</p>"
+            }
+          },
           "actions": {
             "xYACTiZzApmCXXmf": {
               "name": "Mark Stress",
@@ -718,6 +802,12 @@
         "rSMUPC5GhR982ifg": {
           "name": "Regard brûlant",
           "description": "<p>When a PC within Close range makes a Presence Roll, you can <strong>mark a Stress</strong> to cast a gaze toward the aftermath. On the target’s failure, they must mark 2 Stress and are <em>Vulnerable</em> until the scene ends or they succeed on a social action against the Courtesan. On the target’s success, they must mark a Stress.</p>",
+          "effects": {
+            "blcRqns0PHqiuPac": {
+              "name": "Searing Glance",
+              "description": "<p><em>Vulnerable</em> until the scene ends or they succeed on a social action against the Courtesan.</p>"
+            }
+          },
           "actions": {
             "dRtDCrAPLc1GYqBs": {
               "name": "Spend Stress",
@@ -746,6 +836,12 @@
         "LYNaKEYcYMgvF4Rf": {
           "name": "Moquerie",
           "description": "<p><strong>Mark a Stress</strong> to say something mocking and force a target within Close range to make a Presence Reaction Roll (14) to see if they can save face. On a failure, the target must mark 2 Stress and is Vulnerable until the scene ends.</p>",
+          "effects": {
+            "YNMhgBZW8ndrCjIp": {
+              "name": "Mockery",
+              "description": ""
+            }
+          },
           "actions": {
             "Yi3rvjj0Umqt5Z8j": {
               "name": "Use",
@@ -790,6 +886,12 @@
         "IHWDn097sRgjlZXO": {
           "name": "Voile des Déchus",
           "description": "<p><strong>Mark a Stress</strong> to wrap an ally within Close range in a shroud of Protection until the Adept marks their last HP. While Protected, the target has resistance to all damage.</p>",
+          "effects": {
+            "U9lWz1LgeAiK5L85": {
+              "name": "Shroud of the Fallen",
+              "description": "<p>Resistance to all damage until the Adept marks their last HP</p>"
+            }
+          },
           "actions": {
             "8yRj7EpEI4PlKNhl": {
               "name": "Protect",
@@ -800,6 +902,12 @@
         "JpSrduK3vjd9h098": {
           "name": "Chaînes d’ombre",
           "description": "<p><strong>Spend a Fear</strong> and choose a point within Far range. All targets within Close range of that point are <em>Restrained</em> in smoky chains until they break free with a successful Strength or Instinct Roll. A target Restrained by this feature must spend a Hope to make an action roll.</p><p>@Template[type:circle|range:c]</p>",
+          "effects": {
+            "lNH6srSPyEprXZ4o": {
+              "name": "Shadow Shackles",
+              "description": "<p>You are<em> Restrained</em> in smoky chains until you break free with a successful Strength or Instinct Roll. A target Restrained by this feature must spend a Hope to make an action roll.</p>"
+            }
+          },
           "actions": {
             "g4RDHrY0AEYXjH52": {
               "name": "Spend Fear",
@@ -848,6 +956,12 @@
         "ohASSruBxcvuItIK": {
           "name": "Éliminer le traînard",
           "description": "<p><strong>Mark a Stress</strong> to cause a target within Melee range to make an Instinct Reaction Roll. On a failure, the target must mark 2 Stress and is teleported with the Fang to a shadow within Far range, making them temporarily Vulnerable. On a success, the target must mark a Stress.</p>",
+          "effects": {
+            "LwWxRz7FTMA80VdA": {
+              "name": "Pick Off the Straggler",
+              "description": ""
+            }
+          },
           "actions": {
             "QjQ04SAwfjrxliNI": {
               "name": "Roll Save",
@@ -898,6 +1012,12 @@
         "rreGFW5TbhUoZf2T": {
           "name": "Saisir et traîner",
           "description": "<p>Make an attack against a target within Close range. On a success, <strong>spend a Fear</strong> to pull them into Melee range, deal <strong>1d6+2</strong> physical damage, and <em>Restrain</em> them until the Defender takes Severe damage.</p>",
+          "effects": {
+            "F3E7fiz01AbF2kr5": {
+              "name": "Grab and Drag",
+              "description": "<p>You are <em>Restrained </em>until the Defender takes Severe damage.</p>"
+            }
+          },
           "actions": {
             "nQ3vXrrKBizZoaDt": {
               "name": "Attack",
@@ -924,7 +1044,13 @@
         },
         "ILocyy5hvyQXXjhs": {
           "name": "Le nombre doit augmenter",
-          "description": "<p>Add a bonus to the Demon’s attack rolls equal to the number of handfuls of gold they have.</p>"
+          "description": "<p>Add a bonus to the Demon’s attack rolls equal to the number of handfuls of gold they have.</p>",
+          "effects": {
+            "iLeiOlUtWvYsgbDQ": {
+              "name": "Numbers Must Go Up",
+              "description": "<p>Add a bonus to the Demon’s attack rolls equal to the number of handfuls of gold they have.</p>"
+            }
+          }
         },
         "BKgv2D1IdI813R8k": {
           "name": "Le temps, c'est de l'argent",
@@ -951,6 +1077,12 @@
         "FC8PIf4BVkhmoJX8": {
           "name": "Votre combat est inutile",
           "description": "<p><strong>Spend a Fear</strong> to weigh down the spirits of all PCs within Far range. All targets affected replace their Hope Die with a <strong>d8</strong> until they roll a success with Hope or their next rest.</p><p>@Template[type:emanation|range:f]</p>",
+          "effects": {
+            "6WSx03mFbpbPWnOI": {
+              "name": "Your Struggle is Pointless",
+              "description": "<p>All targets aff ected replace their Hope Die with a <strong>d8</strong> until they roll a success with Hope or their next rest.</p>"
+            }
+          },
           "actions": {
             "n0RYO05pROFU6ov3": {
               "name": "Spend Fear",
@@ -1174,7 +1306,13 @@
       "items": {
         "gx22MpD8fWoi8klZ": {
           "name": "Volant",
-          "description": "<p>While flying, the Bat gains a +3 bonus to their Difficulty.</p>"
+          "description": "<p>While flying, the Bat gains a +3 bonus to their Difficulty.</p>",
+          "effects": {
+            "qZfNiqw1iAIxeuYg": {
+              "name": "Flying",
+              "description": "<p>While flying, the Bat gains a +3 bonus to their Difficulty.</p>"
+            }
+          }
         },
         "o69lipskvBwGVhe4": {
           "name": "Cri strident",
@@ -1223,6 +1361,12 @@
         "85XrqDvLP30YOO43": {
           "name": "Frappe entravante",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Melee range. On a success, deal <strong>3d4+10</strong> direct physical damage and make them <em>Vulnerable</em> until they clear at least 1 HP.</p>",
+          "effects": {
+            "YNKHEFQ4ucGr4Rmc": {
+              "name": "Hobbling Strike",
+              "description": ""
+            }
+          },
           "actions": {
             "Tvizq1jEfG8FyfNc": {
               "name": "Attack",
@@ -1372,7 +1516,13 @@
       "items": {
         "nCIGFPFOKzyznL0O": {
           "name": "Robustesse pervertie",
-          "description": "<p>The Experiment is resistant to physical damage.</p>"
+          "description": "<p>The Experiment is resistant to physical damage.</p>",
+          "effects": {
+            "3QLH2EEtcUEZolFz": {
+              "name": "Warped Fortitude",
+              "description": "<p>The Experiment is resistant to physical damage.</p>"
+            }
+          }
         },
         "1fE6xo8yIOmZkGNE": {
           "name": "Submerger",
@@ -1447,6 +1597,12 @@
         "ecp9o8t1dQFXGsse": {
           "name": "Tableau cauchemardesque",
           "description": "<p><strong>Mark a Stress</strong> to trap a target within Far range in a powerful illusion of their worst fears. While trapped, the target is <em>Restrained</em> and <em>Vulnerable</em> until they break free, ending both conditions, with a successful Instinct Roll.</p>",
+          "effects": {
+            "Q99saHj6NOY2PSXf": {
+              "name": "Nightmare Tableau",
+              "description": "<p><em>Restrained</em> and <em>Vulnerable</em> until you break free, ending both conditions, with a successful Instinct Roll.</p>"
+            }
+          },
           "actions": {
             "mXWOpXcYALYqicTw": {
               "name": "Generic",
@@ -1461,6 +1617,12 @@
         "gwSgBhkcekCGvXxz": {
           "name": "Chaînes de la culpabilité",
           "description": "<p>Countdown (Loop 2d6). When the Sorcerer is in the spotlight for the first time, activate the countdown. When it triggers, all targets within Far range become Vulnerable and must mark a Stress as they relive their greatest regrets. A target can break free from their regret with a successful Presence or Strength Roll. When a PC fails to break free, they lose a Hope.</p><p>@Template[type:emanation|range:f]</p>",
+          "effects": {
+            "pWDg0MADoohKu40O": {
+              "name": "Shackles of Guilt",
+              "description": "<p><em>Vulnerable</em> until you break free from your regret with a successful Presence or Strength Roll. If you fail to break free, you lose a Hope.</p>"
+            }
+          },
           "actions": {
             "11mqihmiBK41aoDm": {
               "name": "Countdown",
@@ -1597,6 +1759,12 @@
         "55P7ZijSbQeVHCw4": {
           "name": "Cercle de Souillure",
           "description": "<p>Countdown (1d8). When the Undefeated Champion is in the spotlight for the fi rst time, activate the countdown. When it triggers, activate a magical circle covering an area within Far range of the Champion. A target within that area is Vulnerable until they leave the circle. The circle can be removed by dealing Severe damage to the Undefeated Champion.</p>",
+          "effects": {
+            "eZp1PSCHZzdb47oM": {
+              "name": "Circle of Defilement",
+              "description": "<p><em>Vulnerable</em> until you leave the circle. The circle can be removed by dealing Severe damage to the Undefeated Champion.</p>"
+            }
+          },
           "actions": {
             "oRenRHpOIjRqYNUG": {
               "name": "Countdown",
@@ -1651,6 +1819,12 @@
         "6ZrDjgnWufJohkp1": {
           "name": "Frappe immobilisante",
           "description": "<p>Make a standard attack against a target. On a success, you can <strong>mark a Stress</strong> to pin them to a nearby surface. The pinned target is <em>Restrained</em> until they break free with a successful Finesse or Strength Roll.</p>",
+          "effects": {
+            "vb1sZCOLwDNLsr3j": {
+              "name": "Pinning Strike",
+              "description": "<p>You are <em>Restrained</em> until you break free with a successful Finesse or Strength Roll.</p>"
+            }
+          },
           "actions": {
             "ErwQgU4dwBcmZIBX": {
               "name": "Attack",
@@ -1722,11 +1896,23 @@
       "items": {
         "wdNrstuoh4MFShYG": {
           "name": "Vol",
-          "description": "<p>While flying, the Eagle gains a +3 bonus to their Difficulty.</p>"
+          "description": "<p>While flying, the Eagle gains a +3 bonus to their Difficulty.</p>",
+          "effects": {
+            "odAyKY0BSAkcO3Dd": {
+              "name": "Flying",
+              "description": "<p>While flying, the Eagle gains a +3 bonus to their Difficulty.</p>"
+            }
+          }
         },
         "MabIQE1Kjn60j08J": {
           "name": "Piqué Mortel",
           "description": "<p><strong>Mark a Stress</strong> to attack a target within Far range. On a success, deal <strong>2d10+2</strong> physical damage and knock the target over, making them <em>Vulnerable</em> until they next act.</p>",
+          "effects": {
+            "m6qqQZxukDPVcGdQ": {
+              "name": "Deadly Dive",
+              "description": "<p><em>Vulnerable</em> until the next time you act.</p>"
+            }
+          },
           "actions": {
             "KwsxjI3jBzmxgkPu": {
               "name": "Attack",
@@ -1737,6 +1923,12 @@
         "NEOQ0E9AGSSIDm4v": {
           "name": "Décollage",
           "description": "<p>Make an attack against a target within Very Close range. On a success, deal <strong>2d4+3</strong> physical damage and the target must succeed on an Agility Reaction Roll or become temporarily Restrained within the Eagle’s massive talons. If the target is Restrained, the Eagle immediately lifts into the air to Very Far range above the battlefi eld while holding them. </p>",
+          "effects": {
+            "Sd34xywRqiF5w9sX": {
+              "name": "Take Off",
+              "description": ""
+            }
+          },
           "actions": {
             "NtgA9EQPF2Rdb9KK": {
               "name": "Attack",
@@ -1774,7 +1966,13 @@
         },
         "gxYV6iTMM1S9Vv5v": {
           "name": "Volant",
-          "description": "<p>While flying, the Mosquitoes have a +2 bonus to their Difficulty.</p>"
+          "description": "<p>While flying, the Mosquitoes have a +2 bonus to their Difficulty.</p>",
+          "effects": {
+            "aATxfjeOzUYtKuU6": {
+              "name": "Flying",
+              "description": "<p>While flying, the Mosquitoes have a +2 bonus to their Difficulty.</p>"
+            }
+          }
         },
         "BTlMLjG65KQs0Jk2": {
           "name": "Suceur de sang",
@@ -1863,6 +2061,12 @@
         "lANiDkxxth2sGacT": {
           "name": "Dard venimeux",
           "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>spend a Fear</strong> to deal <strong>1d4+4</strong> physical damage and Poison them until their next rest or they succeed on a Knowledge Roll (16). While Poisoned, the target must roll a <strong>d6</strong> before they make an action roll. On a result of 4 or lower, they must mark a Stress. </p>",
+          "effects": {
+            "oILkLJlGNZl7KI1R": {
+              "name": "Poisoned",
+              "description": "<p>You are <em>Poisoned</em> until your next rest or until you succeed on a Knowledge Roll (16). While Poisoned, you must roll a <strong>d6</strong> before you make an action roll. On a result of 4 or lower, you must mark a Stress.</p><p>[[/dr trait=knowledge difficulty=16]]</p>"
+            }
+          },
           "actions": {
             "ZkcplnqoMP7dH9F4": {
               "name": "Attack",
@@ -1911,6 +2115,12 @@
         "LR5XHauNtWcl18CY": {
           "name": "Crache‑venin",
           "description": "<p><strong>Spend a Fear</strong> to introduce a <strong>d6</strong> Spitter Die. When the Snake is in the spotlight, roll this die. On a result of 5 or higher, all targets in front of the Snake within Far range must succeed on an Agility Reaction Roll or take <strong>1d4</strong> physical damage. The Snake can take the spotlight a second time this GM turn.</p><p>@Template[type:inFront|range:f]</p>",
+          "effects": {
+            "Mchd23xNQ4nSWw9X": {
+              "name": "Spitter Die",
+              "description": "<p>You have a <strong>d6</strong> Spitter Die. When the Snake is in the spotlight, roll this die. On a result of 5 or higher, all targets in front of the Snake within Far range must succeed on an Agility Reaction Roll or take <strong>1d4</strong> physical damage. The Snake can take the spotlight a second time this GM turn.</p>"
+            }
+          },
           "actions": {
             "yx5fjMLLwSnvSbqs": {
               "name": "Spend Fear",
@@ -1941,6 +2151,12 @@
         "NepVGKOo1lHYjA1F": {
           "name": "Flèches du soleil ardent",
           "description": "<p>When the Gorgon makes a successful standard attack, the target Glows until the end of the scene and can’t become <em>Hidden</em>. Attack rolls made against a Glowing target have advantage.</p>",
+          "effects": {
+            "bYBrgiSwHwYfQyjn": {
+              "name": "Glowing",
+              "description": "<p> You Glow until the end of the scene and can’t become <em>Hidden</em>. Attack rolls made against you have advantage.</p>"
+            }
+          },
           "actions": {
             "fnTd5BjBAK46vRRk": {
               "name": "Glow",
@@ -2002,11 +2218,23 @@
         },
         "PVdHySLhIJ8uDrmg": {
           "name": "Objet fixe",
-          "description": "<p>An attack that would move the Elemental moves them two fewer ranges (for example, Far becomes Very Close). When the Elemental takes physical damage, reduce it by 7.</p>"
+          "description": "<p>An attack that would move the Elemental moves them two fewer ranges (for example, Far becomes Very Close). When the Elemental takes physical damage, reduce it by 7.</p>",
+          "effects": {
+            "7V7qMq9in3AArwiM": {
+              "name": "Immovable Object",
+              "description": "<p>When the Elemental takes physical damage, reduce it by 7.</p>"
+            }
+          }
         },
         "q45DiEFlXqcXZ5hv": {
           "name": "Éboulement",
           "description": "<p><strong>Mark a Stress</strong> to create a rockslide that buries the land in front of Elemental within Close range with rockfall. All targets in this area must make an Agility Reaction Roll (19). Targets who fail take <strong>2d12+5</strong> physical damage and become Vulnerable until their next roll with Hope. Targets who succeed take half damage.</p><p>@Template[type:inFront|range:c]</p>",
+          "effects": {
+            "38MUzfbH64EMLVse": {
+              "name": "Rockslide",
+              "description": "<p><em>Vulnerable</em> until your next roll with Hope.</p>"
+            }
+          },
           "actions": {
             "eLGIC3kVjLo8FEvy": {
               "name": "Roll Save",
@@ -2029,6 +2257,12 @@
         "B8ZrtRCZrwwwWJOE": {
           "name": "Jet d'eau",
           "description": "<p><strong>Mark a Stress</strong> to attack a target within Very Close range. On a success, deal <strong>2d4+7</strong> physical damage and the target’s next action has disadvantage. On a failure, the target must mark a Stress.</p>",
+          "effects": {
+            "WYqjt1tVqPEdVV5l": {
+              "name": "Water Jet",
+              "description": "<p>Your next action has disadvantage. On a failure, you must mark a Stress.</p>"
+            }
+          },
           "actions": {
             "Gk5tcqshtwP4JsKS": {
               "name": "Attack",
@@ -2039,6 +2273,12 @@
         "bcwFQeuU6ZfIGjau": {
           "name": "Étreinte noyante",
           "description": "<p><strong>Spend a Fear</strong> to make an attack against all targets within Very Close range. Targets the Elemental succeeds against become <em>Restrained</em> and <em>Vulnerable</em> as they begin drowning. A target can break free, ending both conditions, with a successful Strength or Instinct Roll.</p><p>@Template[type:emanation|range:vc]</p>",
+          "effects": {
+            "X8NF2OB23mSpDvlx": {
+              "name": "Drowning Embrace",
+              "description": "<p>You are<em> Restrained</em> and <em>Vulnerable</em> as you are drowning. You can break free, ending both conditions, with a successful Strength or Instinct Roll.</p>"
+            }
+          },
           "actions": {
             "ooYbiLrYjoWXIfe9": {
               "name": "Attack",
@@ -2081,6 +2321,12 @@
         "Sm9Sk4mSvcq6PkmR": {
           "name": "Envelopper",
           "description": "<p>Make a standard attack against a target within Melee range. On a success, the Ooze envelops them and the target must mark 2 Stress. The target must mark an additional Stress when they make an action roll. If the Ooze takes Severe damage, the target is freed.</p>",
+          "effects": {
+            "yk5kR5OVLCgDWfgY": {
+              "name": "Envelop",
+              "description": "<p>You must mark an additional Stress when you make an action roll. If the Ooze takes Severe damage, you are freed.</p>"
+            }
+          },
           "actions": {
             "fSxq0AL6YwZs7OAH": {
               "name": "Attack",
@@ -2310,6 +2556,12 @@
         "FilEB21L5q9XxKE1": {
           "name": "Jugement",
           "description": "<p><strong>Spend a Fear</strong> to make a target Guilty in the eyes of the Seraph’s god until the Seraph is defeated. While Guilty, the target doesn’t gain Hope on a result with Hope. When the Seraph succeeds on a standard attack against a Guilty target, they deal Severe damage instead of their standard damage. The Seraph can only mark one target at a time.</p>",
+          "effects": {
+            "O8G0oOf9f3qzNOAT": {
+              "name": "Guilty",
+              "description": "<p>While Guilty, you don’t gain Hope on a result with Hope. </p>"
+            }
+          },
           "actions": {
             "ErGJWtFIXFPgKtek": {
               "name": "Make Guilty",
@@ -2368,6 +2620,12 @@
         "pfXYuH7rtsyVjSXh": {
           "name": "Envelopper",
           "description": "<p>Make an attack against a target within Melee range. On a success, the Ooze Envelops them and the target must mark 2 Stress. While Enveloped, the target must mark an additional Stress every time they make an action roll. When the Ooze takes Severe damage, all Enveloped targets are freed and the condition is cleared.</p>",
+          "effects": {
+            "EwZ8owroJxFpg81e": {
+              "name": "Envelop",
+              "description": "<p>While Enveloped, you must mark an additional Stress every time you make an action roll. When the Ooze takes Severe damage, all Enveloped targets are freed and the condition is cleared.</p>"
+            }
+          },
           "actions": {
             "hQBYPagz5yuTcCQq": {
               "name": "Attack",
@@ -2430,6 +2688,12 @@
         "sJzjcRBgYRp5f53E": {
           "name": "Vulnérable à la magie",
           "description": "<p>When the Hydra takes magic damage, they become Dazed until the next roll with Fear. While Dazed, they can’t use their Regeneration action but are immune to magic damage.</p>",
+          "effects": {
+            "iBJ3YhEkVsGKEIVk": {
+              "name": "Dazed",
+              "description": "<p>While Dazed, they can’t use their Regeneration action but are immune to magic damage.</p>"
+            }
+          },
           "actions": {
             "heAkvOuQG1EJmVbb": {
               "name": "Become Dazed",
@@ -2476,6 +2740,12 @@
         "Bl8L0RCGOgVUzuXo": {
           "name": "Malédiction",
           "description": "<p>Choose a target within Far range and temporarily Curse them. While the target is Cursed, you can <strong>mark a Stress</strong> when that target rolls with Hope to make the roll be with Fear instead.</p>",
+          "effects": {
+            "ihy3kvEGSOEKdNfT": {
+              "name": "Curse",
+              "description": "<p>Whenever you roll with Hope, the hexer can <strong>mark a stress</strong> to make the roll be with Fear instead.</p>"
+            }
+          },
           "actions": {
             "yzjCJyfGzZrEd0G3": {
               "name": "Use",
@@ -2513,6 +2783,12 @@
         "Sa4Nt0eoDjirBKGf": {
           "name": "Maintenez les au sol",
           "description": "<p>Make an attack against a target within Melee range. On a success, the target takes no damage but is Restrained and <em>Vulnerable</em>. The target can break free, clearing both conditions, with a successful Strength Roll or is freed automatically if the Kneebreaker takes Major or greater damage.</p>",
+          "effects": {
+            "d7sB1Qa1kJMnglqu": {
+              "name": "Hold Them Down",
+              "description": ""
+            }
+          },
           "actions": {
             "uMNSQzNPVPhHT34T": {
               "name": "Attack",
@@ -2620,6 +2896,12 @@
         "ILIogeKbYioPutRw": {
           "name": "Caché",
           "description": "<p>Become <em>Hidden</em> until after the Shadow’s next attack. Attacks made while Hidden from this feature have advantage.</p>",
+          "effects": {
+            "w5VTwlHmUjl8XCQ4": {
+              "name": "Cloaked",
+              "description": "<p>Become <em>Hidden</em> until after the Shadow’s next attack. Attacks made while Hidden from this feature have advantage.</p>"
+            }
+          },
           "actions": {
             "s0X44RPg5hA8lVax": {
               "name": "Use",
@@ -2671,6 +2953,12 @@
         "PHHEvM6IDFFZ8LSl": {
           "name": "Précision Inégalée",
           "description": "<p>Before the Flickerfly makes an attack, roll a d6. On a result of 4 or higher, the target’s Evasion is halved against this attack.</p>",
+          "effects": {
+            "pZUEkMkCus4U7h8W": {
+              "name": "Peerless Accuracy",
+              "description": "<p>Your evasion is halved against this attack.</p>"
+            }
+          },
           "actions": {
             "RrKQktP8MI4YQR5k": {
               "name": "Roll d6",
@@ -2708,11 +2996,23 @@
       "items": {
         "5ag5tOemPJToOoUq": {
           "name": "Chevalier",
-          "description": "<p>While the Knight is on a mount, they gain a +2 bonus to their Difficulty. When they take Severe damage, they’re knocked from their mount and lose this benefit until they’re next spotlighted.</p>"
+          "description": "<p>While the Knight is on a mount, they gain a +2 bonus to their Difficulty. When they take Severe damage, they’re knocked from their mount and lose this benefit until they’re next spotlighted.</p>",
+          "effects": {
+            "w8wLcSsTiTU3mS7e": {
+              "name": "Chevalier",
+              "description": "<p>While the Knight is on a mount, they gain a +2 bonus to their Difficulty</p>"
+            }
+          }
         },
         "ErWO4lqni81aRo7k": {
           "name": "Armure lourde",
-          "description": "<p> When the Knight takes physical damage, reduce it by 3.</p>"
+          "description": "<p> When the Knight takes physical damage, reduce it by 3.</p>",
+          "effects": {
+            "xZjvrNRRjskY3n3j": {
+              "name": "Heavily Armored",
+              "description": "<p>When the Knight takes physical damage, reduce it by 3.</p>"
+            }
+          }
         },
         "djKDZawLnGF1zkbY": {
           "name": "Charge de cavalerie",
@@ -2767,6 +3067,12 @@
         "vz2BWhispgR7mSWF": {
           "name": "Étreindre et noyer",
           "description": "<p>Make an attack roll against a target within Close range. On a success, <strong>mark a Stress</strong> to grab them with a tentacle and drag them beneath the water. The target is <em>Restrained</em> and <em>Vulnerable</em> until they break free with a successful Strength Roll or the Kraken takes Major or greater damage. While <em>Restrained</em> and <em>Vulnerable</em> in this way, a target must mark a Stress when they make an action roll.</p>",
+          "effects": {
+            "Xes6ZIE01CCN67KF": {
+              "name": "Grapple and Drown",
+              "description": "<p>You are <em>Restrained</em> and <em>Vulnerable</em> until you break free with a successful Strength Roll or the Kraken takes Major or greater damage. While <em>Restrained</em> and <em>Vulnerable</em> in this way, you must mark a Stress when you make an action roll.</p>"
+            }
+          },
           "actions": {
             "SX2Y4OapGEawl17j": {
               "name": "Attack",
@@ -2815,6 +3121,12 @@
         "tP2DD751nOLxFVps": {
           "name": "Plan d'évasion",
           "description": "<p><strong>Mark a Stress</strong> to reveal a snare trap set anywhere on the battlefi eld by the Thief. All targets within Very Close range of the trap must succeed on an Agility Reaction Roll (13) or be pulled off  their feet and suspended upside down. A target is Restrained and Vulnerable until they break free, ending both conditions, with a successful Finesse or Strength Roll (13).</p><p>@Template[type:rect|range:c]</p>",
+          "effects": {
+            "zMut1PRphlwE0xOa": {
+              "name": "Escape Plan",
+              "description": "<p>You are <em>Restrained</em> and <em>Vulnerable</em> until you break free, ending both conditions, with a successful Finesse or Strength Roll (13).</p><p>[[/dr trait=finesse difficulty=13]]<br />[[/dr trait=strength difficulty=13]]</p>"
+            }
+          },
           "actions": {
             "sq0q1l2Go4GduR3B": {
               "name": "Roll Save",
@@ -2950,11 +3262,23 @@
       "items": {
         "4Rw5KC5klRseiLvn": {
           "name": "Forme arcanique",
-          "description": "<p>The Elemental is resistant to magic damage.</p>"
+          "description": "<p>The Elemental is resistant to magic damage.</p>",
+          "effects": {
+            "vwc93gtzFoFZj4XT": {
+              "name": "Arcane Form",
+              "description": "<p>The Elemental is resistant to magic damage.</p>"
+            }
+          }
         },
         "oAxhAawgcK7DAdpa": {
           "name": "Flux nauséabond",
           "description": "<p><strong>Mark a HP</strong> to force all targets within Close range to mark a Stress and become <em>Vulnerable</em> until their next rest or they clear a HP.</p><p>@Template[type:emanation|range:c]</p>",
+          "effects": {
+            "KIyV2eXDmmymXY5y": {
+              "name": "Sickening Flux",
+              "description": "<p><em>Vulnerable</em> until your next rest or you clear a HP.</p>"
+            }
+          },
           "actions": {
             "g4CVwjDeJgTJ2oCw": {
               "name": "Mark HP",
@@ -3203,6 +3527,12 @@
         "r1T70u9n3bRfUTX5": {
           "name": "Deathlock",
           "description": "<p><strong>Spend a Fear</strong> to curse a target within Very Close range with a necrotic Deathlock until the end of the scene. Attacks made by the Hunter against a Deathlocked target deal direct damage. The Hunter can only maintain one Deathlock at a time.</p>",
+          "effects": {
+            "YznseQP43jNrk07h": {
+              "name": "Deathlock",
+              "description": "<p>Attacks made by the Hunter against a Deathlocked target deal direct damage.</p>"
+            }
+          },
           "actions": {
             "LUNsI29woLk4m2wo": {
               "name": "Curse",
@@ -3328,6 +3658,12 @@
         "CoWjh12FkhDGYIie": {
           "name": "Aura déstabilisante",
           "description": "<p>When a target takes damage from the Abomination, they must make an Instinct Reaction Roll. On a failure, they gain disadvantage on their next action roll and you gain a Fear.</p>",
+          "effects": {
+            "rpkjVdlJYI5dB99B": {
+              "name": "Disorienting Presence",
+              "description": "<p>Disadvantage on your next action roll.</p>"
+            }
+          },
           "actions": {
             "4diIu0AzPjitQ94k": {
               "name": "Roll Save",
@@ -3338,6 +3674,12 @@
         "K3MQO1I42nmfM2F2": {
           "name": "Tremblement de réalité",
           "description": "<p><strong>Spend a Fear</strong> to rattle the edges of reality within Far range of the Abomination. All targets within that area must succeed on a Knowledge Reaction Roll or become Unstuck from reality until the end of the scene. When an Unstuck target spends Hope or marks Armor Slots, HP, or Stress, they must double the amount spent or marked.</p><p>@Template[type:emanation|range:f]</p>",
+          "effects": {
+            "edEZER9ImWicMwRb": {
+              "name": "Unstuck From Reality",
+              "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Signika, 'Palatino Linotype', sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Unstuck from reality until the end of the scene. When you spend Hope or mark Armor Slots, HP, or Stress, you must double the amount spent or marked.</span></p>"
+            }
+          },
           "actions": {
             "7apNSLz8m7sxyLhU": {
               "name": "Roll Save",
@@ -3474,6 +3816,12 @@
         "CKy2r6FguyTSO9Fm": {
           "name": "Coup parfait",
           "description": "<p><strong>Mark a Stress </strong>to make a standard attack against all targets within Very Close range. Targets the Zombie succeeds against are <em>Vulnerable</em> until their next rest.</p><p>@Template[type:emanation|range:vc]</p>",
+          "effects": {
+            "Q5eeh0B6qaXFS1Ck": {
+              "name": "Perfect Strike",
+              "description": "<p><em>Vulnerable</em> until yournext rest.</p>"
+            }
+          },
           "actions": {
             "un9btM1mN53JHIgV": {
               "name": "Attack",
@@ -3664,6 +4012,12 @@
         "JU9uVwZSM0ItnZRq": {
           "name": "Enflammer",
           "description": "<p>Make an attack against a target within Very Close range. On a success, the target takes <strong>1d8</strong> magic damage and is Ignited until they’re extinguished with a successful Finesse Roll (14). While Ignited, the target takes <strong>1d4</strong> magic damage when they make an action roll.</p>",
+          "effects": {
+            "9UBLk9M87VIUziAQ": {
+              "name": "Ignited",
+              "description": "<p>You are <em>Ignited</em> until you are extinguished with a successful Finesse Roll (14). While <em>Ignited</em>, you take <strong>1d4</strong> magic damage whenever you make an action roll.</p><p>[[/dr trait=finesse difficulty=14]]</p>"
+            }
+          },
           "actions": {
             "b4g8XUIKLhxDlUPy": {
               "name": "Attack",
@@ -3926,6 +4280,12 @@
         "Ks3HpB4W1l5FqR7p": {
           "name": "Chanson envoûtante",
           "description": "<p><strong>Spend a Fear</strong> to sing a song that affects all targets within Close range. Targets must succeed on an Instinct Reaction Roll or become Entranced until they mark 2 Stress. Other Sirens within Close range of the target can <strong>mark a Stress</strong> to each add a +1 bonus to the Difficulty of the reaction roll. While Entranced, a target can’t act and is <em>Vulnerable</em>.</p><p>@Template[type:emanation|range:c]</p>",
+          "effects": {
+            "xrm5786ckKbMYHjn": {
+              "name": "Entranced",
+              "description": "<p>While Entranced, you can’t act and are <em>Vulnerable</em>. </p>"
+            }
+          },
           "actions": {
             "FY8K8Nsg0TKAWok8": {
               "name": "Roll Save",
@@ -4031,7 +4391,13 @@
       "items": {
         "ouvJweENF1kLYcOT": {
           "name": "Juste des os",
-          "description": "<p>The Warrior is resistant to physical damage.</p>"
+          "description": "<p>The Warrior is resistant to physical damage.</p>",
+          "effects": {
+            "zTepuF1Z5OObQdSi": {
+              "name": "Only Bones",
+              "description": "<p>The Warrior is resistant to physical damage.</p>"
+            }
+          }
         },
         "hYl31ThCmZdc0MFa": {
           "name": "Refuse de rester mort",
@@ -4054,6 +4420,12 @@
         "qvJRjKrdr6MG05iJ": {
           "name": "Fantôme",
           "description": "<p>The Archer has resistance to physical damage. <strong>Mark a Stress</strong> to move up to Close range through solid objects.</p>",
+          "effects": {
+            "xNkkl7nwKFkiB9Rv": {
+              "name": "Ghost",
+              "description": "<p>The Archer has resistance to physical damage.</p>"
+            }
+          },
           "actions": {
             "kkKfo1gwetxB3tFQ": {
               "name": "Mark Stress",
@@ -4088,6 +4460,12 @@
         "JU93RyfAB5XhZ6FN": {
           "name": "Fantôme",
           "description": "<p>The Captain has resistance to physical damage. <strong>Mark a Stress</strong> to move up to Close range through solid objects.</p>",
+          "effects": {
+            "kZhvwDvfcYQ10reO": {
+              "name": "Ghost",
+              "description": "<p>The Captain has resistance to physical damage.</p>"
+            }
+          },
           "actions": {
             "k7RuXErgCsEBmhmk": {
               "name": "Mark Stress",
@@ -4136,6 +4514,12 @@
         "x3g1lM5S1W7DAKIc": {
           "name": "Fantôme",
           "description": "<p>The Guardian has resistance to physical damage. <strong>Mark a Stress</strong> to move up to Close range through solid objects.</p>",
+          "effects": {
+            "QDXyAMk33kJGe6hU": {
+              "name": "Ghost",
+              "description": "<p>The Guardian has resistance to physical damage.</p>"
+            }
+          },
           "actions": {
             "X1JlwWqyYHjahbpA": {
               "name": "Mark Stress",
@@ -4298,6 +4682,12 @@
         "tQgxiSS48TJ3X1Dl": {
           "name": "Embuscade rocheuse",
           "description": "<p>While <em>Hidden</em>, <strong>mark a Stress</strong> to leap into Melee range with a target within Very Close range. The target must succeed on an Agility or Instinct Reaction Roll (15) or take <strong>2d8</strong> physical damage and become temporarily Restrained.</p>",
+          "effects": {
+            "6UgMuuJ8ZygbCsDh": {
+              "name": "Rocky Ambush",
+              "description": ""
+            }
+          },
           "actions": {
             "E8C2Nd4mwcGTXoXb": {
               "name": "Attack",
@@ -4378,6 +4768,12 @@
         "1dmKoSnV82sLc8xZ": {
           "name": "Se fondre",
           "description": "<p>When the Soldier makes a successful attack, you can <strong>mark a Stress</strong> to become Hidden until the Soldier’s next attack or a PC succeeds on an Instinct Roll (14) to find them.</p>",
+          "effects": {
+            "xyXPmPIOtqXYF1TJ": {
+              "name": "Blend In",
+              "description": "<p>Become Hidden until the Soldier’s next attack or a PC succeeds on an Instinct Roll (14) to fi nd them.</p>"
+            }
+          },
           "actions": {
             "l32BjO9J0jFvD0Zy": {
               "name": "Mark Stress",
@@ -4422,6 +4818,12 @@
         "JRSGc3ozDnKCAvCj": {
           "name": "Encombrer",
           "description": "<p>When the Swarm succeeds on an attack, give the target a bramble token. If a target has any bramble tokens, they are Restrained. If a target has 3 or more bramble tokens, they are also Vulnerable. All bramble tokens can be removed by succeeding on a Finesse Roll (12 + the number of bramble tokens) or dealing Major or greater damage to the Swarm. If bramble tokens are removed from a target using a Finesse Roll, a number of Tangle Bramble Minions spawn within Melee range equal to the number of tokens removed.</p>",
+          "effects": {
+            "PdkhaTw2j15KJwBf": {
+              "name": "Encumber",
+              "description": "<p> If a target has any bramble tokens, they are Restrained. If a target has 3 or more bramble tokens, they are also Vulnerable. All bramble tokens can be removed by succeeding on a Finesse Roll (12 + the number of bramble tokens) or dealing Major or greater damage to the Swarm. If bramble tokens are removed from a target using a Finesse Roll, a number of Tangle Bramble Minions spawn within Melee range equal to the number of tokens removed.</p>"
+            }
+          },
           "actions": {
             "Cdw2XxA5NhAQhQse": {
               "name": "Give Token",
@@ -4567,6 +4969,12 @@
         "VlHp8RjHy7MK8rqC": {
           "name": "Enfermer",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Very Close range. On a success, the target is <em>Restrained</em> within the Gaoler until freed with a successful Strength Roll (18). While <em>Restrained</em>, the target can only attack the Gaoler. </p>",
+          "effects": {
+            "6TZlstmWJPbeoL7i": {
+              "name": "Lock Up",
+              "description": "<p>You are<strong> </strong><em>Restrained</em> within the Gaoler until freed with a successful Strength Roll (18). While <em>Restrained</em>, you can only attack the Gaoler. </p>"
+            }
+          },
           "actions": {
             "NawX2Kuk4GXI5loW": {
               "name": "Attack",
@@ -4589,6 +4997,12 @@
         "DLspoIclNJcTB3YJ": {
           "name": "Coincer",
           "description": "<p><strong>Mark a Stress</strong> to choose a target within Very Close range to focus on. That target has disadvantage on attack rolls when they’re within Very Close range of the Sentinel. The Sentinel can only focus on one target at a time.</p>",
+          "effects": {
+            "Fo5bLYlmYGtQFAGg": {
+              "name": "Box In",
+              "description": "<p>You have<strong> </strong>disadvantage on attack rolls while you're within Very Close range of the Sentinel. The Sentinel can only focus on one target at a time.</p>"
+            }
+          },
           "actions": {
             "4RQnBu4kcUs3PcPH": {
               "name": "Mark",
@@ -4625,6 +5039,12 @@
         "uwAr6wR4k7ppI2cW": {
           "name": "Marquer sa cible",
           "description": "<p><strong>Spend a Fear</strong> to Mark a target within Far range until the Turret is destroyed or the Marked target becomes Hidden. While the target is Marked, their Evasion is halved.</p>",
+          "effects": {
+            "yQ85C0JHRG1pwu8a": {
+              "name": "Marked",
+              "description": "<p>Marked until the Turret is destroyed or you become <em>Hidden</em>. While you are Marked, your Evasion is halved.</p>"
+            }
+          },
           "actions": {
             "1SfYAIIr5znuHCKX": {
               "name": "Spend Fear",
@@ -4676,7 +5096,13 @@
         },
         "jOojMjb779Kea1ZV": {
           "name": "Ailes blessées",
-          "description": "<p>While flying, the Ashen Tyrant gains a +1 bonus to their Difficulty.</p>"
+          "description": "<p>While flying, the Ashen Tyrant gains a +1 bonus to their Difficulty.</p>",
+          "effects": {
+            "zCi90lgFAaA7yrJG": {
+              "name": "Injured Wings",
+              "description": "<p>While flying, the Ashen Tyrant gains a +1 bonus to their Difficulty.</p>"
+            }
+          }
         },
         "LeOYwp1GhN59NIHa": {
           "name": "Des cendres aux cendres",
@@ -4711,6 +5137,12 @@
         "uWiyaJPXcoW06pOM": {
           "name": "Déchaînement apocalyptique",
           "description": "<p>Countdown (1d12). <strong>Spend a Fear</strong> to activate. It ticks down when a PC rolls with Fear.</p><p>When it triggers, the Ashen Tyrant thrashes about, causing environmental damage (such as an earthquake, avalanche, or collapsing walls). All targets within Far range must make a Strength Reaction Roll. Targets who fail take 2d10+10 physical damage and are Restrained by the rubble until they break free with a successful Strength Roll. Targets who succeed take half damage. If the Ashen Tyrant is defeated while this countdown is active, trigger the countdown immediately as the destruction caused by their death throes.</p><p>@Template[type:emanation|range:f]</p>",
+          "effects": {
+            "YUjdwrEZ4zn7WR9X": {
+              "name": "Apocalyptic Thrasing",
+              "description": "<p><em>Restrained</em> by the rubble until you break free with a successful Strength Roll.</p>"
+            }
+          },
           "actions": {
             "V6gTCvCcUXf3oKwF": {
               "name": "Countdown",
@@ -4767,6 +5199,12 @@
         "2mK8kxfp2WBUeBri": {
           "name": "Souffle Volcanique",
           "description": "<p>When the Molten Scourge takes Major damage, roll a <strong>d10</strong>. On a result of 8 or higher, the Molten Scourge breathes a flow of lava in front of them within Far range. All targets in that area must make an Agility Reaction Roll. Targets who fail take <strong>2d10+4</strong> physical damage, mark <strong>1d4</strong> Stress, and are Vulnerable until they clear a Stress. Targets who succeed take half damage and must mark a Stress.</p><p>@Template[type:inFront|range:f]</p>",
+          "effects": {
+            "xmzA6NC9zrulhzQs": {
+              "name": "Volcanic Breath",
+              "description": "<p><em>Vulnerable</em> until you clear a Stress.</p>"
+            }
+          },
           "actions": {
             "OhrssSQhmciZt1Rm": {
               "name": "Roll d10",
@@ -4812,15 +5250,33 @@
         },
         "oN5za5NKi2qAXJ0e": {
           "name": "Volant",
-          "description": "<p> While flying, the Obsidian Predator gains a +3 bonus to their Difficulty.</p>"
+          "description": "<p> While flying, the Obsidian Predator gains a +3 bonus to their Difficulty.</p>",
+          "effects": {
+            "8o8yG73ZfrZ3hb5i": {
+              "name": "Flying",
+              "description": "<p>While flying, the Obsidian Predator gains a +3 bonus to their Difficulty.</p>"
+            }
+          }
         },
         "rh4cZ8EKTUmZ7Y6T": {
           "name": "Écaillesd d'Obsidienne",
-          "description": "<p>The Obsidian Predator is resistant to physical damage.</p>"
+          "description": "<p>The Obsidian Predator is resistant to physical damage.</p>",
+          "effects": {
+            "Jr9SlkRnkroulYhy": {
+              "name": "Obsidian Scales",
+              "description": "<p>The Obsidian Predator is resistant to physical damage.</p>"
+            }
+          }
         },
         "8bMOItTuL7PfAYcJ": {
           "name": "Avalanche Tail",
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Close range. Targets the Obsidian Predator succeeds against take <strong>4d6+4</strong> physical damage and are knocked.</p><p>@Template[type:emanation|range:c]</p>",
+          "effects": {
+            "qtIaAZDW8QsjILgb": {
+              "name": "Avalanche Tail",
+              "description": "<p> <em>Vulnerable</em> until your next roll with Hope.</p>"
+            }
+          },
           "actions": {
             "23y0BoufIgNq62j9": {
               "name": "Attack",
@@ -4927,6 +5383,12 @@
         "tyGgOqQzDSIypoMz": {
           "name": "Goading Strike",
           "description": "<p>Make a standard attack against a target. On a success, <strong>mark a Stress</strong> to Taunt the target until their next successful attack. The next time the Taunted target attacks, they have disadvantage against targets other than the Weaponmaster.</p>",
+          "effects": {
+            "j2jYmYbtWXvq32yX": {
+              "name": "Taunted",
+              "description": "<p>The next time the Taunted target attacks, they have disadvantage against targets other than the Weaponmaster.</p>"
+            }
+          },
           "actions": {
             "mlPgZJNL2TjykjUb": {
               "name": "Attack",
@@ -4969,6 +5431,12 @@
         "i8NoUGUTNY2C5NhC": {
           "name": "Cage de ronces",
           "description": "<p><strong>Spend a Fear</strong> to form a cage around a target within Very Close range and Restrain them until they’re freed with a successful Strength Roll. When a creature makes an action roll against the cage, they must mark a Stress. </p>",
+          "effects": {
+            "k8LzBWRZo6VPqvpH": {
+              "name": "Thorny Cage",
+              "description": "<p>You are <em>Restrained</em> until you're freed with a successful Strength Roll. When a creature makes an action roll against the cage, they must mark a Stress. </p>"
+            }
+          },
           "actions": {
             "cXOjhfMgKh2yD1mc": {
               "name": "Spend Fear",
@@ -5015,6 +5483,12 @@
         "QV2ytK4b1VWF71OS": {
           "name": "Souffle hivernal",
           "description": "<p><strong>Spend 2 Fear</strong> to release an icy whorl in front of the Dragon within Close range. All targets in this area must make an Agility Reaction Roll. Targets who fail take <strong>4d6+5</strong> magic damage and are Restrained by ice until they break free with a successful Strength Roll. Targets who succeed must mark 2 Stress or take half damage.</p><p>@Template[type:inFront|range:c]</p>",
+          "effects": {
+            "g9bUvmw3jet6T99e": {
+              "name": "Blizzard Breath",
+              "description": "<p><em>Restrained</em> by ice until you break free with a successful Strength Roll.</p>"
+            }
+          },
           "actions": {
             "CBecTlgyUBFxgoi5": {
               "name": "Roll Save",
@@ -5025,6 +5499,12 @@
         "CcRTxCDCJskiu3fI": {
           "name": "Avalanche",
           "description": "<p><strong>Spend a Fear</strong> to have the Dragon unleash a huge downfall of snow and ice, covering all other creatures within Far range. All targets within this area must succeed on an Instinct Reaction Roll or be buried in snow and rocks, becoming <em>Vulnerable</em> until they dig themselves out from the debris. For each PC that fails the reaction roll, you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>",
+          "effects": {
+            "40cFHuNdEvbUZ9rs": {
+              "name": "Avalance",
+              "description": "<p><em>Vulnerable</em> until you dig yourself out from the debris.</p>"
+            }
+          },
           "actions": {
             "G9LjoXShkCcgx8EC": {
               "name": "Attack",
@@ -5035,6 +5515,12 @@
         "nXZHOfcYvjg3YMNU": {
           "name": "Écailles de givre",
           "description": "<p>When a creature makes a successful attack against the Dragon from within Very Close range, they must mark a Stress and become Chilled until their next rest or they clear a Stress. While they are Chilled, they have disadvantage on attack rolls.</p>",
+          "effects": {
+            "1JlRxa07i8T1a9x6": {
+              "name": "Chilled",
+              "description": "<p>Chilled until your next rest or you clear a Stress. While you are Chilled, you have disadvantage on attack rolls.</p>"
+            }
+          },
           "actions": {
             "QZMpj1qEWI6Er7q2": {
               "name": "Damage",
@@ -5072,7 +5558,13 @@
         },
         "o1qQhASA882Fn9HN": {
           "name": "Inflexible",
-          "description": "<p>The Legion has resistance to physical damage.</p>"
+          "description": "<p>The Legion has resistance to physical damage.</p>",
+          "effects": {
+            "D1lCoe9WVr6vYuD9": {
+              "name": "Unyielding",
+              "description": "<p>The Legion has resistance to physical damage.</p>"
+            }
+          }
         },
         "fCYLZKeTn0YSpVDI": {
           "name": "Implacable (2)",

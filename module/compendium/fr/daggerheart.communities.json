@@ -53,11 +53,11 @@
     },
     "Dedicated": {
       "name": "Dévoué",
-      "description": "<p>Notez trois dictons ou valeurs que votre éducation vous a inculqués. Une fois par repos, lorsque vous décrivez comment vous incarnez l'un de ces principes à travers votre action actuelle, vous pouvez lancer un <strong>d20</strong> comme dé d'Espoir.</p>",
+      "description": "<p>Notez trois proverbes ou valeurs que votre éducation vous a inculqués. Une fois par repos, lorsque vous décrivez comment vous incarnez l’un de ces principes à travers votre action actuelle, vous pouvez lancer un <strong>d20</strong> comme dé d'Espoir.</p>",
       "actions": {
         "ZBVqSlsDUKf8uGrI": {
-          "name": "Use",
-          "description": "<p>Record three sayings or values your upbringing instilled in you. Once per rest, when you describe how you’re embodying one of these principles through your current action, you can roll a d20 as your Hope Die</p>"
+          "name": "Utiliser",
+          "description": "<p>Notez trois proverbes ou valeurs que votre éducation vous a inculqués. Une fois par repos, lorsque vous décrivez comment vous incarnez l’un de ces principes à travers votre action actuelle, vous pouvez lancer un d20 comme votre dé d’Espoir.</p>"
         }
       }
     },
@@ -70,7 +70,7 @@
       "description": "<p>Vos mouvements sont naturellement silencieux. Vous avez un avantage sur les jets de bouger sans être entendu.</p>",
       "effects": {
         "4my9X5XC3uwDSx7B": {
-          "name": "Lightfoot",
+          "name": "Pied léger",
           "description": ""
         }
       }
@@ -80,7 +80,7 @@
       "description": "<p>Lorsque vous vous trouvez dans une zone où la lumière est faible ou l’ombre épaisse, vous avez un avantage sur les jets pour vous cacher, enquêter ou percevoir des détails dans cette zone.</p>",
       "effects": {
         "pCp32u7UwqxCI4WW": {
-          "name": "Low-Light Living",
+          "name": "Vie dans la pénombre",
           "description": ""
         }
       }
@@ -90,7 +90,7 @@
       "description": "<p>Ajoutez un sac nomade à votre inventaire. Une fois par session, vous pouvez dépenser un point d'espoir pour fouiller dans ce sac et en sortir un objet banal utile dans votre situation. Déterminez avec le MJ quel objet vous retirez du sac.</p>",
       "actions": {
         "Jd9uVincqkIMAXgU": {
-          "name": "Pull Item",
+          "name": "Saisir un objet",
           "description": ""
         }
       }
@@ -100,7 +100,7 @@
       "description": "<p>Vous avez un avantage à vos jets lorsque vous fréquentez des nobles, négociez un prix ou tirez parti de votre réputation pour obtenir ce que vous voulez.</p>",
       "effects": {
         "xgtjykfgvg142urA": {
-          "name": "Privilege",
+          "name": "Privilège",
           "description": ""
         }
       }
@@ -110,7 +110,7 @@
       "description": "<p>Vous bénéficiez d'un avantage lors de vos jets pour négocier avec des criminels, détecter des mensonges ou trouver un endroit sûr où vous cacher.</p>",
       "effects": {
         "snkYmZ22Q8HHLY9M": {
-          "name": "Scoundrel",
+          "name": "Scélérat",
           "description": ""
         }
       }
@@ -120,7 +120,7 @@
       "description": "<p>Vous avez un avantage sur les jets pour franchir des falaises et des corniches dangereuses, vous déplacer dans des environnements difficiles et utiliser votre savoir en matière de survie.</p>",
       "effects": {
         "QDf9LD8Mhd0Cw0CB": {
-          "name": "Steady",
+          "name": "Pied sûr",
           "description": ""
         }
       }
@@ -130,7 +130,7 @@
       "description": "<p>Vous avez un avantage sur les jets qui impliquent l’histoire, la culture ou la politique liée à personne ou un lieu éminent.</p>",
       "effects": {
         "RwhxYOAAKKlYZiz0": {
-          "name": "Well-Read",
+          "name": "Cultivé",
           "description": ""
         }
       }

@@ -17,7 +17,7 @@
     "Class Items": "Objets de classe",
     "Druid": "Druide",
     "Guardian": "Gardien",
-    "Ranger": "Ranger",
+    "Ranger": "Rôdeur",
     "Rogue": "Roublard",
     "Seraph": "Séraphin",
     "Sorcerer": "Ensorceleur",
@@ -39,8 +39,8 @@
       "description": "<p>Le titre de gardien désigne toute une gamme de professions martiales, qui reflète davantage la boussole morale et la force inébranlable de ses détenteurs que leurs techniques de combat. Si de nombreux gardiens rejoignent des groupes militants pour défendre un pays ou une cause, ils sont plus enclins à suivre les quelques personnes qui leur sont chères, au mépris du reste. Les gardiens sont connus pour leur férocité au combat, même face à un ennemi supérieur en nombre, et pour leur dévouement sans faille envers leurs compagnons. Malheur à ceux qui s'en prennent à un allié d'un gardien, car celui- ci ripostera sans pitié.</p>"
     },
     "Ranger": {
-      "name": "Ranger",
-      "description": "<p>Les rangers sont des chasseurs hautement qualifiés qui, malgré leurs compétences martiales, mettent rarement leurs talents au service d'une armée. Grâce à leur maîtrise du corps et à leur connaissance approfondie de la nature sauvage, les rangers deviennent des tacticiens rusés, poursuivant leurs proies avec habileté et patience. De nombreux rangers traquent et combattent aux côtés d'un animal de compagnie avec lequel ils ont tissé un lien spirituel puissant. En affinant leurs compétences dans la nature, les rangers deviennent des pisteurs experts, aussi aptes à piéger leurs ennemis qu'à les attaquer de front.</p>"
+      "name": "Rôdeur",
+      "description": "<p>Les Rôdeurs sont des chasseurs hautement qualifiés qui, malgré leurs compétences martiales, mettent rarement leurs talents au service d'une armée. Grâce à leur maîtrise du corps et à leur connaissance approfondie de la nature sauvage, les Rôdeurs deviennent des tacticiens rusés, poursuivant leurs proies avec habileté et patience. De nombreux Rôdeurs traquent et combattent aux côtés d'un animal de compagnie avec lequel ils ont tissé un lien spirituel puissant. En affinant leurs compétences dans la nature, les Rôdeurs deviennent des pisteurs experts, aussi aptes à piéger leurs ennemis qu'à les attaquer de front.</p>"
     },
     "Rogue": {
       "name": "roublard",
@@ -75,7 +75,7 @@
       "description": "<p>Cochez un Stress pour vous transformer magiquement en une créature de votre niveau ou d'un niveau inférieur dans la liste des Formes bestiales. Vous pouvez abandonner cette forme à tout moment. Pendant la transformation, vous ne pouvez pas utiliser d'armes ni lancer de sorts à partir de cartes de domaine, mais vous pouvez toujours utiliser les autres caractéristiques ou spécificités auxquelles vous avez accès. Les sorts que vous lancez avant votre transformation restent actifs et durent pendant leur durée normale, et vous pouvez parler et communiquer normalement. De plus, vous gagnez les caractéristiques de la Forme bestiale, ajoutez son bonus d'Évasion à votre Évasion et utilisez le trait spécifié dans ses statistiques pour votre attaque. Lorsque vous êtes sous une Forme bestiale, votre armure fait partie de votre corps et vous cochez les emplacements d'armure comme d'habitude ; lorsque vous quittez une Forme bestiale, les emplacements d'armure cochés restent cochés. Si vous cochez votre dernier point de vie, vous quittez automatiquement cette forme.</p>",
       "actions": {
         "MN2U7f7ypnQeg1PY": {
-          "name": "Beastform",
+          "name": "Forme bestiale",
           "description": ""
         }
       }
@@ -85,62 +85,62 @@
       "description": "<p>Une fois par long repos, vous pouvez placer une carte de domaine de votre main dans votre Caveau et choisir de :</p><ul><li><p>Soit gagner un montant d’Espoir égal au niveau de la carte.</p></li><li><p>Soit améliorez un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal à deux fois le niveau de la carte.</p></li></ul>",
       "actions": {
         "YFmqnbMx540su2Ni": {
-          "name": "Channel",
-          "description": "<p>Once per long rest, you can place a domain card from your loadout into your vault and choose to either:</p><ul><li><p>Gain Hope equal to the level of the card.</p></li><li><p>Enhance a spell that deals damage, gaining a bonus to your damage roll equal to twice the level of the card.</p></li></ul>"
+          "name": "Canaliser",
+          "description": "<p><p>Une fois par long repos, vous pouvez placer une carte de domaine de votre main dans votre Caveau et choisir de :</p><ul><li><p>Soit gagner un montant d’Espoir égal au niveau de la carte.</p></li><li><p>Soit améliorez un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal à deux fois le niveau de la carte.</p></li></ul>"
         }
       }
     },
     "Cloaked": {
-      "name": "Camouflé",
-      "description": "<p>Chaque fois que vous devriez être Caché, vous êtes à la place Camouflé. En plus des avantages de l'état Caché, tant que vous êtes Camouflé et que vous restez immobile, vous êtes invisible aux yeux des adversaires qui se déplacent à un endroit où ils devraient normalement vous voir. Une fois que vous avez lancé une attaque ou terminé un mouvement dans la ligne de mire d’un adversaire, vous n’êtes plus Camouflé.</p>"
+      "name": "Dissimulé",
+      "description": "<p>À chaque fois que vous devriez être Caché, vous êtes à la place Dissimulé. En plus des avantages de l’état Caché, tant que vous êtes Dissimulé, vous restez invisible si vous demeurez immobile lorsqu’un adversaire se déplace jusqu’à un endroit d’où il devrait normalement vous voir. Après avoir effectué une attaque ou terminé un déplacement dans la ligne de vue d’un adversaire, vous n’êtes plus Dissimulé.</p>"
     },
     "Combat Training": {
       "name": "Entraînement au combat",
       "description": "<p>Vous ignorez l'encombrement lorsque vous équipez des armes. Lorsque vous infligez des dégâts physiques, vous gagnez un bonus à votre jet de dégâts égal à votre niveau.</p>",
       "effects": {
         "Y7sTM0tw0VpgU6pC": {
-          "name": "Combat Training",
-          "description": "<p>You ignore burden when equipping weapons. When you deal physical damage, you gain a bonus to your damage roll equal to your level.</p>"
+          "name": "Entraînement au combat",
+          "description": "<p>Vous ignorez l'encombrement lorsque vous équipez des armes. Lorsque vous infligez des dégâts physiques, vous gagnez un bonus à votre jet de dégâts égal à votre niveau.</p>"
         }
       }
     },
     "Evolution": {
       "name": "Évolution",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour vous transformer en Forme bestiale sans subir de Stress. Lorsque vous le faites, choisissez un trait à augmenter de +1 jusqu'à ce que vous quittiez cette Forme bestiale.<br /><br /><strong>Remarque : augmentez manuellement votre trait sur la fiche de personnage si cela est en vigueur.</strong></p>",
+      "description": "<p><strong>Dépensez 3 Espoirs pour vous transformer en Forme bestiale sans cocher de Stress. Lorsque vous le faites, choisissez un trait à augmenter de +1 jusqu’à ce que vous quittiez cette Forme bestiale.<br /><br /><strong>Remarque : augmentez manuellement votre trait sur la fiche de personnage si cela est en vigueur.</strong></p>",
       "actions": {
         "bj4m9E8ObFT0xDQ4": {
-          "name": "Beastform",
-          "description": "<p>Spend 3 Hope to transform into a Beastform without marking a Stress. When you do, choose one trait to raise by +1 until you drop out of that Beastform. </p>"
+          "name": "Forme bestiale",
+          "description": "<p>Dépensez 3 Espoirs pour vous transformer en Forme bestiale sans cocher de Stress. Lorsque vous le faites, choisissez un trait à augmenter de +1 jusqu’à ce que vous quittiez cette Forme bestiale.</p>"
         }
       }
     },
     "Frontline Tank": {
       "name": "Tank en première ligne",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour libérer 2 Emplacements d’armure.</p>",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour récupérer 2 emplacements d’armure.</p>",
       "actions": {
         "pRMSzC9XDSKmmLqT": {
-          "name": "Spend Hope",
-          "description": "<p><strong>Spend 3 Hope</strong> to clear 2 Armor Slots</p>"
+          "name": "Dépenser 3 Espoirs",
+          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour récupérer 2 emplacements d’armure.</p>"
         }
       }
     },
     "Hold Them Off": {
       "name": "N'avancez pas",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> lorsque vous réussissez une attaque avec une arme pour utiliser ce même jet contre deux adversaires supplémentaires à portée de l’attaque.</p>",
+      "description": "<p>Lorsque vous réussissez une attaque avec une arme. <strong>Dépensez 3 Espoirs</strong> et utilisez ce même jet contre deux adversaires supplémentaires à portée d’attaque.</p>",
       "actions": {
         "yhVUna5biFAN0o2Y": {
-          "name": "Spend Hope",
-          "description": "<p>Spend 3 Hope when you succeed on an attack with a weapon to use that same roll against two additional adversaries within range of the attack.</p>"
+          "name": "Dépenser 3 Espoirs",
+          "description": "<p>Lorsque vous réussissez une attaque avec une arme. Dépensez 3 Espoirs et utilisez ce même jet contre deux adversaires supplémentaires à portée d’attaque.</p>"
         }
       }
     },
     "Life Support": {
       "name": "Soutien vital",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour soigner un point de vie d'un allié à portée Courte.</p>",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour permettre à un allié à portée Courte de récupérer 1 Point de Vie.</p>",
       "actions": {
         "7xzDLC2PrlK1E2XO": {
-          "name": "Healing",
-          "description": "<p><strong>Spend 3 Hope</strong> to clear a Hit Point on an ally within Close range.</p>"
+          "name": "Soin",
+          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour permettre à un allié à portée Courte de récupérer 1 Point de Vie.</p>"
         }
       }
     },
@@ -149,13 +149,13 @@
       "description": "<p><strong>Dépensez 3 Espoirs</strong> pour <strong>Distraire temporairement une cible</strong> à portée <strong>Courte</strong>, lui infligeant une <strong>pénalité de -2</strong> à sa difficulté.</p>",
       "effects": {
         "8G9zDv1gac6dEHmS": {
-          "name": "Make a Scene",
+          "name": "Mise en scène",
           "description": ""
         }
       },
       "actions": {
         "T6sfMJ9DRvF0IQZ4": {
-          "name": "Spend Hope",
+          "name": "Dépenser 3 Espoirs",
           "description": ""
         }
       }
@@ -165,24 +165,24 @@
       "description": "<p>Faites un <strong>Jet d'incantation (10)</strong>. Sur un succès, vous créez une illusion visuelle mineure pas plus grande que vous-même à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou plus loin.</p>",
       "actions": {
         "gLjqQ6KgxVeJljRt": {
-          "name": "Cast",
+          "name": "Incanter",
           "description": ""
         }
       }
     },
     "No Mercy": {
-      "name": "Pas de pitié",
+      "name": "Sans pitié",
       "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +1 à vos jets d’attaque jusqu’à votre prochain repos.</p>",
       "effects": {
         "XK4cCcz9sRGDJr0q": {
-          "name": "No Mercy",
-          "description": "<p><strong>G</strong>ain a +1 bonus to your attack rolls until your next rest.</p>"
+          "name": "Sans pitié",
+          "description": "<p><strong>Gagnez</strong> un bonus de +1 à vos jets d’attaque jusqu’à votre prochain repos.</p>"
         }
       },
       "actions": {
         "Kwav1cV1xvVO13sR": {
-          "name": "Spend Hope",
-          "description": "<p><strong>Spend 3 Hope</strong> to gain a +1 bonus to your attack rolls until your next rest.</p>"
+          "name": "Dépenser 3 Espoirs",
+          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +1 à vos jets d’attaque jusqu’à votre prochain repos.</p>"
         }
       }
     },
@@ -191,8 +191,8 @@
       "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obliger un adversaire situé à portée Longue à relancer un jet d'attaque ou de dégâts.</p>",
       "actions": {
         "lX5FtnuXaKOdRlLF": {
-          "name": "Spend Hope",
-          "description": "<p><strong>Spend 3 Hope</strong> to force an adversary within Far range to reroll an attack or damage roll.</p>"
+          "name": "Dépenser 3 Espoirs",
+          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obliger un adversaire situé à portée Longue à relancer un jet d'attaque ou de dégâts.</p>"
         }
       }
     },
@@ -209,13 +209,13 @@
       "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou récupérer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de Ralliement non utilisés. Au niveau 5, votre dé de Ralliement passe à un d8.</p>",
       "effects": {
         "FrSJH9vzDHkFGYQL": {
-          "name": "Rally",
+          "name": "Ralliement",
           "description": ""
         }
       },
       "actions": {
         "vI4Fph3y9ygsya9e": {
-          "name": "Rally your allies!",
+          "name": "Ralliez vos alliés !",
           "description": ""
         }
       }
@@ -225,13 +225,13 @@
       "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou récupérer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de Ralliement non utilisés. Au niveau 5, votre dé de Ralliement passe à un d8.</p>",
       "effects": {
         "8CFxYJV8zE6Wabwj": {
-          "name": "Rally (Level 5)",
+          "name": "Ralliement (Level 5)",
           "description": ""
         }
       },
       "actions": {
         "Z1KWFrpXOqZWuZD1": {
-          "name": "Rally your Allies",
+          "name": "Ralliez vos alliés !",
           "description": ""
         }
       }
@@ -241,50 +241,50 @@
       "description": "<p><strong>Dépensez un Espoir</strong> et lancez une attaque contre une cible. En cas de succès, vous infligez les dégâts normaux de votre attaque et votre cible devient temporairement votre Proie. Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous savez précisément dans quelle direction elle se trouve. </p></li><li><p>Lorsque vous lui infligez des dégâts, elle doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>",
       "actions": {
         "dTkLqUxZpW4xOEKW": {
-          "name": "Spend Hope",
-          "description": "<p>Spend a Hope and make an attack against a target. On a success, deal your attack’s normal damage and temporarily make the attack’s target your Focus. Until this feature ends or you make a different creature your Focus, you gain the following benefits against your Focus:</p><ul><li><p>You know precisely what direction they are in.</p></li><li><p>When you deal damage to them, they must mark a Stress.</p></li><li><p>When you fail an attack against them, you can end your Ranger’s Focus feature to reroll your Duality Dice.</p></li></ul>"
+          "name": "Dépenser 1 Espoir",
+          "description": "<p><strong>Dépensez un Espoir</strong> et lancez une attaque contre une cible. En cas de succès, vous infligez les dégâts normaux de votre attaque et votre cible devient temporairement votre Proie. Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous savez précisément dans quelle direction elle se trouve. </p></li><li><p>Lorsque vous lui infligez des dégâts, elle doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>"
         }
       }
     },
     "Rogue's Dodge": {
       "name": "Esquive du roublard",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obtenir un bonus de +2 à l'Esquive jusqu'à ce qu'une attaque vous touche. Ce bonus persiste jusqu’à votre prochain repos.</p>",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +2 en Esquive jusqu'à ce qu'une attaque vous touche. Ce bonus persiste jusqu’à votre prochain repos.</p>",
       "effects": {
         "hhVjBro2osGDTT5g": {
-          "name": "Rogue's Dodge",
-          "description": "<p><strong>Spend 3 Hope</strong> to gain a +2 bonus to your Evasion until the next time an attack succeeds against you. Otherwise, this bonus lasts until your next rest.</p>"
+          "name": "Esquive du Roublard",
+          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +2 en Esquive jusqu'à ce qu'une attaque vous touche. Ce bonus persiste jusqu’à votre prochain repos.</p>"
         }
       },
       "actions": {
         "GbQca7YphTh7skHG": {
-          "name": "Spend Hope",
-          "description": "<p><strong>Spend 3 Hope</strong> to gain a +2 bonus to your Evasion until the next time an attack succeeds against you. Otherwise, this bonus lasts until your next rest.</p>"
+          "name": "Dépenser 3 Espoirs",
+          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +2 en Esquive jusqu'à ce qu'une attaque vous touche. Ce bonus persiste jusqu’à votre prochain repos.</p>"
         }
       }
     },
     "Sneak Attack": {
       "name": "Attaque sournoise",
-      "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>",
+      "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Dissimulé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>",
       "effects": {
         "380jFzw756qSy5ae": {
-          "name": "Sneak Attack",
-          "description": "<p>When you succeed on an attack while Cloaked or while an ally is within Melee range of your target, add a number of d6s equal to your tier to your damage roll.</p><ul><li><p>Level 1 -&gt; Tier 1</p></li><li><p>Levels 2–4 -&gt; Tier 2</p></li><li><p>Levels 5–7 -&gt; Tier 3</p></li><li><p>Levels 8–10 -&gt; Tier 4</p></li></ul>"
+          "name": "Attaque sournoise",
+          "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Dissimulé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>"
         }
       },
       "actions": {
         "SfctrIW5KjH4nq5G": {
-          "name": "Use Sneak Attack",
-          "description": "<p>When you succeed on an attack while Cloaked or while an ally is within Melee range of your target, add a number of d6s equal to your tier to your damage roll.</p><ul><li><p>Level 1 -&gt; Tier 1</p></li><li><p>Levels 2–4 -&gt; Tier 2</p></li><li><p>Levels 5–7 -&gt; Tier 3</p></li><li><p>Levels 8–10 -&gt; Tier 4</p></li></ul>"
+          "name": "Attaque sournoise",
+          "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Dissimulé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>"
         }
       }
     },
     "Strange Patterns": {
       "name": "Motifs étranges",
-      "description": "<p>Choisissez un nombre compris entre 1 et 12. Lorsque vous obtenez ce nombre en lançant un dé de dualité, gagnez un point d'Espoir ou éliminez un point de Stress.</p>",
+      "description": "<p><p>Choisissez un nombre compris entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de Dualité, vous gagnez un Espoir ou vous récupérez un Stress.</p><p></p><p>Vous pouvez changer ce nombre lors d’un repos long.</p>",
       "actions": {
         "RkqPzF1bdWzPPMml": {
-          "name": "Clear Stress",
-          "description": "<p>Choose a number between 1 and 12. When you roll that number on a Duality Die, gain a Hope or clear a Stress.</p><p></p><p>You can change this number when you take a long rest.</p>"
+          "name": "Récupérer 1 Espoir/Stress",
+          "description": "<p>Choisissez un nombre compris entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de Dualité, vous gagnez un Espoir ou vous récupérez un Stress.</p><p></p><p>Vous pouvez changer ce nombre lors d’un repos long.</p>"
         }
       }
     },
@@ -294,11 +294,11 @@
     },
     "Volatile Magic": {
       "name": "Magie volatile",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour relancer autant de vos dés de dégâts que vous le souhaitez sur une attaque qui inflige des dégâts magiques.</p>",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour relancer autant de vos dés de dégâts que vous le souhaitez lors d’une attaque qui inflige des dégâts magiques.</p>",
       "actions": {
         "JQPMlMLYMs84rWIy": {
-          "name": "Spend 3 Hope",
-          "description": "<p><strong>Spend 3 Hope</strong> to reroll any number of your damage dice on an attack that deals magic damage.</p>"
+          "name": "Dépenser 3 Espoirs",
+          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour relancer autant de vos dés de dégâts que vous le souhaitez lors d’une attaque qui inflige des dégâts magiques.</p>"
         }
       }
     },
@@ -363,7 +363,7 @@
       "description": ""
     },
     "Strange Dirty Pendant": {
-      "name": "Strange Dirty Pendant",
+      "name": "Étrange pendentif crasseux",
       "description": ""
     },
     "Tiny Elemental Pet": {
