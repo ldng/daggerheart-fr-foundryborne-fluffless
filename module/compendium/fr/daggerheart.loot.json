@@ -48,11 +48,11 @@
     },
     "Attune Relic": {
       "name": "Relique d’harmonisation",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Instinct. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 en Instinct. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "KmoJVnCQJUGyrZIk": {
           "name": "Relique d’harmonisation",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Instinct.</span></p>"
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Instinct.</span></p>"
         }
       }
     },
@@ -88,11 +88,11 @@
     },
     "Bolster Relic": {
       "name": "Relique de renforcement",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Force. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 en Force. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "ByYXvJNr5YbXqn8I": {
           "name": "Relique de renforcement",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Force.</span></p>"
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Force.</span></p>"
         }
       }
     },
@@ -128,11 +128,11 @@
     },
     "Charm Relic": {
       "name": "Relique de charme",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Présence. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 en Présence. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "2yr8Ps6wvaG3b1qy": {
           "name": "Charm Relic",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Présence.</span></p>"
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Présence.</span></p>"
         }
       }
     },
@@ -146,11 +146,11 @@
     },
     "Control Relic": {
       "name": "Relique de contrôle",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Finesse. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 en Finesse. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "OwjK2TqOizTiRGxD": {
           "name": "Relique de contrôle",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Finesse.</span></p>"
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Finesse.</span></p>"
         }
       }
     },
@@ -190,11 +190,11 @@
     },
     "Enlighten Relic": {
       "name": "Relique d’illumination",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Savoir. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 en Savoir. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "aWOGlmqC9l86GlFV": {
           "name": "Relique d’illumination",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Savoir.</span></p>"
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Savoir.</span></p>"
         }
       }
     },
@@ -424,11 +424,11 @@
     },
     "Stride Relic": {
       "name": "Relique de marche",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Agilité. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 en Agilité. Vous ne pouvez porter qu’une seule relique.</p>",
       "effects": {
         "7lHIbMyCDonSxSZf": {
           "name": "Relique de marche",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 à votre Agilité.</span></p>"
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Agilité.</span></p>"
         }
       }
     },

@@ -47,7 +47,7 @@
       }
     },
     "Advanced Arcane-Frame Wheelchair": {
-      "name": "Fauteuil roulant avancé à châssis arcanique",
+      "name": "Fauteuil roulant à châssis arcanique avancé",
       "description": "Fiable : +1 aux jets d'attaque",
       "atkName": "Attaque",
       "effects": {
@@ -163,7 +163,7 @@
       "atkName": "Attaque"
     },
     "Advanced Heavy-Frame Wheelchair": {
-      "name": "Fauteuil roulant avancé à châssis renforcé",
+      "name": "Fauteuil roulant à châssis renforcé avancé",
       "description": "Lourd : −1 en Esquive",
       "atkName": "Attaque",
       "effects": {
@@ -174,7 +174,7 @@
       }
     },
     "Advanced Light-Frame Wheelchair": {
-      "name": "Fauteuil roulant avancé à châssis allégé",
+      "name": "Fauteuil roulant à châssis allégé avancé",
       "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
       "atkName": "Attaque",
       "actions": {
@@ -804,7 +804,7 @@
       }
     },
     "Improved Arcane-Frame Wheelchair": {
-      "name": "Fauteuil roulant amélioré à châssis arcanique",
+      "name": "Fauteuil roulant à châssis arcanique amélioré",
       "description": "Fiable : +1 aux jets d'attaque",
       "atkName": "Attaque",
       "effects": {
@@ -920,7 +920,7 @@
       "atkName": "Attaque"
     },
     "Improved Heavy-Frame Wheelchair": {
-      "name": "Fauteuil roulant amélioré à châssis renforcé",
+      "name": "Fauteuil roulant à châssis renforcé amélioré",
       "description": "Lourd : −1 en Esquive",
       "atkName": "Attaque",
       "effects": {
@@ -931,7 +931,7 @@
       }
     },
     "Improved Light-Frame Wheelchair": {
-      "name": "Fauteuil roulant amélioré à châssis allégé",
+      "name": "Fauteuil roulant à châssis allégé amélioré",
       "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
       "atkName": "Attaque",
       "actions": {
@@ -1131,7 +1131,7 @@
       }
     },
     "Legendary Arcane-Frame Wheelchair": {
-      "name": "Fauteuil roulant légendaire à châssis arcanique",
+      "name": "Fauteuil roulant à châssis arcanique légendaire",
       "description": "Fiable : +1 aux jets d'attaque",
       "atkName": "Attaque",
       "effects": {
@@ -1247,7 +1247,7 @@
       "atkName": "Attaque"
     },
     "Legendary Heavy-Frame Wheelchair": {
-      "name": "Fauteuil roulant légendaire à châssis renforcé",
+      "name": "Fauteuil roulant à châssis renforcé légendaire",
       "description": "Lourd : −1 en Esquive",
       "atkName": "Attaque",
       "effects": {
@@ -1258,7 +1258,7 @@
       }
     },
     "Legendary Light-Frame Wheelchair": {
-      "name": "Fauteuil roulant légendaire à châssis allégé",
+      "name": "Fauteuil roulant à châssis allégé légendaire",
       "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
       "atkName": "Attaque",
       "actions": {

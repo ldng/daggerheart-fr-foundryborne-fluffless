@@ -22,68 +22,68 @@
     "Abandoned Grove": {
       "name": "Bosquet abandonné",
       "description": "<p>Un ancien bosquet druidique laissé à l’abandon, reconquis par une nature sauvage et implacable.</p>",
-      "impulses": "Draw in the curious, echo the past",
+      "impulses": "Attirer les curieux, faire écho au passé",
       "items": {
         "MX4q2xxuWts9gBfT": {
-          "name": "Overgrown Battlefield",
-          "description": "<p>There has been a battle here. A PC can make an Instinct Roll to identify evidence of that fight. On a success with Hope, learn all three pieces of information below. On a success with Fear, learn two. On a failure, a PC can mark a Stress to learn one and gain advantage on the next action roll to investigate this environment. A PC with an appropriate background or Experience can learn an additional detail and ask a follow-up question about the scene and get a truthful (if not always complete) answer.</p><ul><li><p>Traces of a battle (broken weapons and branches, gouges in the ground) litter the ground.</p></li><li><p>A moss-covered tree trunk is actually the corpse of a treant.</p></li><li><p>Still-standing trees are twisted in strange ways, as if by powerful magic.</p></li></ul><section id=\"secret-eSdgCltFm45vLh9H\" class=\"secret\"><p><em>Why did these groups come to blows? Why is the grove unused now?</em></p></section>"
+          "name": "Champ de bataille envahi",
+          "description": "<p>Il y a eu une bataille ici. Un PJ peut effectuer un Jet d’Instinct pour identifier des indices de cet affrontement. En cas de réussite avec Espoir, apprenez les trois informations ci-dessous. En cas de réussite avec Peur, apprenez-en deux. En cas d’échec, un PJ peut cocher 1 Stress pour en apprendre une et obtenir l’avantage sur son prochain jet d’action visant à enquêter cet environnement. Un PJ ayant des antécédents appropriés ou une Expérience peut apprendre un détail supplémentaire et poser une question de suivi sur la scène afin de recevoir une réponse véridique (bien que pas toujours complète).</p><ul><li><p>Des traces de bataille (armes et branches brisées, entailles dans le sol) jonchent le sol.</p></li><li><p>Un tronc couvert de mousse est en réalité le cadavre d’un tréant.</p></li><li><p>Les arbres encore debout sont tordus de manière étrange, comme par une magie puissante.</p></li></ul><section id=\"secret-eSdgCltFm45vLh9H\" class=\"secret\"><p><em>Pourquoi ces groupes en sont-ils venus aux mains ? Pourquoi le bosquet n’est-il plus utilisé ?</em></p></section>"
         },
         "maK5OyfrOxcjCoPt": {
-          "name": "Barbed Vines",
-          "description": "<p>Pick a point within the grove. All targets within Very Close range of that point must succeed on an Agility Reaction Roll or take <strong>1d8+3</strong> physical damage and become Restrained by barbed vines. Restrained lasts until they’re freed with a successful Finesse or Strength roll or by dealing at least 6 damage to the vines.</p><section id=\"secret-WVGl1YkqOicSEwlf\" class=\"secret\"><p><em>How many vines are there? Where do they grab you? Do they pull you down or lift you off the ground?</em></p></section>",
+          "name": "Lianes barbelées",
+          "description": "<p>Choisissez un point dans le bosquet. Toutes les cibles à portée Très courte de ce point doivent réussir un Jet de Réaction d’Agilité ou subir <strong>1d8+3</strong> dégâts physiques et devenir Entravées par des lianes barbelées. L’état Entravé dure jusqu’à ce qu’elles soient libérées grâce à un Jet de Finesse ou de Force réussi, ou en infligeant au moins 6 dégâts aux lianes.</p><section id=\"secret-WVGl1YkqOicSEwlf\" class=\"secret\"><p><em>Combien de lianes y a-t-il ? Où vous agrippent-elles ? Vous plaquent-elles au sol ou vous soulèvent-elles dans les airs ?</em></p></section>",
           "effects": {
             "LSeftEwgBbXXkLw3": {
-              "name": "Barbed Vines",
-              "description": "<p><em>Restrained</em> lasts until you’re freed with a successful Finesse or Strength roll or by dealing at least 6 damage to the vines.</p>"
+              "name": "Lianes barbelées",
+              "description": "<p><em>Entravé</em> dure jusqu’à ce que vous soyez libéré grâce à un Jet de Finesse ou de Force réussi, ou en infligeant au moins 6 dégâts aux lianes.</p>"
             }
           },
           "actions": {
             "47fcdhe1FDdm9rQU": {
-              "name": "Roll Save",
-              "description": "<p>Pick a point within the grove. All targets within Very Close range of that point must succeed on an Agility Reaction Roll or take 1d8+3 physical damage and become Restrained by barbed vines. Restrained lasts until they’re freed with a successful Finesse or Strength roll or by dealing at least 6 damage to the vines.</p><p>@Template[type:rect|range:vc]</p>"
+              "name": "Effectuer un jet de sauvegarde",
+              "description": "<p>Choisissez un point dans le bosquet. Toutes les cibles à portée Très courte de ce point doivent réussir un Jet de Réaction d’Agilité ou subir 1d8+3 dégâts physiques et devenir Entravées par des lianes barbelées. L’état Entravé dure jusqu’à ce qu’elles soient libérées grâce à un Jet de Finesse ou de Force réussi, ou en infligeant au moins 6 dégâts aux lianes.</p><p>@Template[type:rect|range:vc]</p>"
             }
           }
         },
         "uG5A2XQuUcPsXzgP": {
-          "name": "You Are Not Welcome Here",
-          "description": "<p>A @UUID[Compendium.daggerheart.adversaries.Actor.8yUj2Mzvnifhxegm]{Young Dryad}, two @UUID[Compendium.daggerheart.adversaries.Actor.VtFBt9XBE0WrGGxP]{Sylvan Soldiers}, and a number of @UUID[Compendium.daggerheart.adversaries.Actor.G62k4oSkhkoXEs2D]{Minor Treants} equal to the number of PCs appear to confront the party for their intrusion.</p><section id=\"secret-01hkXuVJc5Kei4QW\" class=\"secret\"><p><em>What are the grove guardians concealing? What threat to the forest could the PCs confront to appease the Dryad?</em></p></section>"
+          "name": "Vous n’êtes pas les bienvenus ici",
+          "description": "<p>Une @UUID[Compendium.daggerheart.adversaries.Actor.8yUj2Mzvnifhxegm]{Jeune dryade}, deux @UUID[Compendium.daggerheart.adversaries.Actor.VtFBt9XBE0WrGGxP]{Soldats sylvestres}, et un nombre de @UUID[Compendium.daggerheart.adversaries.Actor.G62k4oSkhkoXEs2D]{Tréants mineurs} égal au nombre de PJ apparaissent pour confronter le groupe à cause de leur intrusion.</p><section id=\"secret-01hkXuVJc5Kei4QW\" class=\"secret\"><p><em>Que dissimulent les gardiens du bosquet ? Quelle menace pour la forêt les PJ pourraient-ils affronter pour apaiser la dryade ?</em></p></section>"
         },
         "3kkkbnWEvXk5TPK8": {
-          "name": "Defiler",
-          "description": "<p><strong>Spend a Fear</strong> to summon a @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{Minor Chaos Elemental} drawn to the echoes of violence and discord. They appear within Far range of a chosen PC and immediately take the spotlight.</p><section id=\"secret-ChOafrgiTeYqsqoe\" class=\"secret\"><p><em>What color does the grass turn as the elemental appears? How does the chaos warp insects and small wildlife within the grove?</em></p></section>",
+          "name": "Profanateur",
+          "description": "<p><strong>Dépensez 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{Élémentaire du Chaos mineur} attiré par les échos de la violence et de la discorde. Il apparaît à portée Longue d’un PJ choisi et prend immédiatement la main.</p><section id=\"secret-ChOafrgiTeYqsqoe\" class=\"secret\"><p><em>De quelle couleur l’herbe devient-elle à l’apparition de l’élémentaire ? Comment le chaos altère-t-il les insectes et la petite faune du bosquet ?</em></p></section>",
           "actions": {
             "p6V4k4yMwJ1UPZMz": {
-              "name": "Spend Fear",
-              "description": "<p><strong>Spend a Fear</strong> to summon a @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{Minor Chaos Elemental} drawn to the echoes of violence and discord. They appear within Far range of a chosen PC and immediately take the spotlight.</p><section id=\"secret-iCbXJnMeqDXXOc8n\" class=\"secret\"><p><em>What color does the grass turn as the elemental appears? How does the chaos warp insects and small wildlife within the grove?</em></p></section>"
+              "name": "Dépenser 1 Peur",
+              "description": "<p><strong>Dépensez 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{Élémentaire du Chaos mineur} attiré par les échos de la violence et de la discorde. Il apparaît à portée Longue d’un PJ choisi et prend immédiatement la main.</p><section id=\"secret-iCbXJnMeqDXXOc8n\" class=\"secret\"><p><em>De quelle couleur l’herbe devient-elle à l’apparition de l’élémentaire ? Comment le chaos altère-t-il les insectes et la petite faune du bosquet ?</em></p></section>"
             }
           }
         }
       },
       "potentialAdversaries": {
         "VbbsqTQkmScgraqy": {
-          "label": "Beasts"
+          "label": "Bêtes"
         },
         "oKq6LhpXvSWnmqyS": {
-          "label": "Grove Guardians"
+          "label": "Gardiens du bosquet"
         }
       }
     },
     "Ambushed": {
       "name": "Pris en embuscade",
       "description": "<p>Une embuscade tendue pour prendre un groupe imprudent au dépourvu.</p>",
-      "impulses": "Overwhelm, scatter, surround",
+      "impulses": "Submerger, disperser, encercler",
       "items": {
         "NMErq9B4NS3NSiMy": {
-          "name": "Relative Strength",
-          "description": "<p>The Difficulty of this environment equals that of the adversary with the highest Difficulty.</p><section class=\"secret\" id=\"secret-FZokhR7CFr2tXkGn\"><p><em>Who cues the ambush? What makes it clear they’re in charge?</em></p></section>"
+          "name": "Force relative",
+          "description": "<p>La Difficulté de cet environnement est égale à celle de l’adversaire ayant la Difficulté la plus élevée.</p><section class=\"secret\" id=\"secret-FZokhR7CFr2tXkGn\"><p><em>Qui donne le signal de l’embuscade ? Qu’est-ce qui indique clairement qu’ils sont aux commandes ?</em></p></section>"
         },
         "HfuVxgVidIVsapvI": {
           "name": "Surprise",
-          "description": "<p>The ambushers reveal themselves to the party, you gain 2 Fear, and the spotlight immediately shifts to one of the ambushing adversaries.</p><section id=\"secret-LcyhfZXPS4MD9dMC\" class=\"secret\"><p><em>What do the ambushers want from the party? How do their tactics in the ambush refl ect that?</em> </p></section>",
+          "description": "<p>Les embusqués se révèlent au groupe, vous gagnez 2 Peur, et la main passe immédiatement à l’un des adversaires embusqués.</p><section id=\"secret-LcyhfZXPS4MD9dMC\" class=\"secret\"><p><em>Que veulent les embusqués du groupe ? En quoi leurs tactiques durant l’embuscade reflètent-elles cela ?</em> </p></section>",
           "actions": {
             "TRSiqdwc1mYTHv4d": {
-              "name": "Gain Fear",
-              "description": "<p>The ambushers reveal themselves to the party, you gain 2 Fear, and the spotlight immediately shifts to one of the ambushing adversaries.</p><section class=\"secret\" id=\"secret-HTrPBtn99ANW7ON7\"><p><em>What do the ambushers want from the party? How do their tactics in the ambush refl ect that?</em></p></section>"
+              "name": "Gagner 2 Peur",
+              "description": "<p>Les embusqués se révèlent au groupe, vous gagnez 2 Peur, et la main passe immédiatement à l’un des adversaires embusqués.</p><section class=\"secret\" id=\"secret-HTrPBtn99ANW7ON7\"><p><em>Que veulent les embusqués du groupe ? En quoi leurs tactiques durant l’embuscade reflètent-elles cela ?</em></p></section>"
             }
           }
         }
@@ -92,19 +92,19 @@
     "Ambushers": {
       "name": "Tendre une embuscade",
       "description": "<p>Une embuscade tendue par les PJ pour prendre leurs adversaires au dépourvu.</p>",
-      "impulses": "Escape, group up, protect the most vulnerable",
+      "impulses": "S’échapper, se regrouper, protéger les plus vulnérables",
       "items": {
         "hAGzlRjI3lpadVs7": {
-          "name": "Ambushers",
-          "description": "<p>The Difficulty of this environment equals that of the adversary with the highest Difficulty.</p><section class=\"secret\" id=\"secret-zPYO0951x4IKM5FN\"><p><em>Which adversary is the least prepared? Which one is the most?</em></p></section>"
+          "name": "Assaillants embusqués",
+          "description": "<p>La Difficulté de cet environnement est égale à celle de l’adversaire ayant la Difficulté la plus élevée.</p><section class=\"secret\" id=\"secret-zPYO0951x4IKM5FN\"><p><em>Quel adversaire est le moins préparé ? Lequel est le mieux préparé ?</em></p></section>"
         },
         "b6Qviz1ANG8OrAYq": {
-          "name": "Where Did They Come From?",
-          "description": "<p>When a PC starts the ambush on unsuspecting adversaries, you lose 2 Fear and the first attack roll a PC makes has advantage.</p><section class=\"secret\" id=\"secret-0BW2MHYrwlL7iHiR\"><p><em>What are the adversaries in the middle of doing when the ambush starts? How does this impact their approach to the fight?</em></p></section>",
+          "name": "D’où viennent-ils ?",
+          "description": "<p>Lorsqu’un PJ déclenche l’embuscade contre des adversaires non méfiants, vous perdez 2 Peur et le premier jet d’attaque qu’un PJ effectue bénéficie de l’avantage.</p><section class=\"secret\" id=\"secret-0BW2MHYrwlL7iHiR\"><p><em>Que sont en train de faire les adversaires lorsque l’embuscade commence ? Comment cela influence-t-il leur approche du combat ?</em></p></section>",
           "actions": {
             "6DKa1Pm605HpChPd": {
-              "name": "Lose Fear",
-              "description": "<p>When a PC starts the ambush on unsuspecting adversaries, you lose 2 Fear and the first attack roll a PC makes has advantage.</p><section class=\"secret\" id=\"secret-WV3oLdq2IoLoSZqe\"><p><em>What are the adversaries in the middle of doing when the ambush starts? How does this impact their approach to the fight?</em></p></section>"
+              "name": "Perdre 2 Peur",
+              "description": "<p>Lorsqu’un PJ déclenche l’embuscade contre des adversaires non méfiants, vous perdez 2 Peur et le premier jet d’attaque qu’un PJ effectue bénéficie de l’avantage.</p><section class=\"secret\" id=\"secret-WV3oLdq2IoLoSZqe\"><p><em>Que sont en train de faire les adversaires lorsque l’embuscade commence ? Comment cela influence-t-il leur approche du combat ?</em></p></section>"
             }
           }
         }
@@ -134,7 +134,7 @@
           },
           "actions": {
             "SfUlV5CL2kWJvXQX": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>Animate vines bristling with thorns whip out from the underbrush to ensnare the PCs. A target must succeed on an Agility Reaction Roll or become <em>Restrained</em> and <em>Vulnerable</em> until they break free, clearing both conditions, with a successful Finesse or Strength Roll or by dealing 10 damage to the vines. When the target makes a roll to escape, they take <strong>1d8+4</strong> physical damage and lose a Hope.</p><section class=\"secret\" id=\"secret-MEwPtrJUdIHjgb1k\"><p><em>What painful memories do the vines bring to the surface as they pierce flesh?</em></p></section>"
             }
           }
@@ -144,7 +144,7 @@
           "description": "<p>Warped animals wreathed in indigo f l ame trample through a point of your choice. All targets within Close range of that point must make an Agility Reaction Roll. Targets who fail take <strong>3d12+3</strong> physical damage. Targets who succeed take half damage instead.</p><p>@Template[type:emanation|range:c]</p><section class=\"secret\" id=\"secret-696PMvOPzHmkdtYc\"><p><em>Are these real animals consumed by the fl ame or merely constructs of the corrupting magic?</em></p></section>",
           "actions": {
             "gbXIaKr8em134IZC": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>Warped animals wreathed in indigo f l ame trample through a point of your choice. All targets within Close range of that point must make an Agility Reaction Roll. Targets who fail take <strong>3d12+3</strong> physical damage. Targets who succeed take half damage instead.</p><p>@Template[type:emanation|range:c]</p><section class=\"secret\" id=\"secret-O068IjvyIOaaS29o\"><p><em>Are these real animals consumed by the fl ame or merely constructs of the corrupting magic?</em></p></section>"
             }
           }
@@ -194,7 +194,7 @@
           "description": "<p>A thief tries to steal something from a PC. The PC must succeed on an Instinct Roll to notice the thief or lose an item of the GM’s choice as the thief escapes to a Close distance. To retrieve the stolen item, the PCs must complete a Progress Countdown (6) to chase down the thief before the thief completes a Consequence Countdown (4) and escapes to their hideout.</p><section id=\"secret-UHBqg2AqmIAxgB15\" class=\"secret\"><p><em>What drove this person to pickpocketing? Where is the thief’s hideout and how has it avoided notice?</em></p></section>",
           "actions": {
             "GMy6OcMQnNJDDmtV": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>A thief tries to steal something from a PC. The PC must succeed on an Instinct Roll to notice the thief or lose an item of the GM’s choice as the thief escapes to a Close distance.</p>"
             },
             "0V36HDEb9gpLubGL": {
@@ -249,7 +249,7 @@
           "description": "<p>When an adversary is defeated, you can <strong>spend a Fear</strong> to have a stray attack from a siege weapon hit a point on the battlefield. All targets within Very Close range of that point must make an Agility Reaction Roll. </p><p>@Template[type:circle|range:vc]</p><ul><li><p>Targets who fail take <strong>3d8+3</strong> physical or magic damage and must mark a Stress. </p></li><li><p>Targets who succeed must mark a Stress.</p></li></ul><section id=\"secret-JdhetLsgL626ouo7\" class=\"secret\"><p><em>What debris is scattered by the attack? What is broken by the strike that can’t be easily mended?</em></p></section>",
           "actions": {
             "r5JN5oFYL5DC6Qqw": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>When an adversary is defeated, you can <strong>spend a Fear</strong> to have a stray attack from a siege weapon hit a point on the battlefield. All targets within Very Close range of that point must make an Agility Reaction Roll. </p><p>@Template[type:circle|range:vc]</p><ul><li><p>Targets who fail take <strong>3d8+3</strong> physical or magic damage and must mark a Stress. </p></li><li><p>Targets who succeed must mark a Stress.</p></li></ul><section class=\"secret\" id=\"secret-qe1DM7HUSefRAplk\"><p><em>What debris is scattered by the attack? What is broken by the strike that can’t be easily mended?</em></p></section>"
             }
           }
@@ -288,7 +288,7 @@
               "description": "<p>Countdown (Loop 1d4). Activate the countdown.</p><section class=\"secret\" id=\"secret-dFnoVgNh7bMpAQF1\"><p><em>How does this place try to steal from you that which makes you legendary? What does it feel like to have this power taken from you?</em></p></section>"
             },
             "zOQMo13vSiX3QReJ": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>When the countdown triggers, all PCs must succeed on a Presence Reaction Roll or their highest trait is temporarily reduced by [[/r 1d4]] unless they mark a number of Stress equal to its value. Any lost trait points are regained if the PC critically succeeds or escapes the Chaos Realm. </p><section class=\"secret\" id=\"secret-nXjHVXTDY3UzkRVb\"><p><em>How does this place try to steal from you that which makes you legendary? What does it feel like to have this power taken from you?</em></p></section>"
             }
           }
@@ -298,7 +298,7 @@
           "description": "<p><strong>Spend a Fear</strong> to force a PC to make a Strength Reaction Roll. On a failure, they take <strong>4d10</strong> direct magic damage. On a success, they must mark a Stress. </p><section id=\"secret-HGAS3UaO0JcUPdlT\" class=\"secret\"><p><em>What glimpse of other worlds do you catch while this place tries to unmake you? What core facet of your personality does the unmaking try to erase?</em></p></section>",
           "actions": {
             "6AT7qvUE6I6eVHU8": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to force a PC to make a Strength Reaction Roll. On a failure, they take <strong>4d10</strong> direct magic damage. On a success, they must mark a Stress. </p><section class=\"secret\" id=\"secret-ycMBQOJJjDI4wEwK\"><p><em>What glimpse of other worlds do you catch while this place tries to unmake you? What core facet of your personality does the unmaking try to erase?</em></p></section>"
             }
           }
@@ -622,7 +622,7 @@
           "description": "<p><strong>Spend a Fear</strong> to present a PC with a golden opportunity or offer to satisfy a major goal in exchange for obeying or supporting the empire. The target must make a Presence Reaction Roll. On a failure, they must mark all their Stress or accept the off er. If they have already marked all their Stress, they must accept the off er or exile themselves from the empire. On a success, they must mark <strong>1d4</strong> Stress as they’re taxed by temptation.</p><section class=\"secret\" id=\"secret-4carYxEQygk6m4cQ\"><p><em>What do the PCs want so desperately they might consider throwing in with this ruthless power? How did imperial agents learn the PC’s greatest desires?</em></p></section>",
           "actions": {
             "Pr8CpaOehr1cE1b8": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to present a PC with a golden opportunity or off er to satisfy a major goal in exchange for obeying or supporting the empire. The target must make a Presence Reaction Roll. On a failure, they must mark all their Stress or accept the offer. If they have already marked all their Stress, they must accept the off er or exile themselves from the empire. On a success, they must mark <strong>1d4</strong> Stress as they’re taxed by temptation.</p><section class=\"secret\" id=\"secret-jB2klJ9141Yiot3c\"><p><em>What do the PCs want so desperately they might consider throwing in with this ruthless power? How did imperial agents learn the PC’s greatest desires?</em></p></section>"
             }
           }
@@ -642,7 +642,7 @@
           "description": "<p>On a result with Fear, you can <strong>spend a Fear</strong> to have someone loyal to the empire overhear seditious talk within the court. A PC must succeed on an Instinct Reaction Roll to notice that the group has been overheard so they can try to intercept the witness before the PCs are exposed.</p><section class=\"secret\" id=\"secret-kN4J3annyev9WWUs\"><p><em>How has the empire compromised this witness? Why is their first impulse to protect the empire even if doesn’t treat them well?</em></p></section>",
           "actions": {
             "czEbFu3uIlW5Spju": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>On a result with Fear, you can <strong>spend a Fear</strong> to have someone loyal to the empire overhear seditious talk within the court. A PC must succeed on an Instinct Reaction Roll to notice that the group has been overheard so they can try to intercept the witness before the PCs are exposed. </p><section class=\"secret\" id=\"secret-lCrNuPGNEGSBiTSY\"><p><em>How has the empire compromised this witness? Why is their first impulse to protect the empire even if doesn’t treat them well?</em></p></section>"
             }
           }
@@ -730,7 +730,7 @@
               "description": "<p>Countdown (Loop 4). When the PCs enter the mountain pass, activate the countdown. </p><section class=\"secret\" id=\"secret-v5D1PTyNviMNTlIO\"><p><em>What parts of the PC’s bodies go numb fi rst? How do they try to keep warm as they press forward?</em></p></section>"
             },
             "kDV2h9DhO6fEDcjl": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>When the countdown triggers, all characters traveling through the pass must succeed on a Strength Reaction Roll or mark a Stress. A PC wearing clothes appropriate for extreme cold gains advantage on these rolls. </p><section class=\"secret\" id=\"secret-nEZRdWaqMAIUoQG0\"><p><em>What parts of the PC’s bodies go numb fi rst? How do they try to keep warm as they press forward?</em></p></section>"
             }
           }
@@ -769,7 +769,7 @@
           "description": "<p>All targets within Close range of a point you choose in this environment must succeed on an Agility Reaction Roll or take <strong>4d8+8</strong> physical damage from skeletal shrapnel as part of the ossuary detonates around them. </p><p>@Template[type:circle|range:c]</p><section id=\"secret-b6zF5gClmMcrmeVT\" class=\"secret\"><p><em>What ancient skeletal architecture is destroyed? What bones stick in your armor?</em></p></section>",
           "actions": {
             "M1mOwi4Limw2hRwL": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>All targets within Close range of a point you choose in this environment must succeed on an Agility Reaction Roll or take <strong>4d8+8</strong> physical damage from skeletal shrapnel as part of the ossuary detonates around them. </p><p>@Template[type:circle|range:c]</p><section class=\"secret\" id=\"secret-xjKFOtdFFWAgx2Cv\"><p><em>What ancient skeletal architecture is destroyed? What bones stick in your armor?</em></p></section>"
             }
           }
@@ -860,7 +860,7 @@
           "description": "<p><strong>Spend a Fear</strong> as a mage from one side uses large-scale destructive magic. Pick a point on the battlefield within Very Far range of the mage. All targets within Close range of that point must make an Agility Reaction Roll. Targets who fail take <strong>3d12+8</strong> magic damage and must mark a Stress. </p><p>@Template[type:circle|range:c]</p><section id=\"secret-PpyF0dXMEudYnFqh\" class=\"secret\"><p><em>What form does the attack take—fireball raining acid a storm of blades? What tactical objective is this attack meant to accomplish and what comes next?</em></p></section>",
           "actions": {
             "1giAFbu3tGqXwi8g": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> as a mage from one side uses large-scale destructive magic. Pick a point on the battlefield within Very Far range of the mage. All targets within Close range of that point must make an Agility Reaction Roll. Targets who fail take <strong>3d12+8</strong> magic damage and must mark a Stress. </p><p>@Template[type:circle|range:c]</p><section class=\"secret\" id=\"secret-jbI9lwrzP59CTRUt\"><p><em>What form does the attack take—fireball raining acid a storm of blades? What tactical objective is this attack meant to accomplish and what comes next?</em></p></section>"
             }
           }
@@ -905,7 +905,7 @@
           },
           "actions": {
             "f2e3gbhzD7z8BdCc": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to catch a PC in the undertow. They must make an Agility Reaction Roll. On a failure, they take <strong>1d6+1</strong> physical damage and are moved a Close distance down the river, becoming Vulnerable until they get out of the river. On a success, they must mark a Stress.</p><section class=\"secret\" id=\"secret-FmZbu6m2gtachqyE\"><p><em>What trinkets and baubles lie along the bottom of the riverbed? Do predators swim these rivers?</em></p></section>"
             }
           }

@@ -2376,7 +2376,7 @@
         }
       }
     },
-    "Téléportation": {
+    "Teleport": {
       "name": "Téléportation",
       "description": "<p class=\"Body-Foundation\">Une fois par repos long, vous pouvez téléporter instantanément <strong>vos alliés consentants à portée Courte et vous</strong> vers un lieu que vous avez déjà visité. Choisissez l’une des options suivantes, puis effectuez un <strong>Jet d’Incantation (16)</strong> :</p><ul><li class=\"vertical-card-list\">Si vous connaissez parfaitement le lieu, gagnez un bonus de +3.</li><li class=\"vertical-card-list\">Si vous l’avez visité fréquemment, gagnez un bonus de +1.</li><li class=\"vertical-card-list\">Si vous l’avez visité rarement, aucun modificateur.</li><li class=\"vertical-card-list\">Si vous n’y êtes allé qu’une seule fois, appliquez un malus de −2.</li></ul><p class=\"Body-Foundation\">En cas de réussite, vous apparaissez à l’endroit prévu. En cas d’échec, vous apparaissez ailleurs, la gravité de l’écart dépendant de votre marge d’échec.</p>",
       "actions": {
