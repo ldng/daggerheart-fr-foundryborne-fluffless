@@ -323,11 +323,11 @@
       }
     },
     "Improved Grindletooth Venom": {
-      "name": "Venin de croc de Grindle amélioré",
-      "description": "<p>Vous pouvez appliquer ce venin à une arme qui inflige des dégâts physiques pour ajouter 1d8 à votre prochain jet de dégâts avec cette arme.</p>",
+      "name": "Venin amélioré de croc de Grindle",
+      "description": "<p>Vous pouvez appliquer ce venin sur une arme qui inflige des dégâts physiques pour ajouter <strong>1d8</strong> à votre prochain jet de dégâts avec cette arme.</p>",
       "effects": {
         "P7tbNjq58bQ9R1Cc": {
-          "name": "Improved Grindletooth Venom",
+          "name": "Venin amélioré de croc de Grindle",
           "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous infligez <strong>1d8</strong> dégâts physiques supplémentaires lors de votre prochain jet de dégâts avec l’arme sur laquelle le venin a été appliqué.</span></p>"
         }
       },
@@ -343,7 +343,7 @@
       "description": "<p>Vous pouvez ouvrir cette jarre pour libérer un écho assourdissant pendant un nombre de minutes égal à votre Instinct. Les créatures à portée Longue non préparées au son subissent 6d8 dégâts magiques.</p><p>@Template[type:emanation|range:f]</p>",
       "actions": {
         "QEk4TaJeN9FX8cZN": {
-          "name": "Open",
+          "name": "Ouvrir",
           "description": "<p>You can open this jar to release a deafening echo of voices for a number of minutes equal to your Instinct. Creatures within Far range unprepared for the sound take 6d8 magic damage.</p><p>@Template[type:emanation|range:f]</p>"
         }
       }
@@ -354,17 +354,17 @@
       "actions": {
         "TT4jzve7o2ykPcQO": {
           "name": "Manger",
-          "description": "<p>Eat this root to leap up to Far range once without needing to roll.</p>"
+          "description": "<p>Mangez cette racine pour bondir jusqu’à portée Longue une fois sans avoir à lancer de dé.</p>"
         }
       }
     },
     "Knowledge Stone": {
-      "name": "Pierre de savoir",
-      "description": "<p>Si vous mourez en tenant cette pierre, un allié peut prendre une carte de votre Main pour la placer dans sa Main ou dans son Caveau. Après cela, la pierre se réduit en poussière.</p>",
+      "name": "Pierre du savoir",
+      "description": "<p>Si vous mourez en tenant cette pierre, un allié peut prendre une carte de votre Main et la placer dans sa propre Main ou dans son Caveau. Après qu’il a reçu ce savoir, la pierre se désagrège.</p>",
       "actions": {
         "We38aIuxBrv8zhfr": {
           "name": "Utiliser",
-          "description": "<p>If you die while holding this stone, an ally can take a card from your loadout to place in their loadout or vault. After they take this knowledge, the stone crumbles.</p>"
+          "description": "<p>Si vous mourez en tenant cette pierre, un allié peut prendre une carte de votre Main et la placer dans sa propre Main ou dans son Caveau. Après qu’il a reçu ce savoir, la pierre se désagrège.</p>"
         }
       }
     },
@@ -374,185 +374,185 @@
       "actions": {
         "8JHqtEYD0uOGwHdd": {
           "name": "Lancer",
-          "description": "<p>You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 4d20 magic damage.</p>"
+          "description": "<p>Vous pouvez effectuer un Jet de Finesse pour lancer cet éclat sur un groupe d’adversaires à portée Longue. Les cibles contre lesquelles vous réussissez subissent 4d20 dégâts magiques.</p>"
         }
       }
     },
     "Major Attune Potion": {
-      "name": "Potion d’harmonisation majeure",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Instinct jusqu’à votre prochain repos.</p>",
+      "name": "Potion majeure d’harmonisation",
+      "description": "<p>Vous gagnez un bonus de +1 en Instinct jusqu’à votre prochain repos.</p>",
       "effects": {
         "v2EXGXbJaewaMxFC": {
-          "name": "Major Attune Potion",
+          "name": "Potion majeure d’harmonisation",
           "description": ""
         }
       },
       "actions": {
         "zerWKpcBvtiaUfaw": {
           "name": "Boire",
-          "description": "<p>You gain a +1 bonus to your Instinct until your next rest.</p>"
+          "description": "<p>Vous gagnez un bonus de +1 en Instinct jusqu’à votre prochain repos.</p>"
         }
       }
     },
     "Major Bolster Potion": {
-      "name": "Potion de renforcement majeure",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Force jusqu’à votre prochain repos.</p>",
+      "name": "Potion majeure de renforcement",
+      "description": "<p>Vous gagnez un bonus de +1 en Force jusqu’à votre prochain repos.</p>",
       "effects": {
         "3PfXBJy0ZjLBDAIn": {
-          "name": "Major Bolster Potion",
+          "name": "Potion majeure de renforcement",
           "description": ""
         }
       },
       "actions": {
         "Z7ehTbRegQvq74tl": {
           "name": "Boire",
-          "description": "<p>You gain a +1 bonus to your Strength until your next rest.</p>"
+          "description": "<p>Vous gagnez un bonus de +1 en Force jusqu’à votre prochain repos.</p>"
         }
       }
     },
     "Major Charm Potion": {
-      "name": "Potion de charme majeure",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Présence jusqu’à votre prochain repos.</p>",
+      "name": "Potion majeure de charme",
+      "description": "<p>Vous gagnez un bonus de +1 en Présence jusqu’à votre prochain repos.</p>",
       "effects": {
         "3iXv9QiuLGOfDCi2": {
-          "name": "Major Charm Potion",
+          "name": "Potion majeure de charme",
           "description": ""
         }
       },
       "actions": {
         "Bz6oZUN317mLvQSk": {
           "name": "Boire",
-          "description": "<p>You gain a +1 bonus to your Presence until your next rest.</p>"
+          "description": "<p>Vous gagnez un bonus de +1 en Présence jusqu’à votre prochain repos.</p>"
         }
       }
     },
     "Major Control Potion": {
-      "name": "Potion de contrôle majeure",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Finesse jusqu’à votre prochain repos.</p>",
+      "name": "Potion majeure de contrôle",
+      "description": "<p>Vous gagnez un bonus de +1 en Finesse jusqu’à votre prochain repos.</p>",
       "effects": {
         "YOgojNdjARXUUrky": {
-          "name": "Major Control Potion",
+          "name": "Potion majeure de contrôle",
           "description": ""
         }
       },
       "actions": {
         "fk272mE2zHIHq8qR": {
           "name": "Boire",
-          "description": "<p>You gain a +1 bonus to your Finesse until your next rest.</p>"
+          "description": "<p>Vous gagnez un bonus de +1 en Finesse jusqu’à votre prochain repos.</p>"
         }
       }
     },
     "Major Enlighten Potion": {
-      "name": "Potion de sagesse majeure",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Connaissance jusqu’à votre prochain repos.</p>",
+      "name": "Potion majeure de sagesse",
+      "description": "<p>Vous gagnez un bonus de +1 en Connaissance jusqu’à votre prochain repos.</p>",
       "effects": {
         "Ul5brgnx88npVGNj": {
-          "name": "Major Enlighten Potion",
+          "name": "Potion majeure de sagesse",
           "description": ""
         }
       },
       "actions": {
         "cZL1A3hNXHbjfwi3": {
           "name": "Boire",
-          "description": "<p>You gain a +1 bonus to your Knowledge until your next rest.</p>"
+          "description": "<p>Vous gagnez un bonus de +1 en Connaissance jusqu’à votre prochain repos.</p>"
         }
       }
     },
     "Major Health Potion": {
-      "name": "Potion de soin majeure",
+      "name": "Potion majeure de soin",
       "description": "<p>Récupérez 1d4+2 Points de Vie.</p>",
       "actions": {
         "Xm2ldAlmUQY4jlLb": {
           "name": "Boire",
-          "description": "<p>Clear 1d4+2 HP.</p>"
+          "description": "<p>Récupérez 1d4+2 Points de Vie.</p>"
         }
       }
     },
     "Major Stamina Potion": {
-      "name": "Potion d’endurance majeure",
+      "name": "Potion majeure d’endurance",
       "description": "<p>Récupérez 1d4+2 Stress.</p>",
       "actions": {
         "3duuNVqCeQaUUKTo": {
           "name": "Boire",
-          "description": "<p>Clear 1d4+2 Stress.</p>"
+          "description": "<p>Récupérez 1d4+2 Stress.</p>"
         }
       }
     },
     "Major Stride Potion": {
-      "name": "Potion de foulée majeure",
-      "description": "<p>Vous gagnez un bonus de +1 à votre Agilité jusqu’à votre prochain repos.</p>",
+      "name": "Potion majeure de marche rapide",
+      "description": "<p>Vous gagnez un bonus de +1 en Agilité jusqu’à votre prochain repos.</p>",
       "effects": {
         "L9dAw8pws1o02XkE": {
-          "name": "Major Stride Potion",
+          "name": "Potion majeure de marche rapide",
           "description": ""
         }
       },
       "actions": {
         "UIVnvI726LJnlK86": {
           "name": "Boire",
-          "description": "<p>You gain a +1 bonus to your Agility until your next rest.</p>"
+          "description": "<p>Vous gagnez un bonus de +1 en Agilité jusqu’à votre prochain repos.</p>"
         }
       }
     },
     "Minor Health Potion": {
-      "name": "Potion de santé mineure",
+      "name": "Potion mineure de santé",
       "description": "<p>Récupérez 1d4 Points de Vie.</p>",
       "actions": {
         "9HVL2MPFX9VGiSsV": {
           "name": "Boire",
-          "description": "<p>Clear 1d4 HP.</p>"
+          "description": "<p>Récupérez 1d4 Points de Vie.</p>"
         }
       }
     },
     "Minor Stamina Potion": {
-      "name": "Potion d’endurance mineure",
+      "name": "Potion mineure d’endurance",
       "description": "<p>Récupérez 1d4 Stress.</p>",
       "actions": {
         "fdjpkjhzHQOrZPm0": {
           "name": "Boire",
-          "description": "<p>Clear 1d4 Stress.</p>"
+          "description": "<p>Récupérez 1d4 Stress.</p>"
         }
       }
     },
     "Mirror of Marigold": {
-      "name": "Miroir de marigold",
+      "name": "Miroir de Marigold",
       "description": "<p>Lorsque vous subissez des dégâts, vous pouvez dépenser un Espoir pour annuler ces dégâts, après quoi le miroir se brise.</p>",
       "actions": {
         "EPN43cQmNC97cCw9": {
           "name": "Utiliser",
-          "description": "<p>When you take damage, you can spend a Hope to negate that damage, after which the mirror shatters.</p>"
+          "description": "<p>Lorsque vous subissez des dégâts, vous pouvez dépenser un Espoir pour annuler ces dégâts, après quoi le miroir se brise.</p>"
         }
       }
     },
     "Morphing Clay": {
-      "name": "Argile métamorphe",
-      "description": "<p>Vous pouvez dépenser un Espoir pour utiliser cette argile, modifiant votre visage au point de devenir méconnaissable jusqu’à votre prochain repos.</p>",
+      "name": "Argile à modeler",
+      "description": "<p>Vous pouvez dépenser un Espoir pour utiliser cette argile, altérant suffisamment votre visage pour être méconnaissable jusqu’à votre prochain repos.</p>",
       "effects": {
         "rMno0zO5Cbwlu4zn": {
-          "name": "Morphing Clay",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Your face is unrecognizable until your next rest.</span></p>"
+          "name": "Argile à modeler",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Votre visage reste méconnaissable jusqu’à votre prochain repos.</span></p>"
         }
       },
       "actions": {
         "S4wEG1RzfLNtvcg7": {
           "name": "Utiliser",
-          "description": "<p>You can spend a Hope to use this clay, altering your face enough to make you unrecognizable until your next rest.</p>"
+          "description": "<p>Vous pouvez dépenser un Espoir pour utiliser cette argile, altérant suffisamment votre visage pour être méconnaissable jusqu’à votre prochain repos.</p>"
         }
       }
     },
     "Mythic Dust": {
       "name": "Poussière mythique",
-      "description": "<p>Vous pouvez appliquer cette poussière à une arme qui inflige des dégâts magiques pour ajouter 1d12 à votre prochain jet de dégâts avec cette arme.</p>",
+      "description": "<p>Vous pouvez appliquer cette poussière sur une arme qui inflige des dégâts magiques pour ajouter 1d12 à votre prochain jet de dégâts avec cette arme.</p>",
       "effects": {
         "L68lFhuWdS3ppDxR": {
-          "name": "Mythic Dust",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You deal 1d12 additional magical damage on your next damage roll with the weapon the venom was applied to.</span></p>"
+          "name": "Poussière mythique",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous infligez <strong>1d12</strong> de dégâts magiques supplémentaires lors de votre prochain jet de dégâts avec l’arme sur laquelle la poussière a été appliquée.</span></p>"
         }
       },
       "actions": {
         "oHph7e6VrOwPetbE": {
           "name": "Utiliser",
-          "description": "<p>You can apply this dust to a weapon that deals magic damage to add a d12 to your next damage roll with that weapon.</p>"
+          "description": "<p>Vous pouvez appliquer cette poussière sur une arme qui inflige des dégâts magiques pour ajouter <strong>1d12</strong> à votre prochain jet de dégâts avec cette arme.</p>"
         }
       }
     },
@@ -561,14 +561,14 @@
       "description": "<p>Vous pouvez utiliser ce musc pour empêcher quiconque de vous traquer par des moyens ordinaires ou magiques jusqu’à votre prochain repos.</p>",
       "effects": {
         "n73d0J4oMCBIPWHN": {
-          "name": "Ogre Musk",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You cannot be tracked by mundane or magical means until your next rest.</span></p>"
+          "name": "Musque d’ogre",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous ne pouvez pas être traqué par des moyens ordinaires ou magiques jusqu’à votre prochain repos.</span></p>"
         }
       },
       "actions": {
         "t0vgSnAuIcj7IevQ": {
           "name": "Utiliser",
-          "description": "<p>You can use this musk to prevent anyone from tracking you by mundane or magical means until your next rest.</p>"
+          "description": "<p>Vous pouvez utiliser ce musc pour empêcher quiconque de vous traquer par des moyens ordinaires ou magiques jusqu’à votre prochain repos.</p>"
         }
       }
     },
@@ -577,56 +577,56 @@
       "description": "<p>Vous pouvez boire cette potion pour choisir un Acte de repos supplémentaire.</p>",
       "effects": {
         "PjjGC4TpzjSz9z8s": {
-          "name": "Potion of Stability",
+          "name": "Potion de stabilité",
           "description": ""
         }
       },
       "actions": {
         "ifj42z5FhfMVyyd1": {
           "name": "Boire",
-          "description": "<p>You can drink this potion to choose one additional downtime move.</p>"
+          "description": "<p>Vous pouvez boire cette potion pour choisir un Acte de repos supplémentaire.</p>"
         }
       }
     },
     "Redthorn Saliva": {
       "name": "Salive d’épine-rouge",
-      "description": "<p>Vous pouvez appliquer cette salive à une arme qui inflige des dégâts physiques pour ajouter 1d12 à votre prochain jet de dégâts avec cette arme.</p>",
+      "description": "<p>Vous pouvez appliquer cette salive sur arme qui inflige des dégâts physiques pour ajouter 1d12 à votre prochain jet de dégâts avec cette arme.</p>",
       "effects": {
         "tWf00ezdpxQQLuZ1": {
-          "name": "Redthorn Saliva",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You deal 1d12 additional physical damage on your next damage roll with the weapon the saliva was applied to.</span></p>"
+          "name": "Salive d’épine-rouge",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous infligez <strong>1d12</strong> de dégâts physiques supplémentaires lors de votre prochain jet de dégâts avec l’arme sur laquelle la salive a été appliquée.</span></p>"
         }
       },
       "actions": {
         "kOU2DpAIHvQsFY5A": {
           "name": "Appliquer",
-          "description": "<p>You can apply this saliva to a weapon that deals physical damage to add a d12 to your next damage roll with that weapon.</p>"
+          "description": "<p>Vous pouvez appliquer cette salive sur arme qui inflige des dégâts physiques pour ajouter 1d12 à votre prochain jet de dégâts avec cette arme.</p>"
         }
       }
     },
     "Replication Parchment": {
       "name": "Parchemin de réplication",
-      "description": "<p>En touchant ce parchemin avec un autre, vous pouvez copier parfaitement son contenu. Une fois utilisé, ce parchemin devient un papier ordinaire.</p>",
+      "description": "<p>Le contact de ce parchemin avec un autre vous permet d’en répliquer le contenu à l’identique. Une fois utilisé, ce parchemin devient un simple morceau de papier.</p>",
       "actions": {
         "j5gIVHXvcGu7PEZZ": {
           "name": "Utiliser",
-          "description": "<p>By touching this piece of parchment to another, you can perfectly copy the second parchment’s contents. Once used, this parchment becomes mundane paper.</p>"
+          "description": "<p>Le contact de ce parchemin avec un autre vous permet d’en répliquer le contenu à l’identique. Une fois utilisé, ce parchemin devient un simple morceau de papier.</p>"
         }
       }
     },
     "Shrinking Potion": {
-      "name": "Potion de rapetissement",
-      "description": "<p>Vous pouvez boire cette potion pour réduire votre taille de moitié jusqu’à ce que vous choisissiez d’abandonner cette forme ou jusqu’à votre prochain repos. Sous cette forme, vous gagnez un bonus de +2 en Agilité et subissez un malus de −1 en Maîtrise.</p>",
+      "name": "Potion de rétrécissement",
+      "description": "<p>Vous pouvez boire cette potion pour réduire votre taille de moitié jusqu’à ce que vous choisissiez d’abandonner cette forme ou jusqu’à votre prochain repos. Tant que vous êtes sous cette forme, vous bénéficiez d’un bonus de +2 en Agilité et d’un malus de −1 en Maîtrise.</p>",
       "effects": {
         "yaRLd7eHWYm2MHRM": {
-          "name": "Shrinking Potion",
+          "name": "Potion de rétrécissement",
           "description": ""
         }
       },
       "actions": {
         "F9vKFVwtJfR4Q8Kh": {
           "name": "Boire",
-          "description": "<p>You can drink this potion to halve your size until you choose to drop this form or your next rest. While in this form, you have a +2 bonus to Agility and a −1 penalty to your Proficiency.</p>"
+          "description": "<p>Vous pouvez boire cette potion pour réduire votre taille de moitié jusqu’à ce que vous choisissiez d’abandonner cette forme ou jusqu’à votre prochain repos. Tant que vous êtes sous cette forme, vous bénéficiez d’un bonus de +2 en Agilité et d’un malus de −1 en Maîtrise.</p>"
         }
       }
     },
@@ -635,18 +635,18 @@
       "description": "<p>Vous pouvez boire cette potion pour vous endormir comme pour un repos nocturne complet. Vous récupérez tout votre Stress à votre réveil.</p>",
       "actions": {
         "0cqzI66ChzO6x8WF": {
-          "name": "Wake",
-          "description": "<p>You can drink this potion to fall asleep for a full night’s rest. You clear all Stress upon waking.</p>"
+          "name": "Se réveiller",
+          "description": "<p>Vous pouvez boire cette potion pour vous endormir comme pour un repos nocturne complet. Vous récupérez tout votre Stress à votre réveil.</p>"
         }
       }
     },
     "Snap Powder": {
-      "name": "Poudre claquante",
+      "name": "Poudre instantanée",
       "description": "<p>Cochez un Stress et récupérez 1 Point de Vie.</p>",
       "actions": {
         "FVn1NAbzHHyX2lsM": {
-          "name": "Imbibe",
-          "description": "<p>Mark a Stress and clear a HP.</p>"
+          "name": "Consommer",
+          "description": "<p>Cochez un Stress et récupérez 1 Point de Vie.</p>"
         }
       }
     },
@@ -661,28 +661,28 @@
       }
     },
     "Stardrop": {
-      "name": "Goutte d’étoile",
-      "description": "<p>Vous pouvez utiliser cette goutte d’étoile pour invoquer une pluie de comètes infligeant 8d20 dégâts physiques à toutes les cibles à portée Très longue.</p><p>@Template[type:emanation|range:vf]</p>",
+      "name": "Fragment d’étoile",
+      "description": "<p>Vous pouvez utiliser ce fragment d’étoile pour invoquer une tempête de comètes qui inflige 8d20 dégâts physiques à toutes les cibles à portée Très longue.</p><p>@Template[type:emanation|range:vf]</p>",
       "actions": {
         "pt5U6hlyx4T7MUOa": {
           "name": "Utiliser",
-          "description": "<p>You can use this stardrop to summon a hailstorm of comets that deals 8d20 physical damage to all targets within Very Far range.</p><p>@Template[type:emanation|range:vf]</p>"
+          "description": "<p>Vous pouvez utiliser ce fragment d’étoile pour invoquer une tempête de comètes qui inflige 8d20 dégâts physiques à toutes les cibles à portée Très longue.</p><p>@Template[type:emanation|range:vf]</p>"
         }
       }
     },
     "Stride Potion": {
-      "name": "Potion de foulée",
+      "name": "Potion de marche rapide",
       "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet d’Agilité.</p>",
       "effects": {
         "xQ0xPDxskzZH4jeK": {
-          "name": "Stride Potion",
+          "name": "Potion de marche rapide",
           "description": ""
         }
       },
       "actions": {
         "GwQgdB3E1HogFKvD": {
           "name": "Boire",
-          "description": "<p>You gain a +1 bonus to your next Agility Roll.</p>"
+          "description": "<p>Vous gagnez un bonus de +1 à votre prochain Jet d’Agilité.</p>"
         }
       }
     },
@@ -691,8 +691,8 @@
       "description": "<p>Consommez cette sève et lancez [[/r d6]]. Sur un résultat de 5–6, récupérez 2 Points de Vie. Sur 2–4, récupérez 3 Stress. Sur 1, vous percevez le voile de la mort et revenez changé, gagnant une cicatrice.</p>",
       "actions": {
         "Fh7OR8ZmiLNvRPHa": {
-          "name": "Consume",
-          "description": "<p>Consume this sap to roll a [[/r d6]]. On a result of 5–6, clear 2 HP. On a result of 2–4, clear 3 Stress. On a result of 1, see through the veil of death and return changed, gaining one scar.</p>"
+          "name": "Consommer",
+          "description": "<p>Consommez cette sève et lancez [[/r d6]]. Sur un résultat de 5–6, récupérez 2 Points de Vie. Sur 2–4, récupérez 3 Stress. Sur 1, vous percevez le voile de la mort et revenez changé, gagnant une cicatrice.</p>"
         }
       }
     },
@@ -701,12 +701,12 @@
       "description": "<p>Vous pouvez consommer cette mousse pendant un repos pour récupérer 1d10 Points de Vie ou 1d10 Stress.</p>",
       "actions": {
         "Sft4HkhlqsYH5qKI": {
-          "name": "Clear Hit Points",
-          "description": "<p>You can consume this moss during a rest to clear 1d10 HP.</p>"
+          "name": "Récupérer des Points de vie",
+          "description": "<p>Vous pouvez consommer cette mousse pendant un repos pour récupérer 1d10 Points de Vie.</p>"
         },
         "IolxVguij8PjHSVt": {
-          "name": "Clear Stress",
-          "description": "<p>You can consume this moss during a rest to clear 1d10 Stress.</p>"
+          "name": "Récupérer du Stress",
+          "description": "<p><p>Vous pouvez consommer cette mousse pendant un repos pour récupérer 1d10 Stress.</p></p>"
         }
       }
     },
@@ -716,43 +716,43 @@
       "actions": {
         "D7BTCUV5DOXmqC0l": {
           "name": "Lancer",
-          "description": "<p>You can make a Finesse Roll to throw this shard at a group of adversaries within Far range. Targets you succeed against take 1d20 magic damage.</p>"
+          "description": "<p>Vous pouvez effectuer un Jet de Finesse pour lancer cet éclat sur un groupe d’adversaires à portée Longue. Les cibles contre lesquelles vous réussissez subissent 1d20 dégâts magiques.</p>"
         }
       }
     },
     "Varik Leaves": {
-      "name": "Feuilles de varik",
+      "name": "Feuilles de Varik",
       "description": "<p>Vous pouvez manger ces feuilles jumelles pour gagner immédiatement 2 Espoirs.</p>",
       "actions": {
         "9e4l2Yiy8uV26SQF": {
           "name": "Manger",
-          "description": "<p>You can eat these paired leaves to immediately gain 2 Hope.</p>"
+          "description": "<p>Vous pouvez manger ces feuilles jumelles pour gagner immédiatement 2 Espoirs.</p>"
         }
       }
     },
     "Vial of Darksmoke": {
-      "name": "Fiole de fumée noire",
-      "description": "<p>Lorsqu’un adversaire vous attaque, utilisez cette fiole et lancez un nombre de d6 égal à votre Agilité. Ajoutez le résultat le plus élevé à votre Évasion contre cette attaque.</p>",
+      "name": "Fiole de Fumée sombre",
+      "description": "<p>Lorsqu’un adversaire vous attaque, utilisez cette fiole et lancez un nombre de d6 égal à votre Agilité. Ajoutez le résultat le plus élevé à votre Esquive contre l’attaque.</p>",
       "actions": {
         "4nFnAoyH5dENizsx": {
           "name": "Utiliser",
-          "description": "<p>When an adversary attacks you, use this vial and roll a number of d6s equal to your Agility. Add the highest result to your Evasion against the attack.</p>"
+          "description": "<p>Lorsqu’un adversaire vous attaque, utilisez cette fiole et lancez un nombre de d6 égal à votre Agilité. Ajoutez le résultat le plus élevé à votre Esquive contre l’attaque.</p>"
         }
       }
     },
     "Vial of Moondrip": {
-      "name": "Fiole de larmes de lune",
+      "name": "Fiole de Rosée lunaire",
       "description": "<p>Lorsque vous buvez le contenu de cette fiole, vous pouvez voir dans l’obscurité totale jusqu’à votre prochain repos.</p>",
       "effects": {
         "548KAUPcSbQLsivh": {
-          "name": "Vial of Moondrip",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You can see in total darkness until your next rest.</span></p>"
+          "name": "Fiole de Rosée lunaire",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous pouvez voir dans l’obscurité totale jusqu’à votre prochain repos.</span></p>"
         }
       },
       "actions": {
         "6Ny75zR1b8I8Ycsb": {
           "name": "Boire",
-          "description": "<p>When you drink the contents of this vial, you can see in total darkness until your next rest.</p>"
+          "description": "<p>Lorsque vous buvez le contenu de cette fiole, vous pouvez voir dans l’obscurité totale jusqu’à votre prochain repos.</p>"
         }
       }
     },
@@ -761,14 +761,14 @@
       "description": "<p>Vous gagnez des ailes magiques qui vous permettent de voler pendant un nombre de minutes égal à votre niveau.</p>",
       "effects": {
         "80F8gAn7ejhhNL7R": {
-          "name": "Wingsprout",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">You gain magic wings that allow you to fly for a number of minutes equal to your level.</span></p>"
+          "name": "Pousse-ailes",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez des ailes magiques qui vous permettent de voler pendant un nombre de minutes égal à votre niveau.</span></p>"
         }
       },
       "actions": {
         "HopgGHn12CHiDNuk": {
           "name": "Utiliser",
-          "description": "<p>You gain magic wings that allow you to fly for a number of minutes equal to your level.</p>"
+          "description": "<p>Vous gagnez des ailes magiques qui vous permettent de voler pendant un nombre de minutes égal à votre niveau.</p>"
         }
       }
     }

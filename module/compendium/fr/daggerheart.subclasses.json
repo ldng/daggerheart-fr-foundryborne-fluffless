@@ -36,7 +36,7 @@
       "description": "<p>Lorsqu’un adversaire blesse un allié à portée de Mêlée, vous gagnez un bonus de +1 à votre Maîtrise pour la prochaine attaque réussie que vous effectuez contre cet adversaire.</p>",
       "effects": {
         "9Uo0yOYGn3vandPp": {
-          "name": "Act of Reprisal",
+          "name": "Acte de représailles",
           "description": ""
         }
       },
