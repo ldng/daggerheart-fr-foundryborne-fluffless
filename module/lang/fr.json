@@ -530,9 +530,9 @@
       },
       "AdversaryTrait": {
         "relentless": {
-          "name": "Acharné",
-          "description": "Un adversaire acharné peut s'activer jusqu'à X fois durant un acte du MJ tant qu'il y a assez de jetons d'action.",
-          "tip": "L'acte Acharné est utile si vous voulez un adversaire qui peut s'activer plus d'une fois au cours d'une seule manœuvre du MJ. C'est souvent le meilleur choix pour des ennemis exceptionnellement rapides ou dangereux, ou pour des adversaires qui sont susceptibles de se battre seuls contre le groupe."
+          "name": "Implacable",
+          "description": "Un adversaire doté d’« Implacable » peut s’activer jusqu’à X fois durant un Acte de MJ, tant qu’il reste suffisamment de jetons d’action.",
+          "tip": "La capacité « Implacable » est utile si vous voulez qu’un adversaire puisse être activé plus d’une fois au cours d’un seul Acte de MJ. C’est souvent idéal pour des ennemis extrêmement rapides ou dangereux, ou pour des adversaires susceptibles d’affronter le groupe seuls."
         },
         "slow": {
           "name": "Lent",

@@ -21,147 +21,147 @@
   },
   "entries": {
     "Acid Burrower": {
-      "name": "Acid Burrower",
-      "description": "<p>A horse-sized insect with digging claws and acidic blood.</p>",
-      "motivesAndTactics": "Burrow, drag away, feed, reposition",
-      "atkName": "Claws",
+      "name": "Fouisseur acide",
+      "description": "<p>Un insecte de la taille d’un cheval, doté de griffes fouisseuses et d’un sang acide.</p>",
+      "motivesAndTactics": "Fouir, entraîner au loin, se nourrir, se repositionner",
+      "atkName": "Griffes",
       "items": {
         "MFmGN6Tbf5GYxrQ9": {
-          "name": "Relentless (3)",
-          "description": "<p>The Burrower can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
+          "name": "Implacable (3)",
+          "description": "<p>Le Fouisseur peut être mis en avant jusqu’à trois fois par tour du MJ. Dépenser 1 Peur comme d’habitude pour le mettre en avant.</p>"
         },
         "ctXYwil2D1zfsekT": {
-          "name": "Earth Eruption",
-          "description": "<p><strong>Mark a Stress</strong> to have the Burrower burst out of the ground. All creatures within Very Close range must succeed on an Agility Reaction Roll or be knocked over, making them Vulnerable until they next act.</p><p>@Template[type:emanation|range:vc]</p>",
+          "name": "Éruption de terre",
+          "description": "<p><strong>Cocher 1 Stress</strong> pour faire jaillir le Fouisseur du sol. Toutes les créatures à portée Très courte doivent réussir un Jet de Réaction d’Agilité ou être renversées, devenant <em>Vulnérables</em> jusqu’à leur prochaine action.</p><p>@Template[type:emanation|range:vc]</p>",
           "effects": {
             "9PsnogEPsp1OOK64": {
-              "name": "Earth Eruption",
+              "name": "Éruption de terre",
               "description": ""
             }
           },
           "actions": {
             "4ppSeiTdbqnMzWAs": {
-              "name": "Roll Save",
-              "description": "<p><strong>Mark a Stress</strong> to have the Burrower burst out of the ground. All creatures within Very Close range must succeed on an Agility Reaction Roll or be knocked over, making them Vulnerable until they next act.</p><p>@Template[type:emanation|range:vc]</p>"
+              "name": "Jet de Réaction",
+              "description": "<p><strong>Cocher 1 Stress</strong> pour faire jaillir le Fouisseur du sol. Toutes les créatures à portée Très courte doivent réussir un Jet de Réaction d’Agilité ou être renversées, devenant <em>Vulnérables</em> jusqu’à leur prochaine action.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
         },
         "UpFsnlbZkyvM2Ftv": {
-          "name": "Spit Acid",
-          "description": "<p>Make an attack against all targets in front of the Burrower within Close range. Targets the Burrower succeeds against take <strong>2d6</strong> physical damage and must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP and you gain a Fear.</p><p>@Template[type:inFront|range:c]</p>",
+          "name": "Crachat d’acide",
+          "description": "<p>Effectuez une attaque contre toutes les cibles devant le Fouisseur à portée Courte. Les cibles contre lesquelles le Fouisseur réussit subissent <strong>2d6</strong> dégâts physiques et doivent cocher un emplacement d’armure sans en recevoir les bénéfices (elles peuvent toujours utiliser l’armure pour réduire les dégâts). Si elles ne peuvent pas cocher un emplacement d’armure, elles doivent cocher un Point de Vie supplémentaire et vous gagnez 1 Peur.</p><p>@Template[type:inFront|range:c]</p>",
           "actions": {
             "yd10HwK6Wa3OEvv2": {
-              "name": "Attack",
-              "description": "<p>Make an attack against all targets in front of the Burrower within Close range. Targets the Burrower succeeds against take <strong>2d6</strong> physical damage and must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP and you gain a Fear.</p><p>@Template[type:inFront|range:c]</p>"
+              "name": "Attaque",
+              "description": "<p>Effectuez une attaque contre toutes les cibles devant le Fouisseur à portée Courte. Les cibles contre lesquelles le Fouisseur réussit subissent <strong>2d6</strong> dégâts physiques et doivent cocher un emplacement d’armure sans en recevoir les bénéfices (elles peuvent toujours utiliser l’armure pour réduire les dégâts). Si elles ne peuvent pas cocher un emplacement d’armure, elles doivent cocher un Point de Vie supplémentaire et vous gagnez 1 Peur.</p><p>@Template[type:inFront|range:c]</p>"
             }
           }
         },
         "aNIVT5LKhwLyjKpI": {
-          "name": "Acid Bath",
-          "description": "<p>When the Burrower takes Severe damage, all creatures within Close range are bathed in their acidic blood, taking <strong>1d10</strong> physical damage. This splash covers the ground within Very Close range with blood, and all creatures other than the Burrower who move through it take <strong>1d6</strong> physical damage.</p><p>@Template[type:emanation|range:c]</p>",
+          "name": "Bain d’acide",
+          "description": "<p>Lorsque le Fouisseur subit des dégâts Graves, toutes les créatures à portée Courte sont baignées dans son sang acide et subissent <strong>1d10</strong> dégâts physiques. Cette éclaboussure recouvre le sol à portée Très courte de sang, et toute créature autre que le Fouisseur qui traverse la zone subit <strong>1d6</strong> dégâts physiques.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "XbtTzOBvlTaxOKTy": {
-              "name": "Splash",
-              "description": "<p>When the Burrower takes Severe damage, all creatures within Close range are bathed in their acidic blood, taking <strong>1d10</strong> physical damage. This splash covers the ground within Very Close range with blood, and all creatures other than the Burrower who move through it take <strong>1d6</strong> physical damage.</p><p>@Template[type:emanation|range:c]</p>"
+              "name": "Éclaboussure",
+              "description": "<p>Lorsque le Fouisseur subit des dégâts Graves, toutes les créatures à portée Courte sont baignées dans son sang acide et subissent <strong>1d10</strong> dégâts physiques. Cette éclaboussure recouvre le sol à portée Très courte de sang, et toute créature autre que le Fouisseur qui traverse la zone subit <strong>1d6</strong> dégâts physiques.</p><p>@Template[type:emanation|range:c]</p>"
             },
             "xpcp1ECTWF20kxve": {
-              "name": "Acid Ground",
-              "description": "<p>This splash covers the ground within Very Close range with blood, and all creatures other than the Burrower who move through it take <strong>1d6</strong> physical damage.</p>"
+              "name": "Sol acide",
+              "description": "<p>Cette éclaboussure recouvre le sol à portée Très courte de sang, et toute créature autre que le Fouisseur qui traverse la zone subit <strong>1d6</strong> dégâts physiques.</p>"
             }
           }
         }
       },
       "experiences": {
         "pe7OIoJsqlpMXEvs": {
-          "name": "Tremor Sense"
+          "name": "Sensibilité aux vibrations"
         }
       }
     },
     "Adult Flickerfly": {
-      "name": "Adult Flickerfly",
-      "description": "<p>A winged insect the size of a large house with iridescent scales and wings that move too fast to track.</p>",
-      "motivesAndTactics": "Collect shiny things, hunt, nest, swoop",
-      "atkName": "Wing Slash",
+      "name": "Scintillule adulte",
+      "description": "<p>Un insecte ailé de la taille d’une grande maison, doté d’écailles irisées et d’ailes si rapides qu’on ne peut les suivre du regard.</p>",
+      "motivesAndTactics": "Collecter des objets brillants, chasser, nicher, fondre en piqué",
+      "atkName": "Entaille d’aile",
       "items": {
         "fFOhhMl4SDUnYNNO": {
-          "name": "Relentless (4)",
-          "description": "<p>The Flickerfly can be spotlighted up to four times per GM turn. Spend Fear as usual to spotlight them.</p>"
+          "name": "Implacable (4)",
+          "description": "<p>La Scintillule peut être mise en avant jusqu’à quatre fois par tour du MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>"
         },
         "PrwC6RpsP12fPUwy": {
-          "name": "Never Misses",
-          "description": "<p>When the Flickerfly makes an attack, the target’s Evasion is halved against the attack.</p>",
+          "name": "Ne manque jamais",
+          "description": "<p>Lorsque la Scintillule effectue une attaque, l’Esquive de la cible est réduite de moitié contre cette attaque.</p>",
           "effects": {
             "ia0NUIOxE3RHb45P": {
-              "name": "Never Misses",
-              "description": "<p>When the Flickerfl y makes an attack, the target’s Evasion is halved against the attack.</p>"
+              "name": "Ne manque jamais",
+              "description": "<p>Lorsque la Scintillule effectue une attaque, l’Esquive de la cible est réduite de moitié contre cette attaque.</p>"
             }
           },
           "actions": {
             "VRGPnDhDpReXUZZF": {
-              "name": "Halve Evasion",
-              "description": "<p>When the Flickerfly makes an attack, the target’s Evasion is halved against the attack.</p>"
+              "name": "Diviser l’Esquive par deux",
+              "description": "<p>Lorsque la Scintillule effectue une attaque, l’Esquive de la cible est réduite de moitié contre cette attaque.</p>"
             }
           }
         },
         "BuL6ndgaiJtjaM2T": {
-          "name": "Whirlwind",
-          "description": "<p><strong>Spend a Fear</strong> to whirl, making an attack against all targets within Very Close range. Targets the Flickerfly succeeds against take <strong>3d8</strong> direct physical damage.</p><p>@Template[type:emanation|range:vc]</p>",
+          "name": "Tourbillon",
+          "description": "<p><strong>Dépenser 1 Peur</strong> pour tournoyer et effectuer une attaque contre toutes les cibles à portée Très courte. Les cibles contre lesquelles la Scintillule réussit subissent <strong>3d8</strong> dégâts physiques directs.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "RV1wKufKrMPN6MOo": {
-              "name": "Attack",
-              "description": "<p><strong>Spend a Fear</strong> to whirl, making an attack against all targets within Very Close range. Targets the Flickerfly succeeds against take <strong>3d8</strong> direct physical damage.</p><p>@Template[type:emanation|range:vc]</p>"
+              "name": "Attaque",
+              "description": "<p><strong>Dépenser 1 Peur</strong> pour tournoyer et effectuer une attaque contre toutes les cibles à portée Très courte. Les cibles contre lesquelles la Scintillule réussit subissent <strong>3d8</strong> dégâts physiques directs.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
         },
         "bOTsfXr9yNIGkIzK": {
-          "name": "Mind Dance",
-          "description": "<p><strong>Mark a Stress</strong> to create a magically dazzling display that grapples the minds of nearby foes. All targets within Close range must make an Instinct Reaction Roll. For each target who failed, you gain a Fear and the Flickerfl y learns one of the target’s fears.</p><p>@Template[type:emanation|range:c]</p>",
+          "name": "Danse mentale",
+          "description": "<p><strong>Cocher 1 Stress</strong> pour créer un spectacle magique étourdissant qui capte l’esprit des ennemis proches. Toutes les cibles à portée Courte doivent effectuer un Jet de Réaction d’Instinct. Pour chaque cible qui échoue, vous gagnez 1 Peur et la Scintillule apprend l’une des peurs de la cible.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "GNwsDlCabx3fiG4g": {
-              "name": "Roll Save",
-              "description": "<p><strong>Mark a Stress</strong> to create a magically dazzling display that grapples the minds of nearby foes. All targets within Close range must make an Instinct Reaction Roll. For each target who failed, you gain a Fear and the Flickerfl y learns one of the target’s fears.</p><p>@Template[type:emanation|range:c]</p>"
+              "name": "Jet de Réaction",
+              "description": "<p><strong>Cocher 1 Stress</strong> pour créer un spectacle magique étourdissant qui capte l’esprit des ennemis proches. Toutes les cibles à portée Courte doivent effectuer un Jet de Réaction d’Instinct. Pour chaque cible qui échoue, vous gagnez 1 Peur et la Scintillule apprend l’une des peurs de la cible.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
         },
         "49cIxZRFiAM6jDva": {
-          "name": "Hallucinatory Breath",
-          "description": "<p>Countdown (Loop 1d6). When the Flickerfly takes damage for the first time, activate the countdown. When it triggers, the Flickerfly breathes hallucinatory gas on all targets in front of them up to Far range. Targets must make an Instinct Reaction Roll or be tormented by fearful hallucinations. Targets whose fears are known to the Flickerfl y have disadvantage on this roll. Targets who fail lose 2 Hope and take <strong>3d8+3</strong> direct magic damage.</p><p>@Template[type:inFront|range:f]</p>",
+          "name": "Souffle hallucinogène",
+          "description": "<p>Countdown (Loop 1d6). Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours. Quand il se déclenche, la Scintillule expire un gaz hallucinogène sur toutes les cibles devant elle jusqu’à portée Longue. Les cibles doivent effectuer un Jet de Réaction d’Instinct ou être tourmentées par des hallucinations terrifiantes. Les cibles dont les peurs sont connues de la Scintillule ont un désavantage sur ce jet. Celles qui échouent perdent 2 Espoirs et subissent <strong>3d8+3</strong> dégâts magiques directs.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "YOyKyKGTUEWkMmJe": {
-              "name": "Roll Save",
-              "description": "<p>Countdown (Loop 1d6). When the Flickerfly takes damage for the first time, activate the countdown. When it triggers, the Flickerfly breathes hallucinatory gas on all targets in front of them up to Far range. Targets must make an Instinct Reaction Roll or be tormented by fearful hallucinations. Targets whose fears are known to the Flickerfl y have disadvantage on this roll. Targets who fail lose 2 Hope and take <strong>3d8+3</strong> direct magic damage.</p><p>@Template[type:inFront|range:f]</p>"
+              "name": "Jet de Réaction",
+              "description": "<p>Countdown (Loop 1d6). Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours. Quand il se déclenche, la Scintillule expire un gaz hallucinogène sur toutes les cibles devant elle jusqu’à portée Longue. Les cibles doivent effectuer un Jet de Réaction d’Instinct ou être tourmentées par des hallucinations terrifiantes. Les cibles dont les peurs sont connues de la Scintillule ont un désavantage sur ce jet. Celles qui échouent perdent 2 Espoirs et subissent <strong>3d8+3</strong> dégâts magiques directs.</p><p>@Template[type:inFront|range:f]</p>"
             }
           }
         },
         "KLdLRKoJHBJlHwYe": {
-          "name": "Uncanny Reflexes",
-          "description": "<p>When the Flickerfly takes damage from an attack within Close range, you can mark a Stress to take half damage.</p>",
+          "name": "Réflexes surnaturels",
+          "description": "<p>Lorsque la Scintillule subit des dégâts provenant d’une attaque à portée Courte, vous pouvez cocher 1 Stress pour ne subir que la moitié des dégâts.</p>",
           "actions": {
             "FocbilGTpvUjlb7m": {
-              "name": "Mark Stress",
-              "description": "<p>When the Flickerfly takes damage from an attack within Close range, you can mark a Stress to take half damage.</p>"
+              "name": "Cocher 1 Stress",
+              "description": "<p>Lorsque la Scintillule subit des dégâts provenant d’une attaque à portée Courte, vous pouvez cocher 1 Stress pour ne subir que la moitié des dégâts.</p>"
             }
           }
         }
       }
     },
     "Apprentice Assassin": {
-      "name": "Apprentice Assassin",
-      "description": "<p>A young trainee eager to prove themselves.</p>",
-      "motivesAndTactics": "Act reckless, kill, prove their worth, show off",
-      "atkName": "Thrown Dagger",
+      "name": "Apprenti assassin",
+      "description": "<p>Un jeune apprenti avide de faire ses preuves.</p>",
+      "motivesAndTactics": "Agir avec imprudence, tuer, prouver sa valeur, frimer",
+      "atkName": "Dague lancée",
       "items": {
         "2yREz60uPY80tAa4": {
-          "name": "Minion (6)",
-          "description": "<p>The Assassin is defeated when they take any damage. For every 6 damage a PC deals to the Assassin, defeat an additional Minion within range the attack would succeed against.</p>"
+          "name": "Sbire (6)",
+          "description": "<p>L’Assassin est vaincu dès qu’il subit des dégâts. Pour chaque tranche de 6 points de dégâts qu’un PJ inflige à l’Assassin, vainquez un Sbire supplémentaire à portée contre lequel l’attaque aurait réussi.</p>"
         },
         "4wT7CmM1DJEPcraF": {
-          "name": "Group Attack",
-          "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Apprentice Assassins within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 4 physical damage each. Combine this damage.</p>",
+          "name": "Attaque de groupe",
+          "description": "<p><strong>Dépenser 1 Peur</strong> pour choisir une cible et mettre en avant tous les Apprentis assassins à portée Courte d’elle. Ces Sbires se déplacent à portée de Mêlée de la cible et effectuent un jet d’attaque partagé. En cas de réussite, ils infligent chacun 4 dégâts physiques. Additionnez ces dégâts.</p>",
           "actions": {
             "vgguNWz8vG8aoLXR": {
-              "name": "Spend Fear",
-              "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Apprentice Assassins within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 4 physical damage each. Combine this damage.</p>"
+              "name": "Dépenser 1 Peur",
+              "description": "<p><strong>Dépenser 1 Peur</strong> pour choisir une cible et mettre en avant tous les Apprentis assassins à portée Courte d’elle. Ces Sbires se déplacent à portée de Mêlée de la cible et effectuent un jet d’attaque partagé. En cas de réussite, ils infligent chacun 4 dégâts physiques. Additionnez ces dégâts.</p>"
             }
           }
         }
@@ -174,121 +174,122 @@
       }
     },
     "Arch-Necromancer": {
-      "name": "Arch-Necromancer",
-      "description": "<p>A decaying mage adorned in dark, tattered robes.</p>",
-      "motivesAndTactics": "Corrupt, decay, flee to fight another day, resurrect",
-      "atkName": "Necrotic Blast",
+      "name": "Archinécromancien",
+      "description": "<p>Un mage déliquescent, drapé de robes sombres et en lambeaux.</p>",
+      "motivesAndTactics": "Corrompre, faire dépérir, fuir pour combattre un autre jour, ressusciter",
+      "atkName": "Décharge nécrotique",
       "items": {
         "jNmMyq5QI2HNgffy": {
-          "name": "Dance Of Death",
-          "description": "<p><strong>Mark a Stress</strong> to spotlight <strong>1d4</strong> allies. Attacks they make while spotlighted in this way deal half damage, or full damage if you spend a Fear.</p>",
+          "name": "Danse de mort",
+          "description": "<p><strong>Cocher 1 Stress</strong> pour mettre en avant <strong>1d4</strong> alliés. Les attaques qu’ils effectuent lorsqu’ils sont mis en avant de cette manière infligent la moitié des dégâts, ou les dégâts complets si vous dépensez 1 Peur.</p>",
           "actions": {
             "wi2DDvBhlg6sxQoc": {
-              "name": "Spotlight Allies",
-              "description": "<p><strong>Mark a Stress</strong> to spotlight <strong>1d4</strong> allies. Attacks they make while spotlighted in this way deal half damage, or full damage if you spend a Fear.</p>"
+              "name": "Mettre en avant des alliés",
+              "description": "<p><strong>Cocher 1 Stress</strong> pour mettre en avant <strong>1d4</strong> alliés. Les attaques qu’ils effectuent lorsqu’ils sont mis en avant de cette manière infligent la moitié des dégâts, ou les dégâts complets si vous dépensez 1 Peur.</p>"
             }
           }
         },
         "4EECsXzHFG0RoIg0": {
-          "name": "Beam Of Decay",
-          "description": "<p><strong>Mark 2 Stress</strong> to cause all targets within Far range to make a Strength Reaction Roll. Targets who fail take <strong>2d20+12</strong> magic damage and you gain a Fear. Targets who succeed take half damage. A target who marks 2 or more HP must also <strong>mark 2 Stress</strong> and becomes <em>Vulnerable</em> until they roll with Hope.</p><p>@Template[type:emanation|range:f]</p>",
+          "name": "Rayon de putréfaction",
+          "description": "<p><strong>Cocher 2 Stress</strong> pour forcer toutes les cibles à portée Longue à effectuer un Jet de Réaction de Force. Les cibles qui échouent subissent <strong>2d20+12</strong> dégâts magiques et vous gagnez 1 Peur. Celles qui réussissent subissent la moitié des dégâts. Une cible qui coche 2 Points de Vie ou plus doit aussi <strong>cocher 2 Stress</strong> et devient <em>Vulnérable</em> jusqu’à ce qu’elle lance avec l’Espoir.</p><p>@Template[type:emanation|range:f]</p>",
           "effects": {
             "KGdf2eqcXkdigg0u": {
-              "name": "Beam Of Decay",
-              "description": "<p><em>Vulnerable</em> until you roll with Hope.</p>"
+              "name": "Rayon de putréfaction",
+              "description": "<p><em>Vulnérable</em> jusqu’à ce que vous lanciez avec l’Espoir.</p>"
             }
           },
           "actions": {
             "vaXLESD4sRkQ3Ahn": {
-              "name": "Roll Save",
-              "description": "<p><strong>Mark 2 Stress</strong> to cause all targets within Far range to make a Strength Reaction Roll. Targets who fail take <strong>2d20+12</strong> magic damage and you gain a Fear. Targets who succeed take half damage. A target who marks 2 or more HP must also <strong>mark 2 Stress</strong> and becomes <em>Vulnerable</em> until they roll with Hope.</p><p>@Template[type:emanation|range:f]</p>"
+              "name": "Jet de Réaction",
+              "description": "<p><strong>Cocher 2 Stress</strong> pour forcer toutes les cibles à portée Longue à effectuer un Jet de Réaction de Force. Les cibles qui échouent subissent <strong>2d20+12</strong> dégâts magiques et vous gagnez 1 Peur. Celles qui réussissent subissent la moitié des dégâts. Une cible qui coche 2 Points de Vie ou plus doit aussi <strong>cocher 2 Stress</strong> et devient <em>Vulnérable</em> jusqu’à ce qu’elle lance avec l’Espoir.</p><p>@Template[type:emanation|range:f]</p>"
             },
             "ME8AMAjgTAChHa3C": {
-              "name": "Gain Fear",
+              "name": "Gagner 1 Peur",
               "description": ""
             }
           }
         },
         "XxXOrFovbCz9zFxR": {
-          "name": "Open the Gates of Death",
-          "description": "<p><strong>Spend a Fear</strong> to summon a @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{Zombie Legion}, which appears at Close range and immediately takes the spotlight.</p>",
+          "name": "Ouvrir les portes de la Mort",
+          "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{Légion de zombies}, qui apparaît à portée Courte et est immédiatement mise en avant.</p>",
           "actions": {
             "gZg3AkzCYUTExjE6": {
-              "name": "Spend Fear",
-              "description": "<p><strong>Spend a Fear</strong> to summon a @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{Zombie Legion}, which appears at Close range and immediately takes the spotlight.</p>"
+              "name": "Dépenser 1 Peur",
+              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{Légion de zombies}, qui apparaît à portée Courte et est immédiatement mise en avant.</p>"
             }
           }
         },
         "k4MSykLRoW3qp7Lk": {
-          "name": "Not Today, My Dears",
-          "description": "<p>When the Necromancer has marked 7 or more of their HP, you can <strong>spend a Fear</strong> to have them teleport away to a safe location to recover. A PC who succeeds on an Instinct Roll can trace the teleportation magic to their destination.</p>",
+          "name": "Pas aujourd’hui, mes chéris",
+          "description": "<p>Lorsque l'Archinécromancien a coché 7 Points de Vie ou plus, vous pouvez <strong>dépenser 1 Peur</strong> pour le téléporter vers un lieu sûr afin qu’il récupère. Un PJ qui réussit un Jet d’Instinct peut remonter la magie de téléportation jusqu’à sa destination.</p>",
           "actions": {
             "DX8WPeLVrRBB2CdM": {
-              "name": "Roll Save",
-              "description": "<p>When the Necromancer has marked 7 or more of their HP, you can <strong>spend a Fear</strong> to have them teleport away to a safe location to recover. A PC who succeeds on an Instinct Roll can trace the teleportation magic to their destination.</p>"
+              "name": "Jet de Réaction",
+              "description": "<p>Lorsque l'Archinécromancien a coché 7 Points de Vie ou plus, vous pouvez <strong>dépenser 1 Peur</strong> pour le téléporter vers un lieu sûr afin qu’il récupère. Un PJ qui réussit un Jet d’Instinct peut remonter la magie de téléportation jusqu’à sa destination.</p>"
             }
           }
         },
         "FKcuCo0v2U7fVkqq": {
-          "name": "Your Life Is Mine",
-          "description": "<p>Countdown (Loop 2d6). When the Necromancer has marked 6 or more of their HP, activate the countdown. When it triggers, deal <strong>2d10+6</strong> direct magic damage to a target within Close range. The Necromancer then <strong>clears a number of Stress or HP</strong> equal to the number of HP marked by the target from this attack.</p>",
+          "name": "Ta vie m’appartient",
+          "description": "<p>Compte à rebours (Boucle 2d6). Lorsque l'Archinécromancien a coché 6 Points de Vie ou plus, activez le compte à rebours. Quand il se déclenche, infligez <strong>2d10+6</strong> dégâts magiques directs à une cible à portée Courte. L'Archinécromancien <strong>récupère un nombre de Points de Vie</strong> ou <strong>retire un nombre de Stress</strong> égal au nombre de Points de Vie cochés par la cible suite à cette attaque.</p>",
           "actions": {
             "Gd70IsPckAFOw0ha": {
-              "name": "Countdown",
-              "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Countdown (Loop 2d6). When the Necromancer has marked 6 or more of their HP, activate the countdown.</span></p>"
+              "name": "Compte à rebours",
+              "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Compte à rebours (Boucle 2d6). Lorsque l'Archinécromancien a coché 6 Points de Vie ou plus, activez le compte à rebours.</span></p>"
             },
             "YzepYov9vEMcBPU1": {
-              "name": "Damage",
-              "description": "<p>When the countdown triggers, deal <strong>2d10+6</strong> direct magic damage to a target within Close range. The Necromancer then <strong>clears a number of Stress or HP</strong> equal to the number of HP marked by the target from this attack.</p>"
+              "name": "Dégâts",
+              "description": "<p>Quand le compte à rebours se déclenche, infligez <strong>2d10+6</strong> dégâts magiques directs à une cible à portée Courte. L'Archinécromancien <strong>récupère un nombre de Points de Vie</strong> ou <strong>retire un nombre de Stress</strong> égal au nombre de Points de Vie cochés par la cible suite à cette attaque.</p>"
             }
           }
         }
       },
       "experiences": {
         "aVeeI6FLlefju6FP": {
-          "name": "Forbidden Knowledge",
+          "name": "Savoirs interdits",
           "description": ""
         },
         "XffQuZmRCeu0asqS": {
-          "name": "Wisdom of Centures",
+          "name": "Sagesse des siècles",
           "description": ""
         }
       }
     },
+
     "Archer Guard": {
-      "name": "Archer Guard",
-      "description": "<p>A tall guard bearing a longbow and quiver with arrows fletched in the settlement’s colors.</p>",
-      "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
-      "atkName": "Longbow",
+      "name": "Garde archer",
+      "description": "<p>Un grand garde portant un arc long et un carquois de flèches empennées aux couleurs de la communauté.</p>",
+      "motivesAndTactics": "Arrêter, fermer les portes, survivre à la journée, clouer sur place",
+      "atkName": "Arc long",
       "items": {
         "DMtd1EXQPlPaoRmV": {
-          "name": "Hobbling Shot",
-          "description": "<p>Make an attack against a target within Far range. On a success, <strong>mark a Stress</strong> to deal <strong>1d12+3</strong> physical damage. If the target marks HP from this attack, they have disadvantage on Agility Rolls until they clear at least 1 HP.</p>",
+          "name": "Tir estropiant",
+          "description": "<p>Effectuez une attaque contre une cible à portée Longue. En cas de réussite, <strong>cochez 1 Stress</strong> pour infliger <strong>1d12+3</strong> dégâts physiques. Si la cible coche des Points de Vie suite à cette attaque, elle a un désavantage aux jets d’Agilité jusqu’à ce qu’elle récupère au moins 1 Point de Vie.</p>",
           "effects": {
             "wGuxOLokMqdxVSOo": {
-              "name": "Hobbling Shot",
-              "description": "<p>You have disadvantage on Agility Rolls until you clear at least 1 HP.</p>"
+              "name": "Tir estropiant",
+              "description": "<p>Vous avez un désavantage aux jets d’Agilité jusqu’à récupérer au moins 1 Point de Vie.</p>"
             }
           },
           "actions": {
             "84rwldOFvTPrrHJJ": {
-              "name": "Attack",
-              "description": "<p>Make an attack against a target within Far range. On a success, <strong>mark a Stress</strong> to deal <strong>1d12+3</strong> physical damage. If the target marks HP from this attack, they have disadvantage on Agility Rolls until they clear at least 1 HP.</p>"
+              "name": "Attaque",
+              "description": "<p>Effectuez une attaque contre une cible à portée Longue. En cas de réussite, <strong>cochez 1 Stress</strong> pour infliger <strong>1d12+3</strong> dégâts physiques. Si la cible coche des Points de Vie suite à cette attaque, elle a un désavantage aux jets d’Agilité jusqu’à ce qu’elle récupère au moins 1 Point de Vie.</p>"
             }
           }
         }
       },
       "experiences": {
         "Gtr9I2G39GcXT2Si": {
-          "name": "Local Knowledge"
+          "name": "Connaissance locale"
         }
       }
     },
     "Archer Squadron": {
-      "name": "Archer Squadron",
-      "description": "<p>A group of trained archers bearing massive bows.</p>",
-      "motivesAndTactics": "Stick together, survive, volley fire",
-      "atkName": "Longbow",
+      "name": "Escouade d’archers",
+      "description": "<p>Un groupe d’archers entraînés portant de puissants arcs.</p>",
+      "motivesAndTactics": "Rester groupés, survivre, tir de volée",
+      "atkName": "Arc long",
       "effects": {
         "bq8hTzQoCXmA3xad": {
           "name": "Horde",
@@ -298,25 +299,25 @@
       "items": {
         "uPwtE9d63PHtQitG": {
           "name": "Horde (1d6+3)",
-          "description": "<p>When the Squadron has marked half or more of their HP, their standard attack deals <strong>1d6+3</strong> physical damage instead.</p>"
+          "description": "<p>Lorsque l’escouade a coché la moitié ou plus de ses Points de Vie, son attaque standard inflige <strong>1d6+3</strong> dégâts physiques à la place.</p>"
         },
         "Wuf5y9tJ88BwzLv2": {
-          "name": "Focused Volley",
-          "description": "<p><strong>Spend a Fear</strong> to target a point within Far range. Make an attack with advantage against all targets within Close range of that point. Targets the Squadron succeeds against take <strong>1d10+4</strong> physical damage.</p><p>@Template[type:circle|range:c]</p>",
+          "name": "Volée concentrée",
+          "description": "<p><strong>Dépenser 1 Peur</strong> pour cibler un point à portée Longue. Effectuez une attaque avec avantage contre toutes les cibles à portée Courte de ce point. Les cibles contre lesquelles l’Escouade réussit subissent <strong>1d10+4</strong> dégâts physiques.</p><p>@Template[type:circle|range:c]</p>",
           "actions": {
             "uG7Hl2DqaT69aNs1": {
-              "name": "Attack",
-              "description": "<p><strong>Spend a Fear</strong> to target a point within Far range. Make an attack with advantage against all targets within Close range of that point. Targets the Squadron succeeds against take <strong>1d10+4</strong> physical damage.</p><p>@Template[type:circle|range:c]</p>"
+              "name": "Attaque",
+              "description": "<p><strong>Dépenser 1 Peur</strong> pour cibler un point à portée Longue. Effectuez une attaque avec avantage contre toutes les cibles à portée Courte de ce point. Les cibles contre lesquelles l’Escouade réussit subissent <strong>1d10+4</strong> dégâts physiques.</p><p>@Template[type:circle|range:c]</p>"
             }
           }
         },
         "ayGHTtyjSuIR4BrV": {
-          "name": "Supressing Fire",
-          "description": "<p><strong>Mark a Stress</strong> to target a point within Far range. Until the next roll with Fear, a creature who moves within Close range of that point must make an Agility Reaction Roll. On a failure, they take <strong>2d6+3</strong> physical damage. On a success, they take half damage.</p><p>@Template[type:circle|range:c]</p>",
+          "name": "Feu de suppression",
+          "description": "<p><strong>Cocher 1 Stress</strong> pour cibler un point à portée Longue. Jusqu’au prochain jet avec la Peur, une créature qui se déplace à portée Courte de ce point doit effectuer un Jet de Réaction d’Agilité. En cas d’échec, elle subit <strong>2d6+3</strong> dégâts physiques. En cas de réussite, elle subit la moitié des dégâts.</p><p>@Template[type:circle|range:c]</p>",
           "actions": {
             "mH6mmJIMM1fwzePt": {
-              "name": "Agility Roll",
-              "description": "<p><strong>Mark a Stress</strong> to target a point within Far range. Until the next roll with Fear, a creature who moves within Close range of that point must make an Agility Reaction Roll. On a failure, they take <strong>2d6+3</strong> physical damage. On a success, they take half damage.</p><p>@Template[type:circle|range:c]</p>"
+              "name": "Jet de Réaction",
+              "description": "<p><strong>Cocher 1 Stress</strong> pour cibler un point à portée Longue. Jusqu’au prochain jet avec la Peur, une créature qui se déplace à portée Courte de ce point doit effectuer un Jet de Réaction d’Agilité. En cas d’échec, elle subit <strong>2d6+3</strong> dégâts physiques. En cas de réussite, elle subit la moitié des dégâts.</p><p>@Template[type:circle|range:c]</p>"
             }
           }
         }
@@ -385,7 +386,7 @@
       "atkName": "Slam",
       "items": {
         "RSovCwuGrZ1mk5py": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Box can be spotlighted up to two times times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "ZqfLMjVkbUwDw4p6": {
@@ -403,7 +404,7 @@
           "description": "<p>The Box fires a searing beam. Make an attack against a target within Far range. On a success, deal <strong>2d10+2</strong> magic damage. </p>",
           "actions": {
             "Co09oXMw0yBjGaws": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>The Box fires a searing beam. Make an attack against a target within Far range. On a success, deal <strong>2d10+2</strong> magic damage.</p>"
             }
           }
@@ -413,7 +414,7 @@
           "description": "<p>The Box shoots into the air, spinning and releasing jets of flame. Make an attack against all targets within Close range. Targets the Box succeeds against take <strong>2d8</strong> physical damage.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "hRAKaOdzQXLYBNVV": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>The Box shoots into the air, spinning and releasing jets of flame. Make an attack against all targets within Close range. Targets the Box succeeds against take <strong>2d8</strong> physical damage.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -429,7 +430,7 @@
           },
           "actions": {
             "IOgPMu12Xnn33TfG": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>The Box rockets around erratically. Make an attack against all PCs within Close range. Targets the Box succeeds against take <strong>1d6+5</strong> physical damage and are Vulnerable until their next roll with Hope.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -439,7 +440,7 @@
           "description": "<p>The Box sprays out a silver gas sparking with lightning. All targets within Close range must succeed on a Finesse Reaction Roll or mark 3 Stress. </p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "ky4OMl558J5wCbDp": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>The Box sprays out a silver gas sparking with lightning. All targets within Close range must succeed on a Finesse Reaction Roll or mark 3 Stress.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -455,7 +456,7 @@
           },
           "actions": {
             "LQtopkrtSlCQ5MAr": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>The Box leaps and their sides clap, creating a small sonic boom. All targets within Very Close range must succeed on a Strength Reaction Roll or become <em>Vulnerable</em> until the cube is defeated.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -485,7 +486,7 @@
           "description": "<p>When the Box marks their last HP, the magic powering them ruptures in an explosion of force. All targets within Close range must succeed on an Instinct Reaction Roll or take <strong>2d8+1</strong> magic damage</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "oCpv4zi9jtEpo0K1": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>When the Box marks their last HP, the magic powering them ruptures in an explosion of force. All targets within Close range must succeed on an Instinct Reaction Roll or take <strong>2d8+1</strong> magic damage</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -502,7 +503,7 @@
       "name": "Bear",
       "description": "<p>A large bear with thick fur and powerful claws.</p>",
       "motivesAndTactics": "Climb, defend territory, pummel, track",
-      "atkName": "Claws",
+      "atkName": "Griffes",
       "items": {
         "2fXzhh2qil8dw3vw": {
           "name": "Overwhelming Force",
@@ -519,7 +520,7 @@
           },
           "actions": {
             "PXL3e51eBYZ4O2lb": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Melee range. On a success, deal <strong>3d4+10</strong> physical damage and the target is <em>Restrained</em> until they break free with a successful Strength Roll.</p>"
             }
           }
@@ -567,7 +568,7 @@
           },
           "actions": {
             "TK5R00afB1RIA6gp": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>mark a Stress</strong> to Restrain the target until they break free with a successful attack, Finesse Roll, or Strength Roll.</p>"
             }
           }
@@ -595,7 +596,7 @@
           "description": "<p>Make a standard attack with advantage against a target the Zombie has <em>Restrained</em>. On a success, the attack deals direct damage.</p>",
           "actions": {
             "qCcWw60cPZnEWbpG": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make a standard attack with advantage against a target the Zombie has <em>Restrained</em>. On a success, the attack deals direct damage.</p>"
             }
           }
@@ -611,7 +612,7 @@
           },
           "actions": {
             "xV1z3dk9c7jIkk7v": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>When the Zombies makes a successful standard attack, you can <strong>mark a Stress</strong> to temporarily Restrain the target and force them to mark 2 Stress.</p>"
             }
           }
@@ -665,7 +666,7 @@
           "description": "<p>When the Ogre marks 2 or more HP, they can rampage. Move the Ogre to a point within Close range and deal <strong>2d6+3</strong> direct physical damage to all targets in their path.</p>",
           "actions": {
             "PtTu9bnCJKMySBSV": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>When the Ogre marks 2 or more HP, they can rampage. Move the Ogre to a point within Close range and deal <strong>2d6+3</strong> direct physical damage to all targets in their path.</p>"
             }
           }
@@ -702,7 +703,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Close range. Targets the Skull succeeds against take <strong>2d6+4</strong> magic damage.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "iF0PD1t3yovKMTfy": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Close range. Targets the Skull succeeds against take <strong>2d6+4</strong> magic damage.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -712,7 +713,7 @@
           "description": "<p><strong>Spend a Fear</strong> to make an attack against a PC with a Spellcast trait within Very Close range. On a success, the target marks <strong>1d4</strong> Stress and the Skull clears that many Stress. Additionally, on a success, the Skull can immediately be spotlighted again.</p>",
           "actions": {
             "872Fq88Hitwc6f3W": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to make an attack against a PC with a Spellcast trait within Very Close range. On a success, the target marks <strong>1d4</strong> Stress and the Skull clears that many Stress. Additionally, on a success, the Skull can immediately be spotlighted again.</p>"
             }
           }
@@ -748,7 +749,7 @@
       "atkName": "Fist Slam",
       "items": {
         "y3oUmDLGkcSjOO5Q": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Construct can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "p4HLIkiM3HsglRoA": {
@@ -760,7 +761,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets in the Construct’s path when they move. Targets the Construct succeeds against take <strong>1d8</strong> physical damage.</p>",
           "actions": {
             "OswphW4Z1B5oa4ts": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets in the Construct’s path when they move. Targets the Construct succeeds against take <strong>1d8</strong> physical damage.</p>"
             }
           }
@@ -786,7 +787,7 @@
           "description": "<p>When the Construct marks their last HP, the magic powering them ruptures in an explosion of force. Make an attack with advantage against all targets within Very Close range. Targets the Construct succeeds against take <strong>1d12+2</strong> magic damage.</p>",
           "actions": {
             "fkIWRdcGPgHgm6VC": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>When the Construct marks their last HP, the magic powering them ruptures in an explosion of force. Make an attack with advantage against all targets within Very Close range. Targets the Construct succeeds against take <strong>1d12+2</strong> magic damage.</p>"
             }
           }
@@ -878,7 +879,7 @@
           "description": "<p><strong>Spend a Fear</strong> to make a standard attack against a target within range. On a success, the target must mark a Stress.</p>",
           "actions": {
             "TQv3o9sRnlDNbPyu": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to make a standard attack against a target within range. On a success, the target must mark a Stress.</p>"
             }
           }
@@ -964,7 +965,7 @@
           },
           "actions": {
             "QjQ04SAwfjrxliNI": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Mark a Stress</strong> to cause a target within Melee range to make an Instinct Reaction Roll. On a failure, the target must mark 2 Stress and is teleported with the Fang to a shadow within Far range, making them temporarily Vulnerable. On a success, the target must mark a Stress.</p>"
             }
           }
@@ -1020,7 +1021,7 @@
           },
           "actions": {
             "nQ3vXrrKBizZoaDt": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Close range. On a success, <strong>spend a Fear</strong> to pull them into Melee range, deal <strong>1d6+2</strong> physical damage, and <em>Restrain</em> them until the Defender takes Severe damage.</p>"
             }
           }
@@ -1143,7 +1144,7 @@
           "description": "<p><strong>Mark a Stress</strong> to deal the Demon’s standard attack damage to a target within Close range.</p>",
           "actions": {
             "MYOD2VAfdVC6hMCs": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p><strong>Mark a Stress</strong> to deal the Demon’s standard attack damage to a target within Close range.</p>"
             }
           }
@@ -1205,7 +1206,7 @@
           "description": "<p>When a PC takes Severe damage within Very Close range of the Demon, you can <strong>spend a Fear</strong> to cause the target to make a Finesse Reaction Roll. On a failure, the Demon seizes one item or consumable of their choice from the target’s inventory.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "3cGZ2CofM9HUlELH": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>When a PC takes Severe damage within Very Close range of the Demon, you can <strong>spend a Fear</strong> to cause the target to make a Finesse Reaction Roll. On a failure, the Demon seizes one item or consumable of their choice from the target’s inventory.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -1243,7 +1244,7 @@
           "description": "<p>When the Demon takes damage from an attack within Close range, you can <strong>mark a Stress</strong> to make a standard attack against the attacker.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "hxrdtBm4dYN7KGZm": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>When the Demon takes damage from an attack within Close range, you can <strong>mark a Stress</strong> to make a standard attack against the attacker.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -1346,14 +1347,14 @@
       "name": "Dire Wolf",
       "description": "<p>A large wolf with menacing teeth, seldom encountered alone.</p>",
       "motivesAndTactics": "Defend territory, harry, protect pack, surround, trail",
-      "atkName": "Claws",
+      "atkName": "Griffes",
       "items": {
         "wQXEnMqrl2jo91oy": {
           "name": "Pack tactics",
           "description": "<p>If the Wolf makes a successful standard attack and another Dire Wolf is within Melee range of the target, deal <strong>1d6+5</strong> physical damage instead of their standard damage and you gain a Fear.</p>",
           "actions": {
             "FFQvt3sMfuwXxIrf": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>If the Wolf makes a successful standard attack and another Dire Wolf is within Melee range of the target, deal <strong>1d6+5</strong> physical damage instead of their standard damage and you gain a Fear.</p>"
             }
           }
@@ -1369,7 +1370,7 @@
           },
           "actions": {
             "Tvizq1jEfG8FyfNc": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Melee range. On a success, deal <strong>3d4+10</strong> direct physical damage and make them <em>Vulnerable</em> until they clear at least 1 HP.</p>"
             }
           }
@@ -1397,7 +1398,7 @@
               "description": "<p><strong>Mark a Stress</strong> to target a point within Far range. Create a patch of thorns that covers an area within Close range of that point. All targets within that area take <strong>2d6+2</strong> physical damage when they act. A target must succeed on a Finesse Roll or deal more than 20 damage to the Dryad with an attack to leave the area.</p><p>@Template[type:circle|range:c]</p>"
             },
             "cpZ5c9d3opSA4BN9": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Signika, &#x27;Palatino Linotype&#x27;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">All targets within the area take </span><span style=\"box-sizing: border-box; scrollbar-width: thin; scrollbar-color: rgb(93, 20, 43) rgba(0, 0, 0, 0); color: rgb(239, 230, 216); font-family: Signika, &#x27;Palatino Linotype&#x27;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial\"><strong>2d6+2</strong></span><span style=\"color: rgb(239, 230, 216); font-family: Signika, &#x27;Palatino Linotype&#x27;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\"> physical damage when they act.</span></p>"
             }
           }
@@ -1451,7 +1452,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. You gain a Fear for each target that marks HP.</p>",
           "actions": {
             "L4Rpg7fnFuxpD3im": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. You gain a Fear for each target that marks HP.</p>"
             }
           }
@@ -1589,7 +1590,7 @@
           "description": "<p><strong>Spend a Fear</strong> to unleash an all-consuming f i restorm and make an attack against all targets within Close range. Targets the Sorcerer succeeds against take <strong>2d10+6</strong> direct magic damage.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "v7zZo52Dnj1e1i2G": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to unleash an all-consuming f i restorm and make an attack against all targets within Close range. Targets the Sorcerer succeeds against take <strong>2d10+6</strong> direct magic damage.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -1625,7 +1626,7 @@
           },
           "actions": {
             "11mqihmiBK41aoDm": {
-              "name": "Countdown",
+              "name": "Compte à rebours",
               "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Countdown (Loop 2d6). When the Sorcerer is in the spotlight for the first time, activate the countdown.</span></p>"
             },
             "7b0FkpAnWz9a5EWx": {
@@ -1649,7 +1650,7 @@
       "atkName": "Barbed Whip",
       "items": {
         "feb6vTfDsi1yQLpn": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Realm-Breaker can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "onaJxgnUtf0ZDyD4": {
@@ -1667,7 +1668,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. When a target uses armor to reduce damage from this attack, they must mark 2 Armor Slots.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "zMVhUekP8pcyQGFR": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. When a target uses armor to reduce damage from this attack, they must mark 2 Armor Slots.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -1677,11 +1678,11 @@
           "description": "<p>Countdown (Decreasing 8). When the Realm-Breaker is in the spotlight for the first time, activate the countdown.</p><p>When it triggers, create a torrent of incarnate rage that rends flesh from bone. All targets within Far range must make a Presence Reaction Roll. Targets who fail take <strong>2d6+10</strong> direct magic damage. Targets who succeed take half damage. For each HP marked from this damage, summon a @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Fallen Shock Troop} within Very Close range of the target who marked that HP. If the countdown ever decreases its maximum value to 0, the Realm-Breaker marks their remaining HP and all targets within Far range must mark all remaining HP and make a death move.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "58JxEuvnjaAlgs3E": {
-              "name": "Countdown",
+              "name": "Compte à rebours",
               "description": "<p>Countdown (Decreasing 8). When the Realm-Breaker is in the spotlight for the first time, activate the countdown.</p>"
             },
             "rgy5wXyXJWh6uWxC": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>When it triggers, create a torrent of incarnate rage that rends flesh from bone. All targets within Far range must make a Presence Reaction Roll. Targets who fail take <strong>2d6+10</strong> direct magic damage. Targets who succeed take half damage. For each HP marked from this damage, summon a @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Fallen Shock Troop} within Very Close range of the target who marked that HP. If the countdown ever decreases its maximum value to 0, the Realm-Breaker marks their remaining HP and all targets within Far range must mark all remaining HP and make a death move.</p><p>@Template[type:emanation|range:f]</p>"
             }
           }
@@ -1723,7 +1724,7 @@
       "atkName": "Heart-Shattering Sword",
       "items": {
         "ct5vhSsNP25arggo": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Undefeated Champion can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "zypNlBVfuaHVw1M4": {
@@ -1741,7 +1742,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. PCs the Champion succeeds against lose a number of Hope equal to the HP they marked from this attack.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "t1GhGnEhNYyJ7p2U": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. PCs the Champion succeeds against lose a number of Hope equal to the HP they marked from this attack.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -1767,7 +1768,7 @@
           },
           "actions": {
             "oRenRHpOIjRqYNUG": {
-              "name": "Countdown",
+              "name": "Compte à rebours",
               "description": "<p>Countdown (1d8). When the Undefeated Champion is in the spotlight for the fi rst time, activate the countdown.</p>"
             },
             "mHeYZ8e8MbkGz22d": {
@@ -1827,7 +1828,7 @@
           },
           "actions": {
             "ErwQgU4dwBcmZIBX": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make a standard attack against a target. On a success, you can <strong>mark a Stress</strong> to pin them to a nearby surface. The pinned target is <em>Restrained</em> until they break free with a successful Finesse or Strength Roll.</p>"
             }
           }
@@ -1861,7 +1862,7 @@
           "description": "<p><strong>Mark a Stress</strong> to have the Brawler charge at an inanimate object within Close range they could feasibly smash (such as a wall, cart, or market stand) and destroy it. All targets within Very Close range of the object must succeed on an Agility Reaction Roll or take <strong>2d4+3</strong> physical damage from the shrapnel.</p><p>@Template[type:circle|range:vc]</p>",
           "actions": {
             "zns57MqnZ6M1d4r0": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Mark a Stress</strong> to have the Brawler charge at an inanimate object within Close range they could feasibly smash (such as a wall, cart, or market stand) and destroy it. All targets within Very Close range of the object must succeed on an Agility Reaction Roll or take <strong>2d4+3</strong> physical damage from the shrapnel.</p><p>@Template[type:circle|range:vc]</p>"
             }
           }
@@ -1871,7 +1872,7 @@
           "description": "<p>When the Brawler marks 2 or more HP from an attack within Very Close range, you can make a standard attack against the attacker. On a success, the Brawler deals <strong>2d6+15</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "D53yjFXoP5uFXe9M": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>When the Brawler marks 2 or more HP from an attack within Very Close range, you can make a standard attack against the attacker. On a success, the Brawler deals <strong>2d6+15</strong> physical damage instead of their standard damage.</p>"
             }
           }
@@ -1915,7 +1916,7 @@
           },
           "actions": {
             "KwsxjI3jBzmxgkPu": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to attack a target within Far range. On a success, deal <strong>2d10+2</strong> physical damage and knock the target over, making them <em>Vulnerable</em> until they next act.</p>"
             }
           }
@@ -1931,7 +1932,7 @@
           },
           "actions": {
             "NtgA9EQPF2Rdb9KK": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Very Close range. On a success, deal <strong>2d4+3</strong> physical damage and the target must succeed on an Agility Reaction Roll or become temporarily Restrained within the Eagle’s massive talons. If the target is Restrained, the Eagle immediately lifts into the air to Very Far range above the battlefi eld while holding them.</p>"
             }
           }
@@ -1941,7 +1942,7 @@
           "description": "<p>While flying, the Eagle can drop a Restrained target they are holding. When dropped, the target is no longer Restrained but starts falling. If their fall isn’t prevented during the PCs’ next action, the target takes <strong>2d20</strong> physical damage when they land.</p>",
           "actions": {
             "1tO018UgL0VG51ti": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>While flying, the Eagle can drop a Restrained target they are holding. When dropped, the target is no longer Restrained but starts falling. If their fall isn’t prevented during the PCs’ next action, the target takes <strong>2d20</strong> physical damage when they land.</p>"
             }
           }
@@ -1996,7 +1997,7 @@
       "name": "Giant Rat",
       "description": "<p>A cat-sized rodent skilled at scavenging and survival.</p>",
       "motivesAndTactics": "Burrow, hunger, scavenge, wear down",
-      "atkName": "Claws",
+      "atkName": "Griffes",
       "items": {
         "v3AcLcWrXy2rtW4Z": {
           "name": "Minion (3)",
@@ -2007,7 +2008,7 @@
           "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Giant Rats within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 1 physical damage each. Combine this damage.</p>",
           "actions": {
             "q8chow47nQLR9qeF": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Giant Rats within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 1 physical damage each. Combine this damage.</p>"
             }
           }
@@ -2053,7 +2054,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against two targets within Melee range.</p>",
           "actions": {
             "PJbZ4ibLPle9BBRv": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make a standard attack against two targets within Melee range.</p>"
             }
           }
@@ -2069,7 +2070,7 @@
           },
           "actions": {
             "ZkcplnqoMP7dH9F4": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>spend a Fear</strong> to deal <strong>1d4+4</strong> physical damage and Poison them until their next rest or they succeed on a Knowledge Roll (16). While Poisoned, the target must roll a <strong>d6</strong> before they make an action roll. On a result of 4 or lower, they must mark a Stress.</p>"
             }
           }
@@ -2107,7 +2108,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the Snake succeeds against take <strong>1d6+1</strong> physical damage.</p>",
           "actions": {
             "2UzeQYL5HeyF3zwh": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the Snake succeeds against take <strong>1d6+1</strong> physical damage.</p>"
             }
           }
@@ -2145,7 +2146,7 @@
       "atkName": "Sunsear Shortbow",
       "items": {
         "OqE6hBijxAkn5gIm": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Gorgon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "NepVGKOo1lHYjA1F": {
@@ -2169,7 +2170,7 @@
           "description": "<p>Make an attack roll against a target within Melee range using the Gorgon’s protective snakes. On a success, mark a Stress to deal <strong>2d10+4</strong> physical damage and the target must mark a Stress.</p>",
           "actions": {
             "ryfj8eiYYNGJPtBg": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack roll against a target within Melee range using the Gorgon’s protective snakes. On a success, mark a Stress to deal <strong>2d10+4</strong> physical damage and the target must mark a Stress.</p>"
             }
           }
@@ -2237,7 +2238,7 @@
           },
           "actions": {
             "eLGIC3kVjLo8FEvy": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Mark a Stress</strong> to create a rockslide that buries the land in front of Elemental within Close range with rockfall. All targets in this area must make an Agility Reaction Roll (19). Targets who fail take <strong>2d12+5</strong> physical damage and become Vulnerable until their next roll with Hope. Targets who succeed take half damage.</p><p>@Template[type:inFront|range:c]</p>"
             }
           }
@@ -2265,7 +2266,7 @@
           },
           "actions": {
             "Gk5tcqshtwP4JsKS": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to attack a target within Very Close range. On a success, deal <strong>2d4+7</strong> physical damage and the target’s next action has disadvantage. On a failure, the target must mark a Stress.</p>"
             }
           }
@@ -2281,7 +2282,7 @@
           },
           "actions": {
             "ooYbiLrYjoWXIfe9": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to make an attack against all targets within Very Close range. Targets the Elemental succeeds against become <em>Restrained</em> and <em>Vulnerable</em> as they begin drowning. A target can break free, ending both conditions, with a successful Strength or Instinct Roll.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -2329,7 +2330,7 @@
           },
           "actions": {
             "fSxq0AL6YwZs7OAH": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make a standard attack against a target within Melee range. On a success, the Ooze envelops them and the target must mark 2 Stress. The target must mark an additional Stress when they make an action roll. If the Ooze takes Severe damage, the target is freed.</p>"
             }
           }
@@ -2367,7 +2368,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make a standard attack against up to three targets.</p>",
           "actions": {
             "pQLfy0I6sZhgAoIm": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make a standard attack against up to three targets.</p>"
             }
           }
@@ -2421,7 +2422,7 @@
           "description": "<p>When a creature moves into Melee range to make an attack, you can <strong>mark a Stress</strong> before the attack roll to move anywhere within Close range and make an attack against that creature. On a success, deal <strong>1d10+2</strong> physical damage.</p>",
           "actions": {
             "FiuiLUbNUL0YKq7w": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>When a creature moves into Melee range to make an attack, you can <strong>mark a Stress</strong> before the attack roll to move anywhere within Close range and make an attack against that creature. On a success, deal <strong>1d10+2</strong> physical damage.</p>"
             }
           }
@@ -2490,7 +2491,7 @@
           "description": "<p>A creature who moves into Melee range of the Vampire must make an Instinct Reaction Roll. On a failure, you gain <strong>[[/r 1d4]]</strong> Fear.</p>",
           "actions": {
             "lOgkZTR1hybc6bnJ": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>A creature who moves into Melee range of the Vampire must make an Instinct Reaction Roll. On a failure, you gain <strong>[[/r 1d4]]</strong> Fear.</p>"
             }
           }
@@ -2540,7 +2541,7 @@
       "atkName": "Holy Sword",
       "items": {
         "jUu058IZwt4u2goM": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Seraph can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "2AB3ouMpy2wWnGQm": {
@@ -2574,7 +2575,7 @@
           "description": "<p><strong>Mark a Stress</strong> to reflect a sliver of divinity as a searing beam of light that hits up to twenty targets within Very Far range. Targets must make a Presence Reaction Roll, with disadvantage if they are marked Guilty. Targets who fail take <strong>4d6+12</strong> magic damage. Targets who succeed take half damage.</p>",
           "actions": {
             "HwC75gazlN0k30AL": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Mark a Stress</strong> to reflect a sliver of divinity as a searing beam of light that hits up to twenty targets within Very Far range. Targets must make a Presence Reaction Roll, with disadvantage if they are marked Guilty. Targets who fail take <strong>4d6+12</strong> magic damage. Targets who succeed take half damage.</p>"
             }
           }
@@ -2628,7 +2629,7 @@
           },
           "actions": {
             "hQBYPagz5yuTcCQq": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": ""
             }
           }
@@ -2662,7 +2663,7 @@
           "description": "<p>The Hydra begins with three heads and can have up to five. When the Hydra takes Major or greater damage, they lose a head.</p>"
         },
         "nwIjDjpLGfuXNYvA": {
-          "name": "Relentless (X)",
+          "name": "Implacable (X)",
           "description": "<p>The Hydra can be spotlighted X times per GM turn, where X is the Hydra’s number of heads. Spend Fear as usual to spotlight them.</p>"
         },
         "b2KflqWoOxHMQf97": {
@@ -2718,7 +2719,7 @@
           "description": "<p>When the Bandit succeeds on a standard attack from above a target, they deal <strong>1d10+1</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "X7xdCLY7ySMpaTHe": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>When the Bandit succeeds on a standard attack from above a target, they deal <strong>1d10+1</strong> physical damage instead of their standard damage.</p>"
             }
           }
@@ -2758,7 +2759,7 @@
           "description": "<p>Make an attack against up to three targets within Very Close range. <strong>Mark a Stress</strong> to deal <strong>2d6+3</strong> magic damage to targets the Hexer succeeded against.</p>",
           "actions": {
             "HmvmqoMli6oC2y2a": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against up to three targets within Very Close range. <strong>Mark a Stress</strong> to deal <strong>2d6+3</strong> magic damage to targets the Hexer succeeded against.</p>"
             }
           }
@@ -2791,7 +2792,7 @@
           },
           "actions": {
             "uMNSQzNPVPhHT34T": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Melee range. On a success, the target takes no damage but is Restrained and <em>Vulnerable</em>. The target can break free, clearing both conditions, with a successful Strength Roll or is freed automatically if the Kneebreaker takes Major or greater damage.</p>"
             }
           }
@@ -2861,7 +2862,7 @@
           "description": "<p><strong>Spend a Fear</strong> to make an attack against a Vulnerable target within Close range. On a success, deal <strong>2d6+12</strong> physical damage and the target must mark a Stress.</p>",
           "actions": {
             "fzVyO0DUwIVEUCtg": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to make an attack against a Vulnerable target within Close range. On a success, deal <strong>2d6+12</strong> physical damage and the target must mark a Stress.</p>"
             }
           }
@@ -2888,7 +2889,7 @@
           "description": "<p>When the Shadow succeeds on a standard attack that has advantage, they deal 1d6+6 physical damage instead of their standard damage.</p>",
           "actions": {
             "6G5Dasl1pP8pfYkZ": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>When the Shadow succeeds on a standard attack that has advantage, they deal 1d6+6 physical damage instead of their standard damage.</p>"
             }
           }
@@ -2928,7 +2929,7 @@
           "description": "<p>If the Sniper is <em>Hidden</em> when they make a successful standard attack against a target, they deal <strong>1d10+4</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "2eX7P0wSfbKKu8dJ": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>If the Sniper is <em>Hidden</em> when they make a successful standard attack against a target, they deal <strong>1d10+4</strong> physical damage instead of their standard damage.</p>"
             }
           }
@@ -2947,7 +2948,7 @@
       "atkName": "Wing Slash",
       "items": {
         "6SnqNCeSEY7Q2tSI": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Flickerfly can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "PHHEvM6IDFFZ8LSl": {
@@ -2971,7 +2972,7 @@
           "description": "<p><strong>Mark a Stress</strong> to create a magically dazzling display that grapples the minds of nearby foes. All targets within Close range must make an Instinct Reaction Roll. For each target who failed, you gain a Fear and the Flickerfl y learns one of the target’s fears.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "0wL3ieMrXEb2gcxe": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Mark a Stress</strong> to create a magically dazzling display that grapples the minds of nearby foes. All targets within Close range must make an Instinct Reaction Roll. For each target who failed, you gain a Fear and the Flickerfl y learns one of the target’s fears.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -2981,7 +2982,7 @@
           "description": "<p>Countdown (Loop 1d6). When the Flickerfl y takes damage for the fi rst time, activate the countdown. When it triggers, the Flickerfly breathes hallucinatory gas on all targets in front of them up to Far range. Targets must succeed on an Instinct Reaction Roll or be tormented by fearful hallucinations. Targets whose fears are known to the Flickerfl y have disadvantage on this roll. Targets who fail must mark a Stress and lose a Hope.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "USEkCakSzYcZbBwY": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>Countdown (Loop 1d6). When the Flickerfl y takes damage for the fi rst time, activate the countdown. When it triggers, the Flickerfly breathes hallucinatory gas on all targets in front of them up to Far range. Targets must succeed on an Instinct Reaction Roll or be tormented by fearful hallucinations. Targets whose fears are known to the Flickerfl y have disadvantage on this roll. Targets who fail must mark a Stress and lose a Hope.</p><p>@Template[type:inFront|range:f]</p>"
             }
           }
@@ -3019,7 +3020,7 @@
           "description": "<p>If the Knight is mounted, move up to Far range and make a standard attack against a target. On a success, deal <strong>2d8+4</strong> physical damage and the target must mark a Stress.</p>",
           "actions": {
             "Mb079uPkaZgpo9y3": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>If the Knight is mounted, move up to Far range and make a standard attack against a target. On a success, deal <strong>2d8+4</strong> physical damage and the target must mark a Stress.</p>"
             }
           }
@@ -3057,7 +3058,7 @@
       "atkName": "Tentacles",
       "items": {
         "1YxbPc8C0X64w1JN": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Kraken can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "z01hq9CKFTupyRwT": {
@@ -3075,7 +3076,7 @@
           },
           "actions": {
             "SX2Y4OapGEawl17j": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": ""
             }
           }
@@ -3085,7 +3086,7 @@
           "description": "<p><strong>Spend a Fear</strong> to spew a line of boiling water at any number of targets in a line up to Far range. All targets must succeed on an Agility Reaction Roll or take <strong>4d6+9</strong> physical damage. If a target marks an Armor Slot to reduce the damage, they must also mark a Stress.</p><p>@Template[type:ray|range:f]</p>",
           "actions": {
             "pHZUiZRSj4FuG0uK": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to spew a line of boiling water at any number of targets in a line up to Far range. All targets must succeed on an Agility Reaction Roll or take <strong>4d6+9</strong> physical damage. If a target marks an Armor Slot to reduce the damage, they must also mark a Stress.</p><p>@Template[type:ray|range:f]</p>"
             }
           }
@@ -3113,7 +3114,7 @@
           "description": "<p>Make an attack against a target within Melee range. On a success, deal <strong>1d8+2</strong> physical damage and the Thief steals one item or consumable from the target’s inventory.</p>",
           "actions": {
             "33xlM2ph77SSUfBs": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Melee range. On a success, deal <strong>1d8+2</strong> physical damage and the Thief steals one item or consumable from the target’s inventory.</p>"
             }
           }
@@ -3129,7 +3130,7 @@
           },
           "actions": {
             "sq0q1l2Go4GduR3B": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Mark a Stress</strong> to reveal a snare trap set anywhere on the battlefi eld by the Thief. All targets within Very Close range of the trap must succeed on an Agility Reaction Roll (13) or be pulled off their feet and suspended upside down. A target is Restrained and Vulnerable until they break free, ending both conditions, with a successful Finesse or Strength Roll (13).</p><p>@Template[type:rect|range:c]</p>"
             }
           }
@@ -3227,7 +3228,7 @@
           "description": "<p><strong>Spend a Fear</strong> to offer a target a dangerous bargain for something they want or need. If used on a PC, they must make a Presence Reaction Roll (17). On a failure, they must mark 2 Stress or take the deal.</p>",
           "actions": {
             "T7N9rDCaB5VOm6AY": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to offer a target a dangerous bargain for something they want or need. If used on a PC, they must make a Presence Reaction Roll (17). On a failure, they must mark 2 Stress or take the deal.</p>"
             }
           }
@@ -3310,10 +3311,10 @@
       "name": "Minor Demon",
       "description": "<p>A crimson-hued creature from the Circles Below, consumed by rage against all mortals.</p>",
       "motivesAndTactics": "Act erratically, corral targets, relish pain, torment",
-      "atkName": "Claws",
+      "atkName": "Griffes",
       "items": {
         "4xoydX3YwsLujuaI": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Demon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "kD9kO92V7t3IqZu8": {
@@ -3359,7 +3360,7 @@
       "atkName": "Elemental Blast",
       "items": {
         "c1jcZZD616J5Y4Mb": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Elemental can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "7AXE86WNd68OySkD": {
@@ -3367,7 +3368,7 @@
           "description": "<p><strong>Mark a Stress</strong> to choose a point within Far range. The ground within Very Close range of that point immediately bursts into fl ames. All creatures within this area must make an Agility Reaction Roll. Targets who fail take <strong>2d8</strong> magic damage from the fl ames. Targets who succeed take half damage.</p><p>@Template[type:circle|range:vc]</p>",
           "actions": {
             "x1VCkfcSYiPyg8fk": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to choose a point within Far range. The ground within Very Close range of that point immediately bursts into fl ames. All creatures within this area must make an Agility Reaction Roll. Targets who fail take <strong>2d8</strong> magic damage from the fl ames. Targets who succeed take half damage.</p><p>@Template[type:circle|range:vc]</p>"
             }
           }
@@ -3377,7 +3378,7 @@
           "description": "<p><strong>Spend a Fear</strong> to erupt in a fi ery explosion. Make an attack against all targets within Close range. Targets the Elemental succeeds against take <strong>1d8</strong> magic damage and are knocked back to Far range.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "JQgqyW8H7fugR7F0": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to erupt in a fi ery explosion. Make an attack against all targets within Close range. Targets the Elemental succeeds against take <strong>1d8</strong> magic damage and are knocked back to Far range.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -3445,7 +3446,7 @@
           "description": "<p><strong>Mark a Stress</strong> to charge through a group within Close range and make an attack against all targets in the Minotaur’s path. Targets the Minotaur succeeds against take <strong>2d6+8</strong> physical damage and are knocked back to Very Far range. If a target is knocked into a solid object or another creature, they take an extra <strong>1d6</strong> damage (combine the damage).</p>",
           "actions": {
             "8fgkb7U2pxNyiHrB": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to charge through a group within Close range and make an attack against all targets in the Minotaur’s path. Targets the Minotaur succeeds against take <strong>2d6+8</strong> physical damage and are knocked back to Very Far range. If a target is knocked into a solid object or another creature, they take an extra <strong>1d6</strong> damage (combine the damage).</p>"
             },
             "fZ8jWUdMKBf5xSPO": {
@@ -3459,7 +3460,7 @@
           "description": "<p>Make an attack against a target within Very Close range, moving the Minotaur into Melee range of them. On a success, deal <strong>2d8</strong> direct physical damage.</p>",
           "actions": {
             "3yqz7Gj34KBWMjwt": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Very Close range, moving the Minotaur into Melee range of them. On a success, deal <strong>2d8</strong> direct physical damage.</p>"
             }
           }
@@ -3555,11 +3556,11 @@
           "description": "<p>Countdown (Loop 1d6). When the Hunter is in the spotlight for the fi rst time, activate the countdown. When it triggers, move the Hunter in a straight line to a point within Far range and make an attack against all targets in their path. Targets the Hunter succeeds against take <strong>2d8+2</strong> physical damage.</p><p>@Template[type:ray|range:f]</p>",
           "actions": {
             "JGGTfZWI65nywjSu": {
-              "name": "Countdown",
+              "name": "Compte à rebours",
               "description": "<p>Countdown (Loop 1d6). When the Hunter is in the spotlight for the first time, activate the countdown.</p>"
             },
             "VjiFxuzfAaq5N1jy": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>When the countdown triggers, move the Hunter in a straight line to a point within Far range and make an attack against all targets in their path. Targets the Hunter succeeds against take <strong>2d8+2</strong> physical damage.</p><p>@Template[type:ray|range:f]</p>"
             }
           }
@@ -3575,7 +3576,7 @@
     "Oak Treant": {
       "name": "Oak Treant",
       "description": "<p>A sturdy animate old-growth tree.</p>",
-      "atkName": "Attack"
+      "atkName": "Attaque"
     },
     "Oracle of Doom": {
       "name": "Oracle of Doom",
@@ -3608,7 +3609,7 @@
           "description": "<p><strong>Spend a Fear</strong> to present a target within Far range with a vision of their personal nightmare. The target must make a Knowledge Reaction Roll. On a failure, they lose all Hope and take <strong>2d20+4</strong> direct magic damage. On a success, they take half damage and lose a Hope.</p>",
           "actions": {
             "IiSgpy6Axfqo9f9V": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to present a target within Far range with a vision of their personal nightmare. The target must make a Knowledge Reaction Roll. On a failure, they lose all Hope and take <strong>2d20+4</strong> direct magic damage. On a success, they take half damage and lose a Hope.</p>"
             }
           }
@@ -3632,7 +3633,7 @@
           "description": "<p>When the Oracle marks HP from an attack within Very Close range, you can <strong>mark a Stress</strong> to knock the attacker back to Far range and deal <strong>2d10+4</strong> physical damage.</p>",
           "actions": {
             "vJ7kARKL5H87T1BY": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>When the Oracle marks HP from an attack within Very Close range, you can <strong>mark a Stress</strong> to knock the attacker back to Far range and deal <strong>2d10+4</strong> physical damage.</p>"
             }
           }
@@ -3666,7 +3667,7 @@
           },
           "actions": {
             "4diIu0AzPjitQ94k": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>When a target takes damage from the Abomination, they must make an Instinct Reaction Roll. On a failure, they gain disadvantage on their next action roll and you gain a Fear.</p>"
             }
           }
@@ -3682,7 +3683,7 @@
           },
           "actions": {
             "7apNSLz8m7sxyLhU": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to rattle the edges of reality within Far range of the Abomination. All targets within that area must succeed on a Knowledge Reaction Roll or become Unstuck from reality until the end of the scene. When an Unstuck target spends Hope or marks Armor Slots, HP, or Stress, they must double the amount spent or marked.</p><p>@Template[type:emanation|range:f]</p>"
             }
           }
@@ -3720,7 +3721,7 @@
           "description": "<p><strong>Mark a Stress</strong> to spew partially digested portions of consumed realities at all targets within Close range. Targets must succeed on a Knowledge Reaction Roll or mark 2 Stress.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "6vX6VHpXX7OiGSWH": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Mark a Stress</strong> to spew partially digested portions of consumed realities at all targets within Close range. Targets must succeed on a Knowledge Reaction Roll or mark 2 Stress.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -3824,7 +3825,7 @@
           },
           "actions": {
             "un9btM1mN53JHIgV": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress </strong>to make a standard attack against all targets within Very Close range. Targets the Zombie succeeds against are <em>Vulnerable</em> until their next rest.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -3986,7 +3987,7 @@
           "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>mark a Stress</strong> to move into Melee range of the target, dealing <strong>3d4</strong> physical damage and knocking the target back to Close range.</p>",
           "actions": {
             "uJl1NJQ55yd9oCwz": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>mark a Stress</strong> to move into Melee range of the target, dealing <strong>3d4</strong> physical damage and knocking the target back to Close range.</p>"
             }
           }
@@ -4020,7 +4021,7 @@
           },
           "actions": {
             "b4g8XUIKLhxDlUPy": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Very Close range. On a success, the target takes <strong>1d8</strong> magic damage and is Ignited until they’re extinguished with a successful Finesse Roll (14). While Ignited, the target takes <strong>1d4</strong> magic damage when they make an action roll.</p>"
             },
             "6xYE9Zi8ce6bYjV8": {
@@ -4148,7 +4149,7 @@
           "description": "<p>Countdown (6). When the Secret-Keeper is in the spotlight for the first time, activate the countdown. When they mark HP, tick down this countdown by the number of HP marked. When it triggers, summon a @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Minor Demon} who appears at Close range.</p>",
           "actions": {
             "PrShdg9N3MfeZaJc": {
-              "name": "Countdown",
+              "name": "Compte à rebours",
               "description": "<p>Countdown (6). When the Secret-Keeper is in the spotlight for the first time, activate the countdown. When they mark HP, tick down this countdown by the number of HP marked.</p>"
             },
             "0rixG6jLRynAYNqA": {
@@ -4244,7 +4245,7 @@
           "description": "<p>When the Shark makes a successful attack, the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>",
           "actions": {
             "a0gC7uWycUB2NgKS": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>When the Shark makes a successful attack, the target must mark an Armor Slot without receiving its benefits (they can still use armor to reduce the damage). If they can’t mark an Armor Slot, they must mark an additional HP.</p>"
             }
           }
@@ -4272,7 +4273,7 @@
           "description": "<p>If the Siren makes a standard attack against a target Entranced by their song, the attack deals <strong>2d10+1</strong> damage instead of their standard damage.</p>",
           "actions": {
             "FxWbdt0hRNv2k9Pm": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>If the Siren makes a standard attack against a target Entranced by their song, the attack deals <strong>2d10+1</strong> damage instead of their standard damage.</p>"
             }
           }
@@ -4288,7 +4289,7 @@
           },
           "actions": {
             "FY8K8Nsg0TKAWok8": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to sing a song that affects all targets within Close range. Targets must succeed on an Instinct Reaction Roll or become Entranced until they mark 2 Stress. Other Sirens within Close range of the target can <strong>mark a Stress</strong> to each add a +1 bonus to the Difficulty of the reaction roll. While Entranced, a target can’t act and is <em>Vulnerable</em>.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -4316,7 +4317,7 @@
           "description": "<p>Make an attack against a Vulnerable target within Far range. On a success, <strong>mark a Stress</strong> to deal <strong>3d4+8</strong> physical damage.</p>",
           "actions": {
             "nKmxl3D7g4p7Zcub": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a Vulnerable target within Far range. On a success, <strong>mark a Stress</strong> to deal <strong>3d4+8</strong> physical damage.</p>"
             }
           }
@@ -4366,7 +4367,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the Knight succeeds against take <strong>1d8+2</strong> physical damage and must mark a Stress.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "vMv4monku9LOSxUZ": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Very Close range. Targets the Knight succeeds against take <strong>1d8+2</strong> physical damage and must mark a Stress.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -4376,7 +4377,7 @@
           "description": "<p>When the Knight is defeated, they make an attack against a target within Very Close range (prioritizing the creature who killed them). On a success, the target takes <strong>1d4+8</strong> physical damage and loses <strong>1d4</strong> Hope.</p>",
           "actions": {
             "NtGhAVVOJF6ZGBRv": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>When the Knight is defeated, they make an attack against a target within Very Close range (prioritizing the creature who killed them). On a success, the target takes <strong>1d4+8</strong> physical damage and loses <strong>1d4</strong> Hope.</p>"
             }
           }
@@ -4438,7 +4439,7 @@
           "description": "<p><strong>Spend a Fear</strong> to make an attack within Far range against a PC who is within Very Close range of at least two other PCs. On a success, the target takes <strong>2d8+12</strong> physical damage.</p>",
           "actions": {
             "KahJnM94QQfy6oMK": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to make an attack within Far range against a PC who is within Very Close range of at least two other PCs. On a success, the target takes <strong>2d8+12</strong> physical damage.</p>"
             }
           }
@@ -4532,7 +4533,7 @@
           "description": "<p><strong>Spend a Fear</strong> to make an attack against a target within Very Close range. On a success, deal <strong>2d10+6</strong> physical damage and the target must mark a Stress.</p>",
           "actions": {
             "AdfULyYsj9YPcCj6": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to make an attack against a target within Very Close range. On a success, deal <strong>2d10+6</strong> physical damage and the target must mark a Stress.</p>"
             }
           }
@@ -4560,7 +4561,7 @@
           "description": "<p><strong>Mark a Stress</strong> and target a group within Far range. All targets must succeed on an Agility Reaction Roll or take <strong>1d8+2</strong> magic damage. You gain a Fear for each target who marked HP from this attack.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "K4VnxigKTiu7hhZx": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> and target a group within Far range. All targets must succeed on an Agility Reaction Roll or take <strong>1d8+2</strong> magic damage. You gain a Fear for each target who marked HP from this attack.</p><p>@Template[type:emanation|range:f]</p>"
             }
           }
@@ -4636,7 +4637,7 @@
           "description": "<p>When the Knight succeeds on a standard attack from above a target, they deal <strong>3d12+3</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "PZNJgyomR7MK2xUP": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>When the Knight succeeds on a standard attack from above a target, they deal <strong>3d12+3</strong> physical damage instead of their standard damage.</p>"
             }
           }
@@ -4646,7 +4647,7 @@
           "description": "<p><strong>Spend a Fear</strong> to make an attack against all targets within Very Close range. Targets the Knight succeeds against take physical damage equal to <strong>[[/r 3d4]]</strong> + the target’s Major threshold.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "xPSVwVVOC5gc2KTi": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to make an attack against all targets within Very Close range. Targets the Knight succeeds against take physical damage equal to <strong>[[/r 3d4]]</strong> + the target’s Major threshold.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -4656,7 +4657,7 @@
           "description": "<p>When the Knight takes damage from an attack within Melee range, you can <strong>mark a Stress</strong> to deal <strong>1d10+5</strong> physical damage to the attacker.</p>",
           "actions": {
             "b5KO7xpWspZS0swK": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>When the Knight takes damage from an attack within Melee range, you can <strong>mark a Stress</strong> to deal <strong>1d10+5</strong> physical damage to the attacker.</p>"
             }
           }
@@ -4690,7 +4691,7 @@
           },
           "actions": {
             "E8C2Nd4mwcGTXoXb": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>While <em>Hidden</em>, <strong>mark a Stress</strong> to leap into Melee range with a target within Very Close range. The target must succeed on an Agility or Instinct Reaction Roll (15) or take <strong>2d8</strong> physical damage and become temporarily Restrained.</p>"
             }
           }
@@ -4700,7 +4701,7 @@
           "description": "<p><strong>Spend a Fear</strong> to roar while within a cave and cause a cave-in. All targets within Close range must succeed on an Agility Reaction Roll (14) or take <strong>2d10</strong> physical damage. The rubble can be cleared with a Progress Countdown (8).</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "4UGEEuK9XY8leCBV": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to roar while within a cave and cause a cave-in. All targets within Close range must succeed on an Agility Reaction Roll (14) or take <strong>2d10</strong> physical damage. The rubble can be cleared with a Progress Countdown (8).</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -4721,7 +4722,7 @@
       "name": "Swarm of Rats",
       "description": "<p>A skittering mass of ordinary rodents moving as one like a ravenous wave.</p>",
       "motivesAndTactics": "Consume, obscure, swarm",
-      "atkName": "Claws",
+      "atkName": "Griffes",
       "effects": {
         "FOV6AzngiR0PZyuN": {
           "name": "Horde",
@@ -4750,7 +4751,7 @@
           "description": "<p>If the Soldier makes a standard attack and another Sylvan Soldier is within Melee range of the target, deal <strong>1d8+5</strong> physical damage instead of their standard damage.</p>",
           "actions": {
             "dmlz83o2JOAoGiuK": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>If the Soldier makes a standard attack and another Sylvan Soldier is within Melee range of the target, deal <strong>1d8+5</strong> physical damage instead of their standard damage.</p>"
             }
           }
@@ -4810,7 +4811,7 @@
           "description": "<p><strong>Mark a Stress</strong> to deal <strong>2d6+8</strong> direct physical damage to a target with 3 or more bramble tokens.</p>",
           "actions": {
             "CiA4K6py0eW6eihU": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p><strong>Mark a Stress</strong> to deal <strong>2d6+8</strong> direct physical damage to a target with 3 or more bramble tokens.</p>"
             }
           }
@@ -4893,7 +4894,7 @@
           "description": "<p>When a creature within Melee range deals damage to the Ooze, they take <strong>1d6</strong> direct magic damage.</p>",
           "actions": {
             "cHaEnBwinVKmoS9s": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>When a creature within Melee range deals damage to the Ooze, they take <strong>1d6</strong> direct magic damage.</p>"
             }
           }
@@ -4933,7 +4934,7 @@
           "description": "<p>Make an attack against a target within Melee range. On a success, deal <strong>5d4</strong> physical damage. A target who marks HP from this attack loses a Hope and must mark a Stress. The Vampire then clears a HP.</p>",
           "actions": {
             "GxJ7oxrrFp7VsybV": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make an attack against a target within Melee range. On a success, deal <strong>5d4</strong> physical damage. A target who marks HP from this attack loses a Hope and must mark a Stress. The Vampire then clears a HP.</p>"
             }
           }
@@ -4977,7 +4978,7 @@
           },
           "actions": {
             "NawX2Kuk4GXI5loW": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Very Close range. On a success, the target is <em>Restrained</em> within the Gaoler until freed with a successful Strength Roll (18). While <em>Restrained</em>, the target can only attack the Gaoler. </p>"
             }
           }
@@ -5015,7 +5016,7 @@
           "description": "<p><strong>Spend a Fear</strong> to lob explosive magic at a point within Far range. All targets within Very Close range of that point must make an Agility Reaction Roll. Targets who fail take <strong>2d8+20</strong> magic damage and are knocked back to Close range. Targets who succeed take half damage and aren’t knocked back.</p><p>@Template[type:circle|range:vc]</p>",
           "actions": {
             "mI9i9iwrM48NjzeE": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to lob explosive magic at a point within Far range. All targets within Very Close range of that point must make an Agility Reaction Roll. Targets who fail take <strong>2d8+20</strong> magic damage and are knocked back to Close range. Targets who succeed take half damage and aren’t knocked back.</p><p>@Template[type:circle|range:vc]</p>"
             }
           }
@@ -5067,7 +5068,7 @@
           "description": "<p>When the Turret is destroyed, they explode. All targets within Close range must make an Agility Reaction Roll. Targets who fail take <strong>3d20</strong> physical damage. Targets who succeed take half damage.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "i1PZ9ddYdOOs2xSb": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>When the Turret is destroyed, they explode. All targets within Close range must make an Agility Reaction Roll. Targets who fail take <strong>3d20</strong> physical damage. Targets who succeed take half damage.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -5081,7 +5082,7 @@
       "atkName": "Claws and Teeth",
       "items": {
         "saz3Vr0xgfAl10tU": {
-          "name": "Relentless (4)",
+          "name": "Implacable (4)",
           "description": "<p>The Ashen Tyrant can be spotlighted up to four times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "8d4bCyFvNq3NymUK": {
@@ -5119,7 +5120,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Close range. Targets the Ashen Tyrant succeeds against take <strong>2d20+2</strong> physical damage, are knocked back to Close range of where they were, and must mark a Stress.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "3glUQAcsLBcCumnS": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Close range. Targets the Ashen Tyrant succeeds against take <strong>2d20+2</strong> physical damage, are knocked back to Close range of where they were, and must mark a Stress.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -5145,11 +5146,11 @@
           },
           "actions": {
             "V6gTCvCcUXf3oKwF": {
-              "name": "Countdown",
+              "name": "Compte à rebours",
               "description": "<p>Countdown (1d12). <strong>Spend a Fear</strong> to activate. It ticks down when a PC rolls with Fear. </p>"
             },
             "OznXxmwiPwzuFPQZ": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>When the countdown triggers, the Ashen Tyrant thrashes about, causing environmental damage (such as an earthquake, avalanche, or collapsing walls). All targets within Far range must make a Strength Reaction Roll. Targets who fail take 2d10+10 physical damage and are Restrained by the rubble until they break free with a successful Strength Roll. Targets who succeed take half damage. If the Ashen Tyrant is defeated while this countdown is active, trigger the countdown immediately as the destruction caused by their death throes.</p><p>@Template[type:emanation|range:f]</p>"
             }
           }
@@ -5169,7 +5170,7 @@
       "atkName": "Lava-Coated Claws",
       "items": {
         "DVtxHnbvNDz2POSD": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Molten Scourge can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "Tw3PBsg0Vo74N3pm": {
@@ -5181,7 +5182,7 @@
           "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Very Close range. On a success, the target takes <strong>4d8+1</strong> physical damage, loses a Hope, and is knocked back to Close range. The Molten Scourge clears a Stress.</p>",
           "actions": {
             "YNw3E6309te5JPoM": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against a target within Very Close range. On a success, the target takes <strong>4d8+1</strong> physical damage, loses a Hope, and is knocked back to Close range. The Molten Scourge clears a Stress.</p>"
             }
           }
@@ -5191,7 +5192,7 @@
           "description": "<p><strong>Spend a Fear</strong> to erupt lava from beneath the Molten Scourge’s scales, filling the area within Very Close range with molten lava. All targets in that area must succeed on an Agility Reaction Roll or take <strong>4d6+6</strong> physical damage and be knocked back to Close range. This area remains lava. When a creature other than the Molten Scourge enters that area or acts while inside of it, they must mark 6 HP.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "OpwKa8tQQoaEIZiS": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to erupt lava from beneath the Molten Scourge’s scales, filling the area within Very Close range with molten lava. All targets in that area must succeed on an Agility Reaction Roll or take <strong>4d6+6</strong> physical damage and be knocked back to Close range. This area remains lava. When a creature other than the Molten Scourge enters that area or acts while inside of it, they must mark 6 HP.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -5211,7 +5212,7 @@
               "description": "<p>When the Molten Scourge takes Major damage, roll a <strong>d10</strong>. On a result of 8 or higher, the Molten Scourge breathes a flow of lava in front of them within Far range.</p>"
             },
             "LBNvfABGWcrygpQM": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p>The Molten Scourge breathes a flow of lava in front of them within Far range. All targets in that area must make an Agility Reaction Roll. Targets who fail take <strong>2d10+4</strong> physical damage, mark <strong>1d4</strong> Stress, and are Vulnerable until they clear a Stress. Targets who succeed take half damage and must mark a Stress.</p><p>@Template[type:inFront|range:f]</p>"
             }
           }
@@ -5221,7 +5222,7 @@
           "description": "<p>When the Molten Scourge takes Severe damage from an attack within Very Close range, molten blood gushes from the wound and deals <strong>2d10+4</strong> direct physical damage to the attacker.</p>",
           "actions": {
             "WtrAv8peQ71OBoO1": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>When the Molten Scourge takes Severe damage from an attack within Very Close range, molten blood gushes from the wound and deals <strong>2d10+4</strong> direct physical damage to the attacker.</p>"
             }
           }
@@ -5245,7 +5246,7 @@
       "atkName": "Obsidian Claws",
       "items": {
         "hnr2drwGFJAXRJLo": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>When the Molten Scourge marks their last HP, replace them with the Ashen Tyrant and immediately spotlight them.</p>"
         },
         "oN5za5NKi2qAXJ0e": {
@@ -5279,7 +5280,7 @@
           },
           "actions": {
             "23y0BoufIgNq62j9": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets within Close range. Targets the Obsidian Predator succeeds against take <strong>4d6+4</strong> physical damage and are knocked.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
@@ -5289,7 +5290,7 @@
           "description": "<p>If the Obsidian Predator is flying, mark a <strong>Stress</strong> to choose a point within Far range. Move to that point and make an attack against all targets within Very Close range. Targets the Obsidian Predator succeeds against take <strong>2d10+6</strong> physical damage and must mark a Stress and lose a Hope.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "OpAT9nxlbgvnhdBg": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>If the Obsidian Predator is flying, mark a <strong>Stress</strong> to choose a point within Far range. Move to that point and make an attack against all targets within Very Close range. Targets the Obsidian Predator succeeds against take <strong>2d10+6</strong> physical damage and must mark a Stress and lose a Hope.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
@@ -5337,7 +5338,7 @@
           "description": "<p><strong>Spend a Fear</strong> and choose a point within Far range. A Very Close area around that point erupts into impassable terrain. All targets within that area must make an Agility Reaction Roll (14). Targets who fail take <strong>2d10</strong> physical damage and are thrown out of the area. Targets who succeed take half damage and aren’t moved.</p><p>@Template[type:circle|range:vc]</p>",
           "actions": {
             "vnMq4NuQO6GYxWhM": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> and choose a point within Far range. A Very Close area around that point erupts into impassable terrain. All targets within that area must make an Agility Reaction Roll (14). Targets who fail take <strong>2d10</strong> physical damage and are thrown out of the area. Targets who succeed take half damage and aren’t moved.</p><p>@Template[type:circle|range:vc]</p>"
             }
           }
@@ -5347,7 +5348,7 @@
           "description": "<p><strong>Spend a Fear</strong> to unleash a precise hail of magical blasts. All targets in the scene must make an Agility Reaction Roll. Targets who fail take <strong>2d12</strong> magic damage. Targets who succeed take half damage.</p>",
           "actions": {
             "DFHR8LtvjZjHP6BL": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend a Fear</strong> to unleash a precise hail of magical blasts. All targets in the scene must make an Agility Reaction Roll. Targets who fail take <strong>2d12</strong> magic damage. Targets who succeed take half damage.</p>"
             }
           }
@@ -5357,7 +5358,7 @@
           "description": "<p>When the Wizard takes damage from an attack within Close range, deal <strong>2d6</strong> magic damage to the attacker. This reaction can’t be used again until the Wizard refreshes it with their “Refresh Warding Sphere” action.</p>",
           "actions": {
             "2fHrpaZW9toi6nin": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": "<p>When the Wizard takes damage from an attack within Close range, deal <strong>2d6</strong> magic damage to the attacker. This reaction can’t be used again until the Wizard refreshes it with their “Refresh Warding Sphere” action.</p>"
             }
           }
@@ -5391,7 +5392,7 @@
           },
           "actions": {
             "mlPgZJNL2TjykjUb": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p>Make a standard attack against a target. On a success, <strong>mark a Stress</strong> to Taunt the target until their next successful attack. The next time the Taunted target attacks, they have disadvantage against targets other than the Weaponmaster.</p>"
             }
           }
@@ -5463,7 +5464,7 @@
       "atkName": "Bite and Claws",
       "items": {
         "lsHoXHZ452axhyEr": {
-          "name": "Relentless (3)",
+          "name": "Implacable (3)",
           "description": "<p>The Dragon can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "UHptE40G4tLBvKTN": {
@@ -5491,7 +5492,7 @@
           },
           "actions": {
             "CBecTlgyUBFxgoi5": {
-              "name": "Roll Save",
+              "name": "Jet de Réaction",
               "description": "<p><strong>Spend 2 Fear</strong> to release an icy whorl in front of the Dragon within Close range. All targets in this area must make an Agility Reaction Roll. Targets who fail take <strong>4d6+5</strong> magic damage and are Restrained by ice until they break free with a successful Strength Roll. Targets who succeed must mark 2 Stress or take half damage.</p><p>@Template[type:inFront|range:c]</p>"
             }
           }
@@ -5507,7 +5508,7 @@
           },
           "actions": {
             "G9LjoXShkCcgx8EC": {
-              "name": "Attack",
+              "name": "Attaque",
               "description": "<p><strong>Spend a Fear</strong> to have the Dragon unleash a huge downfall of snow and ice, covering all other creatures within Far range. All targets within this area must succeed on an Instinct Reaction Roll or be buried in snow and rocks, becoming <em>Vulnerable</em> until they dig themselves out from the debris. For each PC that fails the reaction roll, you gain a Fear.</p><p>@Template[type:emanation|range:f]</p>"
             }
           }
@@ -5523,7 +5524,7 @@
           },
           "actions": {
             "QZMpj1qEWI6Er7q2": {
-              "name": "Damage",
+              "name": "Dégâts",
               "description": ""
             }
           }
@@ -5567,7 +5568,7 @@
           }
         },
         "fCYLZKeTn0YSpVDI": {
-          "name": "Relentless (2)",
+          "name": "Implacable (2)",
           "description": "<p>The Legion can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>"
         },
         "d5Vilu9cUub1O6TD": {
