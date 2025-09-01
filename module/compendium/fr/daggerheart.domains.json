@@ -1746,6 +1746,16 @@
         }
       }
     },
+    "On the Brink": {
+      "name": "Au bord du gouffre",
+      "description": "<p class=\"Body\">Lorsque vous avez 2 Points de Vie non cochés ou moins, vous ne subissez pas de dégâts Mineurs.</p>",
+      "effects": {
+        "UJTsJlnhi5Zi0XQ2": {
+          "name": "Au bord du gouffre",
+          "description": "<p class=\"Body\">Lorsque vous avez 2 Points de Vie non cochés ou moins, vous ne subissez pas de dégâts Mineurs.</p>"
+        }
+      }
+    },
     "Onslaught": {
       "name": "Assaut",
       "description": "<p class=\"Body-Foundation\">Lorsque vous réussissez une attaque avec votre arme, vous infligez toujours au moins des dégâts égaux au seuil de dégâts majeurs de la cible (celle-ci marque toujours un minimum de 2 Points de Vie).</p><p class=\"Body-Foundation\">De plus, lorsqu’une créature à portée de votre arme inflige des dégâts à un allié sans vous inclure dans son attaque, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à effectuer un <strong>Jet de Réaction (15)</strong>. En cas d’échec, la cible doit marquer un Point de Vie.</p>",
