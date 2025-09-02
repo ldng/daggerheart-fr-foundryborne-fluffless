@@ -867,7 +867,7 @@
         }
       }
     },
-    "Cultist": {
+    "Cult Adept": {
       "name": "Cultiste",
       "description": "<p>Un mage expérimenté maniant les ombres et la Peur.</p>",
       "motivesAndTactics": "Se concilier des faveurs, entraver les ennemis, découvrir des connaissances",
@@ -4866,7 +4866,7 @@
     },
     "Tiny Green Ooze": {
       "name": "Minuscule gelée verte",
-      "description": "<p>Un petit amas de vase translucide et verdâtre.</p>",
+      "description": "<p>Un petit amas de gelée translucide et verdâtre.</p>",
       "motivesAndTactics": "Se camoufler, se faufiler",
       "atkName": "Appendice visqueux",
       "items": {
@@ -4883,18 +4883,18 @@
       }
     },
     "Tiny Red Ooze": {
-      "name": "Tiny Red Ooze",
-      "description": "<p>A small moving mound of translucent flaming red slime</p>",
-      "motivesAndTactics": "Blaze, camouflage",
-      "atkName": "Ooze Appendage",
+      "name": "Minuscule gelée rouge",
+      "description": "<p>Un petit amas de gelée rouge translucide enflammée.</p>",
+      "motivesAndTactics": "Flamboyer, se camoufler",
+      "atkName": "Appendice de gelée",
       "items": {
         "zsUMP2qNmNpVHwk0": {
-          "name": "Burning",
-          "description": "<p>When a creature within Melee range deals damage to the Ooze, they take <strong>1d6</strong> direct magic damage.</p>",
+          "name": "Enflammée",
+          "description": "<p>Lorsqu’une créature à portée de Mêlée inflige des dégâts à la gelée, elle subit <strong>1d6</strong> dégâts magiques directs.</p>",
           "actions": {
             "cHaEnBwinVKmoS9s": {
               "name": "Dégâts",
-              "description": "<p>When a creature within Melee range deals damage to the Ooze, they take <strong>1d6</strong> direct magic damage.</p>"
+              "description": "<p>Lorsqu’une créature à portée de Mêlée inflige des dégâts à la gelée, elle subit <strong>1d6</strong> dégâts magiques directs.</p>"
             }
           }
         }
