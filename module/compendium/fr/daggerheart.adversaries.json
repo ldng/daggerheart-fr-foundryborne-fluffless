@@ -211,11 +211,11 @@
         },
         "XxXOrFovbCz9zFxR": {
           "name": "Ouvrir les portes de la Mort",
-          "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{Légion de zombies}, qui apparaît à portée Courte et est immédiatement mise en avant.</p>",
+          "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp], qui apparaît à portée Courte et est immédiatement mise en avant.</p>",
           "actions": {
             "gZg3AkzCYUTExjE6": {
               "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{Légion de zombies}, qui apparaît à portée Courte et est immédiatement mise en avant.</p>"
+              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp], qui apparaît à portée Courte et est immédiatement mise en avant.</p>"
             }
           }
         },
@@ -255,7 +255,6 @@
         }
       }
     },
-
     "Archer Guard": {
       "name": "Garde archer",
       "description": "<p>Un grand garde portant un arc long et un carquois de flèches empennées aux couleurs de la communauté.</p>",
@@ -801,6 +800,7 @@
       "atkName": "Dague",
       "items": {
         "rSMUPC5GhR982ifg": {
+          "name": "Regard torride",
           "description": "<p>Lorsqu’un PJ à portée Courte effectue un Jet de Présence, vous pouvez <strong>cocher 1 Stress</strong> pour lancer un regard vers les conséquences. En cas d’échec de la cible, elle doit cocher 2 Stress et devient <em>Vulnérable</em> jusqu’à la fin de la scène ou jusqu’à ce qu’elle réussisse une action sociale contre la Courtisane. En cas de réussite, la cible doit cocher 1 Stress.</p>",
           "effects": {
             "blcRqns0PHqiuPac": {
@@ -1250,7 +1250,7 @@
         },
         "2F75BO0xEU8Zlj7T": {
           "name": "Sang et âmes",
-          "description": "<p>Compte à rebours (Boucle 6). S’active la première fois qu’une attaque est effectuée dans la ligne de vue du Démon. Il progresse lorsqu’un PJ accomplit une action violente. Lorsqu’il se déclenche, invoquez [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Démons mineurs}, qui apparaissent à portée Courte.</p>"
+          "description": "<p>Compte à rebours (Boucle 6). S’active la première fois qu’une attaque est effectuée dans la ligne de vue du Démon. Il progresse lorsqu’un PJ accomplit une action violente. Lorsqu’il se déclenche, invoquez [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb], qui apparaissent à portée Courte.</p>"
         }
       },
       "experiences": {
@@ -1404,11 +1404,11 @@
         },
         "yKWQLL3qsEZlQjyb": {
           "name": "Éveiller les jeunes pousses",
-          "description": "<p><strong>Dépenser 1 Peur</strong> pour éveiller trois @UUID[Compendium.daggerheart.adversaries.Actor.o63nS0k3wHu6EgKP]{Jeunes tréants (Sbires)}, qui apparaissent à portée Courte et prennent immédiatement la mise en avant.</p>",
+          "description": "<p><strong>Dépenser 1 Peur</strong> pour éveiller trois @UUID[Compendium.daggerheart.adversaries.Actor.o63nS0k3wHu6EgKP], qui apparaissent à portée Courte et prennent immédiatement la mise en avant.</p>",
           "actions": {
             "84Q2b0zIY9c7Yhho": {
               "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser une Peur</strong> pour éveiller trois @UUID[Compendium.daggerheart.adversaries.Actor.o63nS0k3wHu6EgKP]{Jeunes tréants (Sbires)}, qui apparaissent à portée Courte et prennent immédiatement la mise en avant.</p>"
+              "description": "<p><strong>Dépenser une Peur</strong> pour éveiller trois @UUID[Compendium.daggerheart.adversaries.Actor.o63nS0k3wHu6EgKP], qui apparaissent à portée Courte et prennent immédiatement la mise en avant.</p>"
             }
           }
         },
@@ -1674,7 +1674,7 @@
         },
         "48tIwFQr64IQ5LaY": {
           "name": "Rage dévorante",
-          "description": "<p>Compte à rebours (décroissant 8). Lorsque le Briseur de royaume est mis en avant pour la première fois, activez le compte à rebours.</p><p>Lorsqu’il se déclenche, une vague de rage incarnée déchire chairs et os. Toutes les cibles à portée Longue doivent réussir un Jet de Réaction de Présence. En cas d’échec, elles subissent <strong>2d6+10</strong> dégâts magiques directs. En cas de réussite, elles subissent la moitié des dégâts. Pour chaque Point de Vie coché à cause de ces dégâts, invoquez une @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Troupe de choc Déchue} à portée Très courte de la cible ayant coché ce Point de Vie. Si le compte à rebours réduit un jour sa valeur maximale à zéro, le Briseur de royaume coche ses Points de Vie restants et toutes les cibles à portée Longue doivent cocher tous leurs Points de Vie restants et effectuer un Acte de Mort.</p><p>@Template[type:emanation|range:f]</p>",
+          "description": "<p>Compte à rebours (décroissant 8). Lorsque le Briseur de royaume est mis en avant pour la première fois, activez le compte à rebours.</p><p>Lorsqu’il se déclenche, une vague de rage incarnée déchire chairs et os. Toutes les cibles à portée Longue doivent réussir un Jet de Réaction de Présence. En cas d’échec, elles subissent <strong>2d6+10</strong> dégâts magiques directs. En cas de réussite, elles subissent la moitié des dégâts. Pour chaque Point de Vie coché à cause de ces dégâts, invoquez une @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] à portée Très courte de la cible ayant coché ce Point de Vie. Si le compte à rebours réduit un jour sa valeur maximale à zéro, le Briseur de royaume coche ses Points de Vie restants et toutes les cibles à portée Longue doivent cocher tous leurs Points de Vie restants et effectuer un Acte de Mort.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "58JxEuvnjaAlgs3E": {
               "name": "Compte à rebours",
@@ -1682,7 +1682,7 @@
             },
             "rgy5wXyXJWh6uWxC": {
               "name": "Jet de Réaction",
-              "description": "<p>Lorsqu’il se déclenche, une vague de rage incarnée déchire chairs et os. Toutes les cibles à portée Longue doivent réussir un Jet de Réaction de Présence. En cas d’échec, elles subissent <strong>2d6+10</strong> dégâts magiques directs. En cas de réussite, elles subissent la moitié des dégâts. Pour chaque Point de Vie coché à cause de ces dégâts, invoquez une @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Troupe de choc Déchue} à portée Très courte de la cible ayant coché ce Point de Vie. Si le compte à rebours réduit un jour sa valeur maximale à zéro, le Briseur de royaume coche ses Points de Vie restants et toutes les cibles à portée Longue doivent cocher tous leurs Points de Vie restants et effectuer un Acte de Mort.</p><p>@Template[type:emanation|range:f]</p>"
+              "description": "<p>Lorsqu’il se déclenche, une vague de rage incarnée déchire chairs et os. Toutes les cibles à portée Longue doivent réussir un Jet de Réaction de Présence. En cas d’échec, elles subissent <strong>2d6+10</strong> dégâts magiques directs. En cas de réussite, elles subissent la moitié des dégâts. Pour chaque Point de Vie coché à cause de ces dégâts, invoquez une @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] à portée Très courte de la cible ayant coché ce Point de Vie. Si le compte à rebours réduit un jour sa valeur maximale à zéro, le Briseur de royaume coche ses Points de Vie restants et toutes les cibles à portée Longue doivent cocher tous leurs Points de Vie restants et effectuer un Acte de Mort.</p><p>@Template[type:emanation|range:f]</p>"
             }
           }
         },
@@ -1698,7 +1698,7 @@
         },
         "RscRTl8U8u6WcwAB": {
           "name": "Je n’ai jamais connu la défaite",
-          "description": "<p>Lorsque le Briseur de royaume coche son dernier Point de Vie, remplacez-le par le @UUID[Compendium.daggerheart.adversaries.Actor.RXkZTwBRi4dJ3JE5]{Seigneur de guerre Déchu : Champion invaincu} et mettez-le immédiatement en avant.</p>"
+          "description": "<p>Lorsque le Briseur de royaume coche son dernier Point de Vie, remplacez-le par le @UUID[Compendium.daggerheart.adversaries.Actor.RXkZTwBRi4dJ3JE5] et mettez-le immédiatement en avant.</p>"
         }
       },
       "experiences": {
@@ -1748,11 +1748,11 @@
         },
         "AP7W9ruUCdTHO69S": {
           "name": "Légions infinies",
-          "description": "<p><strong>Dépenser une Peur</strong> pour invoquer un nombre de @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Troupes de choc Déchues} égal au double du nombre de PJ. Les Troupes apparaissent à portée Longue.</p>",
+          "description": "<p><strong>Dépenser une Peur</strong> pour invoquer un nombre de @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] égal au double du nombre de PJ. Les Troupes apparaissent à portée Longue.</p>",
           "actions": {
             "hGMzqw00JTlYfHYy": {
               "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser une Peur</strong> pour invoquer un nombre de @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Troupes de choc Déchues} égal au double du nombre de PJ. Les Troupes apparaissent à portée Longue.</p>"
+              "description": "<p><strong>Dépenser une Peur</strong> pour invoquer un nombre de @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] égal au double du nombre de PJ. Les Troupes apparaissent à portée Longue.</p>"
             }
           }
         },
@@ -2635,11 +2635,11 @@
         },
         "Mq90kFBM5ix2pzzh": {
           "name": "Scission",
-          "description": "<p>Lorsque la Gelée a 4 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la scinder en deux @UUID[Compendium.daggerheart.adversaries.Actor.SHXedd9zZPVfUgUa]{Gelées vertes} (sans PV ni Stress cochés). Mettez-les immédiatement toutes deux en avant.</p>",
+          "description": "<p>Lorsque la Gelée a 4 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la scinder en deux @UUID[Compendium.daggerheart.adversaries.Actor.SHXedd9zZPVfUgUa] (sans PV ni Stress cochés). Mettez-les immédiatement toutes deux en avant.</p>",
           "actions": {
             "iQsYAqpUFvJslRDr": {
               "name": "Dépenser une Peur",
-              "description": "<p>Lorsque la Gelée a 4 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la scinder en deux @UUID[Compendium.daggerheart.adversaries.Actor.SHXedd9zZPVfUgUa]{Gelées vertes} (sans PV ni Stress cochés). Mettez-les immédiatement toutes deux en avant.</p>"
+              "description": "<p>Lorsque la Gelée a 4 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la scinder en deux @UUID[Compendium.daggerheart.adversaries.Actor.SHXedd9zZPVfUgUa] (sans PV ni Stress cochés). Mettez-les immédiatement toutes deux en avant.</p>"
             }
           }
         }
@@ -3853,11 +3853,11 @@
         },
         "ebdAPBso5ROmdFNO": {
           "name": "Gardes, saisissez-les !",
-          "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy]{Gardes armés}, qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>",
+          "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy], qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>",
           "actions": {
             "cUKwhq1imsTVru8D": {
               "name": "Invoquer des gardes",
-              "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy]{Gardes armés}, qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>"
+              "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy], qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>"
             }
           }
         },
@@ -4031,11 +4031,11 @@
         },
         "M9gAcPrgKfSg9Tjb": {
           "name": "Scission",
-          "description": "<p>Lorsque la Gelée a 3 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la diviser en deux @UUID[Compendium.daggerheart.adversaries.Actor.1fkLQXVtmILqfJ44]{Petites gelées rouges} (sans PV ni Stress cochés). Mettez-les immédiatement en avant toutes les deux.</p>",
+          "description": "<p>Lorsque la Gelée a 3 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la diviser en deux @UUID[Compendium.daggerheart.adversaries.Actor.1fkLQXVtmILqfJ44] (sans PV ni Stress cochés). Mettez-les immédiatement en avant toutes les deux.</p>",
           "actions": {
             "dw6Juw8mriH7sg0e": {
               "name": "Dépenser 1 Peur",
-              "description": "<p>Lorsque la Gelée a 3 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la diviser en deux @UUID[Compendium.daggerheart.adversaries.Actor.1fkLQXVtmILqfJ44]{Petites gelées rouges} (sans PV ni Stress cochés). Mettez-les immédiatement en avant toutes les deux.</p>"
+              "description": "<p>Lorsque la Gelée a 3 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la diviser en deux @UUID[Compendium.daggerheart.adversaries.Actor.1fkLQXVtmILqfJ44] (sans PV ni Stress cochés). Mettez-les immédiatement en avant toutes les deux.</p>"
             }
           }
         }
@@ -4145,7 +4145,7 @@
         },
         "4L7aM9NDLbjvuwI3": {
           "name": "Rituel d’invocation",
-          "description": "<p>Compte à rebours (6). Lorsque le Gardien des secrets est mis en avant pour la première fois, activez le compte à rebours. Lorsqu’il coche des PV, réduisez ce compte à rebours du nombre de PV cochés. Lorsqu’il se déclenche, invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Démon mineur} qui apparaît à portée Courte.</p>",
+          "description": "<p>Compte à rebours (6). Lorsque le Gardien des secrets est mis en avant pour la première fois, activez le compte à rebours. Lorsqu’il coche des PV, réduisez ce compte à rebours du nombre de PV cochés. Lorsqu’il se déclenche, invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb] qui apparaît à portée Courte.</p>",
           "actions": {
             "PrShdg9N3MfeZaJc": {
               "name": "Compte à rebours",
@@ -4153,17 +4153,17 @@
             },
             "0rixG6jLRynAYNqA": {
               "name": "Invoquer",
-              "description": "<p>Lorsque le compte à rebours se déclenche, invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Démon mineur} qui apparaît à portée Courte.</p>"
+              "description": "<p>Lorsque le compte à rebours se déclenche, invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb] qui apparaît à portée Courte.</p>"
             }
           }
         },
         "Q28NPuSMccjzykib": {
           "name": "Chiens déchus",
-          "description": "<p>Une fois par scène, lorsque le Gardien des secrets coche 2 PV ou plus, vous pouvez <strong>cocher un Stress</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.NoRZ1PqB8N5wcIw0]{Meute de chiens démoniaques}, qui apparaît à portée Courte et est immédiatement mise en avant.</p>",
+          "description": "<p>Une fois par scène, lorsque le Gardien des secrets coche 2 PV ou plus, vous pouvez <strong>cocher un Stress</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.NoRZ1PqB8N5wcIw0], qui apparaît à portée Courte et est immédiatement mise en avant.</p>",
           "actions": {
             "JBuQUJhif2A7IlJd": {
               "name": "Cocher 1 Stress",
-              "description": "<p>Une fois par scène, lorsque le Gardien des secrets coche 2 PV ou plus, vous pouvez <strong>cocher un Stress</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.NoRZ1PqB8N5wcIw0]{Meute de chiens démoniaques}, qui apparaît à portée Courte et est immédiatement mise en avant.</p>"
+              "description": "<p>Une fois par scène, lorsque le Gardien des secrets coche 2 PV ou plus, vous pouvez <strong>cocher un Stress</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.NoRZ1PqB8N5wcIw0], qui apparaît à portée Courte et est immédiatement mise en avant.</p>"
             }
           }
         }
@@ -4860,7 +4860,7 @@
         },
         "KBMf7oBfFSHoafKN": {
           "name": "Drainer et se multiplier",
-          "description": "<p>Lorsqu’une attaque de la Ronce inflige des PV cochés à une cible et qu’il y a trois Ronces enchevêtrées ou plus à portée Courte, vous pouvez fusionner ces Sbires en une @UUID[Compendium.daggerheart.adversaries.Actor.PKSXFuaIHUCoH63A]{Nuée de ronces enchevêtrées}. Les PV de la Nuée sont égaux au nombre de Sbires fusionnés.</p>"
+          "description": "<p>Lorsqu’une attaque de la Ronce inflige des PV cochés à une cible et qu’il y a trois Ronces enchevêtrées ou plus à portée Courte, vous pouvez fusionner ces Sbires en une @UUID[Compendium.daggerheart.adversaries.Actor.PKSXFuaIHUCoH63A]. Les PV de la Nuée sont égaux au nombre de Sbires fusionnés.</p>"
         }
       }
     },
@@ -5228,7 +5228,7 @@
         },
         "qYFoyDSdZ5X2h245": {
           "name": "Vengeance cendrée",
-          "description": "<p>Lorsque le Fléau de lave coche son dernier PV, remplacez-le par le @UUID[Compendium.daggerheart.adversaries.Actor.pMuXGCSOQaxpi5tb]{Tyran cendré} et mettez-le immédiatement en avant.</p>"
+          "description": "<p>Lorsque le Fléau de lave coche son dernier PV, remplacez-le par le @UUID[Compendium.daggerheart.adversaries.Actor.pMuXGCSOQaxpi5tb] et mettez-le immédiatement en avant.</p>"
         }
       },
       "experiences": {
@@ -5296,7 +5296,7 @@
         },
         "5llfnRwO7mfzDFgT": {
           "name": "Rage éclatante",
-          "description": "<p>Lorsque le Prédateur d’obsidienne coche son dernier PV, remplacez-le par le @UUID[Compendium.daggerheart.adversaries.Actor.eArAPuB38CNR0ZIM]{Fléau de lave} et mettez-le immédiatement en avant.</p>"
+          "description": "<p>Lorsque le Prédateur d’obsidienne coche son dernier PV, remplacez-le par le @UUID[Compendium.daggerheart.adversaries.Actor.eArAPuB38CNR0ZIM] et mettez-le immédiatement en avant.</p>"
         }
       },
       "experiences": {

@@ -46,15 +46,15 @@
         },
         "uG5A2XQuUcPsXzgP": {
           "name": "Vous n’êtes pas les bienvenus ici",
-          "description": "<p>Une @UUID[Compendium.daggerheart.adversaries.Actor.8yUj2Mzvnifhxegm]{Jeune dryade}, deux @UUID[Compendium.daggerheart.adversaries.Actor.VtFBt9XBE0WrGGxP]{Soldats sylvestres}, et un nombre de @UUID[Compendium.daggerheart.adversaries.Actor.G62k4oSkhkoXEs2D]{Tréants mineurs} égal au nombre de PJ apparaissent pour confronter le groupe à cause de leur intrusion.</p><section id=\"secret-01hkXuVJc5Kei4QW\" class=\"secret\"><p><em>Que dissimulent les gardiens du bosquet ? Quelle menace pour la forêt les PJ pourraient-ils affronter pour apaiser la dryade ?</em></p></section>"
+          "description": "<p>Une @UUID[Compendium.daggerheart.adversaries.Actor.8yUj2Mzvnifhxegm], deux @UUID[Compendium.daggerheart.adversaries.Actor.VtFBt9XBE0WrGGxP], et un nombre de @UUID[Compendium.daggerheart.adversaries.Actor.G62k4oSkhkoXEs2D] égal au nombre de PJ apparaissent pour confronter le groupe à cause de leur intrusion.</p><section id=\"secret-01hkXuVJc5Kei4QW\" class=\"secret\"><p><em>Que dissimulent les gardiens du bosquet ? Quelle menace pour la forêt les PJ pourraient-ils affronter pour apaiser la dryade ?</em></p></section>"
         },
         "3kkkbnWEvXk5TPK8": {
           "name": "Profanateur",
-          "description": "<p><strong>Dépensez 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{Élémentaire du Chaos mineur} attiré par les échos de la violence et de la discorde. Il apparaît à portée Longue d’un PJ choisi et prend immédiatement la main.</p><section id=\"secret-ChOafrgiTeYqsqoe\" class=\"secret\"><p><em>De quelle couleur l’herbe devient-elle à l’apparition de l’élémentaire ? Comment le chaos altère-t-il les insectes et la petite faune du bosquet ?</em></p></section>",
+          "description": "<p><strong>Dépensez 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV] attiré par les échos de la violence et de la discorde. Il apparaît à portée Longue d’un PJ choisi et prend immédiatement la main.</p><section id=\"secret-ChOafrgiTeYqsqoe\" class=\"secret\"><p><em>De quelle couleur l’herbe devient-elle à l’apparition de l’élémentaire ? Comment le chaos altère-t-il les insectes et la petite faune du bosquet ?</em></p></section>",
           "actions": {
             "p6V4k4yMwJ1UPZMz": {
               "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépensez 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV]{Élémentaire du Chaos mineur} attiré par les échos de la violence et de la discorde. Il apparaît à portée Longue d’un PJ choisi et prend immédiatement la main.</p><section id=\"secret-iCbXJnMeqDXXOc8n\" class=\"secret\"><p><em>De quelle couleur l’herbe devient-elle à l’apparition de l’élémentaire ? Comment le chaos altère-t-il les insectes et la petite faune du bosquet ?</em></p></section>"
+              "description": "<p><strong>Dépensez 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.sRn4bqerfARvhgSV] attiré par les échos de la violence et de la discorde. Il apparaît à portée Longue d’un PJ choisi et prend immédiatement la main.</p><section id=\"secret-iCbXJnMeqDXXOc8n\" class=\"secret\"><p><em>De quelle couleur l’herbe devient-elle à l’apparition de l’élémentaire ? Comment le chaos altère-t-il les insectes et la petite faune du bosquet ?</em></p></section>"
             }
           }
         }
@@ -69,7 +69,7 @@
       }
     },
     "Ambushed": {
-      "name": "Pris en embuscade",
+      "name": "Embuscade",
       "description": "<p>Une embuscade tendue pour prendre un groupe imprudent au dépourvu.</p>",
       "impulses": "Submerger, disperser, encercler",
       "items": {
@@ -90,7 +90,7 @@
       }
     },
     "Ambushers": {
-      "name": "Tendre une embuscade",
+      "name": "Embusqueurs",
       "description": "<p>Une embuscade tendue par les PJ pour prendre leurs adversaires au dépourvu.</p>",
       "impulses": "S’échapper, se regrouper, protéger les plus vulnérables",
       "items": {
@@ -111,7 +111,7 @@
       }
     },
     "Burning Heart of the Woods": {
-      "name": "Cœur embrasé de la forêt",
+      "name": "Cœur ardent de la forêt",
       "description": "<p>Une épaisse cendre indigo emplit l’air autour d’un arbre gigantesque couvert de mousse, consumé éternellement par des flammes maladives d’un bleu spectral.</p>",
       "impulses": "Battre un rythme étrange que tous suivent, corrompre la forêt",
       "items": {
@@ -151,11 +151,11 @@
         },
         "kYxuTZjH7HDUGeWh": {
           "name": "Cendre étouffante",
-          "description": "<p>Compte à rebours (Boucle 6). Lorsque les PJ pénètrent dans le Cœur embrasé de la forêt, activez le compte à rebours. Lorsqu’il se déclenche, tous les personnages doivent effectuer un Jet de Réaction de Force ou d’Instinct. Les cibles qui échouent subissent <strong>4d6+5</strong> dégâts physiques directs. Celles qui réussissent subissent la moitié des dégâts. Des masques ou des vêtements de protection confèrent l’avantage au jet de réaction.</p><section id=\"secret-qQq9TrwyjdayheMk\" class=\"secret\"><p><em>Quelles hallucinations la cendre provoque-t-elle ? Quel goût incongru possède-t-elle ?</em></p></section>",
+          "description": "<p>Compte à rebours (Boucle 6). Lorsque les PJ pénètrent dans le Cœur ardent de la forêt, activez le compte à rebours. Lorsqu’il se déclenche, tous les personnages doivent effectuer un Jet de Réaction de Force ou d’Instinct. Les cibles qui échouent subissent <strong>4d6+5</strong> dégâts physiques directs. Celles qui réussissent subissent la moitié des dégâts. Des masques ou des vêtements de protection confèrent l’avantage au jet de réaction.</p><section id=\"secret-qQq9TrwyjdayheMk\" class=\"secret\"><p><em>Quelles hallucinations la cendre provoque-t-elle ? Quel goût incongru possède-t-elle ?</em></p></section>",
           "actions": {
             "U9O0nh0LkdKzjIXS": {
               "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (Boucle 6). Lorsque les PJ pénètrent dans le Cœur embrasé de la forêt, activez le compte à rebours.</p><section class=\"secret\" id=\"secret-szFYk9lUNPPVUeUU\"><p><em>Quelles hallucinations la cendre provoque-t-elle ? Quel goût incongru possède-t-elle ?</em></p></section>"
+              "description": "<p>Compte à rebours (Boucle 6). Lorsque les PJ pénètrent dans le Cœur ardent de la forêt, activez le compte à rebours.</p><section class=\"secret\" id=\"secret-szFYk9lUNPPVUeUU\"><p><em>Quelles hallucinations la cendre provoque-t-elle ? Quel goût incongru possède-t-elle ?</em></p></section>"
             },
             "4XVdHOzycOXM5bh9": {
               "name": "Dégâts",
@@ -242,7 +242,7 @@
         },
         "U59K0WKVjwbgzMZU": {
           "name": "Renforts !",
-          "description": "<p>Invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF]{Chevalier du Royaume}, un nombre de laquais de Niveau 3 égal au nombre de PJ, et deux adversaires de votre choix à portée Longue d’un PJ choisi comme renforts. Le Chevalier du Royaume prend immédiatement la main.</p><section id=\"secret-qYx1WuL81hHF5XW8\" class=\"secret\"><p><em>Qui ciblent-ils en premier ? Quelle formation adoptent-ils ?</em></p></section>"
+          "description": "<p>Invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF], un nombre de laquais de Niveau 3 égal au nombre de PJ, et deux adversaires de votre choix à portée Longue d’un PJ choisi comme renforts. Le Chevalier du Royaume prend immédiatement la main.</p><section id=\"secret-qYx1WuL81hHF5XW8\" class=\"secret\"><p><em>Qui ciblent-ils en premier ? Quelle formation adoptent-ils ?</em></p></section>"
         },
         "bemKmwjBtbEFVWXM": {
           "name": "Dégâts collatéraux",
@@ -305,11 +305,11 @@
         },
         "SZpUJeJETVQtZwae": {
           "name": "Prédateurs des Royaumes extérieurs",
-          "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.A0SeeDzwjvqOsyof]{Abomination des Royaumes extérieurs}, un@UUID[Compendium.daggerheart.adversaries.Actor.ms6nuOl3NFkhPj1k]{Corrupteur des Royaumes extérieurs}, et [[/r 2d6]] @UUID[Compendium.daggerheart.adversaries.Actor.moJhHgKqTKPS2WYS]{Thralls des Royaumes extérieurs}, qui apparaissent à portée Courte d’un PJ choisi, au mépris de la logique et de la causalité. Donnez immédiatement la main à l’un de ces adversaires, et vous pouvez dépenser 1 Peur supplémentaire pour réussir automatiquement l’attaque standard de cet adversaire.</p><section class=\"secret\" id=\"secret-psXRRXLoibTKFpaW\"><p><em>Quels vestiges à demi consumés du monde brisé ces monstruosités rejettent-elles en pourchassant la chair vivante ? Quelles arêtes de leur ancienne humanité apercevez-vous entre deux instants d’une malveillance implacable ?</em></p></section>",
+          "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.A0SeeDzwjvqOsyof], un@UUID[Compendium.daggerheart.adversaries.Actor.ms6nuOl3NFkhPj1k], et [[/r 2d6]] @UUID[Compendium.daggerheart.adversaries.Actor.moJhHgKqTKPS2WYS], qui apparaissent à portée Courte d’un PJ choisi, au mépris de la logique et de la causalité. Donnez immédiatement la main à l’un de ces adversaires, et vous pouvez dépenser 1 Peur supplémentaire pour réussir automatiquement l’attaque standard de cet adversaire.</p><section class=\"secret\" id=\"secret-psXRRXLoibTKFpaW\"><p><em>Quels vestiges à demi consumés du monde brisé ces monstruosités rejettent-elles en pourchassant la chair vivante ? Quelles arêtes de leur ancienne humanité apercevez-vous entre deux instants d’une malveillance implacable ?</em></p></section>",
           "actions": {
             "5a8ESNroEQHAm7rO": {
               "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.A0SeeDzwjvqOsyof]{Abomination des Royaumes extérieurs}, un@UUID[Compendium.daggerheart.adversaries.Actor.ms6nuOl3NFkhPj1k]{Corrupteur des Royaumes extérieurs}, et [[/r 2d6]] @UUID[Compendium.daggerheart.adversaries.Actor.moJhHgKqTKPS2WYS]{Thralls des Royaumes extérieurs}, qui apparaissent à portée Courte d’un PJ choisi, au mépris de la logique et de la causalité. Donnez immédiatement la main à l’un de ces adversaires, et vous pouvez dépenser 1 Peur supplémentaire pour réussir automatiquement l’attaque standard de cet adversaire.</p><section class=\"secret\" id=\"secret-ADMZbUwBRqcZNks5\"><p><em>Quels vestiges à demi consumés du monde brisé ces monstruosités rejettent-elles en pourchassant la chair vivante ? Quelles arêtes de leur ancienne humanité apercevez-vous entre deux instants d’une malveillance implacable ?</em></p></section>"
+              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.A0SeeDzwjvqOsyof], un@UUID[Compendium.daggerheart.adversaries.Actor.ms6nuOl3NFkhPj1k], et [[/r 2d6]] @UUID[Compendium.daggerheart.adversaries.Actor.moJhHgKqTKPS2WYS], qui apparaissent à portée Courte d’un PJ choisi, au mépris de la logique et de la causalité. Donnez immédiatement la main à l’un de ces adversaires, et vous pouvez dépenser 1 Peur supplémentaire pour réussir automatiquement l’attaque standard de cet adversaire.</p><section class=\"secret\" id=\"secret-ADMZbUwBRqcZNks5\"><p><em>Quels vestiges à demi consumés du monde brisé ces monstruosités rejettent-elles en pourchassant la chair vivante ? Quelles arêtes de leur ancienne humanité apercevez-vous entre deux instants d’une malveillance implacable ?</em></p></section>"
             }
           }
         },
@@ -453,11 +453,11 @@
         },
         "OWUM3eFiZrIn0Bjd": {
           "name": "Les profanateurs pullulent",
-          "description": "<p><strong>Dépenser 2 Peur</strong> pour invoquer [[/r 1d4+2]] @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Fallen Shock Troop} qui apparaissent à portée Courte de l’Usurpateur pour soutenir son siège divin. Donnez immédiatement la main à ces troupes pour utiliser l’action « Attaque de groupe ».</p><section class=\"secret\" id=\"secret-QJHdwGNSuTgS59gn\"><p><em>Au service de quel Grand Déchu ces troupes se tiennent-elles ? De la chair de quel dieu rêvent-elles de festoyer ?</em></p></section>",
+          "description": "<p><strong>Dépenser 2 Peur</strong> pour invoquer [[/r 1d4+2]] @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] qui apparaissent à portée Courte de l’Usurpateur pour soutenir son siège divin. Donnez immédiatement la main à ces troupes pour utiliser l’action « Attaque de groupe ».</p><section class=\"secret\" id=\"secret-QJHdwGNSuTgS59gn\"><p><em>Au service de quel Grand Déchu ces troupes se tiennent-elles ? De la chair de quel dieu rêvent-elles de festoyer ?</em></p></section>",
           "actions": {
             "qIQTEO5t72xFtKYI": {
               "name": "Dépenser 2 Peur",
-              "description": "<p><strong>Dépenser 2 Peur</strong> pour invoquer [[/r 1d4+2]] @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9]{Fallen Shock Troop} qui apparaissent à portée Courte de l’Usurpateur pour soutenir son siège divin. Donnez immédiatement la main à ces troupes pour utiliser l’action « Attaque de groupe ».</p><section class=\"secret\" id=\"secret-fNfGy8lT8b7elPcE\"><p><em>Au service de quel Grand Déchu ces troupes se tiennent-elles ? De la chair de quel dieu rêvent-elles de festoyer ?</em></p></section>"
+              "description": "<p><strong>Dépenser 2 Peur</strong> pour invoquer [[/r 1d4+2]] @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] qui apparaissent à portée Courte de l’Usurpateur pour soutenir son siège divin. Donnez immédiatement la main à ces troupes pour utiliser l’action « Attaque de groupe ».</p><section class=\"secret\" id=\"secret-fNfGy8lT8b7elPcE\"><p><em>Au service de quel Grand Déchu ces troupes se tiennent-elles ? De la chair de quel dieu rêvent-elles de festoyer ?</em></p></section>"
             }
           }
         },
@@ -513,23 +513,23 @@
       }
     },
     "Hallowed Temple": {
-      "name": "Temple sacré",
+      "name": "Temple sanctifié",
       "description": "<p>Un temple animé mais soigneusement entretenu, offrant soins et offices réguliers, dirigé par un prêtre ou un séraphin.</p>",
       "impulses": "Relier le royaume mortel au Hallows Above, manifester la puissance du divin, apporter aide et réconfort aux fidèles",
       "items": {
         "hgHpS2k1sVxHKiG1": {
           "name": "Lieu de guérison",
-          "description": "<p>Un PJ qui se repose dans le Temple sacré récupère automatiquement tous ses Points de Vie.</p><section class=\"secret\" id=\"secret-L4xPjXbsFBvAJkG3\"><p><em>Quelle odeur a l’encens ? Quels types de chants les acolytes entonnent-ils ?</em></p></section>",
+          "description": "<p>Un PJ qui se repose dans le Temple sanctifié récupère automatiquement tous ses Points de Vie.</p><section class=\"secret\" id=\"secret-L4xPjXbsFBvAJkG3\"><p><em>Quelle odeur a l’encens ? Quels types de chants les acolytes entonnent-ils ?</em></p></section>",
           "actions": {
             "uLCoTKa7Jn2HaRqR": {
               "name": "Soigner",
-              "description": "<p>Un PJ qui se repose dans le Temple sacré récupère automatiquement tous ses Points de Vie.</p><section class=\"secret\" id=\"secret-vN4UFTYIQW8nd2mC\"><p><em>Quelle odeur a l’encens ? Quels types de chants les acolytes entonnent-ils ?</em></p></section>"
+              "description": "<p>Un PJ qui se repose dans le Temple sanctifié récupère automatiquement tous ses Points de Vie.</p><section class=\"secret\" id=\"secret-vN4UFTYIQW8nd2mC\"><p><em>Quelle odeur a l’encens ? Quels types de chants les acolytes entonnent-ils ?</em></p></section>"
             }
           }
         },
         "uqV1mTkJmXJwMYue": {
           "name": "Guidance divine",
-          "description": "<p>Un PJ qui prie une divinité dans le Temple sacré peut effectuer un Jet d’Instinct pour recevoir des réponses. Si le dieu qu’il implore n’est pas le bienvenu dans ce temple, le jet se fait avec désavantage.</p><ul><li><p><strong>Réussite critique :</strong> le PJ obtient des informations claires. De plus, il gagne [[/r 1d4]] Espoir, qu’il peut répartir entre le groupe s’il partage la vision et les conseils reçus. </p></li><li><p><strong>Réussite avec Espoir :</strong> le PJ reçoit des informations claires. </p></li><li><p><strong>Réussite avec Peur :</strong> le PJ reçoit de brèves illuminations et une impression émotionnelle apportant une réponse. </p></li><li><p><strong>Tout échec :</strong> le PJ ne reçoit que des éclairs vagues. Il peut cocher un Stress pour recevoir une image claire sans contexte.</p></li></ul><pre><code>Qu&#39;éprouvez-vous lorsque cette vision vous touche ? Quelle sensation persiste après la disparition des images ?</code></pre>"
+          "description": "<p>Un PJ qui prie une divinité dans le Temple sanctifié peut effectuer un Jet d’Instinct pour recevoir des réponses. Si le dieu qu’il implore n’est pas le bienvenu dans ce temple, le jet se fait avec désavantage.</p><ul><li><p><strong>Réussite critique :</strong> le PJ obtient des informations claires. De plus, il gagne [[/r 1d4]] Espoir, qu’il peut répartir entre le groupe s’il partage la vision et les conseils reçus. </p></li><li><p><strong>Réussite avec Espoir :</strong> le PJ reçoit des informations claires. </p></li><li><p><strong>Réussite avec Peur :</strong> le PJ reçoit de brèves illuminations et une impression émotionnelle apportant une réponse. </p></li><li><p><strong>Tout échec :</strong> le PJ ne reçoit que des éclairs vagues. Il peut cocher un Stress pour recevoir une image claire sans contexte.</p></li></ul><pre><code>Qu&#39;éprouvez-vous lorsque cette vision vous touche ? Quelle sensation persiste après la disparition des images ?</code></pre>"
         },
         "vICfHK2urDQ2Jm8s": {
           "name": "Espoir implacable",
@@ -543,11 +543,11 @@
         },
         "8tGAuFRyM4onvQ2o": {
           "name": "Censure divine",
-          "description": "<p>Lorsque les PJ ont commis une intrusion, un blasphème, ou offensé le clergé, vous pouvez <strong>dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.r1mbfSSwKWdcFdAU]{High Seraph} et [[/r 1d4]] @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy]{Bladed Guard} à portée Courte du prêtre en chef afin d’affermir sa volonté.</p><section class=\"secret\" id=\"secret-bJG5Vk2KPgau6rQB\"><p><em>Quels symboles ou icônes portent-ils, indiquant qu’ils sont des agents oints de la divinité ? Qui mène le groupe et qu’est-ce qui l’a conduit à cette vocation ?</em></p></section>",
+          "description": "<p>Lorsque les PJ ont commis une intrusion, un blasphème, ou offensé le clergé, vous pouvez <strong>dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.r1mbfSSwKWdcFdAU] et [[/r 1d4]] @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy] à portée Courte du prêtre en chef afin d’affermir sa volonté.</p><section class=\"secret\" id=\"secret-bJG5Vk2KPgau6rQB\"><p><em>Quels symboles ou icônes portent-ils, indiquant qu’ils sont des agents oints de la divinité ? Qui mène le groupe et qu’est-ce qui l’a conduit à cette vocation ?</em></p></section>",
           "actions": {
             "pJVipg7CbA9CB0Um": {
               "name": "Générique",
-              "description": "<p>Lorsque les PJ ont commis une intrusion, un blasphème, ou offensé le clergé, vous pouvez <strong>dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.r1mbfSSwKWdcFdAU]{High Seraph} et [[/r 1d4]] @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy]{Bladed Guard} à portée Courte du prêtre en chef afin d’affermir sa volonté.</p><section class=\"secret\" id=\"secret-tG902NbtYpyK0NFi\"><p><em>Quels symboles ou icônes portent-ils, indiquant qu’ils sont des agents oints de la divinité ? Qui mène le groupe et qu’est-ce qui l’a conduit à cette vocation ?</em></p></section>"
+              "description": "<p>Lorsque les PJ ont commis une intrusion, un blasphème, ou offensé le clergé, vous pouvez <strong>dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.r1mbfSSwKWdcFdAU] et [[/r 1d4]] @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy] à portée Courte du prêtre en chef afin d’affermir sa volonté.</p><section class=\"secret\" id=\"secret-tG902NbtYpyK0NFi\"><p><em>Quels symboles ou icônes portent-ils, indiquant qu’ils sont des agents oints de la divinité ? Qui mène le groupe et qu’est-ce qui l’a conduit à cette vocation ?</em></p></section>"
             }
           }
         }
@@ -719,7 +719,7 @@
         },
         "hkZVEduCWJFR0h2S": {
           "name": "Nid de rapaces",
-          "description": "<p>Lorsque les PJ pénètrent dans le territoire de chasse des rapaces, deux @UUID[Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K]{Giant Eagles} apparaissent à portée Très longue d’un PJ choisi, identifiant les PJ comme des proies potentielles. </p><section id=\"secret-aU19zKlmhVBdS2oF\" class=\"secret\"><p><em>Depuis combien de temps les aigles n’ont-ils pas trouvé de proie ? Ont-ils des œufs dans le nid ou des jeunes encore incapables de voler ?</em></p></section>"
+          "description": "<p>Lorsque les PJ pénètrent dans le territoire de chasse des rapaces, deux @UUID[Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K] apparaissent à portée Très longue d’un PJ choisi, identifiant les PJ comme des proies potentielles. </p><section id=\"secret-aU19zKlmhVBdS2oF\" class=\"secret\"><p><em>Depuis combien de temps les aigles n’ont-ils pas trouvé de proie ? Ont-ils des œufs dans le nid ou des jeunes encore incapables de voler ?</em></p></section>"
         },
         "K8ld4m5yTA6WZwUs": {
           "name": "Vents glacés",
@@ -786,11 +786,11 @@
         },
         "chJRXNg5zyTGbcG5": {
           "name": "Ils ne cessent d’affluer !",
-          "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer [[/r 1d6]] @UUID[Compendium.daggerheart.adversaries.Actor.gP3fWTLzSFnpA8EJ]{Rotted Zombie}, deux @UUID[Compendium.daggerheart.adversaries.Actor.CP6iRfHdyFWniTHY]{Perfected Zombie}, ou une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{Zombie Legion}, qui apparaissent à portée Courte d’un PJ choisi.</p><section class=\"secret\" id=\"secret-O5DKa2eIgNp51OVK\"><p><em>Qui étaient ces gens avant de devenir les pions du nécromancien ? Quels vestiges de ces vies les héros peuvent-ils encore apercevoir ?</em></p></section>",
+          "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer [[/r 1d6]] @UUID[Compendium.daggerheart.adversaries.Actor.gP3fWTLzSFnpA8EJ], deux @UUID[Compendium.daggerheart.adversaries.Actor.CP6iRfHdyFWniTHY], ou une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp], qui apparaissent à portée Courte d’un PJ choisi.</p><section class=\"secret\" id=\"secret-O5DKa2eIgNp51OVK\"><p><em>Qui étaient ces gens avant de devenir les pions du nécromancien ? Quels vestiges de ces vies les héros peuvent-ils encore apercevoir ?</em></p></section>",
           "actions": {
             "hFeTdiHWeCYkb8Hg": {
               "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer [[/r 1d6]] @UUID[Compendium.daggerheart.adversaries.Actor.gP3fWTLzSFnpA8EJ]{Rotted Zombie}, deux @UUID[Compendium.daggerheart.adversaries.Actor.CP6iRfHdyFWniTHY]{Perfected Zombie}, ou une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp]{Zombie Legion}, qui apparaissent à portée Courte d’un PJ choisi.</p><section class=\"secret\" id=\"secret-Du2785Ih29RVrHpG\"><p><em>Qui étaient ces gens avant de devenir les pions du nécromancien ? Quels vestiges de ces vies les héros peuvent-ils encore apercevoir ?</em></p></section>"
+              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer [[/r 1d6]] @UUID[Compendium.daggerheart.adversaries.Actor.gP3fWTLzSFnpA8EJ], deux @UUID[Compendium.daggerheart.adversaries.Actor.CP6iRfHdyFWniTHY], ou une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp], qui apparaissent à portée Courte d’un PJ choisi.</p><section class=\"secret\" id=\"secret-Du2785Ih29RVrHpG\"><p><em>Qui étaient ces gens avant de devenir les pions du nécromancien ? Quels vestiges de ces vies les héros peuvent-ils encore apercevoir ?</em></p></section>"
             }
           }
         }
@@ -802,7 +802,7 @@
       }
     },
     "Outpost Town": {
-      "name": "Ville avant-poste",
+      "name": "Bourg avant-poste",
       "description": "<p>Une petite ville en lisière d’une nation ou d’une région, proche d’un donjon, de tombeaux ou d’autres lieux d’aventure.</p>",
       "impulses": "Pousser les désespérés à une mort certaine, tirer profit d’un espoir effiloché",
       "items": {
@@ -867,7 +867,7 @@
         },
         "ZAIvH5CfhehW48EY": {
           "name": "Renforts",
-          "description": "<p>Invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF]{Knight of the Realm}, un nombre de Sbires de Rang 3 égal au nombre de PJ, ainsi que deux adversaires de votre choix à portée Longue d’un PJ choisi, en tant que renforts. Le Knight of the Realm prend immédiatement la vedette. </p><section id=\"secret-ZNhg3daBKekzABSQ\" class=\"secret\"><p><em>Qui visent-ils en premier ? Quelle formation adoptent-ils ?</em></p></section>"
+          "description": "<p>Invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.7ai2opemrclQe3VF], un nombre de Sbires de Rang 3 égal au nombre de PJ, ainsi que deux adversaires de votre choix à portée Longue d’un PJ choisi, en tant que renforts. Le Knight of the Realm prend immédiatement la vedette. </p><section id=\"secret-ZNhg3daBKekzABSQ\" class=\"secret\"><p><em>Qui visent-ils en premier ? Quelle formation adoptent-ils ?</em></p></section>"
         }
       },
       "potentialAdversaries": {
@@ -912,11 +912,11 @@
         },
         "SDTS3LOPMVJOt1S1": {
           "name": "Chasseur patient",
-          "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.8KWVLWXFhlY2kYx0]{Glass Snake} à portée Courte d’un PJ choisi. Le Serpent apparaît dans ou près de la rivière et prend immédiatement la vedette pour utiliser son action « Spinning Serpent ».</p><section class=\"secret\" id=\"secret-F8zsJQg3xWOPpH5v\"><p><em>Quels trésors la bête cache-t-elle dans son terrier ? Quels voyageurs ont déjà succombé à ce prédateur ?</em></p></section>",
+          "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.8KWVLWXFhlY2kYx0] à portée Courte d’un PJ choisi. Le Serpent apparaît dans ou près de la rivière et prend immédiatement la vedette pour utiliser son action « Spinning Serpent ».</p><section class=\"secret\" id=\"secret-F8zsJQg3xWOPpH5v\"><p><em>Quels trésors la bête cache-t-elle dans son terrier ? Quels voyageurs ont déjà succombé à ce prédateur ?</em></p></section>",
           "actions": {
             "Mnp0Yzc7EPVXm8So": {
               "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.8KWVLWXFhlY2kYx0]{Glass Snake} à portée Courte d’un PJ choisi. Le Serpent apparaît dans ou près de la rivière et prend immédiatement la vedette pour utiliser son action « Spinning Serpent ».</p><section class=\"secret\" id=\"secret-YIc1Y8jgJKanim7f\"><p><em>Quels trésors la bête cache-t-elle dans son terrier ? Quels voyageurs ont déjà succombé à ce prédateur ?</em></p></section>"
+              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.8KWVLWXFhlY2kYx0] à portée Courte d’un PJ choisi. Le Serpent apparaît dans ou près de la rivière et prend immédiatement la vedette pour utiliser son action « Spinning Serpent ».</p><section class=\"secret\" id=\"secret-YIc1Y8jgJKanim7f\"><p><em>Quels trésors la bête cache-t-elle dans son terrier ? Quels voyageurs ont déjà succombé à ce prédateur ?</em></p></section>"
             }
           }
         }

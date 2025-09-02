@@ -118,7 +118,7 @@
     },
     "Bare Bones": {
       "name": "Sans armure",
-      "description": "<p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d’armure, vous avez un Score d’Armure de base de 3 + votre Force et utilisez les seuils de dégâts suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1&nbsp;:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2&nbsp;:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3&nbsp;:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4&nbsp;:</strong></em> 15/38</li></ul><p>Équipez l’armure ci-dessous pour utiliser Sans armure.</p><p>@UUID[Compendium.daggerheart.armors.Item.ITAjcigTcUw5pMCN]{Sans armure}</p>"
+      "description": "<p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d’armure, vous avez un Score d’Armure de base de 3 + votre Force et utilisez les seuils de dégâts suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1&nbsp;:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2&nbsp;:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3&nbsp;:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4&nbsp;:</strong></em> 15/38</li></ul><p>Équipez l’armure ci-dessous pour utiliser Sans armure.</p><p>@UUID[Compendium.daggerheart.armors.Item.ITAjcigTcUw5pMCN]</p>"
     },
     "Battle Cry": {
       "name": "Cri de guerre",
