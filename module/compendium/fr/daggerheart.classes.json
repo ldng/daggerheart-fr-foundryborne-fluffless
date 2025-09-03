@@ -139,7 +139,7 @@
       "description": "<p><strong>Dépensez 3 Espoirs</strong> pour permettre à un allié à portée Courte de récupérer 1 Point de Vie.</p>",
       "actions": {
         "7xzDLC2PrlK1E2XO": {
-          "name": "Soin",
+          "name": "Soigner",
           "description": "<p><strong>Dépensez 3 Espoirs</strong> pour permettre à un allié à portée Courte de récupérer 1 Point de Vie.</p>"
         }
       }
