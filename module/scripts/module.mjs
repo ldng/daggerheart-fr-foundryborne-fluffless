@@ -121,7 +121,7 @@ Hooks.once("ready", async () => {
       description: `
         <p></p>
         <div style="text-align: center;">
-          <audio loop="" controls="" autoplay="" src="modules/daggerheart-fr-foundryborne/assets/music/age-of-umbra-opening-titles.ogg"></audio>
+          <audio loop="" controls="" autoplay="" src="modules/daggerheart-fr-foundryborne/assets/music/opening-titles.ogg"></audio>
         </div>
       `,
       background: "modules/daggerheart-fr-foundryborne/assets/artwork/dh-background-4K.webp",

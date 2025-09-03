@@ -1,5 +1,10 @@
 # Changelog
 
+## 13.112.2
+
+- Update license declarations
+- Removal useless files
+
 ## 13.112.1
 
 - Official Release
