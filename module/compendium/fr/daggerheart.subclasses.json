@@ -645,17 +645,17 @@
     },
     "Shadow Stepper": {
       "name": "Pas de l’ombre",
-      "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone de ténèbres ou dans l’ombre portée par une autre créature ou un objet, vous pouvez cocher 1 Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. À votre réapparition, vous êtes Dissimulé.</p>",
+      "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone de ténèbres ou dans l’ombre projetée par une autre créature ou un objet, vous pouvez cocher 1 Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. À votre réapparition, vous êtes Dissimulé.</p>",
       "effects": {
         "RYri0b9z5kq74U5n": {
           "name": "Pas de l’ombre : Dissimulé",
-          "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone de ténèbres ou dans l’ombre portée par une autre créature ou un objet, vous pouvez cocher 1 Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. À votre réapparition, vous êtes Dissimulé.</p>"
+          "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone de ténèbres ou dans l’ombre projetée par une autre créature ou un objet, vous pouvez cocher 1 Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. À votre réapparition, vous êtes Dissimulé.</p>"
         }
       },
       "actions": {
         "g1VIG6VjYKkm11qJ": {
           "name": "Cocher 1 Stress",
-          "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone de ténèbres ou dans l’ombre portée par une autre créature ou un objet, vous pouvez cocher 1 Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. À votre réapparition, vous êtes Dissimulé.</p>"
+          "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone de ténèbres ou dans l’ombre projetée par une autre créature ou un objet, vous pouvez cocher 1 Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. À votre réapparition, vous êtes Dissimulé.</p>"
         }
       }
     },
