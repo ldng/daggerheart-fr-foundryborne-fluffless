@@ -1,5 +1,11 @@
 # Changelog
 
+## 13.112.4
+
+- banner removed
+- readme updated
+- foundry site updated
+
 ## 13.112.3
 
 - Shadow Stepper correction

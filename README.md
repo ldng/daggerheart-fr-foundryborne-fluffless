@@ -29,6 +29,6 @@ Pour l'installer, suivez les instructions suivantes :
 ## License
 
 - "Daggerheart compatible" Logos from https://www.daggerheart.com/srd/
-- Background image generated with Midjourney – licensed under CC BY-NC 4.0
+- Background image created using Midjourney
 - Music in the background from https://www.fesliyanstudios.com
 - This project is licensed under the AGPL-3.0 License.
