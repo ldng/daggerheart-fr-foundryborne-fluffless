@@ -1,5 +1,9 @@
 # Changelog
 
+## 13.112.3
+
+- Shadow Stepper correction
+
 ## 13.112.2
 
 - Update license declarations
