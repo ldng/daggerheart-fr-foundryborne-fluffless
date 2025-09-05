@@ -1,4 +1,4 @@
-import { select } from "@inquirer/prompts";
+import { select, Separator } from "@inquirer/prompts";
 import { generateFiles } from "./commands/generate-files.mjs";
 import { diffFiles } from "./commands/diff-files.mjs";
 import { updateFR } from "./commands/update-fr.mjs";
@@ -18,12 +18,14 @@ console.log(`
 
 // Available commands
 const commands = [
+  new Separator(),
   {
     value: "update-fr",
     name: "🔣 Met à jour le fichier de traduction fr.json",
     description:
       "Récupère le fichier de traduction en.json et met à jour le fichier de traduction en.json",
   },
+  new Separator(),
   {
     value: "generate-files",
     name: "📁 Générer les fichiers de traduction",
@@ -35,11 +37,13 @@ const commands = [
     description:
       "Compare les traductions originales (VO) avec les traductions existantes et applique les modifications",
   },
+  new Separator(),
   {
     value: "exit",
     name: "❌ Quitter",
     description: "Fermer le menu",
   },
+  new Separator(),
 ];
 
 try {
@@ -47,6 +51,7 @@ try {
   const answer = await select({
     message: " Sélectionnez une tâche à exécuter :",
     choices: commands,
+    pageSize: 20,
   });
 
   // Handle exit option
