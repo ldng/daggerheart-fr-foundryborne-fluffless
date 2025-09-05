@@ -1,5 +1,9 @@
 # Changelog
 
+## 13.112.5
+
+- Correction du fichier fr.json
+
 ## 13.112.4
 
 - banner removed
