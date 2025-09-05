@@ -181,7 +181,6 @@ const remotePacks = {
 /* -------------------------------------------- */
 
 /**
- * /**
  * List of keys and objects to be parsed and inlined in the resulting translation files.
  * For objects, use "outputKey:sourcePath" format to specify where to find the data.
  * @type {Record<string, string | Record<string, string | Object>>}
