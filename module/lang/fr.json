@@ -78,7 +78,9 @@
       "Settings": {
         "attackBonus": "Bonus d'attaque",
         "attackName": "Nom de l'attaque",
-        "includeBase": { "label": "Inclure les dégâts de l'objet" },
+        "includeBase": {
+          "label": "Inclure les dégâts de l'objet"
+        },
         "multiplier": "Multiplicateur",
         "resultBased": {
           "label": "Formule basée sur le résultat Espoir/Peur."
@@ -110,39 +112,75 @@
       "Adversary": {
         "FIELDS": {
           "attack": {
-            "name": { "label": "Nom" },
-            "modifier": { "label": "Modificateur" },
-            "range": { "label": "Portée" },
+            "name": {
+              "label": "Nom"
+            },
+            "modifier": {
+              "label": "Modificateur"
+            },
+            "range": {
+              "label": "Portée"
+            },
             "damage": {
-              "value": { "label": "Dégâts" },
-              "type": { "label": "Type de dégâts" }
+              "value": {
+                "label": "Dégâts"
+              },
+              "type": {
+                "label": "Type de dégâts"
+              }
             }
           },
           "damageThresholds": {
-            "major": { "label": "Majeur" },
-            "severe": { "label": "Grave" }
+            "major": {
+              "label": "Majeur"
+            },
+            "severe": {
+              "label": "Grave"
+            }
           },
-          "description": { "label": "Description" },
-          "difficulty": { "label": "Difficulté" },
+          "description": {
+            "label": "Description"
+          },
+          "difficulty": {
+            "label": "Difficulté"
+          },
           "experiences": {
             "element": {
-              "name": { "label": "Nom" },
-              "value": { "label": "Modificateur" }
+              "name": {
+                "label": "Nom"
+              },
+              "value": {
+                "label": "Modificateur"
+              }
             }
           },
-          "motivesAndTactics": { "label": "Motivations et Tactiques" },
+          "motivesAndTactics": {
+            "label": "Motivations et Tactiques"
+          },
           "resources": {
             "hitPoints": {
-              "value": { "label": "Actuel" },
-              "max": { "label": "Max" }
+              "value": {
+                "label": "Actuel"
+              },
+              "max": {
+                "label": "Max"
+              }
             },
             "stress": {
-              "value": { "label": "Actuel" },
-              "max": { "label": "Max" }
+              "value": {
+                "label": "Actuel"
+              },
+              "max": {
+                "label": "Max"
+              }
             }
           },
-          "tier": { "label": "Rang" },
-          "type": { "label": "Type" }
+          "tier": {
+            "label": "Rang"
+          },
+          "type": {
+            "label": "Type"
+          }
         },
         "hordeDamage": "Dégâts de la Horde",
         "horderHp": "Horde/PV"
@@ -200,17 +238,29 @@
       "Companion": {
         "FIELDS": {
           "attack": {
-            "name": { "label": "Nom de l'attaque" }
+            "name": {
+              "label": "Nom de l'attaque"
+            }
           },
           "evasion": {
-            "value": { "label": "Esquive" }
+            "value": {
+              "label": "Esquive"
+            }
           },
-          "partner": { "label": "Partenaire" },
+          "partner": {
+            "label": "Partenaire"
+          },
           "resources": {
-            "Stress": {
-              "value": { "label": "Stress" },
-              "currentStress": { "label": "Stress actuel" },
-              "maxStress": { "label": "Stress max" }
+            "stress": {
+              "value": {
+                "label": "Stress"
+              },
+              "currentStress": {
+                "label": "Stress actuel"
+              },
+              "maxStress": {
+                "label": "Stress max"
+              }
             }
           }
         },
@@ -297,13 +347,24 @@
         "FIELDS": {
           "countdowns": {
             "element": {
-              "name": { "label": "Nom" },
+              "name": {
+                "label": "Nom"
+              },
               "progress": {
-                "current": { "label": "Actuel" },
-                "max": { "label": "Max" },
+                "current": {
+                  "label": "Actuel"
+                },
+                "max": {
+                  "label": "Max"
+                },
                 "type": {
-                  "label": { "label": "Étiquette", "hint": "Utilisé pour les types personnalisés" },
-                  "value": { "label": "Valeur" }
+                  "label": {
+                    "label": "Étiquette",
+                    "hint": "Utilisé pour les types personnalisés"
+                  },
+                  "value": {
+                    "label": "Valeur"
+                  }
                 }
               }
             }
@@ -328,8 +389,8 @@
         "armorMarks": "Emplacements d'Armure",
         "armorWithStress": "Cocher 1 Stress pour pouvoir cocher un Emplacement d'Armure supplémentaire",
         "thresholdImmunities": "Immunités aux seuils",
-        "Stress": "Stress",
-        "StressReduction": "Réduire par points de Stress",
+        "stress": "Stress",
+        "stressReduction": "Réduire par points de Stress",
         "title": "Réduction des dégâts",
         "unncessaryStress": "Vous n'avez pas besoin de cocher du Stress",
         "usedMarks": "Points ajoutés"
@@ -412,7 +473,7 @@
         "choiceDescriptions": {
           "attributes": "Gagnez un bonus de +1 à deux traits de personnage non cochés et cochez-les.",
           "hitPointSlots": "Gagnez un emplacement de Point de Vie de façon permanente.",
-          "StressSlots": "Gagnez un emplacement de Stress de façon permanente.",
+          "stressSlots": "Gagner un emplacement de Stress de façon permanente.",
           "experiences": "Gagnez un bonus de +1 à deux expériences de façon permanente.",
           "domainCard": "Choisissez une carte de domaine supplémentaire de votre niveau ou inférieur dans un domaine auquel vous avez accès (jusqu'au niveau {maxLevel})",
           "evasion": "Gagnez un bonus de +1 à votre Esquive de façon permanente.",
@@ -430,7 +491,7 @@
         "options": {
           "trait": "Gagnez un bonus de +1 à deux traits de personnage non cochés et cochez-les.",
           "hitPoint": "Gagnez un emplacement de Point de Vie de façon permanente.",
-          "Stress": "Gagnez un emplacement de Stress de façon permanente.",
+          "stress": "Gagner un emplacement de Stress de façon permanente.",
           "experience": "Gagnez un bonus de +1 à deux expériences de façon permanente.",
           "domainCard": "Choisissez une carte de domaine supplémentaire de votre niveau ou inférieur dans un domaine auquel vous avez accès (jusqu'au niveau {maxLevel})",
           "evasion": "Gagnez un bonus de +1 à votre Esquive de façon permanente.",
@@ -456,7 +517,7 @@
           "levelAdvancements": "Avancements de niveau",
           "proficiencyIncrease": "Maîtrise augmentée : {proficiency}",
           "hpIncrease": "Points de Vie augmentés : {hitPoints}",
-          "StressIncrease": "Stress augmenté : {Stress}",
+          "stressIncrease": "Stress augmenté : {stress}",
           "evasionIncrease": "Esquive augmentée : {evasion}",
           "damageThresholdMajorIncrease": "Majeur : {threshold}",
           "damageThresholdSevereIncrease": "Grave : {threshold}",
@@ -475,18 +536,21 @@
         },
         "takeLevelUp": "Terminer la montée de niveau",
         "tier2": {
+          "name": "Rang 2",
           "label": "Niveaux 2-4",
           "infoLabel": "Au niveau 2, gagnez une Expérience supplémentaire à +2 et un bonus de +1 à votre Maîtrise.",
           "pretext": "Choisissez deux options dans la liste ci-dessous",
           "posttext": "Prenez une carte de domaine supplémentaire de votre niveau ou inférieur dans un domaine auquel vous avez accès."
         },
         "tier3": {
+          "name": "Rang 3",
           "label": "Niveaux 5-7",
           "infoLabel": "Au niveau 5, prenez une Expérience supplémentaire et effacez toutes les marques sur les Traits de personnage.",
           "pretext": "Lorsque vous montez de niveau, enregistrez-le sur votre feuille de personnage, puis choisissez deux options dans la liste ci-dessous ou une option non cochée du niveau précédent.",
           "posttext": "Prenez une carte de domaine supplémentaire de votre niveau ou inférieur dans un domaine auquel vous avez accès."
         },
         "tier4": {
+          "name": "Rang 4",
           "label": "Niveaux 8-10",
           "infoLabel": "Au niveau 8, prenez une Expérience supplémentaire et effacez toutes les marques sur les Traits de personnage.",
           "pretext": "Lorsque vous montez de niveau, enregistrez-le sur votre feuille de personnage, puis choisissez deux options dans la liste ci-dessous ou une option non cochée du niveau précédent.",
@@ -908,7 +972,7 @@
           "name": "Points de Vie",
           "abbreviation": "PV"
         },
-        "Stress": {
+        "stress": {
           "name": "Stress",
           "abbreviation": "STR"
         },
@@ -1592,7 +1656,7 @@
         "reach": {
           "name": "Allonge"
         },
-        "Stress": {
+        "stress": {
           "name": "Stress"
         }
       },
@@ -1806,7 +1870,7 @@
             "label": "Max d'armure utilisée avec Stress",
             "hint": "Si cette valeur est définie, vous pouvez cocher ce montant de Stress pour cocher plus d'Emplacements d'Armure que votre maximum normal."
           },
-          "Stress": {
+          "stress": {
             "any": {
               "label": "Réduction de dégâts par Stress : Tout",
               "hint": "Le coût en Stress que vous pouvez payer pour réduire les dégâts entrants d'un seuil."
@@ -1831,10 +1895,14 @@
               "label": "Attaque de base : Indice des dés de dégâts",
               "hint": "Indice pour les dés de dégâts utilisés sur l'attaque de base. 0=d4, 1=d6, 2=d8, 3=d10, 4=d12, 5=d20"
             },
-            "bonus": { "label": "Attaque de base : Bonus de dégâts" }
+            "bonus": {
+              "label": "Attaque de base : Bonus de dégâts"
+            }
           },
           "roll": {
-            "trait": { "label": "Attaque de base : Trait" }
+            "trait": {
+              "label": "Attaque de base : Trait"
+            }
           }
         }
       },
@@ -1880,11 +1948,11 @@
         "rules": "Règles"
       },
       "Tiers": {
-        "singular": "Rang",
         "1": "Rang 1",
         "2": "Rang 2",
         "3": "Rang 3",
-        "4": "Rang 4"
+        "4": "Rang 4",
+        "singular": "Rang"
       },
       "Trait": {
         "single": "Trait",
@@ -1945,8 +2013,8 @@
       "inactiveEffects": "Effets inactifs",
       "inventory": "Inventaire",
       "itemResource": "Ressource d'objet",
-      "label": "Étiquette",
       "items": "Objets",
+      "label": "Étiquette",
       "level": "Niveau",
       "levelShort": "Nv",
       "levelUp": "Passer au niveau suivant",
@@ -1978,7 +2046,7 @@
       "save": "Sauvegarde",
       "scalable": "Évolutif",
       "situationalBonus": "Bonus de situation",
-      "Stress": "Stress",
+      "stress": "Stress",
       "subclasses": "Sous-classes",
       "success": "Succès",
       "take": "Prendre",
@@ -2003,14 +2071,30 @@
     "ITEMS": {
       "FIELDS": {
         "resource": {
-          "amount": { "label": "Montant" },
-          "dieFaces": { "label": "Faces de dé" },
-          "icon": { "label": "Icône" },
-          "max": { "label": "Max" },
-          "progression": { "label": "Progression" },
-          "recovery": { "label": "Récupération" },
-          "type": { "label": "Type" },
-          "value": { "label": "Valeur" }
+          "amount": {
+            "label": "Montant"
+          },
+          "dieFaces": {
+            "label": "Faces de dé"
+          },
+          "icon": {
+            "label": "Icône"
+          },
+          "max": {
+            "label": "Max"
+          },
+          "progression": {
+            "label": "Progression"
+          },
+          "recovery": {
+            "label": "Récupération"
+          },
+          "type": {
+            "label": "Type"
+          },
+          "value": {
+            "label": "Valeur"
+          }
         }
       },
       "Ancestry": {
@@ -2027,26 +2111,54 @@
       },
       "Beastform": {
         "FIELDS": {
-          "beastformType": { "label": "Type de forme" },
-          "tier": { "label": "Rang" },
-          "mainTrait": { "label": "Trait principal" },
-          "examples": { "label": "Exemples" },
-          "advantageOn": { "label": "Avantage sur" },
-          "tokenImg": { "label": "Image de token" },
-          "tokenRingImg": { "label": "Texture" },
+          "beastformType": {
+            "label": "Type de forme"
+          },
+          "tier": {
+            "label": "Rang"
+          },
+          "mainTrait": {
+            "label": "Trait principal"
+          },
+          "examples": {
+            "label": "Exemples"
+          },
+          "advantageOn": {
+            "label": "Avantage sur"
+          },
+          "tokenImg": {
+            "label": "Image de token"
+          },
+          "tokenRingImg": {
+            "label": "Texture"
+          },
           "tokenSize": {
             "placeholder": "Utilise les dimensions du perso",
-            "height": { "label": "Hauteur" },
-            "width": { "label": "Largeur" }
+            "height": {
+              "label": "Hauteur"
+            },
+            "width": {
+              "label": "Largeur"
+            }
           },
           "evolved": {
-            "maximumTier": { "label": "Rang maximum" },
-            "mainTraitBonus": { "label": "Bonus de Trait principal" }
+            "maximumTier": {
+              "label": "Rang maximum"
+            },
+            "mainTraitBonus": {
+              "label": "Bonus de Trait principal"
+            }
           },
           "hybrid": {
-            "beastformOptions": { "label": "Nombre de formes" },
-            "advantages": { "label": "Nombre d'avantages" },
-            "features": { "label": "Nombre de Spécificités" }
+            "beastformOptions": {
+              "label": "Nombre de formes"
+            },
+            "advantages": {
+              "label": "Nombre d'avantages"
+            },
+            "features": {
+              "label": "Nombre de Spécificités"
+            }
           }
         },
         "attackName": "Attaque bestiale",
@@ -2097,14 +2209,28 @@
     "SETTINGS": {
       "Appearance": {
         "FIELDS": {
-          "displayFear": { "label": "Affichage de la Peur" },
-          "dualityColorScheme": { "label": "Style du chat" },
-          "showGenericStatusEffects": { "label": "Afficher les effets de statut de Foundry" },
+          "displayFear": {
+            "label": "Affichage de la Peur"
+          },
+          "dualityColorScheme": {
+            "label": "Style du chat"
+          },
+          "showGenericStatusEffects": {
+            "label": "Afficher les effets de statut de Foundry"
+          },
           "expandedTitle": "Développer les descriptions automatiquement",
-          "extendCharacterDescriptions": { "label": "Personnages" },
-          "extendAdversaryDescriptions": { "label": "Adversaires" },
-          "extendEnvironmentDescriptions": { "label": "Environnements" },
-          "extendItemDescriptions": { "label": "Objets" }
+          "extendCharacterDescriptions": {
+            "label": "Personnages"
+          },
+          "extendAdversaryDescriptions": {
+            "label": "Adversaires"
+          },
+          "extendEnvironmentDescriptions": {
+            "label": "Environnements"
+          },
+          "extendItemDescriptions": {
+            "label": "Objets"
+          }
         },
         "fearDisplay": {
           "token": "Jetons",
@@ -2123,16 +2249,30 @@
             "hint": "Activer les règles d'armure et de réduction des dégâts par défaut"
           },
           "defeated": {
-            "enabled": { "label": "Activé" },
-            "overlay": { "label": "Effet de l'overlay" },
-            "characterDefault": { "label": "Défaut pour un Personnage vaincu" },
-            "adversaryDefault": { "label": "Défaut pour un Adversaire vaincu" },
-            "companionDefault": { "label": "Défaut pour un Compagnon vaincu" }
+            "enabled": {
+              "label": "Activé"
+            },
+            "overlay": {
+              "label": "Effet de l'overlay"
+            },
+            "characterDefault": {
+              "label": "Défaut pour un Personnage vaincu"
+            },
+            "adversaryDefault": {
+              "label": "Défaut pour un Adversaire vaincu"
+            },
+            "companionDefault": {
+              "label": "Défaut pour un Compagnon vaincu"
+            }
           },
           "hopeFear": {
             "label": "Espoir & Peur",
-            "gm": { "label": "MJ" },
-            "players": { "label": "Joueurs" }
+            "gm": {
+              "label": "MJ"
+            },
+            "players": {
+              "label": "Joueurs"
+            }
           },
           "levelupAuto": {
             "label": "Automatisation de montée de niveau",
@@ -2172,8 +2312,12 @@
         "resetMovesTitle": "Réinitialiser les actes de repos",
         "resetMovesText": "Voulez-vous vraiment réinitialiser?",
         "FIELDS": {
-          "maxFear": { "label": "Peur max" },
-          "traitArray": { "label": "Modificateurs de Traits initiaux" },
+          "maxFear": {
+            "label": "Peur max"
+          },
+          "traitArray": {
+            "label": "Modificateurs de Traits initiaux"
+          },
           "maxLoadout": {
             "label": "Bonus des cartes maximal",
             "hint": "Laisser vide ou 0 pour un max illimité"
@@ -2258,8 +2402,12 @@
       "VariantRules": {
         "FIELDS": {
           "actionTokens": {
-            "enabled": { "label": "Activé" },
-            "tokens": { "label": "Jetons" }
+            "enabled": {
+              "label": "Activé"
+            },
+            "tokens": {
+              "label": "Jetons"
+            }
           }
         }
       },
