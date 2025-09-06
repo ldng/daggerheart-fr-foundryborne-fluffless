@@ -21,10 +21,16 @@ Pour l'installer, suivez les instructions suivantes :
 
 ![daggerheart-rpg-fr](screenshot.jpg)
 ![daggerheart-rpg-fr](sd-sc-v13.jpg)
+![daggerheart-rpg-fr](sd-sc-v13-0.jpg)
+![daggerheart-rpg-fr](sd-sc-v13-1.jpg)
+![daggerheart-rpg-fr](sd-sc-v13-2.jpg)
+![daggerheart-rpg-fr](sd-sc-v13-3.jpg)
 
-## Version & Compatibilité
+## Utilisation de l'IA.
 
-- Compatibilité Foundry VTT v13.
+- Pour garantir une traduction stable et cohérente à travers les milliers de lignes traitées, nous avons bénéficié de l’assistance d’une IA.
+- Chaque relecture et correction a toutefois été réalisée manuellement par une personne humaine.
+- Nous vous rappelons enfin que nous sommes une équipe bénévole, sans financement, ayant consacré plusieurs centaines d’heures de notre temps personnel afin d’offrir aux joueurs francophones un module leur permettant de profiter pleinement de ce jeu en ligne.
 
 ## License
 
@@ -32,3 +38,7 @@ Pour l'installer, suivez les instructions suivantes :
 - Background image created using Midjourney
 - Music in the background from https://www.fesliyanstudios.com
 - This project is licensed under the AGPL-3.0 License.
+
+## Version & Compatibilité
+
+- Compatibilité Foundry VTT v13.

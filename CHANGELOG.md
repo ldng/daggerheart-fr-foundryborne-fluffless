@@ -1,5 +1,9 @@
 # Changelog
 
+## 13.112.6
+
+- Reformulation de la description pour le Bouclier rond & le Pavois.
+
 ## 13.112.5
 
 - Correction du fichier fr.json

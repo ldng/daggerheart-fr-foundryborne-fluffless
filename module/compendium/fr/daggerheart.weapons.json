@@ -234,12 +234,12 @@
     },
     "Advanced Round Shield": {
       "name": "Bouclier rond avancé",
-      "description": "Protecteur : Ajoutez le Rang du personnage au score d’armure",
+      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
       "atkName": "Attaque",
       "effects": {
         "i5HfkF5aKQuUCTEG": {
           "name": "Protecteur",
-          "description": "Ajoutez le Rang du personnage au score d’armure."
+          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
         }
       }
     },
@@ -299,12 +299,12 @@
     },
     "Advanced Tower Shield": {
       "name": "Pavois avancé",
-      "description": "Barrière : Ajouter +1 par Rang au score d'armure; -1 en Esquive.",
+      "description": "Barrière : Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive.",
       "atkName": "Attaque",
       "effects": {
         "87gedjJZGdFY81Mt": {
           "name": "Barrière",
-          "description": "Ajouter +1 par Rang au score d'armure; -1 en Esquive."
+          "description": "Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive."
         }
       }
     },
@@ -991,12 +991,12 @@
     },
     "Improved Round Shield": {
       "name": "Bouclier rond amélioré",
-      "description": "Protecteur : Ajoutez le Rang du personnage au score d’armure",
+      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
       "atkName": "Attaque",
       "effects": {
         "cXWSV50apzaNQkdA": {
           "name": "Protecteur",
-          "description": "Ajoutez le Rang du personnage au score d’armure."
+          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
         }
       }
     },
@@ -1056,12 +1056,12 @@
     },
     "Improved Tower Shield": {
       "name": "Pavois amélioré",
-      "description": "Barrière : Ajouter +1 par Rang au score d'armure; -1 en Esquive.",
+      "description": "Barrière : Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive.",
       "atkName": "Attaque",
       "effects": {
         "tkNEA1PO3jEFhKCa": {
           "name": "Barrière",
-          "description": "Ajouter +1 par Rang au score d'armure; -1 en Esquive."
+          "description": "Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive."
         }
       }
     },
@@ -1121,12 +1121,12 @@
     },
     "Labrys Axe": {
       "name": "Hache de labrys",
-      "description": "Protecteur : Ajoutez le Rang du personnage au score d’armure",
+      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
       "atkName": "Attaque",
       "effects": {
         "qTxADRsQnKiYfOiQ": {
           "name": "Protecteur",
-          "description": "Ajoutez le Rang du personnage au score d’armure."
+          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
         }
       }
     },
@@ -1318,12 +1318,12 @@
     },
     "Legendary Round Shield": {
       "name": "Bouclier rond légendaire",
-      "description": "Protecteur : Ajoutez le Rang du personnage au score d’armure",
+      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
       "atkName": "Attaque",
       "effects": {
         "Z2p00q5h6x6seXys": {
           "name": "Protecteur",
-          "description": "Ajoutez le Rang du personnage au score d’armure."
+          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
         }
       }
     },
@@ -1383,12 +1383,12 @@
     },
     "Legendary Tower Shield": {
       "name": "Pavois légendaire",
-      "description": "Barrière : Ajouter +1 par Rang au score d'armure; -1 en Esquive.",
+      "description": "Barrière : Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive.",
       "atkName": "Attaque",
       "effects": {
         "lBJMzxdGO2nJdTQS": {
           "name": "Barrière",
-          "description": "Ajouter +1 par Rang au score d'armure; -1 en Esquive."
+          "description": "Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive."
         }
       }
     },
@@ -1602,12 +1602,12 @@
     },
     "Round Shield": {
       "name": "Bouclier rond",
-      "description": "Protecteur : Ajoutez le Rang du personnage au score d’armure",
+      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
       "atkName": "Attaque",
       "effects": {
         "M70a81e0Mg66jHRL": {
           "name": "Protecteur",
-          "description": "Ajoutez le Rang du personnage au score d’armure."
+          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
         }
       }
     },
@@ -1786,12 +1786,12 @@
     },
     "Tower Shield": {
       "name": "Pavois",
-      "description": "Barrière : Ajouter +1 par Rang au score d'armure; -1 en Esquive.",
+      "description": "Barrière : Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive.",
       "atkName": "Attaque",
       "effects": {
         "8r0TcKWXboFV0eqS": {
           "name": "Barrière",
-          "description": "Ajouter +1 par Rang au score d'armure; -1 en Esquive."
+          "description": "Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive."
         }
       }
     },
