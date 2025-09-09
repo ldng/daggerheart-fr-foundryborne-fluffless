@@ -25,7 +25,16 @@
     transform: scale(1);
   }
 }
-/*  Pause icon  */
+/*  Pause  */
+#pause {
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    var(--color-cool-5-75) 40%,
+    var(--color-cool-5-75) 60%,
+    transparent 100%
+  );
+}
 #pause.paused {
   animation: pulsar 3s ease-in-out infinite;
 }
@@ -35,4 +44,6 @@
 }
 #pause figcaption {
   font-family: "Cinzel Decorative", serif;
+  color: goldenrod;
+  text-shadow: 0 0 3px #1e194c;
 }
