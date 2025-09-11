@@ -1,5 +1,9 @@
 # Changelog
 
+## 13.112.7
+
+- Game paused code updated
+
 ## 13.112.6
 
 - Reformulation de la description pour le Bouclier rond & le Pavois.
