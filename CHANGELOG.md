@@ -1,5 +1,9 @@
 # Changelog
 
+## 13.112.8
+
+- Correction de Connaissance en Savoir dans le DRS. Le terme était faux et la définition a été refaite.
+
 ## 13.112.7
 
 - Game paused code updated
