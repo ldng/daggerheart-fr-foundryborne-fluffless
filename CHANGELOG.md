@@ -1,5 +1,9 @@
 # Changelog
 
+## 13.112.9
+
+- Correction des traductions de Cartes de domaine, Main & Caveau. Les termes étaient faux et les définitions on été refaites.
+
 ## 13.112.8
 
 - Correction de Connaissance en Savoir dans le DRS. Le terme était faux et la définition a été refaite.
