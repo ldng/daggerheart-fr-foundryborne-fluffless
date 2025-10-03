@@ -3,7 +3,7 @@
 /* -------------------------------------------- */
 
 /*  Directories  */
-.directory .directory-item.document,
+.directory .directory-item.document:not(.playlist),
 .compendium-sidebar .compendium {
   height: 49px;
 }
