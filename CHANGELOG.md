@@ -1,5 +1,11 @@
 # Changelog
 
+## 13.112.10
+
+- Correction des playlists et musiques qui se superposent
+- Mise à jour des traductions manquantes
+- Mise à jour du fichier fr.json.
+
 ## 13.112.9
 
 - Correction des traductions de Cartes de domaine, Main & Caveau. Les termes étaient faux et les définitions on été refaites.

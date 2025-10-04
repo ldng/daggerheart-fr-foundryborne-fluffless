@@ -1053,6 +1053,12 @@
         "selectType": "Sélectionner le type d'action",
         "selectAction": "Sélection d'action"
       },
+      "TargetTypes": {
+        "any": "Tous",
+        "friendly": "Amical",
+        "hostile": "Hostile",
+        "self": "soi-même"
+      },
       "TemplateTypes": {
         "circle": "Cercle",
         "cone": "Cône",
@@ -1945,7 +1951,9 @@
         "tier4": "Rang 4",
         "domains": "Domaines",
         "downtime": "Repos",
-        "rules": "Règles"
+        "rules": "Règles",
+        "configuration": "Configuration",
+        "base": "Base"
       },
       "Tiers": {
         "1": "Rang 1",
@@ -2046,6 +2054,8 @@
       "save": "Sauvegarde",
       "scalable": "Évolutif",
       "situationalBonus": "Bonus de situation",
+      "spent": "Dépenser",
+      "step": "Étape",
       "stress": "Stress",
       "subclasses": "Sous-classes",
       "success": "Succès",

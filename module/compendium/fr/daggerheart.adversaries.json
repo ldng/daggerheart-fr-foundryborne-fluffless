@@ -3575,6 +3575,7 @@
     "Oak Treant": {
       "name": "Tréant chêne",
       "description": "<p>Un arbre ancien et robuste, animé de vie.</p>",
+      "motivesAndTactics": "Se fondre dans le décor, Préserver la forêt, S’enraciner, Balancer des branches",
       "atkName": "Attaque"
     },
     "Oracle of Doom": {
