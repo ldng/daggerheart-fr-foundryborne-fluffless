@@ -1,5 +1,10 @@
 # Changelog
 
+## 13.112.11
+
+- Correction d'une traduction en doublon qui générait une erreur dans le domaine Lame.
+- Mise à jour des traductions manquantes
+
 ## 13.112.10
 
 - Correction des playlists et musiques qui se superposent
