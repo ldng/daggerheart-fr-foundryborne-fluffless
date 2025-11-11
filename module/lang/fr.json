@@ -429,7 +429,6 @@
       "DaggerheartMenu": {
         "title": "Outils MJ"
       },
-
       "DeleteConfirmation": {
         "title": "Supprimer {type} - {name}",
         "text": "Êtes-vous sûr de vouloir supprimer {name} ?"
@@ -2336,6 +2335,9 @@
           "displayFear": {
             "label": "Affichage de la Peur"
           },
+          "displayCountdownUI": {
+            "label": "Afficher l’interface de compte à rebours"
+          },
           "showGenericStatusEffects": {
             "label": "Afficher les effets de statut de Foundry"
           },
@@ -2477,6 +2479,9 @@
       },
       "Homebrew": {
         "newDowntimeMove": "Nouvel acte de repos",
+        "downtimeMove": "Acte de repos",
+        "armorFeature": "Spécificité d’armure",
+        "weaponFeature": "Spécificité d’arme",
         "newFeature": "Nouvelle spécificité d’objet",
         "downtimeMoves": "Actes de repos",
         "itemFeatures": "Spécificités d’objet",
@@ -2688,7 +2693,6 @@
         "toggleIconMode": "Basculer en mode icône uniquement",
         "noPlayerAccess": "Ce compte à rebours n’est visible par aucun joueur"
       },
-
       "ItemBrowser": {
         "title": "Navigateur de compendium Daggerheart",
         "hint": "Sélectionnez un répertoire dans la barre latérale afin de commencer à naviguer dans le compendium",
@@ -2730,7 +2734,6 @@
           "loots": "Butins"
         }
       },
-
       "Notifications": {
         "adversaryMissing": "L'adversaire lié n'existe plus.",
         "beastformInapplicable": "Une forme bestiale ne peut être appliquée qu'à un personnage.",

@@ -1,11 +1,11 @@
 # Changelog
 
-## 13.120.1
+## 13.121.1
 
-- Mise à jour du module pour la version 1.2.0 du système
+- Mise à jour du module pour la version 1.2.1 du système
 - Mise à jour des traductions manquantes.
 - Mise à jour du fichier fr.json.
-- Version minimale 1.2.0 du système pour pouvoir utiliser le module.
+- Version minimale 1.2.1 du système pour pouvoir utiliser le module.
 
 ## 13.112.11
 
