@@ -65,12 +65,6 @@
           "name": "Adrénaline",
           "description": "<p>Lorsque vous êtes Vulnérable, ajoutez votre niveau à vos jets de dégâts.</p>"
         }
-      },
-      "actions": {
-        "UgffABhuobRDP7MQ": {
-          "name": "Appliquer",
-          "description": "<p>Lorsque vous êtes Vulnérable, ajoutez votre niveau à vos jets de dégâts.</p>"
-        }
       }
     },
     "Advanced Training": {
@@ -119,7 +113,13 @@
     },
     "Battle-Bonded": {
       "name": "Lien de bataille",
-      "description": "<p>Lorsqu’un adversaire vous attaque alors qu’il se trouve à portée de Mêlée de votre Compagnon, vous gagnez un bonus de +2 à votre Esquive contre cette attaque.</p>"
+      "description": "<p>Lorsqu’un adversaire vous attaque alors qu’il se trouve à portée de Mêlée de votre Compagnon, vous gagnez un bonus de +2 à votre Esquive contre cette attaque.</p>",
+      "effects": {
+        "IZhakv6EuG8DO4a3": {
+          "name": "Lien de bataille",
+          "description": "<p>Lorsqu’un adversaire vous attaque alors qu’il se trouve à portée de Mêlée de votre Compagnon, vous gagnez un bonus de +2 à votre Esquive contre cette attaque.</p>"
+        }
+      }
     },
     "Battle Ritual": {
       "name": "Rituel de combat",
@@ -373,7 +373,13 @@
     },
     "Elusive Predator": {
       "name": "Prédateur insaisissable",
-      "description": "<p>Lorsque votre Proie vous attaque, vous bénéficiez d'un bonus de +2 à votre Esquive contre cette attaque.</p>"
+      "description": "<p>Lorsque votre Proie vous attaque, vous bénéficiez d'un bonus de +2 à votre Esquive contre cette attaque.</p>",
+      "effects": {
+        "X4llFOcAcdJLbear": {
+          "name": "Prédateur insaisissable",
+          "description": "<p>Lorsque votre Proie vous attaque, vous bénéficiez d'un bonus de +2 à votre Esquive contre cette attaque.</p>"
+        }
+      }
     },
     "Enchanted Aid": {
       "name": "Aide enchantée",

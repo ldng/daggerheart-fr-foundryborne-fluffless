@@ -1,5 +1,12 @@
 # Changelog
 
+## 13.120.1
+
+- Mise à jour du module pour la version 1.2.0 du système
+- Mise à jour des traductions manquantes.
+- Mise à jour du fichier fr.json.
+- Version minimale 1.2.0 du système pour pouvoir utiliser le module.
+
 ## 13.112.11
 
 - Correction d'une traduction en doublon qui générait une erreur dans le domaine Lame.

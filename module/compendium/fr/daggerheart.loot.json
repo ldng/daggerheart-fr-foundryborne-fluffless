@@ -243,6 +243,12 @@
     "Glamour Stone": {
       "name": "Pierre d’illusion",
       "description": "<p>Activez cette pierre de la taille d’un caillou pour mémoriser l’apparence de quelqu’un que vous voyez. Dépensez un Espoir pour reproduire cette apparence sur vous comme une illusion.</p>",
+      "effects": {
+        "K5SB6tfuDkdVaQYe": {
+          "name": "Pierre d’illusion",
+          "description": "<p>Activez cette pierre de la taille d’un caillou pour mémoriser l’apparence de quelqu’un que vous voyez. Dépensez un Espoir pour reproduire cette apparence sur vous comme une illusion.</p>"
+        }
+      },
       "actions": {
         "ATQgH12mufTOQLKs": {
           "name": "Créer une illusion",
@@ -364,7 +370,13 @@
     },
     "Ring of Resistance": {
       "name": "Anneau de résistance",
-      "description": "<p>Une fois par repos long, vous pouvez activer cet anneau après une attaque réussie contre vous pour réduire les dégâts de moitié.</p>",
+      "description": "<p>Une fois par repos long, vous pouvez activer cet anneau après une attaque réussie contre vous afin d’en réduire les dégâts de moitié.</p>",
+      "effects": {
+        "Sj7uGf560T7u4rlX": {
+          "name": "Anneau de résistance",
+          "description": "<p>Une fois par repos long, vous pouvez activer cet anneau après une attaque réussie contre vous afin d’en réduire les dégâts de moitié.</p>"
+        }
+      },
       "actions": {
         "4swwe8SZeh2KyPtl": {
           "name": "Activer",
@@ -376,9 +388,9 @@
       "name": "Anneau de silence",
       "description": "<p>Dépensez un Espoir pour activer cet anneau. Vos pas deviennent silencieux jusqu’à votre prochain repos.</p>",
       "effects": {
-        "aCt3QjdeTREZAlEa": {
+        "9JSLRu7amQ4iuIO7": {
           "name": "Anneau de silence",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vos pas deviennent silencieux jusqu’à votre prochain repos.</span></p>"
+          "description": "<p>Vos pas deviennent silencieux jusqu’à votre prochain repos.</p>"
         }
       },
       "actions": {

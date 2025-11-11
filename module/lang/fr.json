@@ -20,11 +20,19 @@
       "character": "Personnage",
       "companion": "Compagnon",
       "adversary": "Adversaire",
-      "environment": "Environnement"
+      "environment": "Environnement",
+      "party": "Groupe"
     }
   },
   "CONTROLS": {
     "inFront": "Devant"
+  },
+  "SCENE": {
+    "TABS": {
+      "SHEET": {
+        "dh": "Daggerheart"
+      }
+    }
   },
   "DAGGERHEART": {
     "ACTIONS": {
@@ -64,6 +72,14 @@
           "exactHint": "Le Rang du personnage est utilisé si le champ est vide.",
           "label": "Forme bestiale"
         },
+        "damage": {
+          "multiplier": "Multiplicateur",
+          "flatMultiplier": "Multiplicateur direct"
+        },
+        "general": {
+          "customFormula": "Formule personnalisée",
+          "formula": "Formule"
+        },
         "displayInChat": "Afficher dans le chat"
       },
       "RollField": {
@@ -82,6 +98,7 @@
           "label": "Inclure les dégâts de l'objet"
         },
         "multiplier": "Multiplicateur",
+        "saveHint": "Définissez un Trait par défaut pour activer le Jet de Réaction. Il pourra être modifié plus tard dans la fenêtre de Jet de Réaction.",
         "resultBased": {
           "label": "Formule basée sur le résultat Espoir/Peur."
         },
@@ -191,7 +208,9 @@
           "hint": "Ajoutez des mots-clés ou des textes courts pour vous rappeler des sources d'avantage."
         },
         "age": "Âge",
+        "backgroundQuestions": "Historiques",
         "companionFeatures": "Spécificités de compagnon",
+        "connections": "Liens",
         "contextMenu": {
           "consume": "Consommer l'objet",
           "equip": "Équiper",
@@ -232,6 +251,7 @@
           "confirmTitle": "Montée de niveau du Compagnon",
           "confirmText": "Voulez-vous faire gagner {levelChange} niveaux à {name} ? (Vous pouvez le faire manuellement plus tard)"
         },
+        "viewLevelups": "Voir les montées de niveau",
         "InvalidOldCharacterImportTitle": "Importation d’ancien personnage",
         "InvalidOldCharacterImportText": "Les données d'un personnage exportées avant la version 1.1 du système ne permettront pas de générer un personnage complet. Voulez-vous continuer ?"
       },
@@ -288,6 +308,9 @@
       }
     },
     "APPLICATIONS": {
+      "Attribution": {
+        "title": "Attribution"
+      },
       "CharacterCreation": {
         "tabs": {
           "ancestry": "Ascendance",
@@ -296,7 +319,8 @@
           "experience": "Expérience",
           "traits": "Traits",
           "domainCards": "Cartes de Domaine",
-          "equipment": "Équipement"
+          "equipment": "Équipement",
+          "story": "Histoire"
         },
         "ancestryNamePlaceholder": "Nom de votre ascendance",
         "buttonTitle": "Création de personnage",
@@ -317,6 +341,7 @@
         "selectSubclass": "Sélectionner une sous-classe",
         "startingItems": "Objets de départ",
         "story": "Histoire",
+        "storyExplanation": "Sélectionnez les informations relatives à l’historique et aux liens que vous souhaitez copier dans l’historique de votre personnage.",
         "suggestedArmor": "Armure suggérée",
         "suggestedPrimaryWeapon": "Arme principale suggérée",
         "suggestedSecondaryWeapon": "Arme secondaire suggérée",
@@ -340,7 +365,8 @@
         "toLoadout": "Envoyer dans la Main",
         "toVault": "Envoyer dans le Caveau",
         "unequip": "Déséquiper",
-        "useItem": "Utiliser l'objet"
+        "useItem": "Utiliser l'objet",
+        "cancelBeastform": "Annuler la Forme bestiale"
       },
       "Countdown": {
         "addCountdown": "Ajouter un compte à rebours",
@@ -366,11 +392,14 @@
                     "label": "Valeur"
                   }
                 }
+              },
+              "type": {
+                "label": "Type de compte à rebours"
               }
             }
           }
         },
-        "newCountdown": "Nouveau compte à rebours",
+        "newCountdown": "Nouveau",
         "openOwnership": "Modifier la propriété du joueur",
         "removeCountdownText": "Êtes-vous sûr de vouloir supprimer le compte à rebours : {name} ?",
         "removeCountdownTitle": "Supprimer le compte à rebours",
@@ -381,6 +410,26 @@
           "encounter": "Rencontre"
         }
       },
+      "CountdownEdit": {
+        "title": "Modification des comptes à rebours",
+        "viewTitle": "Comptes à rebours",
+        "editTitle": "Modifier les comptes à rebours",
+        "newCountdown": "Nouveau",
+        "removeCountdownTitle": "Supprimer le compte à rebours",
+        "removeCountdownText": "Êtes-vous sûr de vouloir supprimer le compte à rebours : {name} ?",
+        "current": "Actuel",
+        "max": "Max",
+        "currentCountdownValue": "Actuel : {value}",
+        "currentCountdownMax": "Max : {value}",
+        "category": "Catégorie",
+        "type": "Type",
+        "defaultOwnershipTooltip": "Propriété par défaut des comptes à rebours pour les joueurs",
+        "hideNewCountdowns": "Masquer les nouveaux comptes à rebours"
+      },
+      "DaggerheartMenu": {
+        "title": "Outils MJ"
+      },
+
       "DeleteConfirmation": {
         "title": "Supprimer {type} - {name}",
         "text": "Êtes-vous sûr de vouloir supprimer {name} ?"
@@ -452,8 +501,14 @@
       },
       "HUD": {
         "tokenHUD": {
-          "genericEffects": "Effets de Foundry"
+          "genericEffects": "Effets de Foundry",
+          "depositPartyTokens": "Déposer les jetons du groupe",
+          "retrievePartyTokens": "Récupérer les jetons du groupe"
         }
+      },
+      "ImageSelect": {
+        "title": "Sélectionner une image",
+        "selectImage": "Sélectionner une image"
       },
       "Levelup": {
         "actions": {
@@ -556,28 +611,42 @@
           "pretext": "Lorsque vous montez de niveau, enregistrez-le sur votre feuille de personnage, puis choisissez deux options dans la liste ci-dessous ou une option non cochée du niveau précédent.",
           "posttext": "Prenez une carte de domaine supplémentaire de votre niveau ou inférieur dans un domaine auquel vous avez accès."
         },
-        "title": "Montée de niveau de {actor}"
+        "title": "Montée de niveau de {actor}",
+        "viewModeTitle": "Montée de niveau de {actor} (mode lecture)"
       },
       "MulticlassChoice": {
-        "title": "Multi-classage - {actor}",
+        "title": "Multi-classe – {actor}",
         "explanation": "Vous ajoutez {class} comme votre multi-classe",
-        "selectDomainPrompt": "Sélectionnez votre nouveau domaine"
+        "selectDomainPrompt": "Sélectionnez votre nouveau Domaine"
       },
       "OwnershipSelection": {
-        "title": "Sélection de la propriété - {name}",
+        "title": "Sélection de la propriété – {name}",
         "default": "Propriété par défaut"
       },
       "ReactionRoll": {
-        "title": "Jet de réaction : {trait}"
+        "title": "Jet de Réaction : {trait}"
       },
       "RerollDialog": {
         "title": "Relancer",
-        "deselectDiceNotification": "Désélectionnez d'abord un des dés sélectionnés",
+        "deselectDiceNotification": "Désélectionnez d’abord un des dés sélectionnés",
         "acceptCurrentRolls": "Accepter les jets actuels"
       },
       "ResourceDice": {
         "title": "Ressource {name}",
         "rerollDice": "Relancer les dés"
+      },
+      "TagTeamSelect": {
+        "title": "Jet d’action combinée",
+        "leaderTitle": "Initiateur",
+        "membersTitle": "Participants",
+        "partyTeam": "Groupe",
+        "hopeCost": "Coût en Espoir",
+        "initiatingCharacter": "Initiateur",
+        "linkMessageHint": "Effectuez un jet depuis votre fiche de personnage pour le lier au jet d’action combinée",
+        "damageNotRolled": "Les dégâts n’ont pas encore été lancés dans le message du chat",
+        "insufficientHope": "L’initiateur n’a pas assez d’Espoir",
+        "createTagTeam": "Créer un jet d’action combinée",
+        "chatMessageRollTitle": "Jet"
       }
     },
     "CLASS": {
@@ -921,6 +990,11 @@
         "magical": {
           "name": "Magique",
           "abbreviation": "Mag"
+        },
+        "direct": {
+          "name": "Dommage Direct",
+          "short": "D. Direct",
+          "abbreviation": "DD"
         }
       },
       "DeathMoves": {
@@ -970,23 +1044,28 @@
       "HealingType": {
         "hitPoints": {
           "name": "Points de Vie",
-          "abbreviation": "PV"
+          "abbreviation": "PV",
+          "inChatRoll": "Dommage"
         },
         "stress": {
           "name": "Stress",
-          "abbreviation": "STR"
+          "abbreviation": "STR",
+          "inChatRoll": "Stress"
         },
         "hope": {
           "name": "Espoir",
-          "abbreviation": "ESP"
+          "abbreviation": "ESP",
+          "inChatRoll": "Espoir"
         },
         "armor": {
           "name": "Emplacement d'Armure",
-          "abbreviation": "ARM"
+          "abbreviation": "ARM",
+          "inChatRoll": "Emplacement d'Armure"
         },
         "fear": {
           "name": "Peur",
-          "abbreviation": "PEUR"
+          "abbreviation": "PEUR",
+          "inChatRoll": "Peur"
         }
       },
       "ItemResourceProgression": {
@@ -1912,6 +1991,10 @@
           }
         }
       },
+      "SpotlightRequests": {
+        "singular": "Demande de mise en avant",
+        "plural": "Demandes de mise en avant"
+      },
       "Tabs": {
         "details": "Détails",
         "attack": "Attaque",
@@ -1936,6 +2019,7 @@
         "story": "Histoire",
         "biography": "Biographie",
         "general": "Général",
+        "resources": "Ressources",
         "foundation": "De Base",
         "specialization": "Spécialisation",
         "mastery": "Maîtrise",
@@ -1951,7 +2035,13 @@
         "tier4": "Rang 4",
         "domains": "Domaines",
         "downtime": "Repos",
+        "roll": "Jet",
         "rules": "Règles",
+        "partyMembers": "Membres du groupe",
+        "projects": "Projets",
+        "types": "Types",
+        "itemFeatures": "Spécificités d’objet",
+        "questions": "Questions",
         "configuration": "Configuration",
         "base": "Base"
       },
@@ -1970,10 +2060,12 @@
       "amount": "Montant",
       "any": "N'importe",
       "armor": "Armure",
+      "armorFeatures": "Spécificités d’armure",
       "armors": "Armures",
       "armorScore": "Valeur d'armure",
       "activeEffects": "Effets actifs",
       "armorSlots": "Armure",
+      "artistAttribution": "Illustration par : {artist}",
       "attack": "Attaque",
       "basics": "Bases",
       "bonus": "Bonus",
@@ -1981,6 +2073,7 @@
       "continue": "Continuer",
       "criticalSuccess": "Succès critique",
       "criticalShort": "Critique",
+      "custom": "Personnalisé",
       "d20Roll": "Jet de D20",
       "damage": "Dégâts",
       "damageRoll": "Jet de dégâts",
@@ -2003,6 +2096,7 @@
       "fear": "Peur",
       "features": "Spécificités",
       "formula": "Formule",
+      "gm": "MJ",
       "healing": "Soin",
       "healingRoll": "Jet de soin",
       "hit": {
@@ -2021,6 +2115,7 @@
       "inactiveEffects": "Effets inactifs",
       "inventory": "Inventaire",
       "itemResource": "Ressource d'objet",
+      "itemQuantity": "Quantité d’objet",
       "items": "Objets",
       "label": "Étiquette",
       "level": "Niveau",
@@ -2039,11 +2134,16 @@
       "none": "Aucun",
       "noTarget": "Aucune cible actuelle",
       "partner": "Partenaire",
+      "player": {
+        "single": "Joueur",
+        "plurial": "Joueurs"
+      },
       "proficiency": "Maîtrise",
       "quantity": "Quantité",
       "range": "Portée",
       "reactionRoll": "Jet de réaction",
       "recovery": "Récupération",
+      "refresh": "Actualiser",
       "reroll": "Relancer",
       "rerollThing": "Relancer {thing}",
       "resource": "Ressource",
@@ -2066,6 +2166,7 @@
       },
       "title": "Titre",
       "total": "Total",
+      "traitModifier": "Modificateur de trait",
       "true": "Vrai",
       "type": "Type",
       "unarmed": "À mains nues",
@@ -2075,11 +2176,23 @@
       "used": "Utilisé",
       "uses": "Utilisations",
       "value": "Valeur",
+      "weaponFeatures": "Spécificités d’arme",
       "weapons": "Armes",
       "withThing": "Avec {thing}"
     },
     "ITEMS": {
       "FIELDS": {
+        "attribution": {
+          "source": {
+            "label": "Source"
+          },
+          "page": {
+            "label": "Page"
+          },
+          "artist": {
+            "label": "Artiste"
+          }
+        },
         "resource": {
           "amount": {
             "label": "Montant"
@@ -2137,7 +2250,7 @@
             "label": "Avantage sur"
           },
           "tokenImg": {
-            "label": "Image de token"
+            "label": "Image du jeton"
           },
           "tokenRingImg": {
             "label": "Texture"
@@ -2174,7 +2287,7 @@
         "attackName": "Attaque bestiale",
         "beastformEffect": "Transformation en bête",
         "dialogTitle": "Sélection de forme bestiale",
-        "tokenTitle": "token de forme bestiale",
+        "tokenTitle": "Jeton de forme bestiale",
         "transform": "Transformer",
         "evolve": "Évoluer",
         "evolvedFeatureTitle": "Évolué",
@@ -2198,7 +2311,8 @@
         }
       },
       "Consumable": {
-        "consumeOnUse": "Consommé à l'utilisation"
+        "consumeOnUse": "Consommé à l'utilisation",
+        "destroyOnEmpty": "Détruire lorsque c'est vide"
       },
       "DomainCard": {
         "type": "Type",
@@ -2222,11 +2336,11 @@
           "displayFear": {
             "label": "Affichage de la Peur"
           },
-          "dualityColorScheme": {
-            "label": "Style du chat"
-          },
           "showGenericStatusEffects": {
             "label": "Afficher les effets de statut de Foundry"
+          },
+          "hideAttribution": {
+            "label": "Masquer l’attribution"
           },
           "expandedTitle": "Développer les descriptions automatiquement",
           "extendCharacterDescriptions": {
@@ -2240,6 +2354,24 @@
           },
           "extendItemDescriptions": {
             "label": "Objets"
+          },
+          "expandRollMessage": {
+            "title": "Développer automatiquement les sections de message",
+            "desc": {
+              "label": "Description"
+            },
+            "roll": {
+              "label": "Formule"
+            },
+            "damage": {
+              "label": "Dégâts / Soins"
+            },
+            "target": {
+              "label": "Cible"
+            }
+          },
+          "useResourcePips": {
+            "label": "Affichage en points pour les ressources"
           }
         },
         "fearDisplay": {
@@ -2304,23 +2436,53 @@
           },
           "resourceScrollTexts": {
             "label": "Afficher les textes défilants de ressource",
-            "hint": "Quand un personnage subit des dégâts ou utilise une armure, un texte défilant apparaît près de son token."
+            "hint": "Quand un personnage subit des dégâts ou utilise une armure, un texte défilant apparaît près de son jeton."
           },
           "playerCanEditSheet": {
             "label": "Autoriser la modification manuelle",
             "hint": "Les joueurs peuvent accéder aux paramètres manuels pour modifier leurs statistiques sans suivre les règles."
+          },
+          "roll": {
+            "roll": {
+              "label": "Jet",
+              "hint": "Comportement automatique pour les jets tels que : Attaque, Incantation, etc."
+            },
+            "damage": {
+              "label": "Jet de Dégâts/Soin",
+              "hint": "Comportement automatique pour les jets de Dégâts et de Soin après l’Attaque ou l’Incantation."
+            },
+            "save": {
+              "label": "Jet de Réaction",
+              "hint": "Comportement automatique lorsqu’un Jet de Réaction est nécessaire. Les cibles doivent être sélectionnées avant l’action."
+            },
+            "damageApply": {
+              "label": "Appliquer les Dégâts/Soin",
+              "hint": "Applique automatiquement les dégâts et les soins. Les cibles doivent être sélectionnées avant que l'action ne soit effectuée et l’automatisation du Jet de Réaction ne doit pas être définie sur Jamais. Ignore les permissions des utilisateurs."
+            },
+            "effect": {
+              "label": "Appliquer les Effets",
+              "hint": "Applique automatiquement les effets. Les cibles doivent être sélectionnées avant que l'action ne soit effectuée et l’automatisation du Jet de Réaction ne doit pas être définie sur Jamais. Ignore les permissions des utilisateurs."
+            }
+          },
+          "summaryMessages": {
+            "label": "Messages récapitulatifs"
           }
         },
         "defeated": {
           "title": "Comportement des acteurs Vaincus"
+        },
+        "roll": {
+          "title": "Actions"
         }
       },
       "Homebrew": {
-        "newDowntimeMove": "Acte de repos",
+        "newDowntimeMove": "Nouvel acte de repos",
+        "newFeature": "Nouvelle spécificité d’objet",
         "downtimeMoves": "Actes de repos",
+        "itemFeatures": "Spécificités d’objet",
         "nrChoices": "# d'actes par repos",
         "resetMovesTitle": "Réinitialiser les actes de repos",
-        "resetMovesText": "Voulez-vous vraiment réinitialiser?",
+        "resetMovesText": "Voulez-vous vraiment réinitialiser ?",
         "FIELDS": {
           "maxFear": {
             "label": "Peur max"
@@ -2357,6 +2519,10 @@
           "deleteDomain": "Supprimer le domaine",
           "deleteDomainText": "Voulez-vous supprimer le domaine {name}? Il sera retiré de tous les PNJ de ce monde. Les Compendiums ne sont pas affectés.",
           "duplicateDomain": "Il y a déjà un domaine avec cet ID."
+        },
+        "adversaryType": {
+          "title": "Types d’adversaires personnalisés",
+          "newType": "Type d’adversaire"
         }
       },
       "Menu": {
@@ -2377,10 +2543,8 @@
           "hint": "Règle de système pour afficher les portées"
         },
         "appearance": {
-          "title": "Paramètres d'apparence",
           "label": "Paramètres d'apparence",
           "hint": "Modifie l'apparence de différentes parties du système",
-          "name": "Paramètres d'apparence",
           "duality": "Jets de dualité",
           "diceSoNice": {
             "title": "Dice So Nice",
@@ -2424,6 +2588,17 @@
       "ResetSettings": {
         "resetConfirmationTitle": "Réinitialiser les paramètres",
         "resetConfirmationText": "Voulez-vous vraiment réinitialiser les {settings}?"
+      },
+      "Scene": {
+        "FIELDS": {
+          "rangeMeasurement": {
+            "setting": {
+              "label": "Paramètre"
+            }
+          }
+        },
+        "disabledText": "Les mesures Daggerheart sont désactivées dans les paramètres du système – Règles variantes",
+        "rangeMeasurement": "Mesure de portée"
       }
     },
     "UI": {
@@ -2431,14 +2606,20 @@
         "action": {
           "title": "Action"
         },
+        "appliedTo": "Appliqué à",
         "applyEffect": {
-          "title": "Appliquer des effets - {name}"
+          "title": "Appliquer des effets – {name}"
         },
         "attackRoll": {
-          "title": "Attaque - {attack}",
+          "title": "Attaque – {attack}",
           "rollDamage": "Jet de dégâts",
           "rollHealing": "Jet de soin",
           "applyEffect": "Appliquer les effets"
+        },
+        "clearResource": "Effacer {quantity} {resource}",
+        "damageSummary": {
+          "title": "Dégâts appliqués",
+          "healingTitle": "Soin appliqué"
         },
         "damageRoll": {
           "title": "Dégâts - {damage}",
@@ -2461,30 +2642,106 @@
         "dualityRoll": {
           "abilityCheckTitle": "Jet de Dualité - {ability}"
         },
+        "effectSummary": {
+          "title": "Effects Applied"
+        },
         "featureTitle": "Spécificités de classe",
+        "groupRoll": {
+          "title": "Jet de groupe",
+          "leader": "Chef de groupe",
+          "partyTeam": "Groupe",
+          "team": "Équipe",
+          "selectLeader": "Sélectionnez un chef de groupe",
+          "selectMember": "Sélectionnez un membre",
+          "rerollTitle": "Relancer le jet de groupe",
+          "rerollContent": "Voulez-vous vraiment relancer votre jet de {trait} ?",
+          "rerollTooltip": "Relancer"
+        },
         "healingRoll": {
           "title": "Soin - {damage}",
           "heal": "Soigner",
           "applyHealing": "Appliquer les soins"
         },
+        "markResource": "Cocher {quantity} {resource}",
+        "refreshMessage": {
+          "title": "Rafraîchissement de spécificité",
+          "header": "Rafraîchi"
+        },
         "reroll": {
           "confirmTitle": "Relancer les dés",
-          "confirmText": "Voulez-vous vraiment relancer?"
+          "confirmText": "Voulez-vous vraiment relancer ?"
         },
         "resourceRoll": {
           "playerMessage": "{user} a relancé son {name}"
+        },
+        "tagTeam": {
+          "title": "Action combinée",
+          "membersTitle": "Membres"
         }
       },
+      "ChatLog": {
+        "rerollDamage": "Relancer les dégâts",
+        "assignTagRoll": "Définir comme jet d’action combinée"
+      },
+      "Countdowns": {
+        "title": "Comptes à rebours",
+        "toggleIconMode": "Basculer en mode icône uniquement",
+        "noPlayerAccess": "Ce compte à rebours n’est visible par aucun joueur"
+      },
+
+      "ItemBrowser": {
+        "title": "Navigateur de compendium Daggerheart",
+        "hint": "Sélectionnez un répertoire dans la barre latérale afin de commencer à naviguer dans le compendium",
+        "searchPlaceholder": "Rechercher...",
+        "columnName": "Nom",
+        "tooltipFilters": "Filtres",
+        "tooltipErase": "Effacer",
+        "difficultyMin": "Difficulté (Min)",
+        "difficultyMax": "Difficulté (Max)",
+        "hitPointsMin": "Points de Vie (Min)",
+        "hitPointsMax": "Points de Vie (Max)",
+        "stressMin": "Stress (Min)",
+        "stressMax": "Stress (Max)",
+        "armorScoreMin": "Score d’Armure (Min)",
+        "armorScoreMax": "Score d’Armure (Max)",
+        "levelMin": "Niveau (Min)",
+        "levelMax": "Niveau (Max)",
+        "recallCostMin": "Coût de rappel (Min)",
+        "recallCostMax": "Coût de rappel (Max)",
+        "evasionMin": "Esquive (Min)",
+        "evasionMax": "Esquive (Max)",
+        "subtype": "Sous-type",
+        "folders": {
+          "characters": "Personnages",
+          "adversaries": "Adversaires",
+          "ancestries": "Ascendances",
+          "equipment": "Équipement",
+          "classes": "Classes",
+          "subclasses": "Sous-classes",
+          "domainCards": "Cartes de Domaine",
+          "communities": "Communautés",
+          "environments": "Environnements",
+          "beastforms": "Formes bestiales",
+          "features": "Spécificités",
+          "items": "Objets",
+          "weapons": "Armes",
+          "armors": "Armures",
+          "consumables": "Consommables",
+          "loots": "Butins"
+        }
+      },
+
       "Notifications": {
         "adversaryMissing": "L'adversaire lié n'existe plus.",
         "beastformInapplicable": "Une forme bestiale ne peut être appliquée qu'à un personnage.",
         "beastformAlreadyApplied": "Le personnage a déjà une forme bestiale !",
         "noTargetsSelected": "Aucune cible n'est sélectionnée.",
-        "attackTargetDoesNotExist": "Le token cible n'existe plus.",
+        "noTargetsSelectedOrPerm": "Aucune cible n’est sélectionnée ou ne dispose de l’autorisation de mise à jour.",
+        "attackTargetDoesNotExist": "Le jeton cible n'existe plus.",
         "insufficentAdvancements": "Vous n'avez pas assez d'avancements.",
         "noAssignedPlayerCharacter": "Vous n'avez pas de personnage assigné.",
-        "noSelectedToken": "Vous n'avez pas de token sélectionné.",
-        "onlyUseableByPC": "Ne peut être utilisé que par un token de PJ.",
+        "noSelectedToken": "Vous n'avez pas de jeton sélectionné.",
+        "onlyUseableByPC": "Ne peut être utilisé que par un jeton de PJ.",
         "dualityParsing": "Le jet d'action n'est pas formaté correctement.",
         "attributeFaulty": "L'attribut fourni n'existe pas.",
         "domainCardWrongDomain": "Vous n'avez pas accès à ce domaine.",
@@ -2507,6 +2764,8 @@
         "wrongDomain": "La carte ne fait pas partie de vos domaines.",
         "cardTooHighLevel": "La carte est d'un niveau trop élevé !",
         "duplicateCard": "Vous ne pouvez pas sélectionner la même carte plusieurs fois.",
+        "duplicateCharacter": "Cet acteur est déjà enregistré dans la liste des membres du groupe.",
+        "onlyCharactersInPartySheet": "Vous ne pouvez faire glisser que des personnages vers une fiche de groupe.",
         "notPrimary": "L'arme n'est pas une arme principale !",
         "notSecondary": "L'arme n'est pas une arme secondaire !",
         "itemTooHighTier": "L'objet doit être de niveau 1.",
@@ -2535,10 +2794,22 @@
         "loadoutMaxReached": "Limite de votre Main atteinte. Déplacez au moins une carte de domaine vers le coffre-fort ou augmentez la limite dans les paramètres personnalisés si vous le souhaitez.",
         "domainMaxReached": "Limite de domaines pour la classe atteinte. Augmentez la limite dans les paramètres maison si vous le souhaitez.",
         "insufficientResources": "Ressources insuffisantes.",
+        "actionNoUsesRemaining": "Cette action n’a plus d’utilisations restantes.",
         "multiclassAlreadyPresent": "Vous avez déjà une classe et une multi-classe.",
         "subclassesAlreadyPresent": "Vous avez déjà une classe et une sous-classe pour la multi-classe.",
-        "noDiceSystem": "Votre système de dés {system} n'a pas de dé à {faces} faces.",
-        "subclassAlreadyLinked": "{name} est déjà définie comme une sous-classe de {class}. Supprimez-la d’abord de cette classe si vous souhaitez l’attribuer comme sous-classe à une autre."
+        "noDiceSystem": "Votre système de dés {system} n’a pas de dé à {faces} faces.",
+        "gmMenuRefresh": "Vous avez rafraîchi toutes les actions et ressources {types}.",
+        "subclassAlreadyLinked": "{name} est déjà définie comme une sous-classe de {class}. Supprimez-la d’abord de cette classe si vous souhaitez l’attribuer comme sous-classe à une autre.",
+        "gmRequired": "Cette action nécessite la présence d’un MJ en ligne.",
+        "gmOnly": "Cet élément est accessible uniquement au MJ.",
+        "noActorOwnership": "Vous n’avez pas les permissions nécessaires pour ce personnage."
+      },
+      "Sidebar": {
+        "daggerheartMenu": {
+          "title": "Menu Daggerheart",
+          "startSession": "Démarrer la session",
+          "startScene": "Démarrer la scène"
+        }
       },
       "Tooltip": {
         "disableEffect": "Désactiver l'effet",
@@ -2565,7 +2836,9 @@
         "rulesOff": "Règles inactives",
         "remainingUses": "Usages rafraîchis à {type}",
         "rightClickExtand": "Clic droit pour développer",
-        "companionPartnerLevelBlock": "Le compagnon a besoin qu'on lui assigne un partenaire pour pouvoir monter de niveau."
+        "companionPartnerLevelBlock": "Le compagnon a besoin qu'on lui assigne un partenaire pour pouvoir monter de niveau.",
+        "configureAttribution": "Configurer l’attribution",
+        "deleteItem": "Supprimer l’objet"
       }
     }
   }

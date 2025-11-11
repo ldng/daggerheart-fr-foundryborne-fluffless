@@ -24,17 +24,6 @@
     "Tier 4": "Rang 4"
   },
   "entries": {
-    "Black Powder Revolver": {
-      "name": "Revolver à poudre noire",
-      "description": "Rechargeable : Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
-      "atkName": "Attaque",
-      "actions": {
-        "8BHprlLTXO0C71ps": {
-          "name": "Recharger",
-          "description": "Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau."
-        }
-      }
-    },
     "Aantari Bow": {
       "name": "Arc d'aantari",
       "description": "Fiable : +1 aux jets d'attaque",
@@ -289,13 +278,7 @@
     "Advanced Spear": {
       "name": "Lance avancée",
       "description": "Encombrant : −1 en Finesse",
-      "atkName": "Attaque",
-      "effects": {
-        "hl0S2LrBY5Mg69q6": {
-          "name": "Encombrant",
-          "description": "−1 en Finesse"
-        }
-      }
+      "atkName": "Attaque"
     },
     "Advanced Tower Shield": {
       "name": "Pavois avancé",
@@ -366,6 +349,17 @@
       "name": "Hache d'armes",
       "description": "",
       "atkName": "Attaque"
+    },
+    "Black Powder Revolver": {
+      "name": "Revolver à poudre noire",
+      "description": "Rechargeable : Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
+      "atkName": "Attaque",
+      "actions": {
+        "8BHprlLTXO0C71ps": {
+          "name": "Recharger",
+          "description": "Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau."
+        }
+      }
     },
     "Bladed Whip": {
       "name": "Fouet à lames",
@@ -1046,13 +1040,7 @@
     "Improved Spear": {
       "name": "Lance améliorée",
       "description": "Encombrant : −1 en Finesse",
-      "atkName": "Attaque",
-      "effects": {
-        "8twXPJELZpvFWA5K": {
-          "name": "Encombrant",
-          "description": "−1 en Finesse"
-        }
-      }
+      "atkName": "Attaque"
     },
     "Improved Tower Shield": {
       "name": "Pavois amélioré",
@@ -1373,13 +1361,7 @@
     "Legendary Spear": {
       "name": "Lance légendaire",
       "description": "Encombrant : −1 en Finesse",
-      "atkName": "Attaque",
-      "effects": {
-        "f44KWDgCQeKYfccr": {
-          "name": "Encombrant",
-          "description": "−1 en Finesse"
-        }
-      }
+      "atkName": "Attaque"
     },
     "Legendary Tower Shield": {
       "name": "Pavois légendaire",
@@ -1705,13 +1687,7 @@
     "Spear": {
       "name": "Lance",
       "description": "Encombrant : −1 en Finesse",
-      "atkName": "Attaque",
-      "effects": {
-        "Z5MnVI8EOOgzRdXC": {
-          "name": "Encombrant",
-          "description": "−1 en Finesse"
-        }
-      }
+      "atkName": "Attaque"
     },
     "Spiked Bow": {
       "name": "Arc épineux",

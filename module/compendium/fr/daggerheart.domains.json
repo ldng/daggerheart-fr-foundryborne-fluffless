@@ -784,17 +784,17 @@
     },
     "Deadly Focus": {
       "name": "Concentration mortelle",
-      "description": "<p class=\"Body-Foundation\">Une fois par repos, vous pouvez diriger toute votre attention sur une cible de votre choix. Tant que vous n’attaquez pas une autre créature, que la cible n’est pas vaincue, ou que le combat n’est pas terminé, vous gagnez un bonus de +1 à votre Maîtrise.</p>",
+      "description": "<p class=\"Body-Foundation\">Une fois par repos, vous pouvez diriger toute votre attention sur une cible de votre choix. Jusqu’à ce que vous attaquiez une autre créature, que vous vainquiez la cible ou que le combat prenne fin, vous gagnez un bonus de +1 en Maîtrise.</p>",
       "effects": {
-        "6sR46Hd554DiLHy4": {
+        "TFWiAUDCfGaax5MU": {
           "name": "Concentration mortelle",
-          "description": ""
+          "description": "<p class=\"Body-Foundation\">Jusqu’à ce que vous attaquiez une autre créature, que vous vainquiez la cible ou que le combat prenne fin, vous gagnez un bonus de +1 en Maîtrise.</p>"
         }
       },
       "actions": {
         "xdNbP1ggDxpXZ1HP": {
           "name": "Concentration",
-          "description": "<p class=\"Body-Foundation\">Une fois par repos, vous pouvez diriger toute votre attention sur une cible de votre choix. Tant que vous n’attaquez pas une autre créature, que la cible n’est pas vaincue, ou que le combat n’est pas terminé, vous gagnez un bonus de +1 à votre Maîtrise.</p>"
+          "description": "<p class=\"Body-Foundation\">Une fois par repos, vous pouvez diriger toute votre attention sur une cible de votre choix. Jusqu’à ce que vous attaquiez une autre créature, que vous vainquiez la cible ou que le combat prenne fin, vous gagnez un bonus de +1 en Maîtrise.</p>"
         }
       }
     },

@@ -28,7 +28,13 @@
       "items": {
         "MFmGN6Tbf5GYxrQ9": {
           "name": "Implacable (3)",
-          "description": "<p>Le Fouisseur peut être mis en avant jusqu’à trois fois par tour du MJ. Dépenser 1 Peur comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Fouisseur peut être mis en avant jusqu’à trois fois par tour de MJ. Dépenser 1 Peur comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "3lGGgkxnzgUwHGIp": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Fouisseur peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "ctXYwil2D1zfsekT": {
           "name": "Éruption de terre",
@@ -85,7 +91,13 @@
       "items": {
         "fFOhhMl4SDUnYNNO": {
           "name": "Implacable (4)",
-          "description": "<p>La Scintillule peut être mise en avant jusqu’à quatre fois par tour du MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>"
+          "description": "<p>La Scintillule peut être mise en avant jusqu’à quatre fois par tour de MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>",
+          "actions": {
+            "poUhJdSkhjiVL2Vp": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>La Scintillule peut être mise en avant jusqu’à quatre fois par tour de MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>"
+            }
+          }
         },
         "PrwC6RpsP12fPUwy": {
           "name": "Ne manque jamais",
@@ -125,11 +137,11 @@
         },
         "49cIxZRFiAM6jDva": {
           "name": "Souffle hallucinogène",
-          "description": "<p>Countdown (Loop 1d6). Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours. Quand il se déclenche, la Scintillule expire un gaz hallucinogène sur toutes les cibles devant elle jusqu’à portée Longue. Les cibles doivent effectuer un Jet de Réaction d’Instinct ou être tourmentées par des hallucinations terrifiantes. Les cibles dont les peurs sont connues de la Scintillule ont un désavantage sur ce jet. Celles qui échouent perdent 2 Espoirs et subissent <strong>3d8+3</strong> dégâts magiques directs.</p><p>@Template[type:inFront|range:f]</p>",
+          "description": "<p>Compte à rebours (boucle 1d6). Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours. Quand il se déclenche, la Scintillule expire un gaz hallucinogène sur toutes les cibles devant elle jusqu’à portée Longue. Les cibles doivent effectuer un Jet de Réaction d’Instinct ou être tourmentées par des hallucinations terrifiantes. Les cibles dont les peurs sont connues de la Scintillule ont un désavantage sur ce jet. Celles qui échouent perdent 2 Espoirs et subissent <strong>3d8+3</strong> dégâts magiques directs.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "YOyKyKGTUEWkMmJe": {
               "name": "Jet de Réaction",
-              "description": "<p>Countdown (Loop 1d6). Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours. Quand il se déclenche, la Scintillule expire un gaz hallucinogène sur toutes les cibles devant elle jusqu’à portée Longue. Les cibles doivent effectuer un Jet de Réaction d’Instinct ou être tourmentées par des hallucinations terrifiantes. Les cibles dont les peurs sont connues de la Scintillule ont un désavantage sur ce jet. Celles qui échouent perdent 2 Espoirs et subissent <strong>3d8+3</strong> dégâts magiques directs.</p><p>@Template[type:inFront|range:f]</p>"
+              "description": "<p>Compte à rebours (boucle 1d6). Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours. Quand il se déclenche, la Scintillule expire un gaz hallucinogène sur toutes les cibles devant elle jusqu’à portée Longue. Les cibles doivent effectuer un Jet de Réaction d’Instinct ou être tourmentées par des hallucinations terrifiantes. Les cibles dont les peurs sont connues de la Scintillule ont un désavantage sur ce jet. Celles qui échouent perdent 2 Espoirs et subissent <strong>3d8+3</strong> dégâts magiques directs.</p><p>@Template[type:inFront|range:f]</p>"
             }
           }
         },
@@ -142,6 +154,10 @@
               "description": "<p>Lorsque la Scintillule subit des dégâts provenant d’une attaque à portée Courte, vous pouvez cocher 1 Stress pour ne subir que la moitié des dégâts.</p>"
             }
           }
+        },
+        "WFRpSDZvqF0Upjoy": {
+          "name": "Vol mortel",
+          "description": "<p>Lorsqu’elle vole, la Scintillule peut se déplacer jusqu’à portée Longue au lieu de portée Courte avant d’effectuer une action.</p>"
         }
       }
     },
@@ -386,15 +402,21 @@
       "items": {
         "RSovCwuGrZ1mk5py": {
           "name": "Implacable (2)",
-          "description": "<p>La Boîte peut être mise en avant jusqu’à deux fois par tour de MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>"
+          "description": "<p>La Boîte peut être mise en avant jusqu’à deux fois par tour de MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>",
+          "actions": {
+            "2JfPSV3pw6pv0BXd": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>La Boîte peut être mise en avant jusqu’à deux fois par tour de MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>"
+            }
+          }
         },
         "ZqfLMjVkbUwDw4p6": {
           "name": "Tactiques aléatoires",
-          "description": "<p>Cochez un Stress et lancez un <strong>d6</strong>. La Boîte utilise la manœuvre correspondante :</p><ol><li><p><strong>Rayon de mana</strong></p></li><li><p><strong>Jets de feu</strong></p></li><li><p><strong>Piétinement</strong></p></li><li><p><strong>Gaz électrisant</strong></p></li><li><p><strong>Claquement étourdissant</strong></p></li><li><p><strong>Gémissement psionique</strong></p></li></ol>",
+          "description": "<p>Cocher un Stress et lancez un <strong>d6</strong>. La Boîte utilise la manœuvre correspondante :</p><ol><li><p><strong>Rayon de mana</strong></p></li><li><p><strong>Jets de feu</strong></p></li><li><p><strong>Piétinement</strong></p></li><li><p><strong>Gaz électrisant</strong></p></li><li><p><strong>Claquement étourdissant</strong></p></li><li><p><strong>Gémissement psionique</strong></p></li></ol>",
           "actions": {
             "FX9jwg5ZNjAWnti3": {
               "name": "Lancer 1d6",
-              "description": "<p>Cochez un Stress et lancez un <strong>d6</strong>. La Boîte utilise la manœuvre correspondante :</p><ol><li><p><strong>Rayon de mana</strong></p></li><li><p><strong>Jets de feu</strong></p></li><li><p><strong>Piétinement</strong></p></li><li><p><strong>Gaz électrisant</strong></p></li><li><p><strong>Claquement étourdissant</strong></p></li><li><p><strong>Gémissement psionique</strong></p></li></ol>"
+              "description": "<p>Cocher un Stress et lancez un <strong>d6</strong>. La Boîte utilise la manœuvre correspondante :</p><ol><li><p><strong>Rayon de mana</strong></p></li><li><p><strong>Jets de feu</strong></p></li><li><p><strong>Piétinement</strong></p></li><li><p><strong>Gaz électrisant</strong></p></li><li><p><strong>Claquement étourdissant</strong></p></li><li><p><strong>Gémissement psionique</strong></p></li></ol>"
             }
           }
         },
@@ -510,7 +532,7 @@
         },
         "zgR0MEqyobKp2yXr": {
           "name": "Morsure",
-          "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre une cible à portée de Mêlée. En cas de réussite, infligez <strong>3d4+10</strong> dégâts physiques et la cible est <em>Entravé</em> jusqu’à ce qu’elle se libère avec un Jet de Force réussi.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre une cible à portée de Mêlée. En cas de réussite, infligez <strong>3d4+10</strong> dégâts physiques et la cible est <em>Entravé</em> jusqu’à ce qu’elle se libère avec un Jet de Force réussi.</p>",
           "effects": {
             "U50Ccm9emMqAxma6": {
               "name": "Morsure",
@@ -520,13 +542,19 @@
           "actions": {
             "PXL3e51eBYZ4O2lb": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre une cible à portée de Mêlée. En cas de réussite, infligez <strong>3d4+10</strong> dégâts physiques et la cible est <em>Entravé</em> jusqu’à ce qu’elle se libère avec un Jet de Force réussi.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre une cible à portée de Mêlée. En cas de réussite, infligez <strong>3d4+10</strong> dégâts physiques et la cible est <em>Entravé</em> jusqu’à ce qu’elle se libère avec un Jet de Force réussi.</p>"
             }
           }
         },
         "4hJbq9WCwJn78frt": {
           "name": "Ascendant",
-          "description": "<p>Lorsque l’Ours réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque l’Ours réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "ZQHGR0IweeWBLokB": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque l’Ours réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -558,7 +586,7 @@
         },
         "9gizFt9ovKL05DXu": {
           "name": "Détenir",
-          "description": "<p>Effectuez une attaque contre une cible à portée Très courte. En cas de réussite, <strong>cochez un Stress</strong> pour <em>Restrained</em> la cible jusqu’à ce qu’elle se libère en réussissant une attaque, un jet d’Adresse ou un jet de Force.</p>",
+          "description": "<p>Effectuez une attaque contre une cible à portée Très courte. En cas de réussite, <strong>cocher un Stress</strong> pour <em>Restrained</em> la cible jusqu’à ce qu’elle se libère en réussissant une attaque, un jet d’Adresse ou un jet de Force.</p>",
           "effects": {
             "LmzztuktRkwOCy1a": {
               "name": "Détenir",
@@ -568,7 +596,7 @@
           "actions": {
             "TK5R00afB1RIA6gp": {
               "name": "Attaque",
-              "description": "<p>Effectuez une attaque contre une cible à portée Très courte. En cas de réussite, <strong>cochez un Stress</strong> pour <em>Restrained</em> la cible jusqu’à ce qu’elle se libère en réussissant une attaque, un jet d’Adresse ou un jet de Force.</p>"
+              "description": "<p>Effectuez une attaque contre une cible à portée Très courte. En cas de réussite, <strong>cocher un Stress</strong> pour <em>Restrained</em> la cible jusqu’à ce qu’elle se libère en réussissant une attaque, un jet d’Adresse ou un jet de Force.</p>"
             }
           }
         }
@@ -648,11 +676,11 @@
         },
         "zGvaBYJPOOnQVQEn": {
           "name": "Pluie de rochers",
-          "description": "<p><strong>Cochez un Stress</strong> pour saisir de lourds objets et les lancer sur toutes les cibles devant l’Ogre jusqu’à portée Longue. Effectuez une attaque contre ces cibles. Les cibles contre lesquelles l’Ogre réussit subissent <strong>1d10+2</strong> dégâts physiques. S’il réussit contre plus d’une cible, vous gagnez une Peur.</p><p>@Template[type:inFront|range:f]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour saisir de lourds objets et les lancer sur toutes les cibles devant l’Ogre jusqu’à portée Longue. Effectuez une attaque contre ces cibles. Les cibles contre lesquelles l’Ogre réussit subissent <strong>1d10+2</strong> dégâts physiques. S’il réussit contre plus d’une cible, vous gagnez une Peur.</p><p>@Template[type:inFront|range:f]</p>",
           "actions": {
             "3p1qfHy5uHe4H2hB": {
               "name": "Lancer",
-              "description": "<p><strong>Cochez un Stress</strong> pour saisir de lourds objets et les lancer sur toutes les cibles devant l’Ogre jusqu’à portée Longue. Effectuez une attaque contre ces cibles. Les cibles contre lesquelles l’Ogre réussit subissent <strong>1d10+2</strong> dégâts physiques. S’il réussit contre plus d’une cible, vous gagnez une Peur.</p><p>@Template[type:inFront|range:f]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour saisir de lourds objets et les lancer sur toutes les cibles devant l’Ogre jusqu’à portée Longue. Effectuez une attaque contre ces cibles. Les cibles contre lesquelles l’Ogre réussit subissent <strong>1d10+2</strong> dégâts physiques. S’il réussit contre plus d’une cible, vous gagnez une Peur.</p><p>@Template[type:inFront|range:f]</p>"
             },
             "pmeromzI4eQOilbp": {
               "name": "Gagner 1 Peur",
@@ -699,11 +727,11 @@
         },
         "Zn25zBr96y1hrmnr": {
           "name": "Explosion magique",
-          "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre toutes les cibles à portée Courte. Les cibles contre lesquelles le Crâne réussit subissent <strong>2d6+4</strong> dégâts magiques.</p><p>@Template[type:emanation|range:c]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre toutes les cibles à portée Courte. Les cibles contre lesquelles le Crâne réussit subissent <strong>2d6+4</strong> dégâts magiques.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "iF0PD1t3yovKMTfy": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre toutes les cibles à portée Courte. Les cibles contre lesquelles le Crâne réussit subissent <strong>2d6+4</strong> dégâts magiques.</p><p>@Template[type:emanation|range:c]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre toutes les cibles à portée Courte. Les cibles contre lesquelles le Crâne réussit subissent <strong>2d6+4</strong> dégâts magiques.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
         },
@@ -749,7 +777,13 @@
       "items": {
         "y3oUmDLGkcSjOO5Q": {
           "name": "Implacable (2)",
-          "description": "<p>La créature artificielle peut être mise en avant jusqu’à deux fois par acte de MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>"
+          "description": "<p>La créature artificielle peut être mise en avant jusqu’à deux fois par acte de MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>",
+          "actions": {
+            "bay0pyPsCyDEZKuk": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>La créature artificielle peut être mise en avant jusqu’à deux fois par acte de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "p4HLIkiM3HsglRoA": {
           "name": "Structure fragile",
@@ -757,11 +791,11 @@
         },
         "93m085bEaKFzvEWT": {
           "name": "Piétinement",
-          "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre toutes les cibles sur la trajectoire de la créature artificielle lorsqu’elle se déplace. Les cibles contre lesquelles la créature artificielle réussit subissent <strong>1d8</strong> dégâts physiques.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre toutes les cibles sur la trajectoire de la créature artificielle lorsqu’elle se déplace. Les cibles contre lesquelles la créature artificielle réussit subissent <strong>1d8</strong> dégâts physiques.</p>",
           "actions": {
             "OswphW4Z1B5oa4ts": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre toutes les cibles sur la trajectoire de la créature artificielle lorsqu’elle se déplace. Les cibles contre lesquelles la créature artificielle réussit subissent <strong>1d8</strong> dégâts physiques.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre toutes les cibles sur la trajectoire de la créature artificielle lorsqu’elle se déplace. Les cibles contre lesquelles la créature artificielle réussit subissent <strong>1d8</strong> dégâts physiques.</p>"
             }
           }
         },
@@ -1102,7 +1136,13 @@
         },
         "7qjx1c4C1fUfvXnu": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Démon réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Démon réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "N0Xx6GnijLXIMGBw": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Démon réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -1288,7 +1328,13 @@
         },
         "3mOBJE5c3cP2cGP1": {
           "name": "Ascendant",
-          "description": "<p>Lorsque la Meute réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque la Meute réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "BApDkAKPfyBkqrKY": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque la Meute réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -1642,33 +1688,39 @@
         }
       }
     },
-    "Fallen Warlord: Realm Breaker": {
-      "name": "Seigneur de guerre Déchu : Briseur de royaume",
+    "Fallen Warlord: Realm-Breaker": {
+      "name": "Seigneur de guerre Déchu : Briseur de royaumes",
       "description": "<p><em>Un dieu Déchu, consumé par la rage et le ressentiment, fort de millénaires passés à briser l’esprit des héros.</em></p>",
       "motivesAndTactics": "Corrompre, dominer, punir, briser les faibles",
       "atkName": "Fouet barbelé",
       "items": {
         "feb6vTfDsi1yQLpn": {
           "name": "Implacable (2)",
-          "description": "<p>Le Briseur de royaume peut être mis en avant jusqu’à deux fois par tour de MJ. Dépensez une Peur comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Briseur de royaumes peut être mis en avant jusqu’à deux fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "9IHzeKjP35M5jj3b": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Briseur de royaumes peut être mis en avant jusqu’à deux fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "onaJxgnUtf0ZDyD4": {
           "name": "Armure de plaques incendiaires",
-          "description": "<p>Lorsque le Briseur de royaume subit des dégâts, réduisez-les de <strong>2d10</strong>.</p>",
+          "description": "<p>Lorsque le Briseur de royaumes subit des dégâts, réduisez-les de <strong>2d10</strong>.</p>",
           "actions": {
             "djEIhnCsuCUdwC0m": {
               "name": "Lancer 2d10",
-              "description": "<p>Lorsque le Briseur de royaume subit des dégâts, réduisez-les de <strong>2d10</strong>.</p>"
+              "description": "<p>Lorsque le Briseur de royaumes subit des dégâts, réduisez-les de <strong>2d10</strong>.</p>"
             }
           }
         },
         "PVLjJaQLH3LK3svk": {
-          "name": "Fouet torturant",
-          "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque standard contre toutes les cibles à portée Très courte. Lorsqu’une cible utilise une armure pour réduire les dégâts de cette attaque, elle doit cocher deux emplacements d’armure.</p><p>@Template[type:emanation|range:vc]</p>",
+          "name": "Coup de fouet torturant",
+          "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque standard contre toutes les cibles à portée Très courte. Lorsqu’une cible utilise une armure pour réduire les dégâts de cette attaque, elle doit cocher 2 emplacements d’armure.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "zMVhUekP8pcyQGFR": {
               "name": "Attaque",
-              "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque standard contre toutes les cibles à portée Très courte. Lorsqu’une cible utilise une armure pour réduire les dégâts de cette attaque, elle doit cocher deux emplacements d’armure.</p><p>@Template[type:emanation|range:vc]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque standard contre toutes les cibles à portée Très courte. Lorsqu’une cible utilise une armure pour réduire les dégâts de cette attaque, elle doit cocher 2 emplacements d’armure.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
         },
@@ -1678,7 +1730,7 @@
           "actions": {
             "58JxEuvnjaAlgs3E": {
               "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (décroissant 8). Lorsque le Briseur de royaume est mis en avant pour la première fois, activez le compte à rebours.</p>"
+              "description": "<p>Compte à rebours (décroissant 8). Lorsque le Briseur de royaumes est mis en avant pour la première fois, activez le compte à rebours.</p>"
             },
             "rgy5wXyXJWh6uWxC": {
               "name": "Jet de Réaction",
@@ -1688,17 +1740,17 @@
         },
         "v74W0MUqVi9vPUEw": {
           "name": "Porte-Ruine",
-          "description": "<p>Lorsqu’une cible coche des Points de Vie à cause d’une attaque du Briseur de royaume, tous les PJ à portée Longue de cette cible perdent un Espoir.</p><p>@Template[type:emanation|range:f]</p>",
+          "description": "<p>Lorsqu’une cible coche des Points de Vie à cause d’une attaque du Briseur de royaumes, tous les PJ à portée Longue de cette cible perdent un Espoir.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "WEBPJCbXfBeyHFJ4": {
               "name": "Perdre 1 Espoir",
-              "description": "<p>Lorsqu’une cible coche des Points de Vie à cause d’une attaque du Briseur de royaume, tous les PJ à portée Longue de cette cible perdent un Espoir.</p><p>@Template[type:emanation|range:f]</p>"
+              "description": "<p>Lorsqu’une cible coche des Points de Vie à cause d’une attaque du Briseur de royaumes, tous les PJ à portée Longue de cette cible perdent un Espoir.</p><p>@Template[type:emanation|range:f]</p>"
             }
           }
         },
         "RscRTl8U8u6WcwAB": {
           "name": "Je n’ai jamais connu la défaite",
-          "description": "<p>Lorsque le Briseur de royaume coche son dernier Point de Vie, remplacez-le par le @UUID[Compendium.daggerheart.adversaries.Actor.RXkZTwBRi4dJ3JE5] et mettez-le immédiatement en avant.</p>"
+          "description": "<p>Lorsque le Briseur de royaumes coche son dernier Point de Vie, remplacez-le par le @UUID[Compendium.daggerheart.adversaries.Actor.RXkZTwBRi4dJ3JE5] et mettez-le immédiatement en avant.</p>"
         }
       },
       "experiences": {
@@ -1724,7 +1776,13 @@
       "items": {
         "ct5vhSsNP25arggo": {
           "name": "Implacable (3)",
-          "description": "<p>Le Champion invaincu peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez une Peur comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Champion invaincu peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez une Peur comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "BoDTEH8Y6i9G1d4R": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Champion invaincu peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "zypNlBVfuaHVw1M4": {
           "name": "Armure vacillante",
@@ -1778,7 +1836,13 @@
         },
         "ReWtcLE5akrSauI1": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Champion invaincu réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Champion invaincu réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "i1Wmh6Mok4Qsur00": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Champion invaincu réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         },
         "tQRotPLi3eokgUdM": {
           "name": "Fléau funeste",
@@ -1878,7 +1942,13 @@
         },
         "B0EniYxyLvjJSqYb": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Géant pugiliste réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Géant pugiliste réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "U2AfyadkJluHXA4r": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Géant pugiliste réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -2076,7 +2146,13 @@
         },
         "TmDpAY5t3PjhEv9K": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Scorpion réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Scorpion réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "1Fn4rvhueQoMXqFc": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Scorpion réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -2146,7 +2222,13 @@
       "items": {
         "OqE6hBijxAkn5gIm": {
           "name": "Implacable (2)",
-          "description": "<p>La Gorgone peut être mise en avant jusqu’à deux fois par tour de MJ. Dépensez une Peur comme d’habitude pour la mettre en avant.</p>"
+          "description": "<p>La Gorgone peut être mise en avant jusqu’à deux fois par tour de MJ. Dépensez une Peur comme d’habitude pour la mettre en avant.</p>",
+          "actions": {
+            "GSYD7y0ywAqyKUfm": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>La Gorgone peut être mise en avant jusqu’à deux fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "NepVGKOo1lHYjA1F": {
           "name": "Flèches solaires",
@@ -2186,7 +2268,13 @@
         },
         "IRIaFxFughjXVu0Y": {
           "name": "Ascendant",
-          "description": "<p>Lorsque la Gorgone réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque la Gorgone réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "V6tkBYSjOt1LZCkp": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque la Gorgone réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -2244,7 +2332,13 @@
         },
         "ag7t5EW358M0qiSL": {
           "name": "Ascendant",
-          "description": "<p>Lorsque l’Élémentaire réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque l’Élémentaire réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "FPIpslusIeVQGdnb": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque l’Élémentaire réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       }
     },
@@ -2455,7 +2549,13 @@
         },
         "sd2OlhLchyoqeKke": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Chef de garde réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Chef de garde réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "tD1hAwP6scxXrouw": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Chef de garde réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -2541,7 +2641,13 @@
       "items": {
         "jUu058IZwt4u2goM": {
           "name": "Implacable (3)",
-          "description": "<p>Le Séraphin peut être mis en avant jusqu’à trois fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Séraphin peut être mis en avant jusqu’à trois fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "7oqXSF66R2GlB17O": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Séraphin peut être mis en avant jusqu’à trois fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "2AB3ouMpy2wWnGQm": {
           "name": "Vol divin",
@@ -2571,11 +2677,11 @@
         },
         "Vrb8dIJcOJ3ClwO5": {
           "name": "Rayons divins",
-          "description": "<p><strong>Cochez un Stress</strong> pour refléter une parcelle de divinité en un rayon brûlant frappant jusqu’à vingt cibles à portée Très longue. Les cibles doivent réussir un Jet de Réaction de Présence, avec désavantage si elles sont marquées Coupables. Celles qui échouent subissent <strong>4d6+12</strong> dégâts magiques. Celles qui réussissent subissent la moitié.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour refléter une parcelle de divinité en un rayon brûlant frappant jusqu’à vingt cibles à portée Très longue. Les cibles doivent réussir un Jet de Réaction de Présence, avec désavantage si elles sont marquées Coupables. Celles qui échouent subissent <strong>4d6+12</strong> dégâts magiques. Celles qui réussissent subissent la moitié.</p>",
           "actions": {
             "HwC75gazlN0k30AL": {
               "name": "Jet de Réaction",
-              "description": "<p><strong>Cochez un Stress</strong> pour refléter une parcelle de divinité en un rayon brûlant frappant jusqu’à vingt cibles à portée Très longue. Les cibles doivent réussir un Jet de Réaction de Présence, avec désavantage si elles sont marquées Coupables. Celles qui échouent subissent <strong>4d6+12</strong> dégâts magiques. Celles qui réussissent subissent la moitié.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour refléter une parcelle de divinité en un rayon brûlant frappant jusqu’à vingt cibles à portée Très longue. Les cibles doivent réussir un Jet de Réaction de Présence, avec désavantage si elles sont marquées Coupables. Celles qui échouent subissent <strong>4d6+12</strong> dégâts magiques. Celles qui réussissent subissent la moitié.</p>"
             }
           }
         },
@@ -2755,11 +2861,11 @@
         },
         "d8uVdKpTm9yw6TZS": {
           "name": "Flux chaotique",
-          "description": "<p>Effectuez une attaque contre jusqu’à trois cibles à portée Très courte. <strong>Cochez un Stress</strong> pour infliger <strong>2d6+3</strong> dégâts magiques aux cibles contre lesquelles l’Ensorceleur a réussi.</p>",
+          "description": "<p>Effectuez une attaque contre jusqu’à trois cibles à portée Très courte. <strong>Cocher un Stress</strong> pour infliger <strong>2d6+3</strong> dégâts magiques aux cibles contre lesquelles l’Ensorceleur a réussi.</p>",
           "actions": {
             "HmvmqoMli6oC2y2a": {
               "name": "Attaque",
-              "description": "<p>Effectuez une attaque contre jusqu’à trois cibles à portée Très courte. <strong>Cochez un Stress</strong> pour infliger <strong>2d6+3</strong> dégâts magiques aux cibles contre lesquelles l’Ensorceleur a réussi.</p>"
+              "description": "<p>Effectuez une attaque contre jusqu’à trois cibles à portée Très courte. <strong>Cocher un Stress</strong> pour infliger <strong>2d6+3</strong> dégâts magiques aux cibles contre lesquelles l’Ensorceleur a réussi.</p>"
             }
           }
         }
@@ -2844,11 +2950,11 @@
       "items": {
         "LIAbel7pMzAHpgF3": {
           "name": "Tacticien",
-          "description": "<p>Lorsque vous mettez le Lieutenant en avant, <strong>cochez un Stress</strong> pour mettre également en avant deux alliés à portée Courte.</p>",
+          "description": "<p>Lorsque vous mettez le Lieutenant en avant, <strong>cocher un Stress</strong> pour mettre également en avant deux alliés à portée Courte.</p>",
           "actions": {
             "IfMFU67g4sfhSYtm": {
               "name": "Cocher un Stress",
-              "description": "<p>Lorsque vous mettez le Lieutenant en avant, <strong>cochez un Stress</strong> pour mettre également en avant deux alliés à portée Courte.</p>"
+              "description": "<p>Lorsque vous mettez le Lieutenant en avant, <strong>cocher un Stress</strong> pour mettre également en avant deux alliés à portée Courte.</p>"
             }
           }
         },
@@ -2868,7 +2974,13 @@
         },
         "uelnRgGStjJ27VtO": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Lieutenant réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Lieutenant réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "GSjfSgBzyhbVcpbt": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Lieutenant réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -2936,7 +3048,8 @@
       },
       "experiences": {
         "GLqSqPJcyKHQYMtO": {
-          "name": "Discrétion"
+          "name": "Discrétion",
+          "description": ""
         }
       }
     },
@@ -2948,7 +3061,13 @@
       "items": {
         "6SnqNCeSEY7Q2tSI": {
           "name": "Implacable (3)",
-          "description": "<p>La Scintillule peut être mise en avant jusqu’à trois fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>"
+          "description": "<p>La Scintillule peut être mise en avant jusqu’à trois fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour la mettre en avant.</p>",
+          "actions": {
+            "FgoP6tlMUxnv5k4Z": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>La Scintillule peut être mise en avant jusqu’à trois fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "PHHEvM6IDFFZ8LSl": {
           "name": "Précision inégalée",
@@ -2968,11 +3087,11 @@
         },
         "Bt7MqMkPpPpzWksK": {
           "name": "Danse mentale",
-          "description": "<p><strong>Cochez un Stress</strong> pour créer une démonstration magique éblouissante qui happe l’esprit des ennemis proches. Toutes les cibles à portée Courte doivent effectuer un Jet de Réaction d’Instinct. Pour chaque cible qui échoue, vous gagnez une Peur et la Scintillule apprend l’une des peurs de la cible.</p><p>@Template[type:emanation|range:c]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour créer une démonstration magique éblouissante qui happe l’esprit des ennemis proches. Toutes les cibles à portée Courte doivent effectuer un Jet de Réaction d’Instinct. Pour chaque cible qui échoue, vous gagnez une Peur et la Scintillule apprend l’une des peurs de la cible.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "0wL3ieMrXEb2gcxe": {
               "name": "Jet de Réaction",
-              "description": "<p><strong>Cochez un Stress</strong> pour créer une démonstration magique éblouissante qui happe l’esprit des ennemis proches. Toutes les cibles à portée Courte doivent effectuer un Jet de Réaction d’Instinct. Pour chaque cible qui échoue, vous gagnez une Peur et la Scintillule apprend l’une des peurs de la cible.</p><p>@Template[type:emanation|range:c]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour créer une démonstration magique éblouissante qui happe l’esprit des ennemis proches. Toutes les cibles à portée Courte doivent effectuer un Jet de Réaction d’Instinct. Pour chaque cible qui échoue, vous gagnez une Peur et la Scintillule apprend l’une des peurs de la cible.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
         },
@@ -3026,11 +3145,11 @@
         },
         "RoxNNIn0m9rHQDH8": {
           "name": "Pour le royaume !",
-          "description": "<p><strong>Cochez un Stress</strong> pour mettre en avant <strong>[[/r 1d4+1]]</strong> alliés. Les attaques qu’ils effectuent tant qu’ils sont ainsi mis en avant infligent la moitié des dégâts.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour mettre en avant <strong>[[/r 1d4+1]]</strong> alliés. Les attaques qu’ils effectuent tant qu’ils sont ainsi mis en avant infligent la moitié des dégâts.</p>",
           "actions": {
             "V5fLHHdTOita6u9f": {
               "name": "Cocher 1 Stress",
-              "description": "<p><strong>Cochez un Stress</strong> pour mettre en avant <strong>[[/r 1d4+1]]</strong> alliés. Les attaques qu’ils effectuent tant qu’ils sont ainsi mis en avant infligent la moitié des dégâts.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour mettre en avant <strong>[[/r 1d4+1]]</strong> alliés. Les attaques qu’ils effectuent tant qu’ils sont ainsi mis en avant infligent la moitié des dégâts.</p>"
             }
           }
         }
@@ -3058,7 +3177,13 @@
       "items": {
         "1YxbPc8C0X64w1JN": {
           "name": "Implacable (3)",
-          "description": "<p>Le Kraken peut être mis en avant jusqu’à trois fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Kraken peut être mis en avant jusqu’à trois fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "420LQBs27zQTAXfY": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Kraken peut être mis en avant jusqu’à trois fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "z01hq9CKFTupyRwT": {
           "name": "Multiples tentacules",
@@ -3066,7 +3191,7 @@
         },
         "vz2BWhispgR7mSWF": {
           "name": "Saisir et noyer",
-          "description": "<p>Effectuez une attaque contre une cible à portée Courte. En cas de réussite, <strong>cochez un Stress</strong> pour l’agripper avec un tentacule et l’entraîner sous l’eau. La cible est <em>Entravée</em> et <em>Vulnérable</em> jusqu’à ce qu’elle se libère avec un jet de Force réussi ou que le Kraken subisse des dégâts Majeurs ou Graves. Tant qu’elle est <em>Entravée</em> et <em>Vulnérable</em> de cette façon, elle doit cocher un Stress à chaque jet d’action.</p>",
+          "description": "<p>Effectuez une attaque contre une cible à portée Courte. En cas de réussite, <strong>cocher un Stress</strong> pour l’agripper avec un tentacule et l’entraîner sous l’eau. La cible est <em>Entravée</em> et <em>Vulnérable</em> jusqu’à ce qu’elle se libère avec un jet de Force réussi ou que le Kraken subisse des dégâts Majeurs ou Graves. Tant qu’elle est <em>Entravée</em> et <em>Vulnérable</em> de cette façon, elle doit cocher un Stress à chaque jet d’action.</p>",
           "effects": {
             "Xes6ZIE01CCN67KF": {
               "name": "Saisir et noyer",
@@ -3092,7 +3217,13 @@
         },
         "m4aybzb8tXWHelDU": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Kraken réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Kraken réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "hXQtIGmSaWKMOuFB": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Kraken réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -3120,7 +3251,7 @@
         },
         "tP2DD751nOLxFVps": {
           "name": "Plan d’évasion",
-          "description": "<p><strong>Cochez un Stress</strong> pour révéler un piège installé n’importe où sur le champ de bataille par le Voleur. Toutes les cibles à portée Très courte du piège doivent réussir un Jet de Réaction d’Agilité (13) ou être renversées et suspendues la tête en bas. Une cible est <em>Entravée</em> et <em>Vulnérable</em> jusqu’à ce qu’elle se libère, mettant fin aux deux conditions, grâce à un jet de Finesse ou de Force (13).</p><p>@Template[type:rect|range:c]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour révéler un piège installé n’importe où sur le champ de bataille par le Voleur. Toutes les cibles à portée Très courte du piège doivent réussir un Jet de Réaction d’Agilité (13) ou être renversées et suspendues la tête en bas. Une cible est <em>Entravée</em> et <em>Vulnérable</em> jusqu’à ce qu’elle se libère, mettant fin aux deux conditions, grâce à un jet de Finesse ou de Force (13).</p><p>@Template[type:rect|range:c]</p>",
           "effects": {
             "zMut1PRphlwE0xOa": {
               "name": "Plan d’évasion",
@@ -3130,7 +3261,7 @@
           "actions": {
             "sq0q1l2Go4GduR3B": {
               "name": "Jet de Réaction",
-              "description": "<p><strong>Cochez un Stress</strong> pour révéler un piège installé n’importe où sur le champ de bataille par le Voleur. Toutes les cibles à portée Très courte du piège doivent réussir un Jet de Réaction d’Agilité (13) ou être renversées et suspendues la tête en bas. Une cible est <em>Entravée</em> et <em>Vulnérable</em> jusqu’à ce qu’elle se libère, mettant fin aux deux conditions, grâce à un jet de Finesse ou de Force (13).</p><p>@Template[type:rect|range:c]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour révéler un piège installé n’importe où sur le champ de bataille par le Voleur. Toutes les cibles à portée Très courte du piège doivent réussir un Jet de Réaction d’Agilité (13) ou être renversées et suspendues la tête en bas. Une cible est <em>Entravée</em> et <em>Vulnérable</em> jusqu’à ce qu’elle se libère, mettant fin aux deux conditions, grâce à un jet de Finesse ou de Force (13).</p><p>@Template[type:rect|range:c]</p>"
             }
           }
         }
@@ -3154,11 +3285,11 @@
         },
         "za6Qr0CjI9Kb4I0U": {
           "name": "Frapper d’une seule voix",
-          "description": "<p><strong>Cochez un Stress</strong> pour mettre en avant un nombre d’autres Assassins égal aux Stress non cochés de l’Assassin.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour mettre en avant un nombre d’autres Assassins égal aux Stress non cochés de l’Assassin.</p>",
           "actions": {
             "vKRDbD07bqR317Zv": {
               "name": "Cocher 1 Stress",
-              "description": "<p><strong>Cochez un Stress</strong> pour mettre en avant un nombre d’autres Assassins égal aux Stress non cochés de l’Assassin.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour mettre en avant un nombre d’autres Assassins égal aux Stress non cochés de l’Assassin.</p>"
             }
           }
         },
@@ -3174,7 +3305,13 @@
         },
         "PcNgHScmTd9l3exN": {
           "name": "Ascendant",
-          "description": "<p>Lorsque l’Assassin réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque l’Assassin réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "7EP5X5kodzMCBQZO": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque l’Assassin réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -3234,11 +3371,11 @@
         },
         "QnDvERcyaq3XLCjF": {
           "name": "La meilleure protection que l’argent puisse acheter",
-          "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer 1d4+1 adversaires de Rang 1, qui apparaissent à portée Longue, afin de faire respecter la volonté du Baron.</p>",
+          "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer 1d4+1 adversaires de Rang 1, qui apparaissent à portée Longue, afin de faire respecter la volonté du Baron.</p>",
           "actions": {
             "9NA6vgfsv0y2tX9v": {
               "name": "Cocher 1 Stress",
-              "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer 1d4+1 adversaires de Rang 1, qui apparaissent à portée Longue, afin de faire respecter la volonté du Baron.</p>"
+              "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer 1d4+1 adversaires de Rang 1, qui apparaissent à portée Longue, afin de faire respecter la volonté du Baron.</p>"
             }
           }
         }
@@ -3302,7 +3439,13 @@
         },
         "JqRfb0IZ3aJrVazI": {
           "name": "Ascendant",
-          "description": "<p>Lorsque l’Élémentaire réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque l’Élémentaire réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "zpQIB9z9kK2BlfqZ": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque l’Élémentaire réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       }
     },
@@ -3314,7 +3457,13 @@
       "items": {
         "4xoydX3YwsLujuaI": {
           "name": "Implacable (2)",
-          "description": "<p>Le Démon peut être mis en avant jusqu’à deux fois par Tour de MJ. Dépensez une Peur comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Démon peut être mis en avant jusqu’à deux fois par Tour de MJ. Dépensez une Peur comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "lfYFbb71wWaR8DJs": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Démon peut être mis en avant jusqu’à deux fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "kD9kO92V7t3IqZu8": {
           "name": "Tous doivent tomber",
@@ -3348,7 +3497,13 @@
         },
         "w400aHTlADxDihpt": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Démon réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Démon réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "Cmd4f2gfxgOZsN6f": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Démon réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       }
     },
@@ -3360,15 +3515,21 @@
       "items": {
         "c1jcZZD616J5Y4Mb": {
           "name": "Implacable (2)",
-          "description": "<p>L’Élémentaire peut être mis en avant jusqu’à deux fois par Tour de MJ. Dépensez une Peur comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>L’Élémentaire peut être mis en avant jusqu’à deux fois par Tour de MJ. Dépensez une Peur comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "oFsBEbdXCpX9XLQy": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>L’Élémentaire peut être mis en avant jusqu’à deux fois par Tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "7AXE86WNd68OySkD": {
           "name": "Terre brûlée",
-          "description": "<p><strong>Cochez un Stress</strong> pour choisir un point à portée Longue. Le sol à portée Très courte de ce point s’embrase immédiatement. Toutes les créatures dans cette zone doivent effectuer un Jet de Réaction d’Agilité. Les cibles qui échouent subissent <strong>2d8</strong> dégâts magiques des flammes. Les cibles qui réussissent subissent la moitié des dégâts.</p><p>@Template[type:circle|range:vc]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour choisir un point à portée Longue. Le sol à portée Très courte de ce point s’embrase immédiatement. Toutes les créatures dans cette zone doivent effectuer un Jet de Réaction d’Agilité. Les cibles qui échouent subissent <strong>2d8</strong> dégâts magiques des flammes. Les cibles qui réussissent subissent la moitié des dégâts.</p><p>@Template[type:circle|range:vc]</p>",
           "actions": {
             "x1VCkfcSYiPyg8fk": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour choisir un point à portée Longue. Le sol à portée Très courte de ce point s’embrase immédiatement. Toutes les créatures dans cette zone doivent effectuer un Jet de Réaction d’Agilité. Les cibles qui échouent subissent <strong>2d8</strong> dégâts magiques des flammes. Les cibles qui réussissent subissent la moitié des dégâts.</p><p>@Template[type:circle|range:vc]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour choisir un point à portée Longue. Le sol à portée Très courte de ce point s’embrase immédiatement. Toutes les créatures dans cette zone doivent effectuer un Jet de Réaction d’Agilité. Les cibles qui échouent subissent <strong>2d8</strong> dégâts magiques des flammes. Les cibles qui réussissent subissent la moitié des dégâts.</p><p>@Template[type:circle|range:vc]</p>"
             }
           }
         },
@@ -3398,7 +3559,13 @@
         },
         "kssnXljBaV31iX58": {
           "name": "Ascendant",
-          "description": "<p>Lorsque l’Élémentaire réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque l’Élémentaire réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "rPj1Wf22Kai3eBCv": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque l’Élémentaire réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       }
     },
@@ -3442,11 +3609,11 @@
         },
         "b2QvDYOq1nreI2uD": {
           "name": "Taureau qui charge",
-          "description": "<p><strong>Cochez un Stress</strong> pour charger à travers un groupe à portée Courte et effectuer une attaque contre toutes les cibles sur le chemin du Minotaure. Les cibles contre lesquelles le Minotaure réussit subissent <strong>2d6+8</strong> dégâts physiques et sont projetées jusqu’à portée Très longue. Si une cible est projetée contre un obstacle solide ou une autre créature, elle subit <strong>1d6</strong> dégâts supplémentaires (cumulez les dégâts).</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour charger à travers un groupe à portée Courte et effectuer une attaque contre toutes les cibles sur le chemin du Minotaure. Les cibles contre lesquelles le Minotaure réussit subissent <strong>2d6+8</strong> dégâts physiques et sont projetées jusqu’à portée Très longue. Si une cible est projetée contre un obstacle solide ou une autre créature, elle subit <strong>1d6</strong> dégâts supplémentaires (cumulez les dégâts).</p>",
           "actions": {
             "8fgkb7U2pxNyiHrB": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour charger à travers un groupe à portée Courte et effectuer une attaque contre toutes les cibles sur le chemin du Minotaure. Les cibles contre lesquelles le Minotaure réussit subissent <strong>2d6+8</strong> dégâts physiques et sont projetées jusqu’à portée Très longue. Si une cible est projetée contre un obstacle solide ou une autre créature, elle subit <strong>1d6</strong> dégâts supplémentaires (cumulez les dégâts).</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour charger à travers un groupe à portée Courte et effectuer une attaque contre toutes les cibles sur le chemin du Minotaure. Les cibles contre lesquelles le Minotaure réussit subissent <strong>2d6+8</strong> dégâts physiques et sont projetées jusqu’à portée Très longue. Si une cible est projetée contre un obstacle solide ou une autre créature, elle subit <strong>1d6</strong> dégâts supplémentaires (cumulez les dégâts).</p>"
             },
             "fZ8jWUdMKBf5xSPO": {
               "name": "Dégâts de collision",
@@ -3478,11 +3645,11 @@
         },
         "9K7C1PR4Q6QrUjjb": {
           "name": "Gardien de la Couronne",
-          "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer six Sbires de Rang 3, qui apparaissent à portée Courte pour imposer la volonté du Monarque.</p>",
+          "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer six Sbires de Rang 3, qui apparaissent à portée Courte pour imposer la volonté du Monarque.</p>",
           "actions": {
             "OJyqqCi0npye34y2": {
               "name": "Cocher 1 Stress",
-              "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer six Sbires de Rang 3, qui apparaissent à portée Courte pour imposer la volonté du Monarque.</p>"
+              "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer six Sbires de Rang 3, qui apparaissent à portée Courte pour imposer la volonté du Monarque.</p>"
             }
           }
         },
@@ -3542,11 +3709,11 @@
         },
         "5AQTqW1GDidHfU3a": {
           "name": "Mort inévitable",
-          "description": "<p><strong>Cochez un Stress</strong> pour mettre en avant <strong>1d4</strong> alliés. Les attaques qu’ils effectuent tant qu’ils sont mis en avant de cette manière infligent la moitié des dégâts.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour mettre en avant <strong>1d4</strong> alliés. Les attaques qu’ils effectuent tant qu’ils sont mis en avant de cette manière infligent la moitié des dégâts.</p>",
           "actions": {
             "wxOfNoEogH1EU0Jb": {
               "name": "Mettre en avant des alliés",
-              "description": "<p><strong>Cochez un Stress</strong> pour mettre en avant <strong>1d4</strong> alliés. Les attaques qu’ils effectuent tant qu’ils sont mis en avant de cette manière infligent la moitié des dégâts.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour mettre en avant <strong>1d4</strong> alliés. Les attaques qu’ils effectuent tant qu’ils sont mis en avant de cette manière infligent la moitié des dégâts.</p>"
             }
           }
         },
@@ -3576,7 +3743,39 @@
       "name": "Tréant chêne",
       "description": "<p>Un arbre ancien et robuste, animé de vie.</p>",
       "motivesAndTactics": "Se fondre dans le décor, Préserver la forêt, S’enraciner, Balancer des branches",
-      "atkName": "Attaque"
+      "atkName": "Attaque",
+      "items": {
+        "ERco8urSuHgrtnzL": {
+          "name": "Juste un arbre",
+          "description": "<p>Avant d’effectuer sa première attaque d’un combat ou après être devenu Caché, le Tréant est indiscernable des autres arbres jusqu’à sa prochaine action ou jusqu’à ce qu’un PJ réussisse un Jet d’Instinct pour l’identifier.</p>"
+        },
+        "Q2slH9qkBO5SPw43": {
+          "name": "Barrage de graines",
+          "description": "<p>Cocher un Stress pour effectuer une attaque contre jusqu’à trois cibles à portée Courte, les bombardant de glands géants. Les cibles contre lesquelles le Tréant réussit subissent <strong>2d10+5</strong> dégâts physiques.</p>",
+          "actions": {
+            "cM5BBUSFxOHBsV2G": {
+              "name": "Cocher 1 Stress",
+              "description": "<p>Cocher un Stress pour effectuer une attaque contre jusqu’à trois cibles à portée Courte, les bombardant de glands géants. Les cibles contre lesquelles le Tréant réussit subissent <strong>2d10+5</strong> dégâts physiques.</p>"
+            }
+          }
+        },
+        "sqkgw26P2KiQVtXT": {
+          "name": "S’enraciner",
+          "description": "<p><strong>Cocher un Stress</strong> pour enraciner le Tréant sur place. Le Tréant est <em>Entravé</em> tant qu’il est enraciné et peut mettre fin à cet effet au lieu de se déplacer lorsqu’il est mis en avant. Tant qu’il est enraciné, le Tréant bénéficie d’une résistance aux dégâts physiques.</p>",
+          "effects": {
+            "3PY5KIG6d3dr3dty": {
+              "name": "S’enraciner",
+              "description": "<p><strong>Cocher un Stress</strong> pour enraciner le Tréant sur place. Le Tréant est <em>Entravé</em> tant qu’il est enraciné et peut mettre fin à cet effet au lieu de se déplacer lorsqu’il est mis en avant. Tant qu’il est enraciné, le Tréant bénéficie d’une résistance aux dégâts physiques.</p>"
+            }
+          },
+          "actions": {
+            "008EelRlcs6CKGvM": {
+              "name": "Cocher 1 Stress",
+              "description": "<p><strong>Cocher un Stress</strong> pour enraciner le Tréant sur place. Le Tréant est <em>Entravé</em> tant qu’il est enraciné et peut mettre fin à cet effet au lieu de se déplacer lorsqu’il est mis en avant. Tant qu’il est enraciné, le Tréant bénéficie d’une résistance aux dégâts physiques.</p>"
+            }
+          }
+        }
+      }
     },
     "Oracle of Doom": {
       "name": "Oracle funeste",
@@ -3718,11 +3917,11 @@
         },
         "gBLVvHbyekmIUITD": {
           "name": "Rejeter des débris de réalité",
-          "description": "<p><strong>Cochez un Stress</strong> pour vomir des fragments partiellement digérés de réalités consumées sur toutes les cibles à portée Courte. Les cibles doivent réussir un Jet de Réaction de Savoir ou cocher 2 Stress.</p><p>@Template[type:emanation|range:c]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour vomir des fragments partiellement digérés de réalités consumées sur toutes les cibles à portée Courte. Les cibles doivent réussir un Jet de Réaction de Savoir ou cocher 2 Stress.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "6vX6VHpXX7OiGSWH": {
               "name": "Jet de Réaction",
-              "description": "<p><strong>Cochez un Stress</strong> pour vomir des fragments partiellement digérés de réalités consumées sur toutes les cibles à portée Courte. Les cibles doivent réussir un Jet de Réaction de Savoir ou cocher 2 Stress.</p><p>@Template[type:emanation|range:c]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour vomir des fragments partiellement digérés de réalités consumées sur toutes les cibles à portée Courte. Les cibles doivent réussir un Jet de Réaction de Savoir ou cocher 2 Stress.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
         }
@@ -3758,7 +3957,13 @@
       "items": {
         "rEJ1kAfhHQZWhrZj": {
           "name": "Destructible",
-          "description": "<p>Lorsque le Colosse subit des dégâts Majeurs ou plus, il coche un PV supplémentaire.</p>"
+          "description": "<p>Lorsque le Colosse subit des dégâts Majeurs ou plus, il coche un PV supplémentaire.</p>",
+          "actions": {
+            "Y8LQe5TzbdK2mOG9": {
+              "name": "Cocher 1 PV",
+              "description": ""
+            }
+          }
         },
         "0fn7rVLwBnyCyvTA": {
           "name": "Membres agités",
@@ -3776,11 +3981,11 @@
         },
         "uTtQwNg46NAjgzuD": {
           "name": "Hurlements torturés",
-          "description": "<p><strong>Cochez un Stress</strong> pour contraindre tous les PJ à portée Longue à effectuer un Jet de Réaction de Présence (13). Les cibles qui échouent perdent un Espoir et vous gagnez une Peur pour chacune. Les cibles qui réussissent doivent cocher un Stress.</p><p>@Template[type:emanation|range:f]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour contraindre tous les PJ à portée Longue à effectuer un Jet de Réaction de Présence (13). Les cibles qui échouent perdent un Espoir et vous gagnez une Peur pour chacune. Les cibles qui réussissent doivent cocher un Stress.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "2NYC0D7wkBNrUAKl": {
               "name": "Cocher 1 Stress",
-              "description": "<p><strong>Cochez un Stress</strong> pour contraindre tous les PJ à portée Longue à effectuer un Jet de Réaction de Présence (13). Les cibles qui échouent perdent un Espoir et vous gagnez une Peur pour chacune. Les cibles qui réussissent doivent cocher un Stress.</p><p>@Template[type:emanation|range:f]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour contraindre tous les PJ à portée Longue à effectuer un Jet de Réaction de Présence (13). Les cibles qui échouent perdent un Espoir et vous gagnez une Peur pour chacune. Les cibles qui réussissent doivent cocher un Stress.</p><p>@Template[type:emanation|range:f]</p>"
             }
           }
         }
@@ -3816,7 +4021,7 @@
         },
         "CKy2r6FguyTSO9Fm": {
           "name": "Frappe parfaite",
-          "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque standard contre toutes les cibles à portée Très courte. Les cibles contre lesquelles le Zombie réussit deviennent <em>Vulnérables</em> jusqu’à leur prochain repos.</p><p>@Template[type:emanation|range:vc]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque standard contre toutes les cibles à portée Très courte. Les cibles contre lesquelles le Zombie réussit deviennent <em>Vulnérables</em> jusqu’à leur prochain repos.</p><p>@Template[type:emanation|range:vc]</p>",
           "effects": {
             "Q5eeh0B6qaXFS1Ck": {
               "name": "Frappe parfaite",
@@ -3826,7 +4031,7 @@
           "actions": {
             "un9btM1mN53JHIgV": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque standard contre toutes les cibles à portée Très courte. Les cibles contre lesquelles le Zombie réussit deviennent <em>Vulnérables</em> jusqu’à leur prochain repos.</p><p>@Template[type:emanation|range:vc]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque standard contre toutes les cibles à portée Très courte. Les cibles contre lesquelles le Zombie réussit deviennent <em>Vulnérables</em> jusqu’à leur prochain repos.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
         },
@@ -3854,11 +4059,11 @@
         },
         "ebdAPBso5ROmdFNO": {
           "name": "Gardes, saisissez-les !",
-          "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy], qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>",
+          "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy], qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>",
           "actions": {
             "cUKwhq1imsTVru8D": {
               "name": "Invoquer des gardes",
-              "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy], qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>"
+              "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy], qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>"
             }
           }
         },
@@ -3898,11 +4103,11 @@
         },
         "WGEGO0DSOs5cF0EL": {
           "name": "Renforts",
-          "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer une Horde de pirates pillards, qui apparaît à portée Longue.</p>",
+          "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer une Horde de pirates pillards, qui apparaît à portée Longue.</p>",
           "actions": {
             "NlgIp0KrmZoS27Xy": {
               "name": "Cocher 1 Stress",
-              "description": "<p>Une fois par scène, <strong>cochez un Stress</strong> pour invoquer une Horde de pirates pillards, qui apparaît à portée Longue.</p>"
+              "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer une Horde de pirates pillards, qui apparaît à portée Longue.</p>"
             }
           }
         },
@@ -3918,7 +4123,13 @@
         },
         "V4EcsqMd70BTrDNu": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Capitaine réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Capitaine réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "78Qphxjbs7cOYsNf": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Capitaine réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -3984,11 +4195,11 @@
         },
         "uzlxE1Cxm9GGmrNs": {
           "name": "Nettoyer le pont",
-          "description": "<p>Effectuez une attaque contre une cible à portée Très courte. En cas de réussite, <strong>cochez un Stress</strong> pour passer à portée de Mêlée de la cible, infliger <strong>3d4</strong> dégâts physiques et la repousser à portée Courte.</p>",
+          "description": "<p>Effectuez une attaque contre une cible à portée Très courte. En cas de réussite, <strong>cocher un Stress</strong> pour passer à portée de Mêlée de la cible, infliger <strong>3d4</strong> dégâts physiques et la repousser à portée Courte.</p>",
           "actions": {
             "uJl1NJQ55yd9oCwz": {
               "name": "Attaque",
-              "description": "<p>Effectuez une attaque contre une cible à portée Très courte. En cas de réussite, <strong>cochez un Stress</strong> pour passer à portée de Mêlée de la cible, infliger <strong>3d4</strong> dégâts physiques et la repousser à portée Courte.</p>"
+              "description": "<p>Effectuez une attaque contre une cible à portée Très courte. En cas de réussite, <strong>cocher un Stress</strong> pour passer à portée de Mêlée de la cible, infliger <strong>3d4</strong> dégâts physiques et la repousser à portée Courte.</p>"
             }
           }
         }
@@ -4088,11 +4299,11 @@
         },
         "lG6vMc0zUbijpvCM": {
           "name": "Susurrer à l’oreille",
-          "description": "<p><strong>Cochez un Stress</strong> pour influencer un PNJ à portée de Mêlée par des paroles chuchotées. L’opinion de cette cible sur un sujet s’oriente vers la préférence du Conseiller, sauf si cela contredit directement ses motivations.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour influencer un PNJ à portée de Mêlée par des paroles chuchotées. L’opinion de cette cible sur un sujet s’oriente vers la préférence du Conseiller, sauf si cela contredit directement ses motivations.</p>",
           "actions": {
             "JNFTnARlTAKermLx": {
               "name": "Cocher un Stress",
-              "description": "<p><strong>Cochez un Stress</strong> pour influencer un PNJ à portée de Mêlée par des paroles chuchotées. L’opinion de cette cible sur un sujet s’oriente vers la préférence du Conseiller, sauf si cela contredit directement ses motivations.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour influencer un PNJ à portée de Mêlée par des paroles chuchotées. L’opinion de cette cible sur un sujet s’oriente vers la préférence du Conseiller, sauf si cela contredit directement ses motivations.</p>"
             }
           }
         },
@@ -4136,11 +4347,11 @@
         },
         "O5Nn1Slv8RJJpNeT": {
           "name": "La volonté de notre maître",
-          "description": "<p>Lorsque vous mettez en avant un allié à portée Longue, <strong>cochez un Stress</strong> pour gagner une Peur.</p>",
+          "description": "<p>Lorsque vous mettez en avant un allié à portée Longue, <strong>cocher un Stress</strong> pour gagner une Peur.</p>",
           "actions": {
             "MUdqLSRIpEEk1Ujc": {
               "name": "Cocher 1 Stress",
-              "description": "<p>Lorsque vous mettez en avant un allié à portée Longue, <strong>cochez un Stress</strong> pour gagner une Peur.</p>"
+              "description": "<p>Lorsque vous mettez en avant un allié à portée Longue, <strong>cocher un Stress</strong> pour gagner une Peur.</p>"
             }
           }
         },
@@ -4314,11 +4525,11 @@
         },
         "4w20xpEo6L1fgro3": {
           "name": "Tir mortel",
-          "description": "<p>Effectuez une attaque contre une cible Vulnérable à portée Longue. En cas de réussite, <strong>cochez un Stress</strong> pour infliger <strong>3d4+8</strong> dégâts physiques.</p>",
+          "description": "<p>Effectuez une attaque contre une cible Vulnérable à portée Longue. En cas de réussite, <strong>cocher un Stress</strong> pour infliger <strong>3d4+8</strong> dégâts physiques.</p>",
           "actions": {
             "nKmxl3D7g4p7Zcub": {
               "name": "Attaque",
-              "description": "<p>Effectuez une attaque contre une cible Vulnérable à portée Longue. En cas de réussite, <strong>cochez un Stress</strong> pour infliger <strong>3d4+8</strong> dégâts physiques.</p>"
+              "description": "<p>Effectuez une attaque contre une cible Vulnérable à portée Longue. En cas de réussite, <strong>cocher un Stress</strong> pour infliger <strong>3d4+8</strong> dégâts physiques.</p>"
             }
           }
         }
@@ -4364,11 +4575,11 @@
         },
         "WdVLwy9RNkVlZnCL": {
           "name": "Trancher jusqu’à l’os",
-          "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre toutes les cibles à portée Très courte. Les cibles contre lesquelles le Chevalier réussit subissent <strong>1d8+2</strong> dégâts physiques et doivent cocher un Stress.</p><p>@Template[type:emanation|range:vc]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre toutes les cibles à portée Très courte. Les cibles contre lesquelles le Chevalier réussit subissent <strong>1d8+2</strong> dégâts physiques et doivent cocher un Stress.</p><p>@Template[type:emanation|range:vc]</p>",
           "actions": {
             "vMv4monku9LOSxUZ": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre toutes les cibles à portée Très courte. Les cibles contre lesquelles le Chevalier réussit subissent <strong>1d8+2</strong> dégâts physiques et doivent cocher un Stress.</p><p>@Template[type:emanation|range:vc]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre toutes les cibles à portée Très courte. Les cibles contre lesquelles le Chevalier réussit subissent <strong>1d8+2</strong> dégâts physiques et doivent cocher un Stress.</p><p>@Template[type:emanation|range:vc]</p>"
             }
           }
         },
@@ -4420,7 +4631,7 @@
       "items": {
         "qvJRjKrdr6MG05iJ": {
           "name": "Fantôme",
-          "description": "<p>L’Archer bénéficie d’une résistance aux dégâts physiques. <strong>Cochez un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>",
+          "description": "<p>L’Archer bénéficie d’une résistance aux dégâts physiques. <strong>Cocher un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>",
           "effects": {
             "xNkkl7nwKFkiB9Rv": {
               "name": "Fantôme",
@@ -4430,7 +4641,7 @@
           "actions": {
             "kkKfo1gwetxB3tFQ": {
               "name": "Cocher 1 Stress",
-              "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>"
             }
           }
         },
@@ -4460,7 +4671,7 @@
       "items": {
         "JU93RyfAB5XhZ6FN": {
           "name": "Fantôme",
-          "description": "<p>Le Capitaine bénéficie d’une résistance aux dégâts physiques. <strong>Cochez un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>",
+          "description": "<p>Le Capitaine bénéficie d’une résistance aux dégâts physiques. <strong>Cocher un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>",
           "effects": {
             "kZhvwDvfcYQ10reO": {
               "name": "Fantôme",
@@ -4470,7 +4681,7 @@
           "actions": {
             "k7RuXErgCsEBmhmk": {
               "name": "Cocher 1 Stress",
-              "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>"
             }
           }
         },
@@ -4496,7 +4707,13 @@
         },
         "b9wn9oVMne8E1OYx": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Capitaine réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Capitaine réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "tZKpqKdehnPxRsOc": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Capitaine réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -4514,7 +4731,7 @@
       "items": {
         "x3g1lM5S1W7DAKIc": {
           "name": "Fantôme",
-          "description": "<p>Le Gardien bénéficie d’une résistance aux dégâts physiques. <strong>Cochez un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>",
+          "description": "<p>Le Gardien bénéficie d’une résistance aux dégâts physiques. <strong>Cocher un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>",
           "effects": {
             "QDXyAMk33kJGe6hU": {
               "name": "Fantôme",
@@ -4524,7 +4741,7 @@
           "actions": {
             "X1JlwWqyYHjahbpA": {
               "name": "Cocher 1 Stress",
-              "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour vous déplacer jusqu’à portée Courte à travers des objets solides.</p>"
             }
           }
         },
@@ -4558,11 +4775,11 @@
         },
         "a76dNCrcoZOH1RRT": {
           "name": "Déflagration répressive",
-          "description": "<p><strong>Cochez un Stress</strong> et ciblez un groupe à portée Longue. Toutes les cibles doivent réussir un Jet de Réaction d’Agilité ou subir <strong>1d8+2</strong> dégâts magiques. Vous gagnez une Peur pour chaque cible qui coche des PV à cause de cette attaque.</p><p>@Template[type:emanation|range:f]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> et ciblez un groupe à portée Longue. Toutes les cibles doivent réussir un Jet de Réaction d’Agilité ou subir <strong>1d8+2</strong> dégâts magiques. Vous gagnez une Peur pour chaque cible qui coche des PV à cause de cette attaque.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
             "K4VnxigKTiu7hhZx": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> et ciblez un groupe à portée Longue. Toutes les cibles doivent réussir un Jet de Réaction d’Agilité ou subir <strong>1d8+2</strong> dégâts magiques. Vous gagnez une Peur pour chaque cible qui coche des PV à cause de cette attaque.</p><p>@Template[type:emanation|range:f]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> et ciblez un groupe à portée Longue. Toutes les cibles doivent réussir un Jet de Réaction d’Agilité ou subir <strong>1d8+2</strong> dégâts magiques. Vous gagnez une Peur pour chaque cible qui coche des PV à cause de cette attaque.</p><p>@Template[type:emanation|range:f]</p>"
             }
           }
         },
@@ -4578,7 +4795,13 @@
         },
         "P9nD5K2ztkZGo2I8": {
           "name": "Ascendant",
-          "description": "<p>Lorsque la Lame arcanique réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque l'Épéiste arcanique réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "f4AulN6MeMaEvqbk": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque l'Épéiste arcanique réussit une attaque contre un PJ, vous gagnez une Peur</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -4682,7 +4905,7 @@
         },
         "tQgxiSS48TJ3X1Dl": {
           "name": "Embuscade rocheuse",
-          "description": "<p>Lorsqu’il est <em>Caché</em>, <strong>cochez un Stress</strong> pour bondir à portée de Mêlée d’une cible située à portée Très courte. La cible doit réussir un Jet de Réaction d’Agilité ou d’Instinct (15), ou subir <strong>2d8</strong> dégâts physiques et devenir temporairement Entravée.</p>",
+          "description": "<p>Lorsqu’il est <em>Caché</em>, <strong>cocher un Stress</strong> pour bondir à portée de Mêlée d’une cible située à portée Très courte. La cible doit réussir un Jet de Réaction d’Agilité ou d’Instinct (15), ou subir <strong>2d8</strong> dégâts physiques et devenir temporairement Entravée.</p>",
           "effects": {
             "6UgMuuJ8ZygbCsDh": {
               "name": "Embuscade rocheuse",
@@ -4692,7 +4915,7 @@
           "actions": {
             "E8C2Nd4mwcGTXoXb": {
               "name": "Attaque",
-              "description": "<p>Lorsqu’il est <em>Caché</em>, <strong>cochez un Stress</strong> pour bondir à portée de Mêlée d’une cible située à portée Très courte. La cible doit réussir un Jet de Réaction d’Agilité ou d’Instinct (15), ou subir <strong>2d8</strong> dégâts physiques et devenir temporairement Entravée.</p>"
+              "description": "<p>Lorsqu’il est <em>Caché</em>, <strong>cocher un Stress</strong> pour bondir à portée de Mêlée d’une cible située à portée Très courte. La cible doit réussir un Jet de Réaction d’Agilité ou d’Instinct (15), ou subir <strong>2d8</strong> dégâts physiques et devenir temporairement Entravée.</p>"
             }
           }
         },
@@ -4708,7 +4931,13 @@
         },
         "faM1UzclP0X3ZrkJ": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Spectre de pierre réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Spectre de pierre réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "IIZPctjF4MJkWs4b": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Spectre de pierre réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -4808,11 +5037,11 @@
         },
         "2HlelvCZA00izcQa": {
           "name": "Écraser",
-          "description": "<p><strong>Cochez un Stress</strong> pour infliger <strong>2d6+8</strong> dégâts physiques directs à une cible portant 3 jetons de ronces ou plus.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour infliger <strong>2d6+8</strong> dégâts physiques directs à une cible portant 3 jetons de ronces ou plus.</p>",
           "actions": {
             "CiA4K6py0eW6eihU": {
               "name": "Dégâts",
-              "description": "<p><strong>Cochez un Stress</strong> pour infliger <strong>2d6+8</strong> dégâts physiques directs à une cible portant 3 jetons de ronces ou plus.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour infliger <strong>2d6+8</strong> dégâts physiques directs à une cible portant 3 jetons de ronces ou plus.</p>"
             }
           }
         },
@@ -4969,7 +5198,7 @@
         },
         "VlHp8RjHy7MK8rqC": {
           "name": "Enfermer",
-          "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre une cible à portée Très courte. En cas de réussite, la cible est <em>Entravée</em> à l’intérieur du Geôlier jusqu’à ce qu’elle se libère avec un jet de Force réussi (18). Tant qu’elle est <em>Entravée</em>, la cible ne peut attaquer que le Geôlier.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre une cible à portée Très courte. En cas de réussite, la cible est <em>Entravée</em> à l’intérieur du Geôlier jusqu’à ce qu’elle se libère avec un jet de Force réussi (18). Tant qu’elle est <em>Entravée</em>, la cible ne peut attaquer que le Geôlier.</p>",
           "effects": {
             "6TZlstmWJPbeoL7i": {
               "name": "Enfermer",
@@ -4979,7 +5208,7 @@
           "actions": {
             "NawX2Kuk4GXI5loW": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour effectuer une attaque contre une cible à portée Très courte. En cas de réussite, la cible est <em>Entravée</em> à l’intérieur du Geôlier jusqu’à ce qu’elle se libère avec un jet de Force réussi (18). Tant qu’elle est <em>Entravée</em>, la cible ne peut attaquer que le Geôlier.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour effectuer une attaque contre une cible à portée Très courte. En cas de réussite, la cible est <em>Entravée</em> à l’intérieur du Geôlier jusqu’à ce qu’elle se libère avec un jet de Force réussi (18). Tant qu’elle est <em>Entravée</em>, la cible ne peut attaquer que le Geôlier.</p>"
             }
           }
         }
@@ -4997,7 +5226,7 @@
         },
         "DLspoIclNJcTB3YJ": {
           "name": "Cibler",
-          "description": "<p><strong>Cochez un Stress</strong> pour choisir une cible à portée Très courte sur laquelle se focaliser. Cette cible a désavantage à ses jets d’attaque tant qu’elle est à portée Très courte de la Sentinelle. La Sentinelle ne peut se focaliser que sur une seule cible à la fois.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour choisir une cible à portée Très courte sur laquelle se focaliser. Cette cible a désavantage à ses jets d’attaque tant qu’elle est à portée Très courte de la Sentinelle. La Sentinelle ne peut se focaliser que sur une seule cible à la fois.</p>",
           "effects": {
             "Fo5bLYlmYGtQFAGg": {
               "name": "Cibler",
@@ -5007,7 +5236,7 @@
           "actions": {
             "4RQnBu4kcUs3PcPH": {
               "name": "Cocher 1 Stress",
-              "description": "<p><strong>Cochez un Stress</strong> pour choisir une cible à portée Très courte sur laquelle se focaliser. Cette cible a désavantage à ses jets d’attaque tant qu’elle est à portée Très courte de la Sentinelle. La Sentinelle ne peut se focaliser que sur une seule cible à la fois.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour choisir une cible à portée Très courte sur laquelle se focaliser. Cette cible a désavantage à ses jets d’attaque tant qu’elle est à portée Très courte de la Sentinelle. La Sentinelle ne peut se focaliser que sur une seule cible à la fois.</p>"
             }
           }
         },
@@ -5023,7 +5252,13 @@
         },
         "N4446BxubUanUQHH": {
           "name": "Ascendant",
-          "description": "<p>Lorsque la Sentinelle réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque la Sentinelle réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "AtXg38fItOgiYUee": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque la Sentinelle réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       }
     },
@@ -5083,15 +5318,21 @@
       "items": {
         "saz3Vr0xgfAl10tU": {
           "name": "Implacable (4)",
-          "description": "<p>Le Tyran cendré peut être mis en avant jusqu’à quatre fois par tour de MJ. Dépensez des Peurs comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Tyran cendré peut être mis en avant jusqu’à quatre fois par tour de MJ. Dépensez des Peurs comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "cvhKUhLycuEeloKH": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Tyran cendré peut être mis en avant jusqu’à quatre fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "8d4bCyFvNq3NymUK": {
           "name": "Acculé",
-          "description": "<p><strong>Cochez un Stress</strong> au lieu de dépenser une Peur pour mettre le Tyran cendré en avant.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> au lieu de dépenser une Peur pour mettre le Tyran cendré en avant.</p>",
           "actions": {
             "nIBoqkOFWx0vpbnj": {
               "name": "Cocher un Stress",
-              "description": "<p><strong>Cochez un Stress</strong> au lieu de dépenser une Peur pour mettre le Tyran cendré en avant.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> au lieu de dépenser une Peur pour mettre le Tyran cendré en avant.</p>"
             }
           }
         },
@@ -5117,11 +5358,11 @@
         },
         "AXhSVGL33i0j6DAw": {
           "name": "Frénésie désespérée",
-          "description": "<p><strong>Cochez un Stress</strong> pour attaquer toutes les cibles à portée Courte. Les cibles contre lesquelles le Tyran cendré réussit subissent <strong>2d20+2</strong> dégâts physiques, sont repoussées à portée Courte de leur position initiale et doivent cocher un Stress.</p><p>@Template[type:emanation|range:c]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour attaquer toutes les cibles à portée Courte. Les cibles contre lesquelles le Tyran cendré réussit subissent <strong>2d20+2</strong> dégâts physiques, sont repoussées à portée Courte de leur position initiale et doivent cocher un Stress.</p><p>@Template[type:emanation|range:c]</p>",
           "actions": {
             "3glUQAcsLBcCumnS": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour attaquer toutes les cibles à portée Courte. Les cibles contre lesquelles le Tyran cendré réussit subissent <strong>2d20+2</strong> dégâts physiques, sont repoussées à portée Courte de leur position initiale et doivent cocher un Stress.</p><p>@Template[type:emanation|range:c]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour attaquer toutes les cibles à portée Courte. Les cibles contre lesquelles le Tyran cendré réussit subissent <strong>2d20+2</strong> dégâts physiques, sont repoussées à portée Courte de leur position initiale et doivent cocher un Stress.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
         },
@@ -5171,7 +5412,13 @@
       "items": {
         "DVtxHnbvNDz2POSD": {
           "name": "Implacable (3)",
-          "description": "<p>Le Fléau de lave peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez des Peurs comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Fléau de lave peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez des Peurs comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "ngzXlah4Lv3eK6i5": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Fléau de lave peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "Tw3PBsg0Vo74N3pm": {
           "name": "Écailles fissurées",
@@ -5179,11 +5426,11 @@
         },
         "bpjpHxf6tj4i3H4r": {
           "name": "Puissance fracassante",
-          "description": "<p><strong>Cochez un Stress</strong> pour attaquer une cible à portée Très courte. En cas de réussite, la cible subit <strong>4d8+1</strong> dégâts physiques, perd un Espoir et est repoussée à portée Courte. Le Fléau de lave récupère un Stress.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour attaquer une cible à portée Très courte. En cas de réussite, la cible subit <strong>4d8+1</strong> dégâts physiques, perd un Espoir et est repoussée à portée Courte. Le Fléau de lave récupère un Stress.</p>",
           "actions": {
             "YNw3E6309te5JPoM": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour attaquer une cible à portée Très courte. En cas de réussite, la cible subit <strong>4d8+1</strong> dégâts physiques, perd un Espoir et est repoussée à portée Courte. Le Fléau de lave récupère un Stress.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour attaquer une cible à portée Très courte. En cas de réussite, la cible subit <strong>4d8+1</strong> dégâts physiques, perd un Espoir et est repoussée à portée Courte. Le Fléau de lave récupère un Stress.</p>"
             }
           }
         },
@@ -5247,7 +5494,13 @@
       "items": {
         "hnr2drwGFJAXRJLo": {
           "name": "Implacable (2)",
-          "description": "<p>Le Prédateur d’obsidienne peut être mis en avant jusqu’à deux fois par tour de MJ. Dépensez des Peurs comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Prédateur d’obsidienne peut être mis en avant jusqu’à deux fois par tour de MJ. Dépensez des Peurs comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "XuhmupOVJj8ae6q0": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Prédateur d’obsidienne peut être mis en avant jusqu’à deux fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "oN5za5NKi2qAXJ0e": {
           "name": "Vol",
@@ -5271,7 +5524,7 @@
         },
         "8bMOItTuL7PfAYcJ": {
           "name": "Queue dévastatrice",
-          "description": "<p><strong>Cochez un Stress</strong> pour attaquer toutes les cibles à portée Courte. Les cibles contre lesquelles le Prédateur d’obsidienne réussit subissent <strong>4d6+4</strong> dégâts physiques et sont renversées.</p><p>@Template[type:emanation|range:c]</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour attaquer toutes les cibles à portée Courte. Les cibles contre lesquelles le Prédateur d’obsidienne réussit subissent <strong>4d6+4</strong> dégâts physiques et sont renversées.</p><p>@Template[type:emanation|range:c]</p>",
           "effects": {
             "qtIaAZDW8QsjILgb": {
               "name": "Queue dévastatrice",
@@ -5281,7 +5534,7 @@
           "actions": {
             "23y0BoufIgNq62j9": {
               "name": "Attaque",
-              "description": "<p><strong>Cochez un Stress</strong> pour attaquer toutes les cibles à portée Courte. Les cibles contre lesquelles le Prédateur d’obsidienne réussit subissent <strong>4d6+4</strong> dégâts physiques et sont renversées.</p><p>@Template[type:emanation|range:c]</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour attaquer toutes les cibles à portée Courte. Les cibles contre lesquelles le Prédateur d’obsidienne réussit subissent <strong>4d6+4</strong> dégâts physiques et sont renversées.</p><p>@Template[type:emanation|range:c]</p>"
             }
           }
         },
@@ -5383,7 +5636,7 @@
       "items": {
         "tyGgOqQzDSIypoMz": {
           "name": "Frappe provocatrice",
-          "description": "<p>Faites une attaque standard contre une cible. En cas de succès, <strong>cochez un Stress</strong> pour provoquer la cible jusqu’à sa prochaine attaque réussie. Lors de sa prochaine attaque, elle a un désavantage contre toute cible autre que le Maître d’armes.</p>",
+          "description": "<p>Faites une attaque standard contre une cible. En cas de succès, <strong>cocher un Stress</strong> pour provoquer la cible jusqu’à sa prochaine attaque réussie. Lors de sa prochaine attaque, elle a un désavantage contre toute cible autre que le Maître d’armes.</p>",
           "effects": {
             "j2jYmYbtWXvq32yX": {
               "name": "Provoqué",
@@ -5393,7 +5646,7 @@
           "actions": {
             "mlPgZJNL2TjykjUb": {
               "name": "Attaque",
-              "description": "<p>Faites une attaque standard contre une cible. En cas de succès, <strong>cochez un Stress</strong> pour provoquer la cible jusqu’à sa prochaine attaque réussie. Lors de sa prochaine attaque, elle a un désavantage contre toute cible autre que le Maître d’armes.</p>"
+              "description": "<p>Faites une attaque standard contre une cible. En cas de succès, <strong>cocher un Stress</strong> pour provoquer la cible jusqu’à sa prochaine attaque réussie. Lors de sa prochaine attaque, elle a un désavantage contre toute cible autre que le Maître d’armes.</p>"
             }
           }
         },
@@ -5409,7 +5662,13 @@
         },
         "oYNVPQOy5oQli5Il": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Maître d’armes réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Maître d’armes réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "jeKcXbdw8gPF4OQA": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Maître d’armes réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       }
     },
@@ -5421,11 +5680,11 @@
       "items": {
         "lXhVuh31S2N4NVPG": {
           "name": "Voix de la forêt",
-          "description": "<p><strong>Cochez un Stress</strong> pour mettre en avant <strong>1d4</strong> alliés à portée d’une cible qu’ils peuvent attaquer sans se déplacer. En cas de succès, leurs attaques infligent la moitié des dégâts.</p>",
+          "description": "<p><strong>Cocher un Stress</strong> pour mettre en avant <strong>1d4</strong> alliés à portée d’une cible qu’ils peuvent attaquer sans se déplacer. En cas de succès, leurs attaques infligent la moitié des dégâts.</p>",
           "actions": {
             "0VOUNQKNjwlLhnRW": {
               "name": "Mettre en avant des alliés",
-              "description": "<p><strong>Cochez un Stress</strong> pour mettre en avant <strong>1d4</strong> alliés à portée d’une cible qu’ils peuvent attaquer sans se déplacer. En cas de succès, leurs attaques infligent la moitié des dégâts.</p>"
+              "description": "<p><strong>Cocher un Stress</strong> pour mettre en avant <strong>1d4</strong> alliés à portée d’une cible qu’ils peuvent attaquer sans se déplacer. En cas de succès, leurs attaques infligent la moitié des dégâts.</p>"
             }
           }
         },
@@ -5447,7 +5706,13 @@
         },
         "4f79icB7Dd1xLEZQ": {
           "name": "Ascendant",
-          "description": "<p>Lorsque la Dryade réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque la Dryade réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "9MGyAjWtLbDz8Znu": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque la Dryade réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -5465,7 +5730,13 @@
       "items": {
         "lsHoXHZ452axhyEr": {
           "name": "Implacable (3)",
-          "description": "<p>Le Dragon peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez des Peurs comme d’habitude pour le mettre en avant.</p>"
+          "description": "<p>Le Dragon peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez des Peurs comme d’habitude pour le mettre en avant.</p>",
+          "actions": {
+            "cmZsrUJa9FJ8gZKP": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>Le Dragon peut être mis en avant jusqu’à trois fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "UHptE40G4tLBvKTN": {
           "name": "Déchirer et broyer",
@@ -5531,7 +5802,13 @@
         },
         "QHdJgT2fvwqquyf7": {
           "name": "Ascendant",
-          "description": "<p>Lorsque le Dragon réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+          "description": "<p>Lorsque le Dragon réussit une attaque contre un PJ, vous gagnez une Peur.</p>",
+          "actions": {
+            "5V5SDnUBg9dQOkLW": {
+              "name": "Gagner 1 Peur",
+              "description": "<p>Lorsque le Dragon réussit une attaque contre un PJ, vous gagnez une Peur.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -5569,7 +5846,13 @@
         },
         "fCYLZKeTn0YSpVDI": {
           "name": "Implacable (2)",
-          "description": "<p>La Légion peut être mise en avant jusqu’à deux fois par tour de MJ. Dépensez des Peurs comme d’habitude pour la mettre en avant.</p>"
+          "description": "<p>La Légion peut être mise en avant jusqu’à deux fois par tour de MJ. Dépensez des Peurs comme d’habitude pour la mettre en avant.</p>",
+          "actions": {
+            "IACoLeO6VmnK0qkW": {
+              "name": "Mise en avant : Implacable",
+              "description": "<p>La Légion peut être mise en avant jusqu’à deux fois par tour de MJ. Dépensez de la Peur comme d’habitude pour le mettre en avant.</p>"
+            }
+          }
         },
         "d5Vilu9cUub1O6TD": {
           "name": "Submerger",

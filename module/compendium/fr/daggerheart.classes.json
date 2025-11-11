@@ -238,11 +238,17 @@
     },
     "Ranger's Focus": {
       "name": "Proie du rôdeur",
-      "description": "<p><strong>Dépensez un Espoir</strong> et lancez une attaque contre une cible. En cas de succès, vous infligez les dégâts normaux de votre attaque et votre cible devient temporairement votre Proie. Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous savez précisément dans quelle direction elle se trouve. </p></li><li><p>Lorsque vous lui infligez des dégâts, elle doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>",
+      "description": "<p><strong>Dépensez un Espoir</strong> et lancez une attaque contre une cible. En cas de succès, vous infligez les dégâts normaux de votre attaque et votre cible devient temporairement votre Proie. Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous connaissez précisément la direction où se trouve la cible. </p></li><li><p>Lorsque vous lui infligez des dégâts, l’adversaire doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>",
+      "effects": {
+        "SXi2dQWqpwY9fap4": {
+          "name": "Proie du rôdeur",
+          "description": "<p>Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous connaissez précisément la direction où se trouve la cible. </p></li><li><p>Lorsque vous lui infligez des dégâts, l’adversaire doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>"
+        }
+      },
       "actions": {
         "dTkLqUxZpW4xOEKW": {
           "name": "Dépenser 1 Espoir",
-          "description": "<p><strong>Dépensez un Espoir</strong> et lancez une attaque contre une cible. En cas de succès, vous infligez les dégâts normaux de votre attaque et votre cible devient temporairement votre Proie. Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous savez précisément dans quelle direction elle se trouve. </p></li><li><p>Lorsque vous lui infligez des dégâts, elle doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>"
+          "description": "<p><strong>Dépensez un Espoir</strong> et lancez une attaque contre une cible. En cas de succès, vous infligez les dégâts normaux de votre attaque et votre cible devient temporairement votre Proie. Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous connaissez précisément la direction où se trouve la cible. </p></li><li><p>Lorsque vous lui infligez des dégâts, l’adversaire doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>"
         }
       }
     },
@@ -267,12 +273,6 @@
       "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Dissimulé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>",
       "effects": {
         "380jFzw756qSy5ae": {
-          "name": "Attaque sournoise",
-          "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Dissimulé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>"
-        }
-      },
-      "actions": {
-        "SfctrIW5KjH4nq5G": {
           "name": "Attaque sournoise",
           "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Dissimulé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>"
         }

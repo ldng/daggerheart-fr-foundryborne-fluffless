@@ -97,13 +97,13 @@
         }
       },
       "advantageOn": {
-        "ePKq6o90hDkt6KZa": {
+        "4AbCgOZvyUFH9Pug": {
           "value": "Creuser"
         },
-        "SOesy6zClSPFKtar": {
+        "8GsRyXaQnfsGNGW6": {
           "value": "Localisation"
         },
-        "y5lYgsGkG4bu4O1g": {
+        "0ut15QizNIG254Vw": {
           "value": "Protecteur"
         }
       }
@@ -679,6 +679,12 @@
     "Rampage": {
       "name": "Carnage",
       "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez lancer un d10 et ajouter le résultat au jet de dégâts. De plus, avant de faire un jet d’attaque, vous pouvez <strong>cocher un Stress</strong> pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>",
+      "effects": {
+        "A7l4JEBC1FFQajsN": {
+          "name": "Carnage",
+          "description": "<p>Avant de faire un jet d’attaque, vous pouvez cocher un Stress pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>"
+        }
+      },
       "actions": {
         "N7IoOHpqcvcJNsJQ": {
           "name": "Gain de Maîtrise",

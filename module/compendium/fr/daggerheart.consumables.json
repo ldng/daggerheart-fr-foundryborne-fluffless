@@ -227,6 +227,12 @@
     "Featherbone": {
       "name": "Os plume",
       "description": "<p>Vous pouvez utiliser cet os pour contrôler votre vitesse de chute pendant un nombre de minutes égal à votre niveau.</p>",
+      "effects": {
+        "VfJIJBW96e45xQHY": {
+          "name": "Os plume",
+          "description": "<p>Vous pouvez utiliser cet os pour contrôler votre vitesse de chute pendant un nombre de minutes égal à votre niveau.</p>"
+        }
+      },
       "actions": {
         "MC0EA6TDZpEHMz11": {
           "name": "Utiliser",
@@ -237,6 +243,12 @@
     "Gill Salve": {
       "name": "Baume aquatique",
       "description": "<p>Vous pouvez appliquer ce baume sur votre cou pour respirer sous l’eau pendant un nombre de minutes égal à votre niveau.</p>",
+      "effects": {
+        "5rL9CY5GO9SJcEZq": {
+          "name": "Baume aquatique",
+          "description": "<p>Vous pouvez appliquer ce baume sur votre cou pour respirer sous l’eau pendant un nombre de minutes égal à votre niveau.</p>"
+        }
+      },
       "actions": {
         "57IIcyhEs2ByoENx": {
           "name": "Appliquer",

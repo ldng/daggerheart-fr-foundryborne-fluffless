@@ -24,7 +24,8 @@
       "name": "Maxime",
       "url": "https://github.com/mech-tools",
       "discord": "Maxime1562"
-    },{
+    },
+    {
       "name": "Tellenn",
       "url": "https://github.com/tellenn",
       "discord": "tellenn"
@@ -34,7 +35,10 @@
     "requires": [
       {
         "id": "daggerheart",
-        "type": "system"
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.2.0"
+        }
       },
       {
         "id": "babele",

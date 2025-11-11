@@ -227,10 +227,10 @@
     },
     "Increased Fortitude": {
       "name": "Vigueur accrue",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> réduit de moitié les dégâts physiques subis.</p>",
+      "description": "<p><strong>Dépenser 3 Espoirs</strong> réduit de moitié les dégâts physiques subis.</p>",
       "actions": {
         "pFPbjyexOPx5gog6": {
-          "name": "Dépensez 3 Espoirs",
+          "name": "Dépenser 3 Espoirs",
           "description": ""
         }
       }
@@ -321,9 +321,9 @@
       "name": "Se rétracter",
       "description": "<p><strong>cocher un Stress</strong>. Vous vous réfugiez dans votre carapace. Tant que vous êtes dans votre carapace, vous bénéficiez d'une résistance aux dégâts physiques, mais vous subissez un désavantage sur vos jets d'action et vous ne pouvez pas vous déplacer.</p>",
       "effects": {
-        "KoHQg8KurugHlga0": {
-          "name": "De base",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Tant que vous êtes dans votre carapace, vous bénéficiez d'une résistance aux dégâts physiques, mais vous subissez un désavantage sur vos jets d'action et vous ne pouvez pas vous déplacer.</span></p>"
+        "3V4FPoyjJUnFP9WS": {
+          "name": "Se rétracter",
+          "description": "<p>Tant que vous êtes dans votre carapace, vous bénéficiez d'une résistance aux dégâts physiques, mais vous subissez un désavantage sur vos jets d'action et vous ne pouvez pas vous déplacer.</p>"
         }
       },
       "actions": {
@@ -397,9 +397,9 @@
         }
       },
       "actions": {
-        "1n4ZsA6s2iBAL1tG": {
+        "ytSFDCONRi5L4THz": {
           "name": "Dépenser 1 Espoir",
-          "description": ""
+          "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour empaler la cible avec vos défenses, infligeant ainsi <strong>1d6</strong> points de dégâts supplémentaires.</p>"
         }
       }
     },
