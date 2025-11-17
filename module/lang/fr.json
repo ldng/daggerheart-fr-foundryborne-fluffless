@@ -253,7 +253,8 @@
         },
         "viewLevelups": "Voir les montées de niveau",
         "InvalidOldCharacterImportTitle": "Importation d’ancien personnage",
-        "InvalidOldCharacterImportText": "Les données d'un personnage exportées avant la version 1.1 du système ne permettront pas de générer un personnage complet. Voulez-vous continuer ?"
+        "InvalidOldCharacterImportText": "Les données d'un personnage exportées avant la version 1.1 du système ne permettront pas de générer un personnage complet. Voulez-vous continuer ?",
+        "cancelBeastform": "Annuler la Forme bestiale"
       },
       "Companion": {
         "FIELDS": {
@@ -365,8 +366,7 @@
         "toLoadout": "Envoyer dans la Main",
         "toVault": "Envoyer dans le Caveau",
         "unequip": "Déséquiper",
-        "useItem": "Utiliser l'objet",
-        "cancelBeastform": "Annuler la Forme bestiale"
+        "useItem": "Utiliser l'objet"
       },
       "Countdown": {
         "addCountdown": "Ajouter un compte à rebours",
@@ -2505,7 +2505,6 @@
           }
         },
         "currency": {
-          "enabled": "Activer les modifications",
           "title": "Modification de monnaie",
           "currencyName": "Nom de la monnaie",
           "coinName": "Nom de la pièce",
@@ -2715,6 +2714,7 @@
         "evasionMin": "Esquive (Min)",
         "evasionMax": "Esquive (Max)",
         "subtype": "Sous-type",
+        "missing": "<i>Introuvable</i>",
         "folders": {
           "characters": "Personnages",
           "adversaries": "Adversaires",
@@ -2763,7 +2763,7 @@
         "subclassNotInClass": "Cette sous-classe n'appartient pas à votre classe.",
         "subclassNotInMulticlass": "Cette sous-classe n'appartient pas à votre multi-classe.",
         "missingClass": "Vous n'avez pas de classe sélectionnée.",
-        "missingMulticlass": "Multi-classe manquante",
+        "missingMulticlass": "Multi-classe introuvable",
         "wrongDomain": "La carte ne fait pas partie de vos domaines.",
         "cardTooHighLevel": "La carte est d'un niveau trop élevé !",
         "duplicateCard": "Vous ne pouvez pas sélectionner la même carte plusieurs fois.",
@@ -2778,9 +2778,9 @@
         "noAvailableArmorMarks": "Vous n'avez plus d'Emplacements d'Armure disponibles.",
         "notEnoughStress": "Vous n'avez pas assez de Stress.",
         "damageIgnore": "{character} n'a pas subi de dégâts.",
-        "featureIsMissing": "Spécificité manquante.",
-        "actionIsMissing": "Action manquante.",
-        "attackIsMissing": "Attaque manquante.",
+        "featureIsMissing": "Spécificité introuvable.",
+        "actionIsMissing": "Action introuvable.",
+        "attackIsMissing": "Attaque introuvable.",
         "unownedActionMacro": "Impossible de créer une macro d'utilisation pour une action qui n'est pas sur votre personnage.",
         "unownedAttackMacro": "Impossible de créer une macro d'utilisation pour une attaque qui n'appartient pas à un de vos personnages.",
         "featureNotHope": "Cette spécificité est utilisée comme autre chose qu'une spécificité d'Espoir et ne peut être utilisé ici.",
@@ -2805,7 +2805,8 @@
         "subclassAlreadyLinked": "{name} est déjà définie comme une sous-classe de {class}. Supprimez-la d’abord de cette classe si vous souhaitez l’attribuer comme sous-classe à une autre.",
         "gmRequired": "Cette action nécessite la présence d’un MJ en ligne.",
         "gmOnly": "Cet élément est accessible uniquement au MJ.",
-        "noActorOwnership": "Vous n’avez pas les permissions nécessaires pour ce personnage."
+        "noActorOwnership": "Vous n’avez pas les permissions nécessaires pour ce personnage.",
+        "documentIsMissing": "Le {documentType} est introuvable dans le monde."
       },
       "Sidebar": {
         "daggerheartMenu": {
