@@ -1545,6 +1545,10 @@
         "Gl41dsOBTG2p8qwo": {
           "name": "Lancer",
           "description": "<p>Lorsque vous disposez de quelques minutes de silence pour vous concentrer, vous pouvez <strong>cocher un Stress</strong> pour modifier l’apparence de toutes les créatures consentantes à portée Courte. Leurs nouvelles formes doivent conserver une structure corporelle et une taille générales, et peuvent être celles d’une personne ou d’un être que vous avez déjà vu, ou bien être entièrement inventées. Une créature déguisée a l’avantage sur ses Jets de Présence pour éviter tout examen minutieux.</p><p class=\"Body-Foundation\">Activez un Compte à rebours (8). Il diminue en fonction des conséquences choisies par le MJ. Lorsqu’il s’achève, le déguisement disparaît.</p>"
+        },
+        "ZM96wFu3YuAeUXel": {
+          "name": "Démarrer le compte à rebours",
+          "description": "<p>Activez un <em>Compte à rebours (8)</em>. Il décompte selon une conséquence choisie par le MJ. Lorsqu’il se déclenche, le déguisement disparaît.</p>"
         }
       }
     },

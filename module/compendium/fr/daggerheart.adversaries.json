@@ -142,6 +142,10 @@
             "YOyKyKGTUEWkMmJe": {
               "name": "Jet de Réaction",
               "description": "<p>Compte à rebours (boucle 1d6). Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours. Quand il se déclenche, la Scintillule expire un gaz hallucinogène sur toutes les cibles devant elle jusqu’à portée Longue. Les cibles doivent effectuer un Jet de Réaction d’Instinct ou être tourmentées par des hallucinations terrifiantes. Les cibles dont les peurs sont connues de la Scintillule ont un désavantage sur ce jet. Celles qui échouent perdent 2 Espoirs et subissent <strong>3d8+3</strong> dégâts magiques directs.</p><p>@Template[type:inFront|range:f]</p>"
+            },
+            "lBhmLc33pcXzJHT3": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (Boucle 1d6)</em>. Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours.</p>"
             }
           }
         },
@@ -249,13 +253,13 @@
           "name": "Ta vie m’appartient",
           "description": "<p>Compte à rebours (Boucle 2d6). Lorsque l'Archinécromancien a coché 6 Points de Vie ou plus, activez le compte à rebours. Quand il se déclenche, infligez <strong>2d10+6</strong> dégâts magiques directs à une cible à portée Courte. L'Archinécromancien <strong>récupère un nombre de Points de Vie</strong> ou <strong>retire un nombre de Stress</strong> égal au nombre de Points de Vie cochés par la cible suite à cette attaque.</p>",
           "actions": {
-            "Gd70IsPckAFOw0ha": {
-              "name": "Compte à rebours",
-              "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Compte à rebours (Boucle 2d6). Lorsque l'Archinécromancien a coché 6 Points de Vie ou plus, activez le compte à rebours.</span></p>"
-            },
             "YzepYov9vEMcBPU1": {
               "name": "Dégâts",
               "description": "<p>Quand le compte à rebours se déclenche, infligez <strong>2d10+6</strong> dégâts magiques directs à une cible à portée Courte. L'Archinécromancien <strong>récupère un nombre de Points de Vie</strong> ou <strong>retire un nombre de Stress</strong> égal au nombre de Points de Vie cochés par la cible suite à cette attaque.</p>"
+            },
+            "LXhwkNCDFeUric8D": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (Boucle 2d6)</em>. Lorsque le Nécromancien a coché 6 Points de Vie ou plus, activez le compte à rebours.</p>"
             }
           }
         }
@@ -1290,7 +1294,17 @@
         },
         "2F75BO0xEU8Zlj7T": {
           "name": "Sang et âmes",
-          "description": "<p>Compte à rebours (Boucle 6). S’active la première fois qu’une attaque est effectuée dans la ligne de vue du Démon. Il progresse lorsqu’un PJ accomplit une action violente. Lorsqu’il se déclenche, invoquez [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb], qui apparaissent à portée Courte.</p>"
+          "description": "<p>Compte à rebours (Boucle 6). S’active la première fois qu’une attaque est effectuée dans la ligne de vue du Démon. Il progresse lorsqu’un PJ accomplit une action violente. Lorsqu’il se déclenche, invoquez [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb], qui apparaissent à portée Courte.</p>",
+          "actions": {
+            "szg3qA09aJUt9WKS": {
+              "name": "Compte à rebours",
+              "description": "<p><em>Compte à rebours (Boucle 6)</em>. Activez-le la première fois qu’une attaque est effectuée à portée de vue du Démon. Il décompte lorsqu’un PJ entreprend une action violente.</p>"
+            },
+            "summonEntry": {
+              "name": "Invocation",
+              "description": "<p>Invoquez [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Démons mineurs}, qui apparaissent à portée Courte.</p>"
+            }
+          }
         }
       },
       "experiences": {
@@ -1670,13 +1684,13 @@
             }
           },
           "actions": {
-            "11mqihmiBK41aoDm": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (Boucle 2d6). Lorsque le Sorcier est mis en avant pour la première fois, activez le compte à rebours.</p>"
-            },
             "7b0FkpAnWz9a5EWx": {
               "name": "Cocher 1 Stress",
               "description": "<p>Lorsque le compte à rebours se déclenche, toutes les cibles à portée Longue deviennent <em>Vulnérables</em> et doivent cocher un Stress en revivant leurs plus grands regrets. Une cible peut se libérer grâce à un Jet de Présence ou de Force réussi. Lorsqu’un PJ échoue à se libérer, il perd un Espoir.</p><p>@Template[type:emanation|range:f]</p>"
+            },
+            "11PtfoxbgOXxNlkG": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (Boucle 2d6)</em>. Lorsque l’Ensorceleur est mis en avant pour la première fois, activez le compte à rebours.</p>"
             }
           }
         }
@@ -1728,13 +1742,13 @@
           "name": "Rage dévorante",
           "description": "<p>Compte à rebours (décroissant 8). Lorsque le Briseur de royaume est mis en avant pour la première fois, activez le compte à rebours.</p><p>Lorsqu’il se déclenche, une vague de rage incarnée déchire chairs et os. Toutes les cibles à portée Longue doivent réussir un Jet de Réaction de Présence. En cas d’échec, elles subissent <strong>2d6+10</strong> dégâts magiques directs. En cas de réussite, elles subissent la moitié des dégâts. Pour chaque Point de Vie coché à cause de ces dégâts, invoquez une @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] à portée Très courte de la cible ayant coché ce Point de Vie. Si le compte à rebours réduit un jour sa valeur maximale à zéro, le Briseur de royaume coche ses Points de Vie restants et toutes les cibles à portée Longue doivent cocher tous leurs Points de Vie restants et effectuer un Acte de Mort.</p><p>@Template[type:emanation|range:f]</p>",
           "actions": {
-            "58JxEuvnjaAlgs3E": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (décroissant 8). Lorsque le Briseur de royaumes est mis en avant pour la première fois, activez le compte à rebours.</p>"
-            },
             "rgy5wXyXJWh6uWxC": {
               "name": "Jet de Réaction",
               "description": "<p>Lorsqu’il se déclenche, une vague de rage incarnée déchire chairs et os. Toutes les cibles à portée Longue doivent réussir un Jet de Réaction de Présence. En cas d’échec, elles subissent <strong>2d6+10</strong> dégâts magiques directs. En cas de réussite, elles subissent la moitié des dégâts. Pour chaque Point de Vie coché à cause de ces dégâts, invoquez une @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] à portée Très courte de la cible ayant coché ce Point de Vie. Si le compte à rebours réduit un jour sa valeur maximale à zéro, le Briseur de royaume coche ses Points de Vie restants et toutes les cibles à portée Longue doivent cocher tous leurs Points de Vie restants et effectuer un Acte de Mort.</p><p>@Template[type:emanation|range:f]</p>"
+            },
+            "8e3BHmOFLvRwPbTW": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (Diminution 8)</em>. Lorsque le Briseur de Royaumes est mis en avant pour la première fois, activez le compte à rebours.</p>"
             }
           }
         },
@@ -1824,13 +1838,13 @@
             }
           },
           "actions": {
-            "oRenRHpOIjRqYNUG": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (1d8). Lorsque le Champion invaincu est mis en avant pour la première fois, activez le compte à rebours.</p>"
-            },
             "mHeYZ8e8MbkGz22d": {
               "name": "Cercle",
               "description": "<p>Lorsque le compte à rebours se déclenche, activez un cercle magique couvrant une zone à portée Longue du Champion. Une cible dans cette zone est <em>Vulnérable</em> tant qu’elle reste dans le cercle. Le cercle peut être dissipé en infligeant des dégâts Graves au Champion invaincu.</p>"
+            },
+            "4x13WyksHU0u0j20": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (1d8)</em>. Lorsque le Champion Invaincu est mis en avant pour la première fois, activez le compte à rebours.</p>"
             }
           }
         },
@@ -2263,6 +2277,10 @@
             "ySkX0wOpEFqtgeD9": {
               "name": "Dépenser 1 Peur",
               "description": "<p>Lorsque la Gorgone subit des dégâts d’une attaque à portée Courte, vous pouvez <strong>dépenser une Peur</strong> pour contraindre l’attaquant à effectuer un Jet de Réaction d’Instinct. En cas d’échec, il commence à se transformer en pierre, cochant un Point de Vie et déclenchant un Compte à rebours de pétrification (4). Ce compte à rebours diminue à chaque fois que la Gorgone est attaquée. Lorsqu’il se déclenche, la cible doit effectuer un Acte de Mort. Si la Gorgone est vaincue, tous les comptes à rebours de pétrification prennent fin.</p>"
+            },
+            "ywZTs3D8ClT7tAsa": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p>En cas d’échec, la cible commence à se transformer en pierre, cochez un Point de Vie et déclenchez un Compte à rebours de pétrification (4). Ce compte à rebours décompte lorsque la Gorgone est attaquée. Lorsqu’il se déclenche, la cible doit effectuer un Acte de Mort. Si la Gorgone est vaincue, tous les comptes à rebours de pétrification prennent fin.</p>"
             }
           }
         },
@@ -2545,7 +2563,13 @@
         },
         "YeJ7eJVCKsRxG8mk": {
           "name": "À mon signal",
-          "description": "<p>Compte à rebours (5). Lorsque le Chef de garde est mis en avant pour la première fois, activez le compte à rebours. Il diminue lorsqu’un PJ effectue un jet d’attaque. Lorsqu’il se déclenche, tous les Archers de garde à portée Longue effectuent une attaque standard avec avantage contre la cible la plus proche à leur portée. Si plusieurs attaques réussissent sur la même cible, additionnez leurs dégâts.</p><p>@Template[type:emanation|range:f]</p>"
+          "description": "<p>Compte à rebours (5). Lorsque le Chef de garde est mis en avant pour la première fois, activez le compte à rebours. Il diminue lorsqu’un PJ effectue un jet d’attaque. Lorsqu’il se déclenche, tous les Archers de garde à portée Longue effectuent une attaque standard avec avantage contre la cible la plus proche à leur portée. Si plusieurs attaques réussissent sur la même cible, additionnez leurs dégâts.</p><p>@Template[type:emanation|range:f]</p>",
+          "actions": {
+            "xyhaCmPGiVMsTViH": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (5)</em>. Lorsque le Chef de Garde est mis en avant pour la première fois, activez le compte à rebours. Il décompte lorsqu’un PJ effectue un jet d’attaque. Lorsqu’il se déclenche, tous les Gardes archers à portée Longue effectuent une attaque standard avec avantage contre la cible la plus proche à portée. Si plusieurs attaques réussissent contre la même cible, combinez leurs dégâts.</p>"
+            }
+          }
         },
         "sd2OlhLchyoqeKke": {
           "name": "Ascendant",
@@ -3102,6 +3126,10 @@
             "USEkCakSzYcZbBwY": {
               "name": "Jet de Réaction",
               "description": "<p>Compte à rebours (Boucle 1d6). Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours. Lorsqu’il se déclenche, la Scintillule souffle un gaz hallucinatoire sur toutes les cibles devant elle jusqu’à portée Longue. Les cibles doivent réussir un Jet de Réaction d’Instinct ou être tourmentées par des hallucinations terrifiantes. Les cibles dont les peurs sont connues de la Scintillule subissent un désavantage à ce jet. Celles qui échouent doivent cocher un Stress et perdre un Espoir.</p><p>@Template[type:inFront|range:f]</p>"
+            },
+            "n8ZuLjwTf2FJ7V6n": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p>Compte à rebours (Boucle 1d6). Lorsque la Scintillule subit des dégâts pour la première fois, activez le compte à rebours.</p>"
             }
           }
         }
@@ -3657,9 +3685,13 @@
           "name": "Casus belli",
           "description": "<p>Compte à rebours à long terme (8). <strong>Dépensez une Peur</strong> pour l’activer après que le désir de guerre du Monarque a été révélé. Lorsqu’il se déclenche, le Monarque a une raison de rallier la nation à la guerre et le soutien nécessaire pour agir. Vous gagnez [[/r 1d4]] <strong>Peur</strong>.</p>",
           "actions": {
-            "X01RPfbvh3DUWcQY": {
-              "name": "Dépenser 1 Peur",
-              "description": ""
+            "CNEOOdPI4xVJ2JeP": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours à long terme (8)</em>. <strong>Dépenser 1 Peur</strong> pour l’activer après que le désir de guerre du Monarque a été révélé pour la première fois.</p>"
+            },
+            "QnZoH9LjJvKl5YcF": {
+              "name": "Gagner 1 Peur",
+              "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.565); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Le Monarque possède une raison valable pour rallier la nation à la guerre, ainsi que le soutien nécessaire pour agir en ce sens. Vous gagnez </span><span class=\"inline-roll roll\" data-mode=\"roll\" data-flavor=\"\" data-formula=\"1d4\" data-tooltip-text=\"1d4\" style=\"box-sizing: border-box; cursor: pointer; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(11, 10, 19, 0.9); border-color: rgb(129, 107, 102); border-style: solid; border-width: 0.8px; border-image: none 100% / 1 / 0 stretch; border-radius: 2px; color: rgb(239, 230, 216); margin: -1px 0px; padding: 1px 4px 0px; white-space: nowrap; word-break: break-all; scrollbar-width: thin; scrollbar-color: rgb(93, 20, 43) rgba(0, 0, 0, 0); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial\">1d4</span><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.565); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\"> </span><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.565); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Peur.</span></p>"
             }
           }
         }
@@ -3721,13 +3753,13 @@
           "name": "Carnage",
           "description": "<p>Compte à rebours (boucle 1d6). Lorsque le Chasseur est mis en avant pour la première fois, activez le compte à rebours. Lorsqu’il se déclenche, déplacez le Chasseur en ligne droite vers un point à portée Longue et effectuez une attaque contre toutes les cibles sur son chemin. Les cibles contre lesquelles le Chasseur réussit subissent <strong>2d8+2</strong> dégâts physiques.</p><p>@Template[type:ray|range:f]</p>",
           "actions": {
-            "JGGTfZWI65nywjSu": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (boucle 1d6). Lorsque le Chasseur est mis en avant pour la première fois, activez le compte à rebours.</p>"
-            },
             "VjiFxuzfAaq5N1jy": {
               "name": "Attaque",
               "description": "<p>Lorsque le compte à rebours se déclenche, déplacez le Chasseur en ligne droite vers un point à portée Longue et effectuez une attaque contre toutes les cibles sur son chemin. Les cibles contre lesquelles le Chasseur réussit subissent <strong>2d8+2</strong> dégâts physiques.</p><p>@Template[type:ray|range:f]</p>"
+            },
+            "BhA3vxCuMs4UbbQU": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (Boucle 1d6)</em>. Lorsque le Chasseur est mis en avant pour la première fois, activez le compte à rebours.</p>"
             }
           }
         }
@@ -4359,13 +4391,13 @@
           "name": "Rituel d’invocation",
           "description": "<p>Compte à rebours (6). Lorsque le Gardien des secrets est mis en avant pour la première fois, activez le compte à rebours. Lorsqu’il coche des PV, réduisez ce compte à rebours du nombre de PV cochés. Lorsqu’il se déclenche, invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb] qui apparaît à portée Courte.</p>",
           "actions": {
-            "PrShdg9N3MfeZaJc": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (6). Lorsque le Gardien des secrets est mis en avant pour la première fois, activez le compte à rebours. Lorsqu’il coche des PV, réduisez ce compte à rebours du nombre de PV cochés.</p>"
-            },
             "0rixG6jLRynAYNqA": {
               "name": "Invoquer",
               "description": "<p>Lorsque le compte à rebours se déclenche, invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb] qui apparaît à portée Courte.</p>"
+            },
+            "ZVXHY2fpomoKV7jG": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (6)</em>. Lorsque le Gardien des Secrets est mis en avant pour la première fois, activez le compte à rebours.</p>"
             }
           }
         },
@@ -4926,6 +4958,10 @@
             "4UGEEuK9XY8leCBV": {
               "name": "Jet de Réaction",
               "description": "<p><strong>Dépensez une Peur</strong> pour pousser un rugissement dans une caverne et provoquer un éboulement. Toutes les cibles à portée Courte doivent réussir un Jet de Réaction d’Agilité (14) ou subir <strong>2d10</strong> dégâts physiques. Les gravats peuvent être dégagés avec un Compte à rebours de progression (8).</p><p>@Template[type:emanation|range:c]</p>"
+            },
+            "UurIzyyMRAJc2DUX": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p>Les décombres peuvent être dégagés avec un <em>Compte à rebours de progression (8)</em>.</p>"
             }
           }
         },
@@ -5386,13 +5422,13 @@
             }
           },
           "actions": {
-            "V6gTCvCcUXf3oKwF": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (1d12). <strong>Dépensez une Peur</strong> pour l’activer. Il diminue lorsqu’un PJ effectue un jet avec Peur.</p>"
-            },
             "OznXxmwiPwzuFPQZ": {
               "name": "Jet de Réaction",
               "description": "<p>Lorsqu’il se déclenche, le Tyran cendré se déchaîne, provoquant des dégâts environnementaux (séisme, avalanche ou effondrement). Toutes les cibles à portée Longue doivent réussir un Jet de Réaction de Force. En cas d’échec, elles subissent 2d10+10 dégâts physiques et sont <em>Entravées</em> par les décombres jusqu’à réussir un jet de Force. En cas de réussite, elles subissent la moitié des dégâts. Si le Tyran cendré est vaincu alors que ce compte à rebours est actif, déclenchez-le immédiatement comme ultime soubresaut de destruction.</p><p>@Template[type:emanation|range:f]</p>"
+            },
+            "rZ7IwBnDzw7VmBT6": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (1d12)</em>. <strong>Dépenser 1 Peur</strong> pour l’activer. Il décompte lorsqu’un PJ lance avec la Peur.</p>"
             }
           }
         }

@@ -153,13 +153,13 @@
           "name": "Cendre étouffante",
           "description": "<p>Compte à rebours (Boucle 6). Lorsque les PJ pénètrent dans le Cœur ardent de la forêt, activez le compte à rebours. Lorsqu’il se déclenche, tous les personnages doivent effectuer un Jet de Réaction de Force ou d’Instinct. Les cibles qui échouent subissent <strong>4d6+5</strong> dégâts physiques directs. Celles qui réussissent subissent la moitié des dégâts. Des masques ou des vêtements de protection confèrent l’avantage au jet de réaction.</p><section id=\"secret-qQq9TrwyjdayheMk\" class=\"secret\"><p><em>Quelles hallucinations la cendre provoque-t-elle ? Quel goût incongru possède-t-elle ?</em></p></section>",
           "actions": {
-            "U9O0nh0LkdKzjIXS": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (Boucle 6). Lorsque les PJ pénètrent dans le Cœur ardent de la forêt, activez le compte à rebours.</p><section class=\"secret\" id=\"secret-szFYk9lUNPPVUeUU\"><p><em>Quelles hallucinations la cendre provoque-t-elle ? Quel goût incongru possède-t-elle ?</em></p></section>"
-            },
             "4XVdHOzycOXM5bh9": {
               "name": "Dégâts",
               "description": "<p>Lorsque le compte à rebours se déclenche, tous les personnages doivent effectuer un Jet de Réaction de Force ou d’Instinct. Les cibles qui échouent subissent <strong>4d6+5</strong> dégâts physiques directs. Celles qui réussissent subissent la moitié des dégâts. Des masques ou des vêtements de protection confèrent l’avantage au jet de réaction.</p><section class=\"secret\" id=\"secret-pf0x4kYIYL4CathW\"><p><em>Quelles hallucinations la cendre provoque-t-elle ? Quel goût incongru possède-t-elle ?</em></p></section>"
+            },
+            "3L0T97ZzTqZU6BE6": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (boucle 6)</em>. Lorsque les PJ pénètrent dans le Cœur ardent de la forêt, activez le compte à rebours.</p>"
             }
           }
         }
@@ -197,9 +197,9 @@
               "name": "Jet d’Instinct",
               "description": "<p>Un voleur tente de dérober quelque chose à un PJ. Le PJ doit réussir un Jet d’Instinct pour remarquer le voleur, sans quoi il perd un objet au choix du MJ tandis que le voleur s’échappe à portée Courte.</p>"
             },
-            "0V36HDEb9gpLubGL": {
-              "name": "Comptes à rebours",
-              "description": "<p>Pour récupérer l’objet volé, les PJ doivent mener à bien un Compte à rebours de progression (6) pour rattraper le voleur avant que celui-ci ne termine un Compte à rebours de conséquence (4) et ne rejoigne sa planque.</p>"
+            "L2TFexCvxvuCOCXe": {
+              "name": "Start Countdowns",
+              "description": ""
             }
           }
         },
@@ -230,13 +230,13 @@
           "name": "Engins de siège (Changement d’environnement)",
           "description": "<p>Compte à rebours de conséquence (6). La force attaquante déploie des engins de siège pour raser les fortifications des défenseurs. Activez le compte à rebours au début du siège (pour un siège prolongé, faites-en un compte à rebours à long terme).</p><p>Lorsqu’il se déclenche, les fortifications des défenseurs sont enfoncées et les assaillants déferlent à l’intérieur. Vous gagnez 2 Peur, puis passez à l’environnement Bataille rangée et donnez-lui la main.</p><section id=\"secret-P5oJplxVBVJGtggb\" class=\"secret\"><p><em>Quels engins de siège sont déployés ? Sont-ils magiques, ordinaires, ou un mélange des deux ? Quelles défenses les personnages doivent-ils surmonter pour prendre d’assaut le château ?</em></p></section>",
           "actions": {
-            "F89TDp557TJ1vvgm": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours de conséquence (6). La force attaquante déploie des engins de siège pour raser les fortifications des défenseurs. Activez le compte à rebours au début du siège (pour un siège prolongé, faites-en un compte à rebours à long terme).</p><section class=\"secret\" id=\"secret-rgITC5rHTbEfm5Q2\"><p><em>Quels engins de siège sont déployés ? Sont-ils magiques, ordinaires, ou un mélange des deux ? Quelles défenses les personnages doivent-ils surmonter pour prendre d’assaut le château ?</em></p></section>"
-            },
             "TGWI1Kvw4ZEP3QEo": {
               "name": "Gagner 2 Peur",
               "description": "<p>Lorsque le compte à rebours se déclenche, les fortifications des défenseurs sont enfoncées et les assaillants déferlent à l’intérieur. Vous gagnez 2 Peur, puis passez à l’environnement Bataille rangée et donnez-lui la main.</p>"
+            },
+            "udKS3ME8VKuayEyO": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours de conséquence (6)</em>. La force assaillante déploie des armes de siège pour tenter de raser les fortifications des défenseurs. Activez le compte à rebours lorsque le siège commence (pour un siège prolongé, utilisez plutôt un compte à rebours à long terme).</p>"
             }
           }
         },
@@ -276,6 +276,10 @@
             "hli84bleKqYoU7YL": {
               "name": "Cocher 1 Stress",
               "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">En cas d’échec, un PJ doit cocher 1 Stress en plus des autres conséquences du jet.</span></p>"
+            },
+            "uZgtjZJVCedm93aJ": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p>Le haut est le bas, le bas devient la droite, la droite pointe vers les étoiles. La gravité et l’orientation elles-mêmes sont en perpétuelle mutation, et toute tentative de se déplacer dans ce royaume devient une véritable odyssée, nécessitant un <em>Compte à rebours de progression (8)</em>.</p><section class=\"secret\" id=\"secret-rsf1tT4N3HBDgKna\"><p><em>Quelle sensation éprouvez-vous en évoluant dans un espace aussi étranger au royaume mortel ? Sur quel point fixe ou repère vous concentrez-vous pour maintenir votre équilibre ? Quels paysages étranges traversez-vous au cours de votre périple ?</em></p></section>"
             }
           }
         },
@@ -283,13 +287,13 @@
           "name": "Tout ce que vous êtes, ce lieu vous le prendra",
           "description": "<p>Compte à rebours (Boucle 1d4). Activez le compte à rebours. Lorsqu’il se déclenche, tous les PJ doivent réussir un Jet de Réaction de Présence, sans quoi leur trait le plus élevé est temporairement réduit de [[/r 1d4]], à moins qu’ils ne cochent un nombre de Stress égal à cette valeur. Tout point de trait perdu est récupéré si le PJ réussit une réussite critique ou s’échappe du Royaume du chaos.</p><section id=\"secret-uG9quQrfVqBYix6p\" class=\"secret\"><p><em>Comment ce lieu tente-t-il de vous voler ce qui fait votre légende ? Qu’éprouvez-vous quand ce pouvoir vous est retiré ?</em></p></section>",
           "actions": {
-            "IexEUqnefrcD0VCz": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (Boucle 1d4). Activez le compte à rebours.</p><section class=\"secret\" id=\"secret-dFnoVgNh7bMpAQF1\"><p><em>Comment ce lieu tente-t-il de vous voler ce qui fait votre légende ? Qu’éprouvez-vous quand ce pouvoir vous est retiré ?</em></p></section>"
-            },
             "zOQMo13vSiX3QReJ": {
               "name": "Jet de Réaction",
               "description": "<p>Lorsqu’il se déclenche, tous les PJ doivent réussir un Jet de Réaction de Présence, sans quoi leur trait le plus élevé est temporairement réduit de [[/r 1d4]], à moins qu’ils ne cochent un nombre de Stress égal à cette valeur. Tout point de trait perdu est récupéré si le PJ réussit une réussite critique ou s’échappe du Royaume du chaos.</p><section class=\"secret\" id=\"secret-nXjHVXTDY3UzkRVb\"><p><em>Comment ce lieu tente-t-il de vous voler ce qui fait votre légende ? Qu’éprouvez-vous quand ce pouvoir vous est retiré ?</em></p></section>"
+            },
+            "FxAFpgPbGcmi3nlh": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (boucle 1d4)</em>. Activez le compte à rebours.</p>"
             }
           }
         },
@@ -339,9 +343,9 @@
           "name": "L’Ascension",
           "description": "<p>L’escalade de la falaise utilise un Compte à rebours de progression (12). Il diminue selon les critères suivants lorsque les PJ effectuent un jet d’action pour grimper :</p><ul><li><p><strong>Réussite critique</strong> : réduisez de 3</p></li><li><p><strong>Réussite avec Espoir</strong> : réduisez de 2</p></li><li><p><strong>Réussite avec Peur</strong> : réduisez de 1</p></li><li><p><strong>Échec avec Espoir</strong> : pas d’avancement</p></li><li><p><strong>Échec avec Peur</strong> : augmentez de 1</p></li></ul><p>Lorsque le compte à rebours se déclenche, le groupe a atteint le sommet de la falaise.</p><section id=\"secret-TUIXsJs6D65YsP9f\" class=\"secret\"><p><em>En quelles formations étranges les pierres sont-elles disposées ? Quels avertissements de mauvais augure les aventuriers précédents ont-ils laissés ?</em></p></section>",
           "actions": {
-            "6GVdM7pIOpieLRA8": {
-              "name": "Compte à rebours",
-              "description": "<p>L’escalade de la falaise utilise un Compte à rebours de progression (12). Il diminue selon les critères suivants lorsque les PJ effectuent un jet d’action pour grimper :</p><ul><li><p><strong>Réussite critique</strong> : réduisez de 3</p></li><li><p><strong>Réussite avec Espoir</strong> : réduisez de 2</p></li><li><p><strong>Réussite avec Peur</strong> : réduisez de 1</p></li><li><p><strong>Échec avec Espoir</strong> : pas d’avancement</p></li><li><p><strong>Échec avec Peur</strong> : augmentez de 1</p></li></ul><p>Lorsque le compte à rebours se déclenche, le groupe a atteint le sommet de la falaise.</p><section class=\"secret\" id=\"secret-U5QekZcpE7tSEBy2\"><p><em>En quelles formations étranges les pierres sont-elles disposées ? Quels avertissements de mauvais augure les aventuriers précédents ont-ils laissés ?</em></p></section>"
+            "TMEBwqlfvL3mb3hQ": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p>Gravir la paroi de la falaise utilise un <em>Compte à rebours de progression (12)</em>. Il diminue selon les critères suivants lorsque les PJ effectuent un jet d’action pour escalader :</p><ul><li><p><strong>Succès critique</strong> : réduire de 3</p></li><li><p><strong>Succès avec Espoir</strong> : réduire de 2</p></li><li><p><strong>Succès avec Peur</strong> : réduire de 1</p></li><li><p><strong>Échec avec Espoir</strong> : aucune progression</p></li><li><p><strong>Échec avec Peur</strong> : augmenter de 1</p></li></ul><p>Lorsque le compte à rebours se déclenche, le groupe atteint le sommet de la falaise.</p><section class=\"secret\" id=\"secret-5teov2eI5kV1P3LD\"><p><em>En quelles formations étranges les pierres sont-elles disposées ? Quels avertissements inquiétants d'anciens aventuriers découvrez-vous sur votre route ?</em></p></section>"
             }
           }
         },
@@ -415,7 +419,17 @@
         },
         "oFfu3hUhp4ta4qwT": {
           "name": "L’Invocation",
-          "description": "<p>Compte à rebours (6). Lorsque les PJ entrent en scène ou lorsque le culte commence le rituel pour invoquer un démon, activez le compte à rebours. Désignez un adversaire pour mener le rituel. Le compte à rebours diminue lorsqu’un PJ effectue un jet avec Peur. Lorsqu’il se déclenche, invoquez un Démon mineur à portée Très courte du meneur du rituel. Si le meneur est vaincu, le compte à rebours prend fin sans effet, le rituel échouant.</p><section class=\"secret\" id=\"secret-OXdRqIZ0R8wGn3Gm\"><p><em>Que fera le culte de ce démon tenu en laisse s’il réussit ? Que tenteront-ils d’invoquer ensuite ?</em></p></section>"
+          "description": "<p>Compte à rebours (6). Lorsque les PJ entrent en scène ou lorsque le culte commence le rituel pour invoquer un démon, activez le compte à rebours. Désignez un adversaire pour mener le rituel. Le compte à rebours diminue lorsqu’un PJ effectue un jet avec Peur. Lorsqu’il se déclenche, invoquez un Démon mineur à portée Très courte du meneur du rituel. Si le meneur est vaincu, le compte à rebours prend fin sans effet, le rituel échouant.</p><section class=\"secret\" id=\"secret-OXdRqIZ0R8wGn3Gm\"><p><em>Que fera le culte de ce démon tenu en laisse s’il réussit ? Que tenteront-ils d’invoquer ensuite ?</em></p></section>",
+          "actions": {
+            "bUIfzuWd1VfiV8sc": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (6)</em>. Lorsque les PJ entrent en scène ou que le culte commence le rituel d’invocation d’un démon, activez le compte à rebours. Désignez un adversaire pour diriger le rituel. Le compte à rebours diminue lorsqu’un PJ effectue un jet avec Peur.</p>"
+            },
+            "suFEnfpOfeVRvnJF": {
+              "name": "Invoquer un démon",
+              "description": "<p>Invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb] à portée Très courte du meneur du rituel.</p>"
+            }
+          }
         },
         "WltEUhtYwfnX8WCc": {
           "name": "Achever le rituel",
@@ -437,13 +451,13 @@
           "name": "Derniers préparatifs",
           "description": "<p>Lorsque cet environnement prend d’abord la main, désignez un adversaire comme l’Usurpateur cherchant à renverser les dieux. Activez un Compte à rebours à long terme (8) pendant que l’Usurpateur réunit ce dont il a besoin pour conduire le rituel. Lorsqu’il se déclenche, donnez la main à cet environnement pour utiliser la spécificité « Début de la fin ». Tant que cet environnement reste en jeu, vous pouvez conserver jusqu’à 15 Peur. </p><section id=\"secret-5ezbFLP3BnyqQPov\" class=\"secret\"><p><em>Que lui manque-t-il encore : le cœur d’un Grand Séraphin ? La pierre d’aimant d’un ancien portail ? La loyauté de deux ennemis jurés ? Les larmes brisées d’une âme pure ?</em></p></section>",
           "actions": {
-            "pnAJNmZApL1Acsj1": {
-              "name": "Compte à rebours",
-              "description": "<p>Lorsque cet environnement prend d’abord la main, désignez un adversaire comme l’Usurpateur cherchant à renverser les dieux. Activez un Compte à rebours à long terme (8) pendant que l’Usurpateur réunit ce dont il a besoin pour conduire le rituel. Tant que cet environnement reste en jeu, vous pouvez conserver jusqu’à 15 Peur.</p><section class=\"secret\" id=\"secret-Ilu20TRkfslT2a3K\"><p><em>Que lui manque-t-il encore : le cœur d’un Grand Séraphin ? La pierre d’aimant d’un ancien portail ? La loyauté de deux ennemis jurés ? Les larmes brisées d’une âme pure ?</em></p></section>"
-            },
             "UMGyEHdQhYXyGEss": {
               "name": "Déclencher le compte à rebours",
               "description": "<p>Lorsque le compte à rebours se déclenche, donnez la main à cet environnement pour utiliser la spécificité « Début de la fin ».</p><section class=\"secret\" id=\"secret-InHMXWLy76neQv3c\"><p><em>Que lui manque-t-il encore : le cœur d’un Grand Séraphin ? La pierre d’aimant d’un ancien portail ? La loyauté de deux ennemis jurés ? Les larmes brisées d’une âme pure ?</em></p></section>"
+            },
+            "uJSaDLFcrtvIPFaD": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p>Lorsque l’environnement est mis en avant pour la première fois, désignez un adversaire comme l’Usurpateur cherchant à renverser les dieux. Activez un <em>Compte à rebours à long terme (8)</em> tandis que l’Usurpateur rassemble ce dont il a besoin pour accomplir le rituel.</p><section class=\"secret\" id=\"secret-FyeeA41DYc7DdjY7\"><p><em>Que manque-t-il encore à l’Usurpateur : le cœur d’un Grand Séraphin ? La pierre d’ancrage d’une ancienne porte runique ? La loyauté de deux ennemis jurés ? Les larmes brisées d’une âme pure ?</em></p></section>"
             }
           }
         },
@@ -485,13 +499,13 @@
           "name": "Début de la fin",
           "description": "<p>Lorsque le Compte à rebours à long terme « Derniers préparatifs » se déclenche, l’Usurpateur commence à marteler les portes du Hallows lui-même. Activez un Compte à rebours de Siège divin (10). Donnez la main à l’Usurpateur pour décrire son assaut et réduisez ce compte à rebours de 1. Si l’Usurpateur subit des dégâts Majeurs ou Graves, augmentez ce compte à rebours de 1. Lorsqu’il se déclenche, l’Usurpateur brise la barrière entre le royaume mortel et le Hallows Above pour tuer les dieux et prendre leur place. Vous gagnez 1 Peur pour chaque Point de Vie non coché de l’Usurpateur. Vous pouvez immédiatement utiliser la spécificité « Tueur de dieux » sans dépenser de Peur pour effectuer une action supplémentaire du MJ. </p><section id=\"secret-eVeMBBA7aAZgn9FO\" class=\"secret\"><p><em>Comment le royaume mortel se tord-il à mesure que l’ordre naturel est violé ? Quels mortels sont témoins de ce blasphème au loin ?</em></p></section>",
           "actions": {
-            "lUTJqI8Z9AR7t4B2": {
-              "name": "Compte à rebours",
-              "description": "<p>Lorsque le Compte à rebours à long terme « Derniers préparatifs » se déclenche, l’Usurpateur commence à marteler les portes du Hallows lui-même. Activez un Compte à rebours de Siège divin (10).</p><section class=\"secret\" id=\"secret-OqCr3uNWn5xOHis0\"><p><em>Comment le royaume mortel se tord-il à mesure que l’ordre naturel est violé ? Quels mortels sont témoins de ce blasphème au loin ?</em></p></section>"
-            },
             "N83u4SKOlCfLvdYI": {
               "name": "Donner la main à l’Usurpateur",
               "description": "<p>Donnez la main à l’Usurpateur pour décrire son assaut et réduisez le compte à rebours de 1. </p><section class=\"secret\" id=\"secret-5Nggk3PogQYR7pTg\"><p><em>Comment le royaume mortel se tord-il à mesure que l’ordre naturel est violé ? Quels mortels sont témoins de ce blasphème au loin ?</em></p></section>"
+            },
+            "KNWpWnJboRIaZ3Yu": {
+              "name": "Compte à rebours",
+              "description": "<p>Lorsque le compte à rebours à long terme « Préparatifs finaux » se déclenche, l’Usurpateur commence à marteler les portes mêmes du Hallows. Activez un <em>Compte à rebours de Siège divin (10)</em>. Mettez l’Usurpateur en avant pour décrire son assaut et réduisez ce compte à rebours de 1. Si l’Usurpateur subit des dégâts Majeurs ou plus, augmentez le compte à rebours de 1.</p><section class=\"secret\" id=\"secret-u7mt9OivMXWU5s3S\"><p><em>Comment le royaume mortel se tord-il alors que l’ordre naturel est violé ? Quels mortels sont témoins de ce sacrilège depuis les lointains ?</em></p></section>"
             }
           }
         },
@@ -591,9 +605,9 @@
           "name": "Apocalypse passée",
           "description": "<p><strong>Dépenser 1 Peur</strong> pour manifester l’écho d’une catastrophe passée qui a ravagé la cité. Activez un Compte à rebours de progression (5) tandis que la catastrophe se rejoue autour des PJ. Pour achever le compte à rebours et échapper au cataclysme, les PJ doivent surmonter des menaces telles que des incendies hors de contrôle, des foules affolées, des bâtiments qui s’effondrent ou des rues qui se disloquent, tout en se remémorant l’histoire et en trouvant des indices pour fuir l’inévitable.</p><section id=\"secret-3MamLVZP4l2SxHzO\" class=\"secret\"><p><em>Est-ce la catastrophe qui a entraîné l’abandon de la cité ? Qu’en sait-on et comment cela pourrait-il aider les PJ à s’échapper ?</em></p></section>",
           "actions": {
-            "7H16PYHHgK0Z34NU": {
-              "name": "Compte à rebours",
-              "description": "<p><strong>Dépenser 1 Peur</strong> pour manifester l’écho d’une catastrophe passée qui a ravagé la cité. Activez un Compte à rebours de progression (5) tandis que la catastrophe se rejoue autour des PJ. </p>"
+            "VhqZKDA4032i8zY3": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><strong>Dépenser 1 Peur</strong> pour manifester l’écho d’une catastrophe passée qui a ravagé la ville. Activez un <em>Compte à rebours de progression (5)</em> tandis que la catastrophe se rejoue autour des PJ. Pour achever le compte à rebours et échapper au cataclysme, les PJ doivent surmonter des menaces telles que des incendies déchaînés, des foules paniquées, des bâtiments qui s’effondrent ou des rues qui se disloquent, tout en se souvenant de l’histoire et en trouvant des indices pour fuir l’inéluctable.</p><section class=\"secret\" id=\"secret-2Ou4kbqfCwCgsG5X\"><p><em>S’agit-il de la catastrophe qui a mené à l’abandon de la ville ? Que sait-on de cet événement et comment ces connaissances pourraient-elles aider les PJ à s’échapper ?</em></p></section>"
             }
           }
         }
@@ -725,13 +739,13 @@
           "name": "Vents glacés",
           "description": "<p>Compte à rebours (Boucle 4). Lorsque les PJ s’engagent dans le col, activez le compte à rebours. Lorsqu’il se déclenche, tous les personnages qui traversent le col doivent réussir un Jet de Réaction de Force ou cocher un Stress. Un PJ portant des vêtements adaptés au froid extrême bénéficie de l’avantage à ces jets. </p><section id=\"secret-FsJMzj3ZZuf134s2\" class=\"secret\"><p><em>Quelles parties du corps des PJ s’engourdissent en premier ? Comment tentent-ils de se réchauffer en avançant ?</em></p></section>",
           "actions": {
-            "P6U45vsXJmEW6BBj": {
-              "name": "Compte à rebours",
-              "description": "<p>Compte à rebours (Boucle 4). Lorsque les PJ s’engagent dans le col, activez le compte à rebours. </p><section class=\"secret\" id=\"secret-v5D1PTyNviMNTlIO\"><p><em>Quelles parties du corps des PJ s’engourdissent en premier ? Comment tentent-ils de se réchauffer en avançant ?</em></p></section>"
-            },
             "kDV2h9DhO6fEDcjl": {
               "name": "Jet de Réaction",
               "description": "<p>Lorsque le compte à rebours se déclenche, tous les personnages qui traversent le col doivent réussir un Jet de Réaction de Force ou cocher un Stress. Un PJ portant des vêtements adaptés au froid extrême bénéficie de l’avantage à ces jets. </p><section class=\"secret\" id=\"secret-nEZRdWaqMAIUoQG0\"><p><em>Quelles parties du corps des PJ s’engourdissent en premier ? Comment tentent-ils de se réchauffer en avançant ?</em></p></section>"
+            },
+            "yJj6IsNNTEyKndvO": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p><em>Compte à rebours (boucle 4)</em>. Lorsque les PJ pénètrent dans le col montagneux, activez le compte à rebours.</p>"
             }
           }
         }
@@ -888,9 +902,9 @@
           "name": "Traversée dangereuse",
           "description": "<p>Traverser la rivière nécessite que le groupe complète un Progress Countdown (4).</p><section class=\"secret\" id=\"secret-l7tHfgFFOGdvlnll\"><p>Un PJ qui obtient un échec avec Peur est immédiatement pris pour cible par l’action « Undertow » sans qu’il soit nécessaire de dépenser 1 Peur pour cette spécificité.</p></section><p></p><section id=\"secret-VF0r7nXxQlmuwMpj\" class=\"secret\"><p><em>L’un des PJ a-t-il déjà franchi à gué une rivière de ce type ? L’un d’eux craint-il de se noyer ?</em></p></section>",
           "actions": {
-            "miodf3TMFrGRCvj6": {
-              "name": "Compte à rebours",
-              "description": "<p>Traverser la rivière nécessite que le groupe complète un Progress Countdown (4). </p><section id=\"secret-mrmEGWrNJvoobYFZ\" class=\"secret\"><p>Un PJ qui obtient un échec avec Peur est immédiatement pris pour cible par l’action « Undertow » sans qu’il soit nécessaire de dépenser 1 Peur pour cette spécificité. </p><p><em>L’un des PJ a-t-il déjà franchi à gué une rivière de ce type ? L’un d’eux craint-il de se noyer ?</em></p></section>"
+            "91HPIEEcVKPQ5qqn": {
+              "name": "Démarrer le compte à rebours",
+              "description": "<p>Traverser la rivière nécessite que le groupe complète un <em>Compte à rebours de progression (4)</em>.</p><section class=\"secret\" id=\"secret-aKJuTbAZaPUFxoiE\"><p>Un PJ qui obtient un échec avec Peur est immédiatement ciblé par l’action « Courant traître » sans qu’il soit nécessaire de dépenser une Peur pour activer la spécificité.</p></section><p></p><section class=\"secret\" id=\"secret-GSYTFIq8J3k2a4Ww\"><p><em>L’un des PJ a-t-il déjà traversé une rivière semblable ? L’un d’eux craint-il de se noyer ?</em></p></section>"
             }
           }
         },

@@ -45,6 +45,10 @@
           "name": "Forme bestiale",
           "tooltip": "Le personnage se transforme en une autre forme."
         },
+        "countdown": {
+          "name": "Compte à rebours",
+          "tooltip": "Démarrer un compte à rebours"
+        },
         "damage": {
           "name": "Dégâts",
           "tooltip": "Inflige des dégâts directs sans jet de dé."
@@ -71,6 +75,10 @@
           "exact": "Rang max de la Forme bestiale",
           "exactHint": "Le Rang du personnage est utilisé si le champ est vide.",
           "label": "Forme bestiale"
+        },
+        "countdown": {
+          "defaultOwnership": "Propriétaire par défaut",
+          "startCountdown": "Démarrer le compte à rebours"
         },
         "damage": {
           "multiplier": "Multiplicateur",
@@ -370,6 +378,12 @@
       },
       "Countdown": {
         "addCountdown": "Ajouter un compte à rebours",
+        "loopingTypes": {
+          "noLooping": "Sans boucle",
+          "looping": "Boucle",
+          "increasing": "Augmentation",
+          "decreasing": "Diminution"
+        },
         "FIELDS": {
           "countdowns": {
             "element": {
@@ -379,6 +393,9 @@
               "progress": {
                 "current": {
                   "label": "Actuel"
+                },
+                "looping": {
+                  "label": "Boucle"
                 },
                 "max": {
                   "label": "Max"
@@ -422,7 +439,9 @@
         "currentCountdownValue": "Actuel : {value}",
         "currentCountdownMax": "Max : {value}",
         "category": "Catégorie",
-        "type": "Type",
+        "progressionType": "Progression Type",
+        "decreasing": "Diminution",
+        "looping": "Boucle",
         "defaultOwnershipTooltip": "Propriété par défaut des comptes à rebours pour les joueurs",
         "hideNewCountdowns": "Masquer les nouveaux comptes à rebours"
       },
@@ -977,9 +996,12 @@
         }
       },
       "CountdownType": {
-        "spotlight": "Mise en avant",
+        "actionRoll": "Jet d’action",
+        "characterAttack": "Attaque du personnage",
+        "characterSpotlight": "Mise en avant du personnage",
         "custom": "Personnalisé",
-        "characterAttack": "Attaque de personnage"
+        "fear": "Peur",
+        "spotlight": "Mise en avant"
       },
       "DamageType": {
         "physical": {
@@ -2418,9 +2440,13 @@
               "label": "Joueurs"
             }
           },
+          "countdownAutomation": {
+            "label": "Automatisation du compte à rebours",
+            "hint": "Faire progresser automatiquement les comptes à rebours selon leurs paramètres de progression"
+          },
           "levelupAuto": {
-            "label": "Automatisation de montée de niveau",
-            "hint": "Une fois les choix de montée de niveau faits, les changements numériques sont appliqués au personnage."
+            "label": "Automatisation de la montée de niveau",
+            "hint": "Une fois les choix de la montée de niveau faits, les changements numériques sont appliqués au personnage."
           },
           "actionPoints": {
             "label": "Points d'Action",
@@ -2690,7 +2716,10 @@
       "Countdowns": {
         "title": "Comptes à rebours",
         "toggleIconMode": "Basculer en mode icône uniquement",
-        "noPlayerAccess": "Ce compte à rebours n’est visible par aucun joueur"
+        "noPlayerAccess": "Ce compte à rebours n’est visible par aucun joueur",
+        "loop": "Boucle",
+        "decreasingLoop": "Diminution de la boucle",
+        "increasingLoop": "Augmentation de la boucle"
       },
       "ItemBrowser": {
         "title": "Navigateur de compendium Daggerheart",

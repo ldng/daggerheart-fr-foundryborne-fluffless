@@ -1,5 +1,14 @@
 # Changelog
 
+## 13.124.1
+
+- Mise à jour du module pour la version 1.2.4 du système
+- Mise à jour du fichier fr.json.
+- Mise à jour du fichier Adversaires.
+- Mise à jour du fichier Classes.
+- Mise à jour du fichier Domaines.
+- Mise à jour du fichier Environnements.
+
 ## 13.123.1
 
 - Mise à jour du module pour la version 1.2.3 du système

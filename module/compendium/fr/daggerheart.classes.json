@@ -107,6 +107,32 @@
     "Evolution": {
       "name": "Évolution",
       "description": "<p><strong>Dépensez 3 Espoirs pour vous transformer en Forme bestiale sans cocher de Stress. Lorsque vous le faites, choisissez un trait à augmenter de +1 jusqu’à ce que vous quittiez cette Forme bestiale.<br /><br /><strong>Remarque : augmentez manuellement votre trait sur la fiche de personnage si cela est en vigueur.</strong></p>",
+      "effects": {
+        "vQOqLZAxOltAzsVv": {
+          "name": "Évolution : Agilité",
+          "description": "<p>Activez cet effet pour obtenir +1 en Agilité lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
+        },
+        "cwEsO1NZpkQHuoTT": {
+          "name": "Évolution : Force",
+          "description": "<p>Activez cet effet pour obtenir +1 en Force lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
+        },
+        "8P0nwRHNsVnHVPjq": {
+          "name": "Évolution : Finesse",
+          "description": "<p>Activez cet effet pour obtenir +1 en Finesse lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
+        },
+        "i2GhNGo5TnGtLuA0": {
+          "name": "Évolution : Instinct",
+          "description": "<p>Activez cet effet pour obtenir +1 en Instinct lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
+        },
+        "APQF1in1LXjBZh9n": {
+          "name": "Évolution : Présence",
+          "description": "<p>Activez cet effet pour obtenir +1 en Présence lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
+        },
+        "WwOvGJYJb4d37cOy": {
+          "name": "Évolution : Savoir",
+          "description": "<p>Activez cet effet pour obtenir +1 en Savoir lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
+        }
+      },
       "actions": {
         "bj4m9E8ObFT0xDQ4": {
           "name": "Forme bestiale",
