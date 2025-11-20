@@ -8,6 +8,7 @@
 - Mise à jour du fichier Classes.
 - Mise à jour du fichier Domaines.
 - Mise à jour du fichier Environnements.
+- Version minimale 1.2.4 du système pour pouvoir utiliser le module.
 
 ## 13.123.1
 
