@@ -717,7 +717,13 @@
       "items": {
         "m6uPm4vujrUjSFPw": {
           "name": "Lévitation",
-          "description": "<p>Le Crâne lévite à quelques pieds du sol et ne peut pas être <em>Entravé</em>.</p>"
+          "description": "<p>Le Crâne lévite à environ un mètre du sol et ne peut pas être <em>Entravé</em>.</p>",
+          "effects": {
+            "k6iaQVfMZhrpwYQj": {
+              "name": "Levitation",
+              "description": "<p>Le Crâne lévite à environ un mètre du sol et ne peut pas être <em>Entravé</em>.</p>"
+            }
+          }
         },
         "LNVlf1BeqC3XyTrV": {
           "name": "Protections",
@@ -1300,7 +1306,7 @@
               "name": "Compte à rebours",
               "description": "<p><em>Compte à rebours (Boucle 6)</em>. Activez-le la première fois qu’une attaque est effectuée à portée de vue du Démon. Il décompte lorsqu’un PJ entreprend une action violente.</p>"
             },
-            "summonEntry": {
+            "7G6uWlFEeOLsJIWY": {
               "name": "Invocation",
               "description": "<p>Invoquez [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Démons mineurs}, qui apparaissent à portée Courte.</p>"
             }

@@ -131,7 +131,8 @@
       "RangeDependance": {
         "hint": "Paramètres pour une portée optionnelle à laquelle cet effet devrait s'activer",
         "title": "Dépend de la portée"
-      }
+      },
+      "immuneStatusText": "Immunité : {status}"
     },
     "ACTORS": {
       "Adversary": {
@@ -460,7 +461,8 @@
         "stressReduction": "Réduire par points de Stress",
         "title": "Réduction des dégâts",
         "unncessaryStress": "Vous n'avez pas besoin de cocher du Stress",
-        "usedMarks": "Points ajoutés"
+        "usedMarks": "Points ajoutés",
+        "reduceSeverity": "Gravité réduite de {nr}"
       },
       "DeathMove": {
         "selectMove": "Valider",
@@ -527,6 +529,9 @@
       "ImageSelect": {
         "title": "Sélectionner une image",
         "selectImage": "Sélectionner une image"
+      },
+      "ItemTransfer": {
+        "transfer": "Transfert"
       },
       "Levelup": {
         "actions": {
@@ -1095,7 +1100,8 @@
       },
       "ItemResourceType": {
         "simple": "Simple",
-        "diceValue": "Valeur du dé"
+        "diceValue": "Valeur du dé",
+        "die": "Dé"
       },
       "Range": {
         "self": {
@@ -2585,8 +2591,9 @@
             "edge": "Arête",
             "texture": "Texture",
             "colorset": "Thème",
-            "material": "Matériau",
-            "system": "Préréglage de dés"
+            "material": "Matière",
+            "system": "Préréglage de dés",
+            "font": "Police"
           }
         },
         "variantRules": {
@@ -2673,7 +2680,8 @@
           "abilityCheckTitle": "Jet de Dualité - {ability}"
         },
         "effectSummary": {
-          "title": "Effects Applied"
+          "title": "Effets appliqués",
+          "immunityTo": "Immunité : {immunities}"
         },
         "featureTitle": "Spécificités de classe",
         "groupRoll": {
@@ -2871,7 +2879,8 @@
         "rightClickExtand": "Clic droit pour développer",
         "companionPartnerLevelBlock": "Le compagnon a besoin qu'on lui assigne un partenaire pour pouvoir monter de niveau.",
         "configureAttribution": "Configurer l’attribution",
-        "deleteItem": "Supprimer l’objet"
+        "deleteItem": "Supprimer l’objet",
+        "immune": "Immunisé"
       }
     }
   }

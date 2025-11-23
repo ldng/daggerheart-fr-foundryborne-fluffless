@@ -1,5 +1,13 @@
 # Changelog
 
+## 13.125.1
+
+- Mise à jour du module pour la version 1.2.5 du système
+- Mise à jour du fichier fr.json.
+- Mise à jour du fichier Adversaires.
+- Mise à jour du fichier Classes.
+- Version minimale 1.2.5 du système pour pouvoir utiliser le module.
+
 ## 13.124.1
 
 - Mise à jour du module pour la version 1.2.4 du système
