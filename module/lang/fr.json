@@ -102,6 +102,7 @@
       "Settings": {
         "attackBonus": "Bonus d'attaque",
         "attackName": "Nom de l'attaque",
+        "criticalThreshold": "Seuil critique",
         "includeBase": {
           "label": "Inclure les dégâts de l'objet"
         },
@@ -398,8 +399,11 @@
                 "looping": {
                   "label": "Boucle"
                 },
-                "max": {
-                  "label": "Max"
+                "start": {
+                  "label": "Initial"
+                },
+                "startFormula": {
+                  "label": "Formule initiale"
                 },
                 "type": {
                   "label": {
@@ -436,9 +440,10 @@
         "removeCountdownTitle": "Supprimer le compte à rebours",
         "removeCountdownText": "Êtes-vous sûr de vouloir supprimer le compte à rebours : {name} ?",
         "current": "Actuel",
-        "max": "Max",
-        "currentCountdownValue": "Actuel : {value}",
-        "currentCountdownMax": "Max : {value}",
+        "start": "Valeur initiale",
+        "startFormula": "Formule initialealéatoire",
+        "currentCountdownCurrent": "Actuelle : {value}",
+        "currentCountdownStart": "Initiale : {value}",
         "category": "Catégorie",
         "progressionType": "Progression Type",
         "decreasing": "Diminution",
