@@ -1866,7 +1866,7 @@
     },
     "Rain of Blades": {
       "name": "Pluie de lames",
-      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> pour faire un <strong>Jet d’Incantation</strong> et invoquer des lames de jet qui frappent toutes les cibles à Très courte portée. Les cibles contre lesquelles vous réussissez subissent <strong>d8+2</strong> magiques en utilisant votre Compétence.</p><p class=\"Body-Foundation\">Si une cible que vous touchez est <em>Vulnérable</em>, elle subit <strong>1d8</strong> de dégâts supplémentaires.</p>",
+      "description": "<p class=\"Body-Foundation\"><strong>Dépenser un Espoir</strong> pour faire un <strong>Jet d’Incantation</strong> et invoquer des lames de jet qui frappent toutes les cibles à Très courte portée. Les cibles contre lesquelles vous réussissez subissent <strong>d8+2</strong> magiques en utilisant votre Maitrise.</p><p class=\"Body-Foundation\">Si une cible que vous touchez est <em>Vulnérable</em>, elle subit <strong>1d8</strong> de dégâts supplémentaires.</p>",
       "actions": {
         "WTnjKQs2uI1TuF9r": {
           "name": "Lancer",
