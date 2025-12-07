@@ -1,5 +1,11 @@
 # Changelog
 
+## 13.130.1
+
+- Mise à jour du module pour la version 1.3.0 du système
+- Mise à jour du fichier fr.json.
+- Version minimale 1.3.0 du système pour pouvoir utiliser le module.
+
 ## 13.126.1
 
 - Mise à jour du module pour la version 1.2.6 du système

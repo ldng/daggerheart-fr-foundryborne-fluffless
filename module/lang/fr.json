@@ -716,7 +716,7 @@
           "description": "Une Horde représente un groupe de nombreux ennemis."
         },
         "leader": {
-          "label": "Meneur",
+          "label": "Chef",
           "description": "Adversaires qui commandent et invoquent d'autres adversaires."
         },
         "minion": {
@@ -724,7 +724,7 @@
           "description": "Ennemis de base qui sont facilement vaincus, mais dangereux en nombre."
         },
         "ranged": {
-          "label": "Distance",
+          "label": "À distance",
           "description": "Adversaires qui attaquent à distance."
         },
         "skulk": {
@@ -747,6 +747,14 @@
           "label": "Soutien",
           "description": "Ennemis qui améliorent leurs alliés et/ou perturbent leurs adversaires."
         }
+      },
+      "AdversaryTypeCost": {
+        "minion": "pour chaque groupe de Sbires égal à la taille du groupe.",
+        "support": "pour chaque adversaire Social ou de Soutien.",
+        "standard": "pour chaque adversaire de type Horde, À distance, Furtif ou Standard.",
+        "leader": "pour chaque adversaire de type Chef.",
+        "bruiser": "pour chaque adversaire de type Cogneur.",
+        "solo": "pour chaque adversaire de type Solo."
       },
       "ArmorFeature": {
         "burning": {
@@ -970,6 +978,30 @@
         "normal": "Normale",
         "evolved": "Évoluée",
         "hybrid": "Hybride"
+      },
+      "BPModifiers": {
+        "increaseDamage": {
+          "description": "si vous ajoutez +1d4 (ou un bonus fixe de +2) à tous les jets de dégâts des adversaires (pour augmenter la difficulté sans prolonger le combat)",
+          "effect": {
+            "name": "Augmenter les dégâts",
+            "description": "Ajoutez 1d4 aux dégâts"
+          }
+        },
+        "lessDifficult": {
+          "description": "si le combat doit être moins difficile ou plus court."
+        },
+        "lowerTier": {
+          "description": "si vous choisissez un adversaire d’un tiers inférieur."
+        },
+        "manySolos": {
+          "description": "si vous utilisez 2 adversaires Solo ou plus."
+        },
+        "moreDangerous": {
+          "description": "si le combat doit être plus dangereux ou durer plus longtemps."
+        },
+        "noToughies": {
+          "description": "si vous n’incluez aucun Cogneur, aucune Horde, aucun Chef ou aucun Solo."
+        }
       },
       "Burden": {
         "oneHanded": "À une main",
@@ -2102,6 +2134,7 @@
       "basics": "Bases",
       "bonus": "Bonus",
       "burden": "Fardeau",
+      "condition": "Condition",
       "continue": "Continuer",
       "criticalSuccess": "Succès critique",
       "criticalShort": "Critique",
@@ -2163,6 +2196,7 @@
       "missingDragDropThing": "Glissez les {thing} ici",
       "multiclass": "Multi-classe",
       "newCategory": "Nouvelle catégorie",
+      "newThing": "Nouvelle {thing}",
       "none": "Aucun",
       "noTarget": "Aucune cible actuelle",
       "partner": "Partenaire",
@@ -2533,8 +2567,8 @@
             "label": "Modificateurs de Traits initiaux"
           },
           "maxLoadout": {
-            "label": "Bonus des cartes maximal",
-            "hint": "Laisser vide ou 0 pour un max illimité"
+            "label": "Nombre de cartes en Main max",
+            "hint": "Vide ou 0 pour un nombre illimité"
           },
           "maxDomains": {
             "label": "Domaines de classe max",
@@ -2734,6 +2768,10 @@
         "decreasingLoop": "Diminution de la boucle",
         "increasingLoop": "Augmentation de la boucle"
       },
+      "EffectsDisplay": {
+        "removeThing": "[Clic droit] Retirer {thing}",
+        "appliedBy": "Appliqué par : {by}"
+      },
       "ItemBrowser": {
         "title": "Navigateur de compendium Daggerheart",
         "hint": "Sélectionnez un répertoire dans la barre latérale afin de commencer à naviguer dans le compendium",
@@ -2851,6 +2889,12 @@
         "documentIsMissing": "Le {documentType} est introuvable dans le monde."
       },
       "Sidebar": {
+        "actorDirectory": {
+          "tier": "Rangs {tier} {type}",
+          "character": "Personnage de niveau {level}",
+          "companion": "Niveau {level} – Compagnon de {partner}",
+          "companionNoPartner": "Aucun partenaire"
+        },
         "daggerheartMenu": {
           "title": "Menu Daggerheart",
           "startSession": "Démarrer la session",
