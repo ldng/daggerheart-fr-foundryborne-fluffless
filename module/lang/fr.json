@@ -452,7 +452,8 @@
         "hideNewCountdowns": "Masquer les nouveaux comptes à rebours"
       },
       "DaggerheartMenu": {
-        "title": "Outils MJ"
+        "title": "Outils MJ",
+        "refreshFeatures": "Actualiser les fonctionnalités"
       },
       "DeleteConfirmation": {
         "title": "Supprimer {type} - {name}",
@@ -570,6 +571,7 @@
         },
         "navigateLevel": "Vers le niveau {level}",
         "navigateToLevelup": "Retour à la montée de niveau",
+        "finishLevelup": "Finaliser la montée de niveau",
         "navigateToSummary": "Vers le résumé",
         "options": {
           "trait": "Gagnez un bonus de +1 à deux traits de personnage non cochés et cochez-les.",
@@ -2175,6 +2177,7 @@
       },
       "hope": "Espoir",
       "hordeHp": "PV de la horde",
+      "icon": "Icône",
       "identify": "Identité",
       "imagePath": "Chemin de l'image",
       "inactiveEffects": "Effets inactifs",
@@ -2211,6 +2214,7 @@
       "recovery": "Récupération",
       "refresh": "Actualiser",
       "reroll": "Relancer",
+      "rerolled": "Relancé",
       "rerollThing": "Relancer {thing}",
       "resource": "Ressource",
       "roll": "Jet",
@@ -2360,7 +2364,9 @@
         "evolvedDrag": "Glissez une forme pour l'évoluer.",
         "hybridize": "Hybrider",
         "hybridizeFeatureTitle": "Spécificités hybrides",
-        "hybridizeDrag": "Glissez une forme pour l'hybrider."
+        "hybridizeDrag": "Glissez une forme pour l'hybrider.",
+        "mainTrait": "Trait principal",
+        "traitBonus": "Bonus de trait"
       },
       "Class": {
         "hopeFeatures": "Spécificités d'Espoir",
@@ -2732,7 +2738,8 @@
           "selectMember": "Sélectionnez un membre",
           "rerollTitle": "Relancer le jet de groupe",
           "rerollContent": "Voulez-vous vraiment relancer votre jet de {trait} ?",
-          "rerollTooltip": "Relancer"
+          "rerollTooltip": "Relancer",
+          "wholePartySelected": "Tout le groupe est sélectionné"
         },
         "healingRoll": {
           "title": "Soin - {damage}",
