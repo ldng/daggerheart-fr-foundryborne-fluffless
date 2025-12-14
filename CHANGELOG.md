@@ -1,5 +1,12 @@
 # Changelog
 
+## 13.132.1
+
+- Mise à jour du module pour la version 1.3.2 du système
+- Mise à jour du fichier fr.json.
+- Mise à jour du fichier adversaires.
+- Version minimale 1.3.2 du système pour pouvoir utiliser le module.
+
 ## 13.131.1
 
 - Mise à jour du module pour la version 1.3.1 du système

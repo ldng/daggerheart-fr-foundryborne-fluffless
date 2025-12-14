@@ -705,7 +705,8 @@
       },
       "experiences": {
         "7GpgCWSe6hNwnOO7": {
-          "name": "Lancer"
+          "name": "Lancer",
+          "description": ""
         }
       }
     },
@@ -3315,7 +3316,13 @@
       "items": {
         "Pb3qWLBJmpOmoKq0": {
           "name": "Pris au dépourvu",
-          "description": "<p>L’Assassin inflige des dégâts directs lorsqu’il est <em>Caché</em>.</p>"
+          "description": "<p>L’Assassin inflige des dégâts directs lorsqu’il est <em>Caché</em>.</p>",
+          "actions": {
+            "xFBE0jLf96fbCY7K": {
+              "name": "Pris au dépourvu",
+              "description": "<p>L’Assassin inflige des dégâts directs lorsqu’il est <em>Caché</em>.</p>"
+            }
+          }
         },
         "za6Qr0CjI9Kb4I0U": {
           "name": "Frapper d’une seule voix",
@@ -3742,6 +3749,10 @@
             "LUNsI29woLk4m2wo": {
               "name": "Maudire",
               "description": "<p><strong>Dépensez une Peur</strong> pour maudire une cible à portée Très courte d’un verrou nécrotique jusqu’à la fin de la scène. Les attaques du Chasseur contre une cible sous Verrou mortel infligent des dégâts directs. Le Chasseur ne peut maintenir qu’un seul Verrou mortel à la fois.</p>"
+            },
+            "zLKfwa8a2YBRLKAF": {
+              "name": "Marquée par la mort",
+              "description": "<p>Les attaques effectuées par le Chasseur contre une cible <em>Marquée par la mort</em> infligent des dégâts directs.</p>"
             }
           }
         },

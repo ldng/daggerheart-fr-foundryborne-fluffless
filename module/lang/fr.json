@@ -1867,6 +1867,7 @@
         "plural": "Coûts"
       },
       "Damage": {
+        "massive": "Massifs",
         "severe": "Graves",
         "major": "Majeurs",
         "minor": "Mineurs",
@@ -2582,10 +2583,13 @@
           }
         },
         "currency": {
-          "title": "Modification de monnaie",
+          "title": "Modification de la monnaie",
+          "changeIcon": "Changer l’icône de la monnaie",
           "currencyName": "Nom de la monnaie",
           "coinName": "Nom de la pièce",
           "handfulName": "Nom de la poignée",
+          "iconName": "Nom de l’icône",
+          "iconNameHint": "Les icônes proviennent de Font Awesome",
           "bagName": "Nom de la bourse",
           "chestName": "Nom du coffre"
         },
@@ -2647,6 +2651,11 @@
           "hint": "Appliquer les règles optionnelles du système Daggerheart",
           "name": "Règles optionnelles",
           "actionTokens": "Jetons d'action"
+        },
+        "SpotlightRequestQueue": {
+          "name": "File des demandes de mise en avant",
+          "label": "File des demandes de mise en avant",
+          "hint": "Ajoute plus de structure aux demandes de mise en avant en les ordonnant de la plus ancienne à la plus récente"
         }
       },
       "Resources": {
@@ -2663,6 +2672,12 @@
             },
             "tokens": {
               "label": "Jetons"
+            }
+          },
+          "massiveDamage": {
+            "title": "Dégâts massifs",
+            "enabled": {
+              "label": "Activé"
             }
           }
         }
