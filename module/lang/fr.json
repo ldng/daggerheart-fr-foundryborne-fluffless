@@ -35,6 +35,7 @@
     }
   },
   "DAGGERHEART": {
+    "CharacterSheet": "Feuille de personnage",
     "ACTIONS": {
       "TYPES": {
         "attack": {
@@ -67,7 +68,7 @@
         },
         "summon": {
           "name": "Invocation",
-          "tooltip": "Crée des pions sur la scène."
+          "tooltip": "Crée des jetons sur la scène."
         }
       },
       "Config": {
@@ -651,6 +652,7 @@
       },
       "OwnershipSelection": {
         "title": "Sélection de la propriété – {name}",
+        "noPlayers": "Aucun joueur auquel attribuer la propriété",
         "default": "Propriété par défaut"
       },
       "ReactionRoll": {
@@ -677,6 +679,9 @@
         "insufficientHope": "L’initiateur n’a pas assez d’Espoir",
         "createTagTeam": "Créer un jet d’action combinée",
         "chatMessageRollTitle": "Jet"
+      },
+      "TokenConfig": {
+        "actorSizeUsed": "Définir la taille de l’acteur détermine ses dimensions"
       }
     },
     "CLASS": {
@@ -686,11 +691,6 @@
       }
     },
     "CONFIG": {
-      "ActionType": {
-        "passive": "Passif",
-        "action": "Action",
-        "reaction": "Réaction"
-      },
       "AdversaryTrait": {
         "relentless": {
           "name": "Implacable",
@@ -1099,6 +1099,12 @@
           "description": ""
         }
       },
+      "FeatureForm": {
+        "label": "Type de spécificité",
+        "passive": "Passive",
+        "action": "Action",
+        "reaction": "Réaction"
+      },
       "Gold": {
         "title": "Or",
         "coins": "Pièces",
@@ -1211,6 +1217,14 @@
         "inFront": "Devant",
         "rect": "Rectangle",
         "ray": "Rayon"
+      },
+      "TokenSize": {
+        "tiny": "Très petit",
+        "small": "Petit",
+        "medium": "Moyen",
+        "large": "Grand",
+        "huge": "Très grand",
+        "gargantuan": "Gigantesque"
       },
       "Traits": {
         "agility": {
@@ -2164,6 +2178,7 @@
       "fear": "Peur",
       "features": "Spécificités",
       "formula": "Formule",
+      "general": "Général",
       "gm": "MJ",
       "healing": "Soin",
       "healingRoll": "Jet de soin",
@@ -2236,10 +2251,12 @@
         "plural": "Cibles"
       },
       "title": "Titre",
+      "tokenSize": "Taille du jeton",
       "total": "Total",
       "traitModifier": "Modificateur de trait",
       "true": "Vrai",
       "type": "Type",
+      "typeSheet": "Fiche système {type}",
       "unarmed": "À mains nues",
       "unarmedAttack": "Attaque à mains nues",
       "unarmored": "Sans armure",
@@ -2328,6 +2345,7 @@
           },
           "tokenSize": {
             "placeholder": "Utilise les dimensions du perso",
+            "disabledPlaceholder": "Défini par la taille du personnage",
             "height": {
               "label": "Hauteur"
             },
@@ -2367,7 +2385,9 @@
         "hybridizeFeatureTitle": "Spécificités hybrides",
         "hybridizeDrag": "Glissez une forme pour l'hybrider.",
         "mainTrait": "Trait principal",
-        "traitBonus": "Bonus de trait"
+        "traitBonus": "Bonus de trait",
+        "evolvedTokenHint": "Le jeton d’une Forme bestiale évoluée est basé sur celui de la forme que vous faites évoluer",
+        "evolvedImagePlaceholder": "L’image de la forme sélectionnée pour l’évolution sera utilisée"
       },
       "Class": {
         "hopeFeatures": "Spécificités d'Espoir",
@@ -2951,7 +2971,9 @@
         "companionPartnerLevelBlock": "Le compagnon a besoin qu'on lui assigne un partenaire pour pouvoir monter de niveau.",
         "configureAttribution": "Configurer l’attribution",
         "deleteItem": "Supprimer l’objet",
-        "immune": "Immunisé"
+        "immune": "Immunisé",
+        "middleClick": "[Clic molette] Conserver l’affichage de la tooltip",
+        "tokenSize": "Taille du jeton utilisée sur le canevas"
       }
     }
   }

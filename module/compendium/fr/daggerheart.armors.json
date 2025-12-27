@@ -123,13 +123,13 @@
         }
       }
     },
-    "Elundrian Chain Mail": {
-      "name": "Cotte de mailles d'elundrian",
-      "description": "Vous réduisez les dégâts magiques subis d’un montant égal à votre score d’armure, avant de les appliquer à vos seuils de dégâts.",
+    "Elundrian Chain Armor": {
+      "name": "Cotte de mailles d'Elundrian",
+      "description": "",
       "effects": {
         "xGxqTCO8MjNq5Cw6": {
           "name": "Protégé",
-          "description": "Vous réduisez les dégâts magiques subis d’un montant égal à votre score d’armure, avant de les appliquer à vos seuils de dégâts."
+          "description": "Vous réduisez les dégâts magiques subis d'un montant égal à votre Score d’armure avant de les appliquer à vos seuils de dégâts."
         }
       }
     },

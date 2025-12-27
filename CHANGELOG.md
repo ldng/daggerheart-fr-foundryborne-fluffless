@@ -1,5 +1,13 @@
 # Changelog
 
+## 13.141.1
+
+- Mise à jour du module pour la version 1.4.1 du système
+- Mise à jour du fichier fr.json.
+- Mise à jour du fichier armures.
+- Mise à jour du fichier adversaires.
+- Version minimale 1.4.0 du système pour pouvoir utiliser le module.
+
 ## 13.132.1
 
 - Mise à jour du module pour la version 1.3.2 du système

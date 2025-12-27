@@ -79,7 +79,8 @@
       },
       "experiences": {
         "pe7OIoJsqlpMXEvs": {
-          "name": "Sensibilité aux vibrations"
+          "name": "Sensibilité aux vibrations",
+          "description": ""
         }
       }
     },
@@ -300,7 +301,8 @@
       },
       "experiences": {
         "Gtr9I2G39GcXT2Si": {
-          "name": "Connaissance locale"
+          "name": "Connaissance locale",
+          "description": ""
         }
       }
     },
@@ -4041,10 +4043,12 @@
       },
       "experiences": {
         "rLPEhboQmaD7QV7T": {
-          "name": "Intimidation"
+          "name": "Intimidation",
+          "description": ""
         },
         "ejtjcqd5oW6eKnav": {
-          "name": "Mettre en pièces"
+          "name": "Mettre en pièces",
+          "description": ""
         }
       }
     },
