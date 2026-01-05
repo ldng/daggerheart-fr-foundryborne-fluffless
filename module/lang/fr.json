@@ -375,6 +375,7 @@
         "equip": "Équiper",
         "sendToChat": "Envoyer dans le chat",
         "toLoadout": "Envoyer dans la Main",
+        "recall": "Rappel",
         "toVault": "Envoyer dans le Caveau",
         "unequip": "Déséquiper",
         "useItem": "Utiliser l'objet"
@@ -1866,7 +1867,9 @@
               "label": "Repos Long : Actes bonus de Repos Long",
               "hint": "Le nombre d'actes de Repos Long supplémentaires que le personnage peut effectuer durant un Repos Long."
             }
-          }
+          },
+          "target": "Cible",
+          "targetSelf": "Soi-même"
         },
         "maxLoadout": {
           "label": "Bonus de cartes max en Main"

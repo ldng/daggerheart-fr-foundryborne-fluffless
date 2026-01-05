@@ -1,5 +1,11 @@
 # Changelog
 
+## 13.144.1
+
+- Mise à jour du module pour la version 1.4.4 du système
+- Mise à jour du fichier fr.json.
+- Version minimale 1.4.4 du système pour pouvoir utiliser le module.
+
 ## 13.141.1
 
 - Mise à jour du module pour la version 1.4.1 du système
