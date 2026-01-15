@@ -1,5 +1,13 @@
 # Changelog
 
+## 13.150.1
+
+- Mise à jour du module pour la version 1.5.0 du système
+- Mise à jour du fichier fr.json.
+- Mise à jour du fichier adversaires.
+- Mise à jour du fichier Environnements.
+- Version minimale 1.5.0 du système pour pouvoir utiliser le module.
+
 ## 13.144.1
 
 - Mise à jour du module pour la version 1.4.4 du système

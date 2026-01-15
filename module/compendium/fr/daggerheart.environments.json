@@ -311,9 +311,9 @@
           "name": "Prédateurs des Royaumes extérieurs",
           "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.A0SeeDzwjvqOsyof], un@UUID[Compendium.daggerheart.adversaries.Actor.ms6nuOl3NFkhPj1k], et [[/r 2d6]] @UUID[Compendium.daggerheart.adversaries.Actor.moJhHgKqTKPS2WYS], qui apparaissent à portée Courte d’un PJ choisi, au mépris de la logique et de la causalité. Donnez immédiatement la main à l’un de ces adversaires, et vous pouvez dépenser 1 Peur supplémentaire pour réussir automatiquement l’attaque standard de cet adversaire.</p><section class=\"secret\" id=\"secret-psXRRXLoibTKFpaW\"><p><em>Quels vestiges à demi consumés du monde brisé ces monstruosités rejettent-elles en pourchassant la chair vivante ? Quelles arêtes de leur ancienne humanité apercevez-vous entre deux instants d’une malveillance implacable ?</em></p></section>",
           "actions": {
-            "5a8ESNroEQHAm7rO": {
-              "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.A0SeeDzwjvqOsyof], un@UUID[Compendium.daggerheart.adversaries.Actor.ms6nuOl3NFkhPj1k], et [[/r 2d6]] @UUID[Compendium.daggerheart.adversaries.Actor.moJhHgKqTKPS2WYS], qui apparaissent à portée Courte d’un PJ choisi, au mépris de la logique et de la causalité. Donnez immédiatement la main à l’un de ces adversaires, et vous pouvez dépenser 1 Peur supplémentaire pour réussir automatiquement l’attaque standard de cet adversaire.</p><section class=\"secret\" id=\"secret-ADMZbUwBRqcZNks5\"><p><em>Quels vestiges à demi consumés du monde brisé ces monstruosités rejettent-elles en pourchassant la chair vivante ? Quelles arêtes de leur ancienne humanité apercevez-vous entre deux instants d’une malveillance implacable ?</em></p></section>"
+            "KCzdCu2KhAx9KyhT": {
+              "name": "dépenser 1 Peur",
+              "description": ""
             }
           }
         },
@@ -394,8 +394,20 @@
       "impulses": "Profaner la terre, unir le royaume des mortels aux cercles inférieurs",
       "items": {
         "iiHjguQG2aBn9g8i": {
-          "name": "Terre profanée",
-          "description": "<p>Les cultistes ont consacré ce lieu aux Dieux Déchus, et leur influence immonde s’y insinue. Réduisez le dé d’Espoir des PJ à un d10 tant qu’ils se trouvent dans cet environnement. La profanation peut être levée avec un Compte à rebours de progression (6).</p><section class=\"secret\" id=\"secret-iPgKjrXJYw4cy0EX\"><p><em>Comment les PJ remarquent-ils d’abord que quelque chose cloche dans ce lieu ? Quelles peurs refont surface tandis que l’Espoir est tenu à distance ?</em></p></section>"
+          "name": "Sol profané",
+          "description": "<p>Les cultistes ont consacré ce lieu aux Dieux Déchus, et leur influence immonde s’y insinue. Réduisez le dé d’Espoir des PJ à un d10 tant qu’ils se trouvent dans cet environnement. La profanation peut être levée avec un Compte à rebours de progression (6).</p><section class=\"secret\" id=\"secret-iPgKjrXJYw4cy0EX\"><p><em>Comment les PJ remarquent-ils d’abord que quelque chose cloche dans ce lieu ? Quelles peurs refont surface tandis que l’Espoir est tenu à distance ?</em></p></section>",
+          "effects": {
+            "8yNIw8Y7rfMdOqWC": {
+              "name": "Sol profané",
+              "description": "<p>Votre dé d’Espoir est réduit à un d10 tant que vous vous trouvez sur le Sol profané.</p>"
+            }
+          },
+          "actions": {
+            "7W3sWRLzjG3dKcgq": {
+              "name": "Influence",
+              "description": ""
+            }
+          }
         },
         "0Rgqw1kUPeJ11ldd": {
           "name": "Puissance blasphématoire",
@@ -425,9 +437,9 @@
               "name": "Démarrer le compte à rebours",
               "description": "<p><em>Compte à rebours (6)</em>. Lorsque les PJ entrent en scène ou que le culte commence le rituel d’invocation d’un démon, activez le compte à rebours. Désignez un adversaire pour diriger le rituel. Le compte à rebours diminue lorsqu’un PJ effectue un jet avec Peur.</p>"
             },
-            "suFEnfpOfeVRvnJF": {
+            "HG7tbEdlYl3yLQnR": {
               "name": "Invoquer un démon",
-              "description": "<p>Invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb] à portée Très courte du meneur du rituel.</p>"
+              "description": ""
             }
           }
         },
@@ -469,9 +481,9 @@
           "name": "Les profanateurs pullulent",
           "description": "<p><strong>Dépenser 2 Peur</strong> pour invoquer [[/r 1d4+2]] @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] qui apparaissent à portée Courte de l’Usurpateur pour soutenir son siège divin. Donnez immédiatement la main à ces troupes pour utiliser l’action « Attaque de groupe ».</p><section class=\"secret\" id=\"secret-QJHdwGNSuTgS59gn\"><p><em>Au service de quel Grand Déchu ces troupes se tiennent-elles ? De la chair de quel dieu rêvent-elles de festoyer ?</em></p></section>",
           "actions": {
-            "qIQTEO5t72xFtKYI": {
-              "name": "Dépenser 2 Peur",
-              "description": "<p><strong>Dépenser 2 Peur</strong> pour invoquer [[/r 1d4+2]] @UUID[Compendium.daggerheart.adversaries.Actor.OsLG2BjaEdTZUJU9] qui apparaissent à portée Courte de l’Usurpateur pour soutenir son siège divin. Donnez immédiatement la main à ces troupes pour utiliser l’action « Attaque de groupe ».</p><section class=\"secret\" id=\"secret-fNfGy8lT8b7elPcE\"><p><em>Au service de quel Grand Déchu ces troupes se tiennent-elles ? De la chair de quel dieu rêvent-elles de festoyer ?</em></p></section>"
+            "okcqGrI4rdghugUi": {
+              "name": "dépenser 2 Peur",
+              "description": ""
             }
           }
         },
@@ -733,7 +745,13 @@
         },
         "hkZVEduCWJFR0h2S": {
           "name": "Nid de rapaces",
-          "description": "<p>Lorsque les PJ pénètrent dans le territoire de chasse des rapaces, deux @UUID[Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K] apparaissent à portée Très longue d’un PJ choisi, identifiant les PJ comme des proies potentielles. </p><section id=\"secret-aU19zKlmhVBdS2oF\" class=\"secret\"><p><em>Depuis combien de temps les aigles n’ont-ils pas trouvé de proie ? Ont-ils des œufs dans le nid ou des jeunes encore incapables de voler ?</em></p></section>"
+          "description": "<p>Lorsque les PJ pénètrent dans le territoire de chasse des rapaces, deux @UUID[Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K] apparaissent à portée Très longue d’un PJ choisi, identifiant les PJ comme des proies potentielles. </p><section id=\"secret-aU19zKlmhVBdS2oF\" class=\"secret\"><p><em>Depuis combien de temps les aigles n’ont-ils pas trouvé de proie ? Ont-ils des œufs dans le nid ou des jeunes encore incapables de voler ?</em></p></section>",
+          "actions": {
+            "88MyOC3IRcct6VLk": {
+              "name": "Invoquer",
+              "description": ""
+            }
+          }
         },
         "K8ld4m5yTA6WZwUs": {
           "name": "Vents glacés",
@@ -928,9 +946,9 @@
           "name": "Chasseur patient",
           "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.8KWVLWXFhlY2kYx0] à portée Courte d’un PJ choisi. Le Serpent apparaît dans ou près de la rivière et prend immédiatement la vedette pour utiliser son action « Spinning Serpent ».</p><section class=\"secret\" id=\"secret-F8zsJQg3xWOPpH5v\"><p><em>Quels trésors la bête cache-t-elle dans son terrier ? Quels voyageurs ont déjà succombé à ce prédateur ?</em></p></section>",
           "actions": {
-            "Mnp0Yzc7EPVXm8So": {
-              "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer un @UUID[Compendium.daggerheart.adversaries.Actor.8KWVLWXFhlY2kYx0] à portée Courte d’un PJ choisi. Le Serpent apparaît dans ou près de la rivière et prend immédiatement la vedette pour utiliser son action « Spinning Serpent ».</p><section class=\"secret\" id=\"secret-YIc1Y8jgJKanim7f\"><p><em>Quels trésors la bête cache-t-elle dans son terrier ? Quels voyageurs ont déjà succombé à ce prédateur ?</em></p></section>"
+            "uY9HMKE4Q5g7bRKg": {
+              "name": "dépenser 1 Peur",
+              "description": ""
             }
           }
         }

@@ -234,9 +234,9 @@
           "name": "Ouvrir les portes de la Mort",
           "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp], qui apparaît à portée Courte et est immédiatement mise en avant.</p>",
           "actions": {
-            "gZg3AkzCYUTExjE6": {
-              "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser 1 Peur</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.YhJrP7rTBiRdX5Fp], qui apparaît à portée Courte et est immédiatement mise en avant.</p>"
+            "qSuWxC8xQOhnbBx9": {
+              "name": "dépenser 1 Peur",
+              "description": ""
             }
           }
         },
@@ -1284,10 +1284,16 @@
         "a33PW8UkziliowlR": {
           "name": "Ivresse du combat",
           "description": "<p><strong>Dépenser 1 Peur</strong> pour faire bouillir le sang de tous les PJ à portée Longue. Ils utilisent un d20 comme dé de Peur jusqu’à la fin de la scène.</p><p>@Template[type:emanation|range:f]</p>",
+          "effects": {
+            "gFeHLGgeRoDdd3VG": {
+              "name": "Ivresse du combat",
+              "description": "<p>Vous utilisez un d20 comme dé de Peur jusqu’à la fin de la scène.</p>"
+            }
+          },
           "actions": {
-            "V142qYppCGJn8OiN": {
-              "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser une Peur</strong> pour faire bouillir le sang de tous les PJ à portée Longue. Ils utilisent un d20 comme dé de Peur jusqu’à la fin de la scène.</p><p>@Template[type:emanation|range:f]</p>"
+            "jKvzbQT0vp66DDOH": {
+              "name": "dépenser 1 Peur",
+              "description": ""
             }
           }
         },
@@ -1309,9 +1315,9 @@
               "name": "Compte à rebours",
               "description": "<p><em>Compte à rebours (Boucle 6)</em>. Activez-le la première fois qu’une attaque est effectuée à portée de vue du Démon. Il décompte lorsqu’un PJ entreprend une action violente.</p>"
             },
-            "7G6uWlFEeOLsJIWY": {
-              "name": "Invocation",
-              "description": "<p>Invoquez [[/r 1d4]]@UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb]{Démons mineurs}, qui apparaissent à portée Courte.</p>"
+            "FlE6i0tbKEguF9wz": {
+              "name": "Invoquer",
+              "description": ""
             }
           }
         }
@@ -1475,9 +1481,9 @@
           "name": "Éveiller les jeunes pousses",
           "description": "<p><strong>Dépenser 1 Peur</strong> pour éveiller trois @UUID[Compendium.daggerheart.adversaries.Actor.o63nS0k3wHu6EgKP], qui apparaissent à portée Courte et prennent immédiatement la mise en avant.</p>",
           "actions": {
-            "84Q2b0zIY9c7Yhho": {
-              "name": "Dépenser 1 Peur",
-              "description": "<p><strong>Dépenser une Peur</strong> pour éveiller trois @UUID[Compendium.daggerheart.adversaries.Actor.o63nS0k3wHu6EgKP], qui apparaissent à portée Courte et prennent immédiatement la mise en avant.</p>"
+            "R84DdS0OIx2cUt1w": {
+              "name": "dépenser 1 Peur",
+              "description": ""
             }
           }
         },
@@ -2459,9 +2465,9 @@
           "name": "Scission",
           "description": "<p>Lorsque la Gelée a coché trois Points de Vie ou plus, vous pouvez <strong>dépenser une Peur</strong> pour la scinder en deux @UUID[Compendium.daggerheart.adversaries.Actor.aLkLFuVoKz2NLoBK] (sans Points de Vie ni Stress cochés). Mettez immédiatement les deux en avant.</p>",
           "actions": {
-            "s5mLw6DRGd76MLcC": {
-              "name": "Dépenser 1 Peur",
-              "description": "<p>Lorsque la Gelée a coché trois Points de Vie ou plus, vous pouvez <strong>dépenser une Peur</strong> pour la scinder en deux @UUID[Compendium.daggerheart.adversaries.Actor.aLkLFuVoKz2NLoBK] (sans Points de Vie ni Stress cochés). Mettez immédiatement les deux en avant.</p>"
+            "J8U7dw3cDSsEirr5": {
+              "name": "dépenser 1 Peur",
+              "description": ""
             }
           }
         }
@@ -2642,9 +2648,9 @@
           "name": "Que la chasse commence",
           "description": "<p><strong>Dépensez 2 Peur</strong> pour invoquer [[/r 1d4]] @UUID[Compendium.daggerheart.adversaries.Actor.WWyUp6Mxl1S3KYUG], qui apparaissent à portée Longue et prennent immédiatement la main.</p>",
           "actions": {
-            "5Q6RMUTiauKw0tDj": {
-              "name": "Invoquer des Vampires",
-              "description": "<p><strong>Dépensez 2 Peur</strong> pour invoquer [[/r 1d4]] @UUID[Compendium.daggerheart.adversaries.Actor.WWyUp6Mxl1S3KYUG], qui apparaissent à portée Longue et prennent immédiatement la main.</p>"
+            "jGFOnU6PNdWU6iF4": {
+              "name": "Dépensez 2 Peur",
+              "description": ""
             }
           }
         },
@@ -2776,9 +2782,9 @@
           "name": "Scission",
           "description": "<p>Lorsque la Gelée a 4 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la scinder en deux @UUID[Compendium.daggerheart.adversaries.Actor.SHXedd9zZPVfUgUa] (sans PV ni Stress cochés). Mettez-les immédiatement toutes deux en avant.</p>",
           "actions": {
-            "iQsYAqpUFvJslRDr": {
-              "name": "Dépenser une Peur",
-              "description": "<p>Lorsque la Gelée a 4 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la scinder en deux @UUID[Compendium.daggerheart.adversaries.Actor.SHXedd9zZPVfUgUa] (sans PV ni Stress cochés). Mettez-les immédiatement toutes deux en avant.</p>"
+            "aeRdkiRsDNagTKhp": {
+              "name": "dépenser 1 Peur",
+              "description": ""
             }
           }
         }
@@ -2993,7 +2999,13 @@
         },
         "Mo91w4ccffcmBPt5": {
           "name": "Il y en a d’autres",
-          "description": "<p>Invoquez trois Larbins au couteau dentelé, qui apparaissent à portée Longue.</p>"
+          "description": "<p>Invoquez trois Larbins au couteau dentelé, qui apparaissent à portée Longue.</p>",
+          "actions": {
+            "MCTBsw9lusUdubj0": {
+              "name": "Invoquer",
+              "description": ""
+            }
+          }
         },
         "qe94UdLZb0p3Gvxj": {
           "name": "Coup de grâce",
@@ -4114,9 +4126,9 @@
           "name": "Gardes, saisissez-les !",
           "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy], qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>",
           "actions": {
-            "cUKwhq1imsTVru8D": {
+            "tioTtYfIGFIXRITN": {
               "name": "Invoquer des gardes",
-              "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer <strong>1d4</strong> @UUID[Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy], qui apparaissent à portée Longue pour imposer la volonté du Noble.</p>"
+              "description": ""
             }
           }
         },
@@ -4158,9 +4170,9 @@
           "name": "Renforts",
           "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer une Horde de pirates pillards, qui apparaît à portée Longue.</p>",
           "actions": {
-            "NlgIp0KrmZoS27Xy": {
+            "nuYk5WeLLpIKa69q": {
               "name": "Cocher 1 Stress",
-              "description": "<p>Une fois par scène, <strong>cocher un Stress</strong> pour invoquer une Horde de pirates pillards, qui apparaît à portée Longue.</p>"
+              "description": ""
             }
           }
         },
@@ -4298,9 +4310,9 @@
           "name": "Scission",
           "description": "<p>Lorsque la Gelée a 3 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la diviser en deux @UUID[Compendium.daggerheart.adversaries.Actor.1fkLQXVtmILqfJ44] (sans PV ni Stress cochés). Mettez-les immédiatement en avant toutes les deux.</p>",
           "actions": {
-            "dw6Juw8mriH7sg0e": {
-              "name": "Dépenser 1 Peur",
-              "description": "<p>Lorsque la Gelée a 3 PV ou plus cochés, vous pouvez <strong>dépenser une Peur</strong> pour la diviser en deux @UUID[Compendium.daggerheart.adversaries.Actor.1fkLQXVtmILqfJ44] (sans PV ni Stress cochés). Mettez-les immédiatement en avant toutes les deux.</p>"
+            "BMEr77hDxaQyYBna": {
+              "name": "dépenser 1 Peur",
+              "description": ""
             }
           }
         }
@@ -4412,13 +4424,13 @@
           "name": "Rituel d’invocation",
           "description": "<p>Compte à rebours (6). Lorsque le Gardien des secrets est mis en avant pour la première fois, activez le compte à rebours. Lorsqu’il coche des PV, réduisez ce compte à rebours du nombre de PV cochés. Lorsqu’il se déclenche, invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb] qui apparaît à portée Courte.</p>",
           "actions": {
-            "0rixG6jLRynAYNqA": {
-              "name": "Invoquer",
-              "description": "<p>Lorsque le compte à rebours se déclenche, invoquez un @UUID[Compendium.daggerheart.adversaries.Actor.3tqCjDwJAQ7JKqMb] qui apparaît à portée Courte.</p>"
-            },
             "ZVXHY2fpomoKV7jG": {
               "name": "Démarrer le compte à rebours",
               "description": "<p><em>Compte à rebours (6)</em>. Lorsque le Gardien des Secrets est mis en avant pour la première fois, activez le compte à rebours.</p>"
+            },
+            "YReYG6DrWp4QGSij": {
+              "name": "Invoquer",
+              "description": ""
             }
           }
         },
@@ -4426,9 +4438,9 @@
           "name": "Chiens déchus",
           "description": "<p>Une fois par scène, lorsque le Gardien des secrets coche 2 PV ou plus, vous pouvez <strong>cocher un Stress</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.NoRZ1PqB8N5wcIw0], qui apparaît à portée Courte et est immédiatement mise en avant.</p>",
           "actions": {
-            "JBuQUJhif2A7IlJd": {
+            "tfmY6HYkkY27NBaF": {
               "name": "Cocher 1 Stress",
-              "description": "<p>Une fois par scène, lorsque le Gardien des secrets coche 2 PV ou plus, vous pouvez <strong>cocher un Stress</strong> pour invoquer une @UUID[Compendium.daggerheart.adversaries.Actor.NoRZ1PqB8N5wcIw0], qui apparaît à portée Courte et est immédiatement mise en avant.</p>"
+              "description": ""
             }
           }
         }
@@ -5147,7 +5159,13 @@
         },
         "KBMf7oBfFSHoafKN": {
           "name": "Drainer et se multiplier",
-          "description": "<p>Lorsqu’une attaque de la Ronce inflige des PV cochés à une cible et qu’il y a trois Ronces enchevêtrées ou plus à portée Courte, vous pouvez fusionner ces Sbires en une @UUID[Compendium.daggerheart.adversaries.Actor.PKSXFuaIHUCoH63A]. Les PV de la Nuée sont égaux au nombre de Sbires fusionnés.</p>"
+          "description": "<p>Lorsqu’une attaque de la Ronce inflige des PV cochés à une cible et qu’il y a trois Ronces enchevêtrées ou plus à portée Courte, vous pouvez fusionner ces Sbires en une @UUID[Compendium.daggerheart.adversaries.Actor.PKSXFuaIHUCoH63A]. Les PV de la Nuée sont égaux au nombre de Sbires fusionnés.</p>",
+          "actions": {
+            "g1OQ5xlMHFWsoktd": {
+              "name": "Invoquer",
+              "description": ""
+            }
+          }
         }
       }
     },

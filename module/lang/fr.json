@@ -68,7 +68,11 @@
         },
         "summon": {
           "name": "Invocation",
-          "tooltip": "Crée des jetons sur la scène."
+          "tooltip": "Crée des jetons sur la scène.",
+          "error": "Vous n’avez pas l’autorisation d’invoquer des jetons ou aucune scène n’est active.",
+          "invalidDrop": "Vous ne pouvez invoquer que des entités Acteur.",
+          "chatMessageTitle": "Test2",
+          "chatMessageHeaderTitle": "Invocation"
         }
       },
       "Config": {
@@ -89,7 +93,9 @@
           "customFormula": "Formule personnalisée",
           "formula": "Formule"
         },
-        "displayInChat": "Afficher dans le chat"
+        "displayInChat": "Afficher dans le chat",
+        "deleteTriggerTitle": "Supprimer le déclencheur",
+        "deleteTriggerContent": "Êtes-vous sûr de vouloir supprimer le déclencheur {trigger} ?"
       },
       "RollField": {
         "diceRolling": {
@@ -121,6 +127,9 @@
         },
         "cost": {
           "stepTooltip": "+{step} par étape"
+        },
+        "summon": {
+          "dropSummonsHere": "Déposez les invocations ici"
         }
       }
     },
@@ -231,6 +240,8 @@
           "unequip": "Déséquiper",
           "useItem": "Utiliser l'objet"
         },
+        "defaultHopeDice": "Dés d’Espoir par défaut",
+        "defaultFearDice": "Dés de Peur par défaut",
         "disadvantageSources": {
           "label": "Sources de désavantage",
           "hint": "Ajoutez des mots-clés ou des textes courts pour vous rappeler des sources de désavantage."
@@ -263,6 +274,7 @@
           "confirmText": "Voulez-vous faire gagner {levelChange} niveaux à {name} ? (Vous pouvez le faire manuellement plus tard)"
         },
         "viewLevelups": "Voir les montées de niveau",
+        "viewParty": "Voir le groupe",
         "InvalidOldCharacterImportTitle": "Importation d’ancien personnage",
         "InvalidOldCharacterImportText": "Les données d'un personnage exportées avant la version 1.1 du système ne permettront pas de générer un personnage complet. Voulez-vous continuer ?",
         "cancelBeastform": "Annuler la Forme bestiale"
@@ -1209,7 +1221,8 @@
         "any": "Tous",
         "friendly": "Amical",
         "hostile": "Hostile",
-        "self": "soi-même"
+        "self": "soi-même",
+        "other": "Autre"
       },
       "TemplateTypes": {
         "circle": "Cercle",
@@ -1282,6 +1295,29 @@
             "comprehend": "Comprendre"
           }
         }
+      },
+      "Triggers": {
+        "postDamageReduction": {
+          "label": "Après réduction des dégâts"
+        },
+        "preDamageReduction": {
+          "label": "Avant réduction des dégâts"
+        },
+        "dualityRoll": {
+          "label": "Jet de Dualité"
+        },
+        "fearRoll": {
+          "label": "Jet avec Peur"
+        },
+        "triggerTexts": {
+          "strangePatternsContentTitle": "Correspondance obtenue {nr} fois.",
+          "strangePatternsContentSubTitle": "Augmentez Espoir et Stress pour un total de {nr}.",
+          "ferocityContent": "Dépenser 2 Espoirs pour gagner un bonus de +{bonus} en Esquive jusqu’après la prochaine attaque contre vous ?",
+          "ferocityEffectDescription": "Votre Esquive est augmentée de +{bonus}. Ce bonus dure jusqu’après la prochaine attaque effectuée contre vous."
+        },
+        "triggerType": "Type de déclencheur",
+        "triggeringActorType": "Type d’acteur déclencheur",
+        "triggerError": "Le déclencheur {trigger} a échoué pour {actor}. Il est probablement mal configuré."
       },
       "WeaponFeature": {
         "barrier": {
@@ -2124,10 +2160,10 @@
         "partyMembers": "Membres du groupe",
         "projects": "Projets",
         "types": "Types",
-        "itemFeatures": "Spécificités d’objet",
         "questions": "Questions",
         "configuration": "Configuration",
-        "base": "Base"
+        "base": "Base",
+        "triggers": "Déclencheurs"
       },
       "Tiers": {
         "1": "Rang 1",
@@ -2248,6 +2284,10 @@
       "stress": "Stress",
       "subclasses": "Sous-classes",
       "success": "Succès",
+      "summon": {
+        "single": "Invocation",
+        "plural": "Invocations"
+      },
       "take": "Prendre",
       "Target": {
         "single": "Cible",
@@ -2354,6 +2394,9 @@
             },
             "width": {
               "label": "Largeur"
+            },
+            "scale": {
+              "label": "Échelle du jeton"
             }
           },
           "evolved": {
@@ -2413,6 +2456,9 @@
       "DomainCard": {
         "type": "Type",
         "recallCost": "Prix de Rappel",
+        "vaultActive": "Actif dans le Caveau",
+        "loadoutIgnore": "Ignore les limites de Main",
+        "domainTouched": "Imprégné par le Domaine",
         "foundationTitle": "De Base",
         "specializationTitle": "Spécialisation",
         "masteryTitle": "Maîtrise"
@@ -2567,6 +2613,12 @@
               "hint": "Applique automatiquement les effets. Les cibles doivent être sélectionnées avant que l'action ne soit effectuée et l’automatisation du Jet de Réaction ne doit pas être définie sur Jamais. Ignore les permissions des utilisateurs."
             }
           },
+          "triggers": {
+            "enabled": {
+              "label": "Activé",
+              "hint": "Automatisation avancée, comme le déclenchement d’une fenêtre contextuelle pour les Étranges motifs d’un magicien"
+            }
+          },
           "summaryMessages": {
             "label": "Messages récapitulatifs"
           }
@@ -2576,6 +2628,9 @@
         },
         "roll": {
           "title": "Actions"
+        },
+        "trigger": {
+          "title": "Déclencheurs"
         }
       },
       "Homebrew": {
@@ -2718,7 +2773,9 @@
           }
         },
         "disabledText": "Les mesures Daggerheart sont désactivées dans les paramètres du système – Règles variantes",
-        "rangeMeasurement": "Mesure de portée"
+        "rangeMeasurement": "Mesure de portée",
+        "sceneEnvironments": "Environnements de scène",
+        "dragEnvironmentHere": "Glissez les environnements ici"
       }
     },
     "UI": {
@@ -2931,7 +2988,10 @@
         "gmRequired": "Cette action nécessite la présence d’un MJ en ligne.",
         "gmOnly": "Cet élément est accessible uniquement au MJ.",
         "noActorOwnership": "Vous n’avez pas les permissions nécessaires pour ce personnage.",
-        "documentIsMissing": "Le {documentType} est introuvable dans le monde."
+        "documentIsMissing": "Le {documentType} est introuvable dans le monde.",
+        "tokenActorMissing": "Il manque un Acteur pour {name}",
+        "tokenActorsMissing": "Il manque des Acteurs pour [{names}]",
+        "domainTouchRequirement": "Cette carte de Domaine nécessite {nr} cartes de {domain} dans la Main pour être utilisée"
       },
       "Sidebar": {
         "actorDirectory": {
@@ -2976,7 +3036,8 @@
         "deleteItem": "Supprimer l’objet",
         "immune": "Immunisé",
         "middleClick": "[Clic molette] Conserver l’affichage de la tooltip",
-        "tokenSize": "Taille du jeton utilisée sur le canevas"
+        "tokenSize": "Taille du jeton utilisée sur le canevas",
+        "previewTokenHelp": "Clic gauche pour placer, clic droit pour annuler"
       }
     }
   }
