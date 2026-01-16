@@ -2155,6 +2155,7 @@
         "tier4": "Rang 4",
         "domains": "Domaines",
         "downtime": "Repos",
+        "itemFeatures": "Spécificités d’objet",
         "roll": "Jet",
         "rules": "Règles",
         "partyMembers": "Membres du groupe",
@@ -2861,6 +2862,9 @@
       "ChatLog": {
         "rerollDamage": "Relancer les dégâts",
         "assignTagRoll": "Définir comme jet d’action combinée"
+      },
+      "ConsoleLogs": {
+        "triggerRun": "DÉCLENCHEUR DH | L’objet « {item} » sur l’acteur « {actor} » a exécuté le déclencheur « {trigger} »."
       },
       "Countdowns": {
         "title": "Comptes à rebours",
