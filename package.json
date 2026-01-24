@@ -1,5 +1,5 @@
 {
-  "name": "daggerheart-fr-foundryborne",
+  "name": "daggerheart-fr-foundryborne-fluffless",
   "devDependencies": {
     "@eslint/js": "^9.33.0",
     "@homer0/prettier-plugin-jsdoc": "^10.0.0",
@@ -19,11 +19,11 @@
   "private": true,
   "scripts": {
     "translate": "bun scripts/cli.mjs",
-    "dev:js": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne.mjs --sourcemap=linked --watch ./module/scripts/module.mjs",
-    "dev:css": "bun build --outdir=./module --external='./assets/*' --entry-naming=daggerheart-fr-foundryborne.css --watch ./module/css/module.css",
+    "dev:js": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne-fluffless.mjs --sourcemap=linked --watch ./module/scripts/module.mjs",
+    "dev:css": "bun build --outdir=./module --external='./assets/*' --entry-naming=daggerheart-fr-foundryborne-fluffless.css --watch ./module/css/module.css",
     "dev": "concurrently -k -n 'MJS,CSS' -c 'yellow,blue' 'bun run dev:js' 'bun run dev:css'",
-    "prod:js": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne.mjs ./module/scripts/module.mjs",
-    "prod:css": "bun build --outdir=./module --external='./assets/*' --entry-naming=daggerheart-fr-foundryborne.css ./module/css/module.css",
+    "prod:js": "bun build --outdir=./module --entry-naming=daggerheart-fr-foundryborne-fluffless.mjs ./module/scripts/module.mjs",
+    "prod:css": "bun build --outdir=./module --external='./assets/*' --entry-naming=daggerheart-fr-foundryborne-fluffless.css ./module/css/module.css",
     "prod": "bun run prod:js && bun run prod:css"
   },
   "type": "module"
