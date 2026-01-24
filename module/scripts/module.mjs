@@ -108,36 +108,6 @@ Hooks.once("init", () => {
 });
 
 /* -------------------------------------------- */
-/*  Foundry VTT Ready
-/* -------------------------------------------- */
-
-Hooks.once("ready", async () => {
-  // Apply a new splashscreen configuration to the world
-  // This gets executed only once
-  if (game.settings.get(MODULE_ID, SETTINGS.FIRST_STARTUP)) {
-    const worldData = {
-      action: "editWorld",
-      id: game.world.id,
-      description: `
-        <p></p>
-        <div style="text-align: center;">
-          <audio loop="" controls="" autoplay="" src="modules/daggerheart-fr-foundryborne/assets/music/opening-titles.ogg"></audio>
-        </div>
-      `,
-      background: "modules/daggerheart-fr-foundryborne/assets/artwork/dh-background-4K.webp",
-    };
-
-    await foundry.utils.fetchJsonWithTimeout(foundry.utils.getRoute("setup"), {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(worldData),
-    });
-
-    await game.settings.set(MODULE_ID, SETTINGS.FIRST_STARTUP, false);
-  }
-});
-
-/* -------------------------------------------- */
 /*  Utilities
 /* -------------------------------------------- */
 

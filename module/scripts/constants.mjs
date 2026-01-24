@@ -1,5 +1,5 @@
 /** @type {string} */
-export const MODULE_ID = "daggerheart-fr-foundryborne";
+export const MODULE_ID = "daggerheart-fr-foundryborne-fluffless";
 
 /* -------------------------------------------- */
 
@@ -8,6 +8,5 @@ export const MODULE_ID = "daggerheart-fr-foundryborne";
  * @type {Record<string, string>}
  */
 export const SETTINGS = {
-  FIRST_STARTUP: "firstStartup",
   AUTO_REGISTER_BABELE: "autoRegisterBabele",
 };

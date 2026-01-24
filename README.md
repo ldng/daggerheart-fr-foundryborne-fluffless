@@ -1,3 +1,14 @@
+---
+
+# Ceci est un fork
+
+l'original est ici : https://gitlab.com/sasmira/daggerheart-fr-foundryborne
+
+Ce fork enlève le fluff visuel et auditif qui a peu de choses à daire dans une traduction.
+Les goûts, les couleurs, toussa toussa ..
+
+---
+
 # Daggerheart DRS - Français - non officiel.
 
 - Ce module fournit une traduction (non officielle) du système et des compendiums de Daggerheart Foundryborne.
@@ -16,15 +27,6 @@ Pour l'installer, suivez les instructions suivantes :
 3.  Cliquez sur Installer et attendez la fin de l'installation.
 
 ## Daggerheart - Foundryborne, c'est :
-
-### v13
-
-![daggerheart-rpg-fr](screenshot.jpg)
-![daggerheart-rpg-fr](sd-sc-v13.jpg)
-![daggerheart-rpg-fr](sd-sc-v13-0.jpg)
-![daggerheart-rpg-fr](sd-sc-v13-1.jpg)
-![daggerheart-rpg-fr](sd-sc-v13-2.jpg)
-![daggerheart-rpg-fr](sd-sc-v13-3.jpg)
 
 ## Utilisation de l'IA.
 

@@ -1,14 +1,14 @@
 {
-  "id": "daggerheart-fr-foundryborne",
-  "title": "Daggerheart DRS - Français - non officiel",
-  "description": "<p>Ce module fournit une traduction (non officielle) du système et des compendiums de Daggerheart Foundryborne.<br />Elle est réalisée par des fans et utilise le module Babele.<br/><b>- Rejoignez la communauté Discord FR :</b><a href=\"https://discord.gg/pPSDNJk\"> https://discord.gg/pPSDNJk </a></p>",
+  "id": "daggerheart-fr-foundryborne-fluffless",
+  "title": "Daggerheart DRS - Français - non officiel Fluffless Remix",
+  "description": "<p>Ce module fournit une traduction (non officielle) du système et des compendiums de Daggerheart Foundryborne.<br />Elle est réalisée par des fans et utilise le module Babele.</p>",
   "version": "#{VERSION}#",
   "manifest": "#{MANIFEST}#",
   "download": "#{DOWNLOAD}#",
-  "url": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne",
-  "readme": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/blob/main/README.md",
-  "changelog": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/releases",
-  "bugs": "https://gitlab.com/sasmira/daggerheart-fr-foundryborne/-/issues",
+  "url": "https://github.com/ldng/daggerheart-fr-foundryborne-fluffless",
+  "readme": "https://github.com/ldng/daggerheart-fr-foundryborne-fluffless/-/blob/main/README.md",
+  "changelog": "https://github.com/ldng/daggerheart-fr-foundryborne-fluffless/-/releases",
+  "bugs": "https://github.com/ldng/daggerheart-fr-foundryborne-fluffless/-/issues",
   "compatibility": {
     "minimum": "13",
     "verified": "13",
@@ -29,6 +29,11 @@
       "name": "Tellenn",
       "url": "https://github.com/tellenn",
       "discord": "tellenn"
+    },
+    {
+      "name": "Ldng",
+      "url": "https://github.com/ldng",
+      "discord": "ldng"
     }
   ],
   "relationships": {
@@ -46,8 +51,8 @@
       }
     ]
   },
-  "esmodules": ["daggerheart-fr-foundryborne.mjs"],
-  "styles": ["daggerheart-fr-foundryborne.css"],
+  "esmodules": ["daggerheart-fr-foundryborne-fluffless.mjs"],
+  "styles": ["daggerheart-fr-foundryborne-fluffless.css"],
   "languages": [
     {
       "lang": "fr",
@@ -55,17 +60,10 @@
       "path": "lang/fr.json"
     }
   ],
-  "media": [
-    {
-      "type": "setup",
-      "url": "modules/daggerheart-fr-foundryborne/assets/artwork/dh-fr-thumb.webp",
-      "loop": false
-    }
-  ],
   "flags": {
     "hotReload": {
       "extensions": ["css", "json"],
-      "paths": ["daggerheart-fr-foundryborne.css", "lang/"]
+      "paths": ["daggerheart-fr-foundryborne-fluffless.css", "lang/"]
     }
   }
 }
