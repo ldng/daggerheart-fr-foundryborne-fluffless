@@ -1,5 +1,10 @@
 # Changelog
 
+## 13.155.1
+
+- Mise à jour du module pour la version 1.5.5 du système
+- Mise à jour du fichier fr.json.
+
 ## 13.152.1
 
 - Mise à jour du module pour la version 1.5.2 du système

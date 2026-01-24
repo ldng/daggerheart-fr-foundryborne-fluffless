@@ -673,6 +673,7 @@
       },
       "RerollDialog": {
         "title": "Relancer",
+        "damageTitle": "Relancer les dégâts",
         "deselectDiceNotification": "Désélectionnez d’abord un des dés sélectionnés",
         "acceptCurrentRolls": "Accepter les jets actuels"
       },
@@ -2644,6 +2645,7 @@
         "itemFeatures": "Spécificités d’objet",
         "nrChoices": "# d'actes par repos",
         "resetMovesTitle": "Réinitialiser les actes de repos",
+        "resetItemFeaturesTitle": "Réinitialiser {type}",
         "resetMovesText": "Voulez-vous vraiment réinitialiser ?",
         "FIELDS": {
           "maxFear": {
