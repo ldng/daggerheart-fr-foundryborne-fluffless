@@ -1,5 +1,3 @@
----
-
 # Ceci est un fork
 
 l'original est ici : https://gitlab.com/sasmira/daggerheart-fr-foundryborne
@@ -7,7 +5,7 @@ l'original est ici : https://gitlab.com/sasmira/daggerheart-fr-foundryborne
 Ce fork enlève le fluff visuel et auditif qui a peu de choses à daire dans une traduction.
 Les goûts, les couleurs, toussa toussa ..
 
----
+--
 
 # Daggerheart DRS - Français - non officiel.
 
