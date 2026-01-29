@@ -1,5 +1,14 @@
 # Changelog
 
+## 13.160.1
+
+- Mise à jour du module pour la version 1.6.0 du système
+- Mise à jour du fichier fr.json.
+- Mise à jour du fichier adversaires.
+- Mise à jour du fichier Communautés.
+- Mise à jour du fichier Sous-classes.
+- Version minimale 1.6.0 du système pour pouvoir utiliser le module.
+
 ## 13.155.1
 
 - Mise à jour du module pour la version 1.5.5 du système

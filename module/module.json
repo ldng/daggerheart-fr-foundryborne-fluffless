@@ -42,7 +42,7 @@
         "id": "daggerheart",
         "type": "system",
         "compatibility": {
-          "minimum": "1.5.0"
+          "minimum": "1.6.0"
         }
       },
       {
