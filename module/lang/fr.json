@@ -274,10 +274,13 @@
           "confirmText": "Voulez-vous faire gagner {levelChange} niveaux à {name} ? (Vous pouvez le faire manuellement plus tard)"
         },
         "viewLevelups": "Voir les montées de niveau",
+        "resetCharacter": "Réinitialiser le personnage",
         "viewParty": "Voir le groupe",
         "InvalidOldCharacterImportTitle": "Importation d’ancien personnage",
         "InvalidOldCharacterImportText": "Les données d'un personnage exportées avant la version 1.1 du système ne permettront pas de générer un personnage complet. Voulez-vous continuer ?",
-        "cancelBeastform": "Annuler la Forme bestiale"
+        "cancelBeastform": "Annuler la Forme bestiale",
+        "resetCharacterConfirmationTitle": "Réinitialiser le personnage",
+        "resetCharacterConfirmationContent": "Vous êtes sur le point de réinitialiser toutes les données du personnage, à l’exception de son nom et de son portrait. Êtes-vous sûr ?"
       },
       "Companion": {
         "FIELDS": {
@@ -363,6 +366,8 @@
         "selectPrimaryWeapon": "Sélectionner l'arme principale",
         "selectSecondaryWeapon": "Sélectionner l'arme secondaire",
         "selectSubclass": "Sélectionner une sous-classe",
+        "setupSkipTitle": "Ignorer la configuration du personnage",
+        "setupSkipContent": "Vous ignorez la configuration du personnage en effectuant cette opération manuellement. La configuration du personnage correspond aux flèches clignotantes en haut à droite. Êtes-vous sûr de vouloir continuer ?",
         "startingItems": "Objets de départ",
         "story": "Histoire",
         "storyExplanation": "Sélectionnez les informations relatives à l’historique et aux liens que vous souhaitez copier dans l’historique de votre personnage.",
@@ -373,6 +378,12 @@
         "suggestedWeapons": "Arme suggérée",
         "title": "{actor} - Création de personnage",
         "traitIncreases": "Augmentations de traits"
+      },
+      "CharacterReset": {
+        "title": "Réinitialiser le personnage",
+        "alwaysDeleteSection": "Données supprimées",
+        "optionalDeleteSection": "Données facultatives",
+        "headerTitle": "Sélectionnez les données que vous souhaitez conserver"
       },
       "CombatTracker": {
         "combatStarted": "Actif",
@@ -543,7 +554,9 @@
         "tokenHUD": {
           "genericEffects": "Effets de Foundry",
           "depositPartyTokens": "Déposer les jetons du groupe",
-          "retrievePartyTokens": "Récupérer les jetons du groupe"
+          "retrievePartyTokens": "Récupérer les jetons du groupe",
+          "depositCompanionTokens": "Déposer le jeton du compagnon",
+          "retrieveCompanionTokens": "Récupérer le jeton du compagnon"
         }
       },
       "ImageSelect": {
@@ -680,6 +693,13 @@
       "ResourceDice": {
         "title": "Ressource {name}",
         "rerollDice": "Relancer les dés"
+      },
+      "RiskItAllDialog": {
+        "title": "{name} – Tout risquer",
+        "subtitle": "Effacer le Stress et les Points de Vie",
+        "remainingTitle": "Points restants",
+        "clearResource": "Effacer {resource}",
+        "finalTitle": "Ressources finales du personnage"
       },
       "TagTeamSelect": {
         "title": "Jet d’action combinée",
@@ -1028,6 +1048,10 @@
         "outsideRange": "Hors de portée"
       },
       "Condition": {
+        "deathMove": {
+          "name": "Acte de Mort",
+          "description": "Le personnage est sur le point d’effectuer un Acte de Mort"
+        },
         "dead": {
           "name": "Mort",
           "description": "Le personnage est mort"
@@ -2132,6 +2156,7 @@
         "description": "Description",
         "main": "Données",
         "information": "Informations",
+        "itemFeatures": "Spécificités d’objet",
         "notes": "Notes",
         "inventory": "Inventaire",
         "loadout": "Main",
@@ -2156,7 +2181,6 @@
         "tier4": "Rang 4",
         "domains": "Domaines",
         "downtime": "Repos",
-        "itemFeatures": "Spécificités d’objet",
         "roll": "Jet",
         "rules": "Règles",
         "partyMembers": "Membres du groupe",
@@ -2207,7 +2231,8 @@
       "dropActorsHere": "Déposez des Acteurs ici",
       "dropFeaturesHere": "Déposez les Spécificités ici",
       "duality": "Dualité",
-      "dualityRoll": "Jet de Dualité ",
+      "dualityDice": "Dés de Dualité",
+      "dualityRoll": "Jet de Dualité",
       "enabled": "Activé",
       "evasion": "Esquive",
       "equipment": "Équipement",
@@ -2216,11 +2241,14 @@
         "plural": "Expériences"
       },
       "failure": "Échec",
+      "fate": "Destin",
+      "fateRoll": "Jet de Destin",
       "fear": "Peur",
       "features": "Spécificités",
       "formula": "Formule",
       "general": "Général",
       "gm": "MJ",
+      "guaranteedCriticalSuccess": "Succès critique garanti",
       "healing": "Soin",
       "healingRoll": "Jet de soin",
       "hit": {
@@ -2264,6 +2292,7 @@
         "single": "Joueur",
         "plurial": "Joueurs"
       },
+      "portrait": "Portrait",
       "proficiency": "Maîtrise",
       "quantity": "Quantité",
       "range": "Portée",
@@ -2280,6 +2309,7 @@
       "rollWith": "Jet de {roll}",
       "save": "Sauvegarde",
       "scalable": "Évolutif",
+      "scars": "Cicatrices",
       "situationalBonus": "Bonus de situation",
       "spent": "Dépenser",
       "step": "Étape",
@@ -2474,6 +2504,14 @@
         "secondaryWeapon": "Arme secondaire"
       }
     },
+    "ROLLTABLES": {
+      "FIELDS": {
+        "formulaName": {
+          "label": "Nom de la formule"
+        }
+      },
+      "formula": "Formule"
+    },
     "SETTINGS": {
       "Appearance": {
         "FIELDS": {
@@ -2552,6 +2590,18 @@
             },
             "companionDefault": {
               "label": "Défaut pour un Compagnon vaincu"
+            },
+            "deathMove": {
+              "label": "Acte de Mort"
+            },
+            "dead": {
+              "label": "Mort"
+            },
+            "defeated": {
+              "label": "Vaincu"
+            },
+            "unconscious": {
+              "label": "Inconscient"
             }
           },
           "hopeFear": {
@@ -2588,10 +2638,6 @@
           "resourceScrollTexts": {
             "label": "Afficher les textes défilants de ressource",
             "hint": "Quand un personnage subit des dégâts ou utilise une armure, un texte défilant apparaît près de son jeton."
-          },
-          "playerCanEditSheet": {
-            "label": "Autoriser la modification manuelle",
-            "hint": "Les joueurs peuvent accéder aux paramètres manuels pour modifier leurs statistiques sans suivre les règles."
           },
           "roll": {
             "roll": {
@@ -2650,6 +2696,9 @@
         "FIELDS": {
           "maxFear": {
             "label": "Peur max"
+          },
+          "maxHope": {
+            "label": "Espoir max"
           },
           "traitArray": {
             "label": "Modificateurs de Traits initiaux"
@@ -2811,7 +2860,16 @@
           "currentTarget": "Cible actuelle"
         },
         "deathMove": {
-          "title": "Acte de Mort"
+          "title": "Acte de Mort",
+          "gainScar": "Vous avez gagné une cicatrice.",
+          "avoidScar": "Vous avez évité une nouvelle cicatrice.",
+          "journeysEnd": "Vous avez {scars} cicatrices et avez barré votre dernier emplacement d’Espoir. Le parcours de votre personnage s’achève.",
+          "riskItAllCritical": "Succès critique obtenu, tout le Stress et tous les Points de Vie cochés sont récupérés.",
+          "riskItAllFailure": "Le dé de Peur a obtenu le résultat le plus élevé. Vous avez franchi le voile de la mort.",
+          "blazeOfGlory": "Effet « Feu de gloire » ajouté !",
+          "riskItAllDialogButton": "Récupérer le Stress et les Points de Vie",
+          "riskItAllSuccessWithEnoughHope": "La valeur d’Espoir est supérieure au Stress et aux Points de Vie cochés. Les deux sont entièrement récupérés.",
+          "riskItAllSuccess": "Le dé d’Espoir a obtenu le résultat le plus élevé, récupérez jusqu’à {hope} Stress et Points de Vie."
         },
         "dicePool": {
           "title": "Réserve de dés"
@@ -2934,6 +2992,8 @@
         "noSelectedToken": "Vous n'avez pas de jeton sélectionné.",
         "onlyUseableByPC": "Ne peut être utilisé que par un jeton de PJ.",
         "dualityParsing": "Le jet d'action n'est pas formaté correctement.",
+        "fateParsing": "Jet de Destin mal formaté",
+        "fateTypeParsing": "Jet de Destin mal formaté, type de Destin invalide. Les types valides sont 'Espoir' et 'Peur'",
         "attributeFaulty": "L'attribut fourni n'existe pas.",
         "domainCardWrongDomain": "Vous n'avez pas accès à ce domaine.",
         "domainCardToHighLevel": "La carte est d'un niveau trop élevé !",
@@ -2997,7 +3057,8 @@
         "documentIsMissing": "Le {documentType} est introuvable dans le monde.",
         "tokenActorMissing": "Il manque un Acteur pour {name}",
         "tokenActorsMissing": "Il manque des Acteurs pour [{names}]",
-        "domainTouchRequirement": "Cette carte de Domaine nécessite {nr} cartes de {domain} dans la Main pour être utilisée"
+        "domainTouchRequirement": "Cette carte de Domaine nécessite {nr} cartes de {domain} dans la Main pour être utilisée",
+        "knowTheTide": "Connaître la marée a gagné un jeton"
       },
       "Sidebar": {
         "actorDirectory": {

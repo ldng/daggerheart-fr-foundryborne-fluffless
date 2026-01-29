@@ -63,7 +63,13 @@
     },
     "Know the Tide": {
       "name": "Connaître la marée",
-      "description": "<p>vous percevez les flux et reflux de la vie. Lorsque vous faites un lancé de dé avec Peur, placez un jeton sur votre carte communautaire. Vous pouvez conserver un nombre de jetons égal à votre niveau. Avant d'effectuer un jet d'action, vous pouvez dépenser n'importe quel nombre de ces jetons pour obtenir un bonus de +1 au jet pour chaque jeton dépensé. À la fin de chaque session, retirez tous les jetons non dépensés.</p>"
+      "description": "<p>vous percevez les flux et reflux de la vie. Lorsque vous faites un lancé de dé avec Peur, placez un jeton sur votre carte communautaire. Vous pouvez conserver un nombre de jetons égal à votre niveau. Avant d'effectuer un jet d'action, vous pouvez dépenser n'importe quel nombre de ces jetons pour obtenir un bonus de +1 au jet pour chaque jeton dépensé. À la fin de chaque session, retirez tous les jetons non dépensés.</p>",
+      "actions": {
+        "tFlus34KotJjHfTe": {
+          "name": "Connaître la marée",
+          "description": ""
+        }
+      }
     },
     "Lightfoot": {
       "name": "Pied léger",

@@ -69,7 +69,13 @@
     },
     "Advanced Training": {
       "name": "Entraînement avancé",
-      "description": "<p>Choisissez deux options de montée de niveau supplémentaires pour votre Compagnon.</p>"
+      "description": "<p>Choisissez deux options de montée de niveau supplémentaires pour votre Compagnon.</p>",
+      "effects": {
+        "bKOuMxhB2Jth3j2T": {
+          "name": "Entraînement avancé",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.565);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Choisissez deux options de montée de niveau supplémentaires pour votre Compagnon.</span></p>"
+        }
+      }
     },
     "Apex Predator": {
       "name": "Prédateur suprême",
@@ -413,7 +419,13 @@
     },
     "Expert Training": {
       "name": "Entraînement expert",
-      "description": "<p>Choisissez une option de montée de niveau supplémentaire pour votre compagnon.</p>"
+      "description": "<p>Choisissez une option de montée de niveau supplémentaire pour votre compagnon.</p>",
+      "effects": {
+        "rknTONvaUDZ2Yz1W": {
+          "name": "Entraînement expert",
+          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.565);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Choisissez une option de montée de niveau supplémentaire pour votre compagnon.</span></p>"
+        }
+      }
     },
     "Face Your Fear": {
       "name": "Affrontez votre peur",
