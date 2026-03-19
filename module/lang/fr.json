@@ -229,6 +229,12 @@
         },
         "age": "Âge",
         "backgroundQuestions": "Historiques",
+        "burden": {
+          "ignore": {
+            "label": "Fardeau : Ignorer",
+            "hint": "Ignore les règles de Fardeau"
+          }
+        },
         "companionFeatures": "Spécificités de compagnon",
         "connections": "Liens",
         "contextMenu": {
@@ -251,6 +257,12 @@
         "maxEvasionBonus": "Bonus en Esquive max",
         "maxHPBonus": "Bonus aux PV max",
         "pronouns": "Pronoms",
+        "roll": {
+          "guaranteedCritical": {
+            "label": "Critique garanti",
+            "hint": "Mettre à 1 pour toujours obtenir un critique"
+          }
+        },
         "story": {
           "backgroundTitle": "Historique",
           "characteristics": "Caractéristiques",
@@ -392,6 +404,12 @@
         "requestSpotlight": "Demander la mise en avant",
         "openCountdowns": "Comptes à rebours"
       },
+      "CompendiumBrowserSettings": {
+        "title": "Activer les compendiums",
+        "enableSource": "Activer la source",
+        "disableSource": "Désactiver la source",
+        "worldCompendiums": "Compendiums du monde"
+      },
       "ContextMenu": {
         "disableEffect": "Désactiver l'effet",
         "enableEffect": "Activer l'effet",
@@ -466,11 +484,11 @@
         "removeCountdownText": "Êtes-vous sûr de vouloir supprimer le compte à rebours : {name} ?",
         "current": "Actuel",
         "start": "Valeur initiale",
-        "startFormula": "Formule initialealéatoire",
+        "startFormula": "Formule initiale aléatoire",
         "currentCountdownCurrent": "Actuelle : {value}",
         "currentCountdownStart": "Initiale : {value}",
         "category": "Catégorie",
-        "progressionType": "Progression Type",
+        "progressionType": "Type de progression",
         "decreasing": "Diminution",
         "looping": "Boucle",
         "defaultOwnershipTooltip": "Propriété par défaut des comptes à rebours pour les joueurs",
@@ -512,6 +530,10 @@
             "description": "Décrivez comment vous vous préparez pour l'aventure du lendemain, puis gagnez un Espoir. Si vous choisissez de vous préparer avec un ou plusieurs membres de votre groupe, vous pouvez chacun prendre deux Espoirs.",
             "name": "Se préparer"
           },
+          "prepareWithFriends": {
+            "description": "Vous vous préparez avec un ou plusieurs membres de votre groupe, et vous gagnez chacun 2 Espoirs.",
+            "name": "Se préparer (ensemble)"
+          },
           "repairArmor": {
             "description": "Décrivez comment vous passez du temps à réparer votre armure et effacez tous les Emplacements d'Armure. Vous pouvez également le faire pour l'armure d'un allié.",
             "name": "Réparer l'armure"
@@ -527,7 +549,7 @@
         },
         "shortRest": {
           "title": "Repos court",
-          "moves": "Actes de repos long ({current}/{max})",
+          "moves": "Actes de repos court ({current}/{max})",
           "tendToWounds": {
             "name": "Soigner les blessures",
             "description": "Décrivez comment vous vous soignez à la hâte, puis effacez un nombre de PV égales à 1d4 + votre rang. Vous pouvez le faire pour un allié."
@@ -543,6 +565,10 @@
           "prepare": {
             "name": "Se préparer",
             "description": "Décrivez comment vous vous préparez pour la suite du voyage, puis gagnez un Espoir. Si vous choisissez de vous préparer avec un ou plusieurs membres de votre groupe, vous gagnez chacun 2 Espoirs."
+          },
+          "prepareWithFriends": {
+            "name": "Se préparer (ensemble)",
+            "description": "Vous vous préparez avec un ou plusieurs membres de votre groupe, et vous gagnez chacun 2 Espoirs."
           }
         },
         "refreshable": {
@@ -1074,7 +1100,8 @@
         },
         "vulnerable": {
           "name": "Vulnérable",
-          "description": "Tant qu'une créature est Vulnérable, tous les jets qui la ciblent ont un avantage.\nUne créature qui est déjà Vulnérable ne peut pas être à nouveau affectée par cette condition."
+          "description": "Tant qu'une créature est Vulnérable, tous les jets qui la ciblent ont un avantage.\nUne créature qui est déjà Vulnérable ne peut pas être à nouveau affectée par cette condition.",
+          "autoAppliedByLabel": "Stress max"
         }
       },
       "CountdownType": {
@@ -1337,6 +1364,7 @@
         "triggerTexts": {
           "strangePatternsContentTitle": "Correspondance obtenue {nr} fois.",
           "strangePatternsContentSubTitle": "Augmentez Espoir et Stress pour un total de {nr}.",
+          "strangePatternsActionExplanation": "Clic gauche pour augmenter, clic droit pour diminuer",
           "ferocityContent": "Dépenser 2 Espoirs pour gagner un bonus de +{bonus} en Esquive jusqu’après la prochaine attaque contre vous ?",
           "ferocityEffectDescription": "Votre Esquive est augmentée de +{bonus}. Ce bonus dure jusqu’après la prochaine attaque effectuée contre vous."
         },
@@ -1850,7 +1878,7 @@
           "description": "Vous choisissez la cible de votre attaque après avoir effectué votre jet d'attaque.",
           "actions": {
             "bendTime": {
-              "name": "Distorsion Temporelle",
+              "name": "Distorsion temporelle",
               "description": "Vous choisissez la cible de votre attaque après avoir effectué votre jet d'attaque."
             }
           }
@@ -1905,6 +1933,16 @@
       "Adversary": {
         "singular": "Adversaire",
         "plural": "Adversaires"
+      },
+      "Attack": {
+        "hpDamageMultiplier": {
+          "label": "Multiplicateur de dégâts aux PV",
+          "hint": "Multiplie tous les dégâts que vous infligez par ce nombre"
+        },
+        "hpDamageTakenMultiplier": {
+          "label": "Multiplicateur de dégâts aux PV reçus",
+          "hint": "Multiplie tous les dégâts reçus par ce nombre"
+        }
       },
       "Bonuses": {
         "rest": {
@@ -2090,15 +2128,41 @@
         "reaction": "Jet de réaction"
       },
       "Rules": {
+        "conditionImmunities": {
+          "hidden": "Immunité aux conditions : Caché",
+          "restrained": "Immunité aux conditions : Entravé",
+          "vulnerable": "Immunité aux conditions : Vulnérable"
+        },
         "damageReduction": {
+          "disabledArmor": {
+            "label": "Emplacements d'Armure désactivés"
+          },
           "increasePerArmorMark": {
             "label": "Réduction de dégâts par Emplacement d'Armure",
             "hint": "Un Emplacement d'Armure utilisé réduit normalement les dégâts d'un seuil. Cette valeur augmente ce nombre de seuils."
+          },
+          "magical": {
+            "label": "Réduction de dégâts : Magiques uniquement",
+            "hint": "L'Armure ne peut être utilisée que pour réduire les dégâts magiques"
           },
           "maxArmorMarkedBonus": "Max d'armure utilisée",
           "maxArmorMarkedStress": {
             "label": "Max d'armure utilisée avec Stress",
             "hint": "Si cette valeur est définie, vous pouvez cocher ce montant de Stress pour cocher plus d'Emplacements d'Armure que votre maximum normal."
+          },
+          "reduceSeverity": {
+            "magical": {
+              "label": "Réduire la gravité des dégâts : Magiques",
+              "hint": "Réduit les dégâts magiques reçus du nombre de seuils de gravité indiqué"
+            },
+            "physical": {
+              "label": "Réduire la gravité des dégâts : Physiques",
+              "hint": "Réduit les dégâts physiques reçus du nombre de seuils de gravité indiqué"
+            }
+          },
+          "physical": {
+            "label": "Réduction de dégâts : Physiques uniquement",
+            "hint": "L'Armure ne peut être utilisée que pour réduire les dégâts physiques"
           },
           "stress": {
             "any": {
@@ -2116,6 +2180,12 @@
             "minor": {
               "label": "Réduction de dégâts par Stress : Mineurs",
               "hint": "Le coût en Stress que vous pouvez payer pour réduire les dégâts mineurs à aucun."
+            }
+          },
+          "thresholdImmunities": {
+            "minor": {
+              "label": "Immunités aux seuils : Mineurs",
+              "hint": "Ignore automatiquement les dégâts mineurs"
             }
           }
         },
@@ -2189,7 +2259,10 @@
         "questions": "Questions",
         "configuration": "Configuration",
         "base": "Base",
-        "triggers": "Déclencheurs"
+        "triggers": "Déclencheurs",
+        "deathMoves": "Actes de Mort",
+        "sources": "Sources",
+        "packs": "Packs"
       },
       "Tiers": {
         "1": "Rang 1",
@@ -2213,6 +2286,7 @@
       "armorSlots": "Armure",
       "artistAttribution": "Illustration par : {artist}",
       "attack": "Attaque",
+      "automation": "Automation",
       "basics": "Bases",
       "bonus": "Bonus",
       "burden": "Fardeau",
@@ -2220,6 +2294,7 @@
       "continue": "Continuer",
       "criticalSuccess": "Succès critique",
       "criticalShort": "Critique",
+      "currentLevel": "Niveau actuel",
       "custom": "Personnalisé",
       "d20Roll": "Jet de D20",
       "damage": "Dégâts",
@@ -2325,6 +2400,7 @@
         "single": "Cible",
         "plural": "Cibles"
       },
+      "thingsAndThing": "{things} et {thing}",
       "title": "Titre",
       "tokenSize": "Taille du jeton",
       "total": "Total",
@@ -2385,7 +2461,8 @@
       },
       "Ancestry": {
         "primaryFeature": "Capacité principale",
-        "secondaryFeature": "Capacité secondaire"
+        "secondaryFeature": "Capacité secondaire",
+        "featuresLabel": "Spécificités d'Ascendance"
       },
       "Armor": {
         "baseScore": "Score de base",
@@ -2468,7 +2545,12 @@
         "evolvedImagePlaceholder": "L’image de la forme sélectionnée pour l’évolution sera utilisée"
       },
       "Class": {
+        "startingEvasionScore": "Score d'Esquive initial",
+        "startingHitPoints": "Points de Vie initiaux",
+        "classItems": "Objets de Classe",
+        "hopeFeatureLabel": "Spécificité d'Espoir de {class}",
         "hopeFeatures": "Spécificités d'Espoir",
+        "classFeature": "Spécificité de Classe",
         "classFeatures": "Spécificités de classe",
         "guide": {
           "suggestedEquipment": "Équipement suggéré",
@@ -2480,6 +2562,9 @@
             "andEither": "et"
           }
         }
+      },
+      "Community": {
+        "featuresLabel": "Spécificité de Communauté"
       },
       "Consumable": {
         "consumeOnUse": "Consommé à l'utilisation",
@@ -2496,7 +2581,11 @@
         "masteryTitle": "Maîtrise"
       },
       "Subclass": {
-        "spellcastingTrait": "Trait d'incantation"
+        "spellcastingTrait": "Trait d'incantation",
+        "spellcastTrait": "Trait d'incantation",
+        "foundationFeatures": "Spécificités de Base",
+        "specializationFeature": "Spécificité de Spécialisation",
+        "masteryFeature": "Spécificité de Maîtrise"
       },
       "Weapon": {
         "weaponType": "Type d'arme",
@@ -2526,6 +2615,14 @@
           },
           "hideAttribution": {
             "label": "Masquer l’attribution"
+          },
+          "showTokenDistance": {
+            "label": "Afficher la distance des jetons au survol",
+            "choices": {
+              "always": "Toujours",
+              "encounters": "Rencontres",
+              "never": "Jamais"
+            }
           },
           "expandedTitle": "Développer les descriptions automatiquement",
           "extendCharacterDescriptions": {
@@ -2613,6 +2710,10 @@
               "label": "Joueurs"
             }
           },
+          "vulnerableAutomation": {
+            "label": "Automatisation de la condition Vulnérable",
+            "hint": "Applique automatiquement la condition Vulnérable lorsqu'un acteur atteint son stress maximum"
+          },
           "countdownAutomation": {
             "label": "Automatisation du compte à rebours",
             "hint": "Faire progresser automatiquement les comptes à rebours selon leurs paramètres de progression"
@@ -2693,6 +2794,8 @@
         "resetMovesTitle": "Réinitialiser les actes de repos",
         "resetItemFeaturesTitle": "Réinitialiser {type}",
         "resetMovesText": "Voulez-vous vraiment réinitialiser ?",
+        "deleteItemTitle": "Supprimer l'objet personnalisé",
+        "deleteItemText": "Êtes-vous sûr de vouloir supprimer cet objet ?",
         "FIELDS": {
           "maxFear": {
             "label": "Peur max"
@@ -2941,6 +3044,7 @@
       "ItemBrowser": {
         "title": "Navigateur de compendium Daggerheart",
         "hint": "Sélectionnez un répertoire dans la barre latérale afin de commencer à naviguer dans le compendium",
+        "browserSettings": "Paramètres du navigateur",
         "searchPlaceholder": "Rechercher...",
         "columnName": "Nom",
         "tooltipFilters": "Filtres",
@@ -3058,14 +3162,17 @@
         "tokenActorMissing": "Il manque un Acteur pour {name}",
         "tokenActorsMissing": "Il manque des Acteurs pour [{names}]",
         "domainTouchRequirement": "Cette carte de Domaine nécessite {nr} cartes de {domain} dans la Main pour être utilisée",
-        "knowTheTide": "Connaître la marée a gagné un jeton"
+        "knowTheTide": "Connaître la marée a gagné un jeton",
+        "lackingItemTransferPermission": "L'utilisateur {user} n'a pas les droits de propriétaire nécessaires pour transférer des objets à {target}"
       },
       "Sidebar": {
         "actorDirectory": {
           "tier": "Rangs {tier} {type}",
           "character": "Personnage de niveau {level}",
           "companion": "Niveau {level} – Compagnon de {partner}",
-          "companionNoPartner": "Aucun partenaire"
+          "companionNoPartner": "Aucun partenaire",
+          "duplicateToNewTier": "Dupliquer vers un nouveau Rang",
+          "pickTierTitle": "Choisissez un nouveau rang pour cet adversaire"
         },
         "daggerheartMenu": {
           "title": "Menu Daggerheart",
@@ -3097,7 +3204,7 @@
         "rulesOn": "Règles actives",
         "rulesOff": "Règles inactives",
         "remainingUses": "Usages rafraîchis à {type}",
-        "rightClickExtand": "Clic droit pour développer",
+        "rightClickExtend": "Clic droit pour développer",
         "companionPartnerLevelBlock": "Le compagnon a besoin qu'on lui assigne un partenaire pour pouvoir monter de niveau.",
         "configureAttribution": "Configurer l’attribution",
         "deleteItem": "Supprimer l’objet",
