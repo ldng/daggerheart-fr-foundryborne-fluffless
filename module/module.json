@@ -52,7 +52,6 @@
     ]
   },
   "esmodules": ["daggerheart-fr-foundryborne-fluffless.mjs"],
-  "styles": ["daggerheart-fr-foundryborne-fluffless.css"],
   "languages": [
     {
       "lang": "fr",
@@ -62,8 +61,8 @@
   ],
   "flags": {
     "hotReload": {
-      "extensions": ["css", "json"],
-      "paths": ["daggerheart-fr-foundryborne-fluffless.css", "lang/"]
+      "extensions": ["json"],
+      "paths": ["lang/"]
     }
   }
 }
