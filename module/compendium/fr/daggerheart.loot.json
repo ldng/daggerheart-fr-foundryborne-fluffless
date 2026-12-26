@@ -14,7 +14,7 @@
   "entries": {
     "Airblade Charm": {
       "name": "Charme de lame d’air",
-      "description": "<p>Vous pouvez fixer ce charme à une arme à portée de Mêlée. Trois fois par repos, vous pouvez activer le charme et attaquer une cible à portée Courte.</p>",
+      "description": "<p>Vous pouvez fixer ce charme sur une arme de Mêlée. Trois fois par repos, vous pouvez activer ce charme pour attaquer une cible à Courte portée.</p>",
       "actions": {
         "nlAfmdgfHTmsOdPb": {
           "name": "Activer",
@@ -22,17 +22,17 @@
         }
       }
     },
-    "Alistair’s Torch": {
+    "Alistair's Torch": {
       "name": "Torche d’Alistair",
-      "description": "<p>Vous pouvez allumer cette torche magique à volonté. Sa lumière emplit un espace bien plus vaste qu’elle ne le devrait, illuminant une caverne comme en plein jour.</p>"
+      "description": "<p>Vous pouvez allumer cette torche magique à volonté. Sa flamme éclaire une surface bien plus large qu’elle ne le devrait et suffit à inonder une caverne d’une lumière aussi vive que celle du soleil.</p>"
     },
     "Arcane Cloak": {
-      "name": "Cape arcanique",
-      "description": "<p>Une créature possédant un trait d’Incantation et portant cette cape peut en ajuster la couleur, la texture et la taille à volonté.</p>"
+      "name": "Cape magique",
+      "description": "<p>Si la créature qui porte cette cape dispose d’un trait d’Incantation, elle peut modifier sa couleur, sa texture et sa taille à volonté.</p>"
     },
     "Arcane Prism": {
       "name": "Prisme arcanique",
-      "description": "<p>Placez ce prisme à l’endroit de votre choix et activez-le. Tous les alliés à portée Courte gagnent un bonus de +1 à leurs Jets d’Incantation. Une fois activé, le prisme ne peut être déplacé. Lorsqu’il est désactivé, il ne peut être réutilisé avant votre prochain repos long.</p>",
+      "description": "<p>Placez ce prisme à l’endroit de votre choix et activez-le. Tous les alliés à Courte portée gagnent un bonus de +1 à leurs jets d’Incantation. Il est impossible de déplacer le prisme tant qu’il est actif. Une fois désactivé, il ne peut plus être activé avant la fin de votre prochain long repos.</p>",
       "effects": {
         "Ee3Z0PnyERiNFgjU": {
           "name": "Prisme arcanique",
@@ -47,34 +47,48 @@
       }
     },
     "Attune Relic": {
-      "name": "Relique d’harmonisation",
-      "description": "<p>Vous gagnez un bonus de +1 en Instinct. Vous ne pouvez porter qu’une seule relique.</p>",
+      "name": "Relique d’harmonie",
+      "description": "<p>Vous gagnez un bonus de +1 à l’Instinct. Vous ne pouvez porter qu’une relique à la fois.</p>",
       "effects": {
         "KmoJVnCQJUGyrZIk": {
-          "name": "Relique d’harmonisation",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Instinct.</span></p>"
+          "name": "Relique d’harmonie",
+          "description": "<p>Vous gagnez un bonus de +1 à l’Instinct.</p>"
+        }
+      }
+    },
+    "Augur's Relic": {
+      "name": "Relique de l’augure",
+      "description": "<p>Une fois par long repos, vous pouvez activer votre aptitude d’Espoir sans dépenser d’Espoir. Vous ne pouvez porter qu’une seule relique.</p>",
+      "actions": {
+        "liWsgZGKy0Jk9BVb": {
+          "name": "Activer",
+          "description": ""
         }
       }
     },
     "Bag of Ficklesand": {
-      "name": "Sac de sable capricieux",
-      "description": "<p>Vous pouvez convaincre ce petit sac de sable de devenir plus lourd ou plus léger avec un <code>[[/dr trait=\"presence\" difficulty=\"10\"]]</code> réussi. De plus, avec un <code>[[/dr trait=\"finesse\" difficulty=\"10\"]]</code> réussi, vous pouvez souffler un peu de sable au visage d’une cible pour la rendre temporairement Vulnérable.</p>",
+      "name": "Sac de sable changeant",
+      "description": "<p>Vous convainquez ce petit sac de sable d’être beaucoup plus lourd ou beaucoup plus léger qu’il ne devrait avec un <code>[[/dr trait=\"presence\" difficulty=\"10\"]]</code> réussi. De plus, sur un <code>[[/dr trait=\"finesse\" difficulty=\"10\"]]</code> réussi, vous pouvez souffler un peu de sable dans les yeux d’une cible pour la rendre temporairement Vulnérable.</p>",
       "effects": {
         "Ouq3xWzj5rf6olVs": {
-          "name": "Sac de sable capricieux",
+          "name": "Sac de sable changeant",
           "description": ""
         }
       },
       "actions": {
         "vPXp3uifPTpZxcvt": {
-          "name": "Projeter du sable",
+          "name": "Souffler du sable",
           "description": ""
         }
       }
     },
+    "Ball Bearings": {
+      "name": "Billes d’acier",
+      "description": "<p>Cette bourse contient des sphères de métal parfaitement lisses.</p>"
+    },
     "Belt of Unity": {
-      "name": "Ceinture de l’unité",
-      "description": "<p>Une fois par session, vous pouvez dépenser 5 Espoirs pour mener un Jet d’Équipe impliquant trois PJ au lieu de deux.</p>",
+      "name": "Ceinture d’unité",
+      "description": "<p>Une fois par session, vous pouvez dépenser 5 Espoirs pour déclencher un jet d’Équipe avec trois PJ au lieu de deux.</p>",
       "actions": {
         "SuaYNEUO9U9TIZWb": {
           "name": "Utiliser",
@@ -82,23 +96,35 @@
         }
       }
     },
+    "Blackwing Quill": {
+      "name": "Plume d’aile noire",
+      "description": "<p>Cette plume d’écriture ne manque jamais d’encre et n’a jamais besoin d’être taillée.</p>"
+    },
     "Bloodstone": {
       "name": "Pierre de sang",
-      "description": "<p>Vous pouvez fixer cette pierre à une arme qui ne possède pas déjà une spécificité. L’arme gagne la spécificité suivante.</p><p><strong>Brutal</strong> : Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.</p>"
+      "description": "<p>Vous pouvez fixer cette pierre sur une arme dépourvue d’aptitude. Elle gagne la suivante. Brutal. Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.</p>"
     },
     "Bolster Relic": {
       "name": "Relique de renforcement",
-      "description": "<p>Vous gagnez un bonus de +1 en Force. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 à la Force. Vous ne pouvez porter qu’une relique à la fois.</p>",
       "effects": {
         "ByYXvJNr5YbXqn8I": {
           "name": "Relique de renforcement",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Force.</span></p>"
+          "description": "<p>Vous gagnez un bonus de +1 à la Force.</p>"
         }
       }
     },
+    "Boots of Supple Mystique": {
+      "name": "Bottes de souplesse mystique",
+      "description": "<p>Tant que vous portez ces bottes, vous ne laissez ni traces ni empreintes.</p>"
+    },
+    "Box of Dragon Dust": {
+      "name": "Boîte de poudre de dragon",
+      "description": "<p>Cette tabatière est remplie d’une poudre combustible.</p>"
+    },
     "Box of Many Goods": {
-      "name": "Boîte aux mille biens",
-      "description": "<p>Une fois par repos long, vous pouvez ouvrir cette petite boîte et lancer un [[/r d12]]. Sur un résultat de 1–6, elle est vide. Sur 7–10, elle contient une consommation courante aléatoire. Sur 11–12, elle contient deux consommations courantes aléatoires.</p>",
+      "name": "Boîte des nombreux articles",
+      "description": "<p>Une fois par long repos, vous pouvez ouvrir cette petite boîte et lancez un [[/r d12]]. Sur un résultat de 1 à 6, elle est vide. Sur un résultat de 7 à 10, elle contient un consommable ordinaire aléatoire. Sur un résultat de 11 à 12, elle contient deux consommables ordinaires aléatoires.</p>",
       "actions": {
         "lt1iEma1OVUNZ77o": {
           "name": "Ouvrir",
@@ -106,9 +132,13 @@
         }
       }
     },
+    "Brooch": {
+      "name": "Broche",
+      "description": "<p>Lorsque vous réussissez une attaque avec une arme, vous pouvez repousser votre cible jusqu’à Courte portée de sa position.</p>"
+    },
     "Calming Pendant": {
       "name": "Pendentif apaisant",
-      "description": "<p>Lorsque vous devriez cocher votre dernier Stress, lancez un [[/r d6]]. Sur un résultat de 5 ou plus, ne le cochez pas.</p>",
+      "description": "<p>Lorsque vous devez cocher un Stress, lancez un [[/r d6]]. Sur un 5 ou plus, vous ne le cochez pas.</p>",
       "actions": {
         "wIlkGuUddWSUp4nN": {
           "name": "Utiliser",
@@ -116,47 +146,89 @@
         }
       }
     },
+    "Caltrops": {
+      "name": "Chausse-trapes",
+      "description": "<p>Vous pouvez répandre ces chausse-trapes dans une zone à Très courte portée autour de vous. Une créature qui traverse cette zone en hâte doit cocher un Stress.</p>",
+      "actions": {
+        "6vD0Gcej6Xn0s7Do": {
+          "name": "Répandre les chausse-trapes",
+          "description": ""
+        },
+        "v2jdAgOxckv3uFhJ": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
     "Charging Quiver": {
-      "name": "Carquois chargé",
-      "description": "<p>Lorsque vous réussissez une attaque avec une flèche tirée de ce carquois, vous gagnez un bonus aux dégâts égal à votre rang actuel.</p>",
+      "name": "Carquois de chargement",
+      "description": "<p>Lorsque vous réussissez une attaque à l’aide d’une flèche stockée dans ce carquois, vous ajoutez un bonus aux dégâts égal à votre palier actuel.</p>",
       "effects": {
         "0zebbOsyjkm9IqE6": {
-          "name": "Carquois chargé",
+          "name": "Carquois de chargement",
           "description": ""
         }
       }
     },
     "Charm Relic": {
       "name": "Relique de charme",
-      "description": "<p>Vous gagnez un bonus de +1 en Présence. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 à la Présence. Vous ne pouvez porter qu’une relique à la fois.</p>",
       "effects": {
         "2yr8Ps6wvaG3b1qy": {
-          "name": "Charm Relic",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Présence.</span></p>"
+          "name": "Relique de charme",
+          "description": "<p>Vous gagnez un bonus de +1 à la Présence.</p>"
+        }
+      }
+    },
+    "Cheater's Coin": {
+      "name": "Pièce du tricheur",
+      "description": "<p>Lorsque vous lancez cette pièce, vous pouvez dépenser un Espoir pour choisir de quel côté elle tombe.</p>",
+      "actions": {
+        "UlWs1OJaoBtyhF2b": {
+          "name": "Tricher",
+          "description": ""
         }
       }
     },
     "Clay Companion": {
       "name": "Compagnon d’argile",
-      "description": "<p>Lorsque vous sculptez cette boule d’argile en animal compagnon, elle se comporte comme cet animal. Par exemple, une araignée d’argile peut tisser des toiles d’argile, un oiseau d’argile peut voler. Le compagnon d’argile conserve sa mémoire et son identité à travers ses formes, mais adopte de nouvelles manières à chaque transformation.</p>"
+      "description": "<p>Lorsque vous sculptez ce bloc d’argile à l’image d’un compagnon animal, il se comporte comme ledit animal. Par exemple, une araignée d’argile peut tisser des toiles d’argile tandis qu’un oiseau d’argile peut voler. Le compagnon d’argile conserve ses souvenirs et son identité, quelle que soit la forme que vous lui donnez, mais il peut adopter de nouveaux maniérismes avec chacune.</p>"
+    },
+    "Collapsible Pole": {
+      "name": "Perche pliante",
+      "description": "<p>Vous pouvez démonter cette perche de 5,50 m en six segments emboîtables de 90 cm.</p>"
+    },
+    "Collar of Ascendancy": {
+      "name": "Collier d’élévation",
+      "description": "<p>Un animal qui porte ce collier acquiert la faculté de parler et de comprendre la langue commune.</p>"
+    },
+    "Communion Relic": {
+      "name": "Relique de communion",
+      "description": "<p>Une fois par repos, vous pouvez dépenser un Espoir pour utiliser l’Expérience d’un allié comme si elle était la vôtre. Vous ne pouvez porter qu’une seule relique.</p>",
+      "actions": {
+        "f9OftUibtcsKJv94": {
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
     },
     "Companion Case": {
-      "name": "Coffret à compagnon",
-      "description": "<p>Ce coffret peut contenir un petit animal Compagnon. Lorsqu’il est à l’intérieur, l’animal et le coffret sont immunisés contre tous les dégâts et effets néfastes.</p>"
+      "name": "Caisse de transport",
+      "description": "<p>Cette caisse est conçue pour accueillir un petit compagnon animal. Lorsqu’il est à l’intérieur, la caisse et lui sont tous deux immunisés contre tous les dégâts et effets néfastes.</p>"
     },
     "Control Relic": {
       "name": "Relique de contrôle",
-      "description": "<p>Vous gagnez un bonus de +1 en Finesse. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 à la Finesse. Vous ne pouvez porter qu’une relique à la fois.</p>",
       "effects": {
         "OwjK2TqOizTiRGxD": {
           "name": "Relique de contrôle",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Finesse.</span></p>"
+          "description": "<p>Vous gagnez un bonus de +1 à la Finesse.</p>"
         }
       }
     },
     "Corrector Sprite": {
-      "name": "Lutin correcteur",
-      "description": "<p>Ce minuscule lutin se place dans le creux de votre oreille et murmure des conseils utiles pendant le combat. Une fois par repos court, vous pouvez obtenir l’avantage sur un Jet d’Attaque.</p>",
+      "name": "Lutin conseiller",
+      "description": "<p>Ce minuscule lutin se niche dans le creux de votre oreille et vous murmure des conseils avisés pendant les combats. Une fois par court repos, vous bénéficiez d’un avantage sur un jet d’attaque.</p>",
       "actions": {
         "saCkJzt1fb9GnEre": {
           "name": "Écouter",
@@ -164,17 +236,55 @@
         }
       }
     },
+    "Crucible Frames": {
+      "name": "Lunettes du creuset",
+      "description": "<p>Ces lunettes révèlent les points faibles des objets et des créatures. Trois fois par repos, vous pouvez dépenser un Espoir pour obtenir un avantage sur un jet d’attaque.</p>",
+      "actions": {
+        "pOrtB09wEkZiihkg": {
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Dagginae's Obsidian Slate": {
+      "name": "Ardoise d’obsidienne de Dagginae",
+      "description": "<p>Les archivistes se servent de cette fine plaque de verre volcanique pour prendre des notes. Toute information gravée à sa surface disparaît, mais peut être rappelée par une formule que vous choisissez.</p>"
+    },
     "Dual Flask": {
-      "name": "Flasque double",
-      "description": "<p>Cette flasque peut contenir deux liquides différents. Vous pouvez alterner entre eux en actionnant un petit levier sur le côté.</p>"
+      "name": "Fiole double",
+      "description": "<p>Cette fiole peut contenir deux liquides différents. Vous pouvez passer de l’un à l’autre en actionnant un petit bouton sur le côté de la fiole.</p>"
+    },
+    "Eclipse Coin": {
+      "name": "Pièce de l’éclipse",
+      "description": "<p>Une fois par repos, [[/r 1d2]]{jouez à pile ou face.} Sur face, vous gagnez un bonus de +1 à vos jets d’attaque jusqu’à votre prochaine attaque réussie. Sur pile, vous gagnez +1 à votre Esquive jusqu’à ce qu’une attaque échoue contre vous.</p>",
+      "effects": {
+        "1thJk2e2snAmyvq3": {
+          "name": "Face",
+          "description": "<p>Bonus de +1 aux jets d’attaque jusqu’à votre prochaine attaque réussie.</p>"
+        },
+        "oGs7nvr3uO52GVTI": {
+          "name": "Pile",
+          "description": "<p>+1 à votre Esquive jusqu’à ce qu’une attaque échoue contre vous.</p>"
+        }
+      },
+      "actions": {
+        "82pnPzZykFw7Xhci": {
+          "name": "Face",
+          "description": ""
+        },
+        "zOi26P1bxyLh8S39": {
+          "name": "Pile",
+          "description": ""
+        }
+      }
     },
     "Elusive Amulet": {
-      "name": "Amulette insaisissable",
-      "description": "<p>Une fois par repos long, vous pouvez activer cette amulette pour devenir Caché jusqu’à ce que vous bougiez. Tant que vous êtes Caché de cette manière, vous restez invisible même si un adversaire vient à l’endroit où il devrait normalement vous voir.</p>",
+      "name": "Amulette de furtivité",
+      "description": "<p>Une fois par long repos, vous pouvez activer cette amulette pour devenir Caché jusqu’à ce que vous vous déplaciez. Tant que vous êtes ainsi Caché, vous le restez, même si un adversaire se déplace là où il devrait normalement vous voir.</p>",
       "effects": {
         "YBkYjxU0Vn5JEsMK": {
-          "name": "Amulette insaisissable",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous êtes Caché tant que vous ne bougiez pas. Tant que vous êtes Caché de cette manière, vous restez invisible même si un adversaire vient à l’endroit où il devrait normalement vous voir.</span></p>"
+          "name": "Amulette de furtivité",
+          "description": "<p>Vous êtes Caché jusqu’à ce que vous vous déplaciez. Tant que vous êtes ainsi Caché, vous restez hors de vue, même si un adversaire se place là où il devrait normalement vous voir.</p>"
         }
       },
       "actions": {
@@ -184,23 +294,47 @@
         }
       }
     },
+    "Elven Spyglass": {
+      "name": "Longue-vue elfique",
+      "description": "<p>Vous pouvez utiliser cette longue-vue pour grossir cent fois ce que vous voyez.</p>"
+    },
     "Empty Chest": {
       "name": "Coffre vide",
-      "description": "<p>Ce coffre magique semble vide. Lorsque vous prononcez un mot ou effectuez une action déclencheuse et l’ouvrez, vous pouvez voir les objets qu’il contient.</p>"
+      "description": "<p>Ce coffre magique a l’air vide. Vous devez prononcer un mot de commande spécial lorsque vous ouvrez le coffre si vous voulez voir les objets qu’il contient.</p>"
+    },
+    "Enchanter's Loupe": {
+      "name": "Loupe de l’enchanteur",
+      "description": "<p>Vous pouvez utiliser cette loupe pour voir à travers les illusions et les enchantements.</p>"
     },
     "Enlighten Relic": {
       "name": "Relique d’illumination",
-      "description": "<p>Vous gagnez un bonus de +1 en Savoir. Vous ne pouvez porter qu’une seule relique.</p>",
+      "description": "<p>Vous gagnez un bonus de +1 au Savoir. Vous ne pouvez porter qu’une relique à la fois.</p>",
       "effects": {
         "aWOGlmqC9l86GlFV": {
           "name": "Relique d’illumination",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Savoir.</span></p>"
+          "description": "<p>Vous gagnez un bonus de +1 au Savoir.</p>"
+        }
+      }
+    },
+    "Escher's Mirrorball": {
+      "name": "Sphère miroir d’Escher",
+      "description": "<p>Une fois par long repos, vous pouvez ordonner à cet orbe d’argent de la taille d’un poing de saisir à sa surface une image de ses alentours dans toutes les directions. L’image persiste jusqu’à votre prochain long repos.</p>",
+      "effects": {
+        "V5vAUbBIXfaUmMKi": {
+          "name": "Image capturée",
+          "description": "<p>L’image persiste jusqu’à votre prochain long repos.</p>"
+        }
+      },
+      "actions": {
+        "yaLkOPZwVYcYgzkj": {
+          "name": "",
+          "description": ""
         }
       }
     },
     "Fire Jar": {
-      "name": "Jarre de feu",
-      "description": "<p>Vous pouvez répandre le contenu étrange de cette jarre pour produire instantanément du feu. Le contenu se régénère après un repos long.</p>",
+      "name": "Jarre ardente",
+      "description": "<p>Vous pouvez vider l’étrange liquide contenu dans cette jarre pour produire instantanément du feu. Le contenu de la jarre se renouvelle chaque fois que vous prenez un long repos.</p>",
       "actions": {
         "nzXMuxD8DpT1dMXF": {
           "name": "Verser",
@@ -209,44 +343,72 @@
       }
     },
     "Flickerfly Pendant": {
-      "name": "Pendentif papillon de lumière",
-      "description": "<p>Tant que vous portez ce pendentif, vos armes à portée de Mêlée qui infligent des dégâts physiques brillent d’un éclat soyeux et peuvent attaquer des cibles à portée Très courte.</p>"
+      "name": "Pendentif volcillant",
+      "description": "<p>Tant que vous portez ce pendentif, vos armes de Mêlée infligeant des dégâts physiques se parent d’un lustre diaphane et peuvent attaquer des cibles à Très courte portée.</p>"
+    },
+    "Force Disc": {
+      "name": "Disque de force",
+      "description": "<p>Ce disque chatoyant de force magique, sans épaisseur et de 1,20 m de diamètre, est attaché par magie à un caillou. Il flotte toujours à 90 cm au nord du caillou, à la même hauteur que lui. Le caillou a une masse égale au centième de la masse totale que porte le disque.</p>"
+    },
+    "Furball Bag": {
+      "name": "Sac de boules de poils",
+      "description": "<p>Une fois par repos, vous pouvez faire sortir de ce sac [[/r 2d20]] créatures à fourrure inoffensives, de la taille d’un chat, d’origine et d’espèce indéterminées.</p>",
+      "actions": {
+        "bIr96Iej1iMgJ1cw": {
+          "name": "Faire sortir les créatures",
+          "description": ""
+        }
+      }
+    },
+    "Gadiman's Backpack": {
+      "name": "Sac à dos de Gadiman",
+      "description": "<p>Une fois par repos, vous pouvez dépenser un Espoir pour faire apparaître dans cette besace un objet ordinaire d’au plus 30 cm de côté.</p>",
+      "actions": {
+        "ERENWVE5XQzIUQfz": {
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
     },
     "Gecko Gloves": {
-      "name": "Gants de gecko",
-      "description": "<p>Vous pouvez escalader des surfaces verticales et marcher au plafond.</p>"
+      "name": "Gants du gecko",
+      "description": "<p>Vous pouvez grimper sur des surfaces verticales et vous déplacer au plafond.</p>"
     },
     "Gem of Alacrity": {
       "name": "Gemme d’alacrité",
-      "description": "<p>Vous pouvez fixer cette gemme à une arme, vous permettant d’utiliser votre Agilité lors d’une attaque avec cette arme.</p>"
+      "description": "<p>Vous pouvez fixer cette gemme sur une arme pour utiliser votre Agilité lorsque vous attaquez avec elle.</p>"
     },
     "Gem of Audacity": {
       "name": "Gemme d’audace",
-      "description": "<p>Vous pouvez fixer cette gemme à une arme, vous permettant d’utiliser votre Présence lors d’une attaque avec cette arme.</p>"
+      "description": "<p>Vous pouvez fixer cette gemme sur une arme pour utiliser votre Présence lorsque vous attaquez avec elle.</p>"
     },
     "Gem of Insight": {
-      "name": "Gemme de clairvoyance",
-      "description": "<p>Vous pouvez fixer cette gemme à une arme, vous permettant d’utiliser votre Instinct lors d’une attaque avec cette arme.</p>"
+      "name": "Gemme de perspicacité",
+      "description": "<p>Vous pouvez fixer cette gemme sur une arme pour utiliser votre Instinct lorsque vous attaquez avec elle.</p>"
     },
     "Gem of Might": {
       "name": "Gemme de puissance",
-      "description": "<p>Vous pouvez fixer cette gemme à une arme, vous permettant d’utiliser votre Force lors d’une attaque avec cette arme.</p>"
+      "description": "<p>Vous pouvez fixer cette gemme sur une arme pour utiliser votre Force lorsque vous attaquez avec elle.</p>"
     },
     "Gem of Precision": {
       "name": "Gemme de précision",
-      "description": "<p>Vous pouvez fixer cette gemme à une arme, vous permettant d’utiliser votre Finesse lors d’une attaque avec cette arme.</p>"
+      "description": "<p>Vous pouvez fixer cette gemme sur une arme pour utiliser votre Finesse lorsque vous attaquez avec elle.</p>"
     },
     "Gem of Sagacity": {
       "name": "Gemme de sagacité",
-      "description": "<p>Vous pouvez fixer cette gemme à une arme, vous permettant d’utiliser votre Connaissance lors d’une attaque avec cette arme.</p>"
+      "description": "<p>Vous pouvez fixer cette gemme sur une arme pour utiliser votre Savoir lorsque vous attaquez avec elle.</p>"
+    },
+    "Ghoulskin Gloves": {
+      "name": "Gants en peau de goule",
+      "description": "<p>Lorsque vous attaquez avec une arme physique en portant ces gants, les dégâts sont considérés à la fois comme physiques et magiques.</p>"
     },
     "Glamour Stone": {
-      "name": "Pierre d’illusion",
-      "description": "<p>Activez cette pierre de la taille d’un caillou pour mémoriser l’apparence de quelqu’un que vous voyez. Dépensez un Espoir pour reproduire cette apparence sur vous comme une illusion.</p>",
+      "name": "Galet glamour",
+      "description": "<p>Si vous activez ce galet pour mémoriser l’apparence d’un individu présent dans votre champ de vision, vous pourrez ensuite dépenser un Espoir pour générer une illusion magique qui vous donnera son apparence.</p>",
       "effects": {
         "K5SB6tfuDkdVaQYe": {
-          "name": "Pierre d’illusion",
-          "description": "<p>Activez cette pierre de la taille d’un caillou pour mémoriser l’apparence de quelqu’un que vous voyez. Dépensez un Espoir pour reproduire cette apparence sur vous comme une illusion.</p>"
+          "name": "Galet glamour",
+          "description": "<p>Si vous activez ce galet pour mémoriser l’apparence d’un individu présent dans votre champ de vision, vous pourrez ensuite dépenser un Espoir pour générer une illusion magique qui vous donnera son apparence.</p>"
         }
       },
       "actions": {
@@ -258,29 +420,65 @@
     },
     "Glider": {
       "name": "Planeur",
-      "description": "<p>En chutant, vous pouvez <strong>cocher un Stress</strong> pour déployer ce petit parachute et planer jusqu’au sol en sécurité.</p>",
+      "description": "<p>Lorsque vous tombez, vous pouvez <strong>cocher un Stress</strong> pour déployer ce petit parachute et planer jusqu’au sol en toute sécurité.</p>",
       "actions": {
         "Adz50oihGEMJxbyA": {
-          "name": "Cocher un Stress",
+          "name": "Cocher 1 Stress",
           "description": ""
         }
       }
     },
+    "Gloves of Alacrity": {
+      "name": "Gants d’alacrité",
+      "description": "<p>Lorsque vous devriez cocher un Stress pour recharger une arme, vous ne le cochez pas.</p>"
+    },
+    "Gourmet Granules": {
+      "name": "Granules de gourmet",
+      "description": "<p>Cette poudre savoureuse rend délicieux et sain tout aliment sur lequel on la saupoudre, aussi fade ou avarié soit-il.</p>"
+    },
+    "Grapnel": {
+      "name": "Crochet d’escalade",
+      "description": "<p>Vous avez un avantage sur les jets d’action pour escalader des parois abruptes.</p>",
+      "effects": {
+        "GdW5jIrTba4dr4Rv": {
+          "name": "Crochet d’escalade",
+          "description": "<p>Vous avez un avantage sur les jets d’action pour escalader des parois abruptes.</p>"
+        }
+      }
+    },
+    "Gravewarden's Bell": {
+      "name": "Cloche du gardien des tombes",
+      "description": "<p>Cette cloche tinte lorsqu’un fantôme ou un mort-vivant se déplace à Longue portée d’elle.</p>"
+    },
     "Greatstone": {
-      "name": "Pierre majeure",
-      "description": "<p>Vous pouvez fixer cette pierre à une arme qui ne possède pas déjà une spécificité. L’arme gagne la spécificité suivante.</p><p><strong>Puissante</strong> : Sur une attaque réussie, lancez un dé de dégâts supplémentaire et gardez le meilleur résultat.</p>"
+      "name": "Pierre de grandeur",
+      "description": "<p>Vous pouvez fixer cette pierre sur une arme dépourvue d’aptitude. Elle gagne la suivante. Puissant. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>"
+    },
+    "Hero's Helm": {
+      "name": "Heaume du héros",
+      "description": "<p>Lorsque vous obtenez un succès critique sur une attaque, tous vos alliés à Courte portée gagnent un Espoir.</p>",
+      "actions": {
+        "SpZw1xs8sk4c8Hn9": {
+          "name": "Donner de l’Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Hollowbark Horn": {
+      "name": "Cor d’écorce creuse",
+      "description": "<p>Vous pouvez souffler dans ce cor pour appeler une petite créature des bois qui accomplira une tâche simple.</p>"
     },
     "Homing Compasses": {
-      "name": "Boussoles jumelles",
-      "description": "<p>Ces deux boussoles pointent toujours l’une vers l’autre, quelle que soit la distance qui les sépare.</p>"
+      "name": "Boussoles appariées",
+      "description": "<p>Ces deux boussoles pointent l’une vers l’autre, quelle que soit la distance qui les sépare.</p>"
     },
     "Honing Relic": {
-      "name": "Relique d’affûtage",
-      "description": "<p>Vous gagnez un bonus de +1 à une Expérience de votre choix. Vous ne pouvez porter qu’une seule relique.</p>"
+      "name": "Relique d’optimisation",
+      "description": "<p>Vous gagnez un bonus de +1 à l’Expérience de votre choix. Vous ne pouvez porter qu’une relique à la fois.</p>"
     },
     "Hopekeeper Locket": {
-      "name": "Médaillon gardien d’Espoir",
-      "description": "<p>Pendant un repos long, si vous avez 6 Espoirs, vous pouvez en dépenser un pour imprégner ce médaillon de votre résolution abondante.</p><p>Lorsque vous n’avez plus d’Espoir, vous pouvez utiliser le médaillon pour en regagner immédiatement un. Le médaillon doit être à nouveau imprégné avant de pouvoir être réutilisé de cette manière.</p>",
+      "name": "Médaillon d’espoir",
+      "description": "<p>Pendant un long repos, si vous avez 6 Espoirs, vous pouvez en dépenser un pour imprégner ce médaillon de votre généreuse détermination. Lorsque vous n’avez plus d’Espoir, vous pouvez utiliser le médaillon pour en gagner immédiatement un. Il faut imprégner de nouveau le médaillon avant de pouvoir l’utiliser à nouveau ainsi.</p>",
       "actions": {
         "iwDm6P1ABr7vojGr": {
           "name": "Imprégner",
@@ -294,35 +492,139 @@
     },
     "Infinite Bag": {
       "name": "Sac infini",
-      "description": "<p>Lorsque vous rangez des objets dans ce sac, ils sont conservés dans une dimension de poche qui ne se remplit jamais. Vous pouvez en retirer un objet à tout moment.</p>"
+      "description": "<p>Lorsque vous rangez des objets dans ce sac, ils sont conservés dans une poche extradimensionnelle qui ne se retrouve jamais à court de place. Vous pouvez récupérer un objet ainsi stocké quand bon vous semble.</p>"
+    },
+    "Insomniac's Periapt": {
+      "name": "Amulette de l’insomniaque",
+      "description": "<p>Lorsque vous prenez un repos sans effacer de points de Blessure ni de Stress, vous gagnez un bonus de +2 aux jets d’attaque et de dégâts jusqu’à votre prochain repos.</p>",
+      "effects": {
+        "lQGyhpLsjSIa2IFI": {
+          "name": "Insomniaque",
+          "description": "<p>Vous gagnez un bonus de +2 aux jets d’attaque et de dégâts jusqu’à votre prochain repos.</p>"
+        }
+      },
+      "actions": {
+        "c4teM6lMrHR7170V": {
+          "name": "Utiliser",
+          "description": ""
+        }
+      }
+    },
+    "Iron Dagger Pendant": {
+      "name": "Pendentif à dague de fer",
+      "description": "<p>Une fois par long repos, vous pouvez dépenser un Espoir pour dire au pendentif le nom d’une créature. Jusqu’à votre prochain long repos, le pendentif vous attire doucement vers l’endroit où elle se trouve.</p>",
+      "effects": {
+        "s4bAygaEXKL5YTRQ": {
+          "name": "Pendentif à dague de fer",
+          "description": "<p>Jusqu’à votre prochain long repos, le pendentif vous attire doucement vers l’endroit où se trouve cette créature.</p>"
+        }
+      },
+      "actions": {
+        "yLsPSAceq9zCOWbV": {
+          "name": "Activer",
+          "description": ""
+        }
+      }
+    },
+    "Iron Veil": {
+      "name": "Voile de fer",
+      "description": "<p>Ce couvre-chef en mailles rend son porteur invisible aux yeux des créatures féeriques.</p>"
+    },
+    "Kingfisher's Net": {
+      "name": "Filet du martin-pêcheur",
+      "description": "<p>Une fois par long repos, vous pouvez utiliser ce filet pour tirer un poisson vivant de n’importe quelle étendue d’eau, aussi improbable que soit la présence de poissons dans cette eau.</p>",
+      "actions": {
+        "bLeDvOOUk8fk3npE": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    "Knockback Bracelets": {
+      "name": "Bracelets de recul",
+      "description": "<p>Lorsque vous réussissez une attaque avec une arme, vous pouvez repousser votre cible jusqu’à Courte portée de sa position.</p>"
     },
     "Lakestrider Boots": {
-      "name": "Bottes marche-lacs",
-      "description": "<p>Vous pouvez marcher sur l’eau comme s’il s’agissait d’un sol meuble.</p>"
+      "name": "Bottes de marchelac",
+      "description": "<p>Vous pouvez marcher sur la surface de l’eau comme sur la terre ferme. Lorsque vous sculptez ce bloc d’argile à l’image d’un compagnon animal, il se comporte comme ledit animal. Par exemple, une araignée d’argile peut tisser des toiles d’argile tandis qu’un oiseau d’argile peut voler. Le compagnon d’argile conserve ses souvenirs et son identité, quelle que soit la forme que vous lui donnez, mais il peut adopter de nouveaux maniérismes avec chacune.</p>"
+    },
+    "Loaded Dice": {
+      "name": "Dés pipés",
+      "description": "<p>Vous pouvez choisir le résultat de ces dés lestés en réussissant un jet de Finesse (14). Si vous faites un jet avec Peur, tous ceux qui regardent comprennent que les dés sont pipés.</p>"
     },
     "Lorekeeper": {
-      "name": "Gardien des savoirs",
-      "description": "<p>Vous pouvez stocker le nom et les détails de trois créatures hostiles dans ce livre. Vous gagnez un bonus de +1 à vos jets d’action contre ces créatures.</p>"
+      "name": "Mémorandum",
+      "description": "<p>Vous pouvez stocker le nom et les informations d’un maximum de trois créatures hostiles dans ce calepin. Vous gagnez un bonus de +1 aux jets d’action contre elles.</p>"
     },
     "Manacles": {
       "name": "Menottes",
-      "description": "<p>Cette paire de menottes verrouillables est fournie avec une clé.</p>"
+      "description": "<p>Cette paire de menottes s’accompagne d’une clef.</p>"
+    },
+    "Mandragorian Torch": {
+      "name": "Torche mandragorienne",
+      "description": "<p>Cette torche émet une lumière que seul son porteur peut voir.</p>"
+    },
+    "Map of Revelation": {
+      "name": "Carte de révélation",
+      "description": "<p>Vous pouvez accorder cette carte à une seule créature à la fois. La carte indique toujours où se trouve la créature à laquelle elle est accordée.</p>"
     },
     "Minor Health Potion Recipe": {
-      "name": "Recette de potion mineure de soins",
-      "description": "<p>Lors d’une activité de repos, vous pouvez utiliser une fiole de sang pour fabriquer une potion mineure de soins.</p>"
+      "name": "Recette de potion de santé mineure",
+      "description": "<p>Vous pouvez utiliser un acte de pause pour fabriquer une potion de santé mineure à partir d’une fiole de sang.</p>"
     },
     "Minor Stamina Potion Recipe": {
-      "name": "Recette de potion mineure d’endurance",
-      "description": "<p>Lors d’une activité de repos, vous pouvez utiliser l’os d’une créature pour fabriquer une potion mineure d’endurance.</p>"
+      "name": "Recette de potion de résilience mineure",
+      "description": "<p>Vous pouvez utiliser un acte de pause pour fabriquer une potion de résilience mineure à partir de l’os d’une créature.</p>"
+    },
+    "Molepaw Mittens": {
+      "name": "Moufles patte-de-taupe",
+      "description": "<p>Dépensez un Espoir pour nager à travers la terre comme s’il s’agissait d’eau pendant les 10 minutes suivantes.</p>",
+      "effects": {
+        "zhPgjJuW4MWl7Lb9": {
+          "name": "Moufles patte-de-taupe",
+          "description": "<p>Vous pouvez nager à travers la terre comme s’il s’agissait d’eau pendant les 10 minutes suivantes.</p>"
+        }
+      },
+      "actions": {
+        "SzsYjhQY2sZ7VdtD": {
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
     },
     "Mythic Dust Recipe": {
-      "name": "Recette de poussière mythique",
-      "description": "<p>Lors d’une activité de repos, vous pouvez utiliser une poignée de poussière d’or pour fabriquer de la poussière mythique.</p>"
+      "name": "Recette de Poussière mythique",
+      "description": "<p>Vous pouvez utiliser un acte de pause pour fabriquer de la Poussière mythique à partir d’une poignée de fine poudre d’or.</p>"
     },
-    "Paragon’s Chain": {
+    "Namer's Oracle": {
+      "name": "Oracle du nommeur",
+      "description": "<p>Une fois par session, vous pouvez lancer ces dés runiques pour révéler le nom complet de la dernière personne que vous avez touchée.</p>",
+      "actions": {
+        "M3YbDPW9w7rIXZG1": {
+          "name": "Lancer les dés",
+          "description": ""
+        }
+      }
+    },
+    "Nighthawker's Ring": {
+      "name": "Anneau du pilleur nocturne",
+      "description": "<p>Dépensez un Espoir pour activer la gemme de cet anneau jusqu’à la fin de la scène. Tant qu’elle est active, la gemme change de couleur selon la proximité d’un trésor caché : couleurs chaudes s’il est proche, couleurs froides s’il est loin.</p>",
+      "effects": {
+        "EUPb3chDFCISikV4": {
+          "name": "Anneau du pilleur nocturne",
+          "description": "<p>Tant qu’elle est active, la gemme change de couleur selon la proximité d’un trésor caché : couleurs chaudes s’il est proche, couleurs froides s’il est loin.</p>"
+        }
+      },
+      "actions": {
+        "dZni6lym19ljT67O": {
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Paragon's Chain": {
       "name": "Chaîne du parangon",
-      "description": "<p>Lors d’une activité de repos, vous pouvez méditer sur un idéal ou un principe qui vous est cher et concentrer votre volonté dans cette chaîne.</p><p>Une fois par repos long, vous pouvez dépenser un Espoir pour lancer un d20 comme votre Dé d’Espoir pour les jets directement liés à ce principe.</p>",
+      "description": "<p>Vous pouvez utiliser un acte de pause pour méditer sur un idéal ou un principe qui vous est cher et concentrer votre volonté dans la chaîne. Une fois par long repos, vous pouvez dépenser un Espoir pour lancer un d20 comme dé d’Espoir pour les jets en lien direct avec ce principe.</p>",
       "actions": {
         "esnUuqMcvyOvI6PV": {
           "name": "Utiliser",
@@ -330,17 +632,27 @@
         }
       }
     },
+    "Phobophage's Circlet": {
+      "name": "Diadème du phobophage",
+      "description": "<p>Lorsque le MJ dépense une Peur, lancez un d4. Une fois par scène, sur un 4, vous effacez un Stress.</p>",
+      "actions": {
+        "2s4ofx7L65OGBX6I": {
+          "name": "Lancer un d4",
+          "description": ""
+        }
+      }
+    },
     "Phoenix Feather": {
       "name": "Plume de phénix",
-      "description": "<p>Si vous portez au moins une Plume de phénix lorsque vous tombez inconscient, vous gagnez un bonus de +1 au jet déterminant si vous gagnez une cicatrice.</p>"
+      "description": "<p>Si vous avez au moins une Plume de phénix sur vous lorsque vous tombez inconscient, vous gagnez un bonus de +1 au jet visant à déterminer si vous obtenez une cicatrice.</p>"
     },
     "Piercing Arrows": {
       "name": "Flèches perforantes",
-      "description": "<p>Trois fois par repos, lorsque vous réussissez une attaque avec l’une de ces flèches, vous pouvez ajouter votre Maîtrise au jet de dégâts.</p>",
+      "description": "<p>Trois fois par repos, lorsque vous réussissez une attaque avec l’une de ces flèches, vous pouvez ajouter votre Compétence au jet de dégâts.</p>",
       "effects": {
         "lRfqfbwlfxzPbE6U": {
           "name": "Flèches perforantes",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Ajouter votre Maîtrise au jet de dégâts.</span></p>"
+          "description": "<p>Ajoutez votre Compétence au jet de dégâts de cette attaque.</p>"
         }
       },
       "actions": {
@@ -352,15 +664,19 @@
     },
     "Piper Whistle": {
       "name": "Sifflet du joueur de flûte",
-      "description": "<p>Ce sifflet artisanal émet un son distinctif. Lorsque vous soufflez dedans, son ton perçant peut être entendu dans un rayon d’1,5 km.</p>"
+      "description": "<p>Ce sifflet fait main émet un son très reconnaissable. Lorsque vous soufflez dedans, son sifflement perçant s’entend à 1,5 km à la ronde.</p>"
+    },
+    "Portal Frames": {
+      "name": "Cadres portails",
+      "description": "<p>Ces deux petits cadres ouvragés, l’un rouge et l’autre bleu, sont reliés. Tout ce qui entre dans l’un ressort par l’autre.</p>"
     },
     "Portal Seed": {
-      "name": "Graine de portail",
-      "description": "<p>Vous pouvez planter cette graine dans le sol pour faire pousser un portail à cet endroit. Le portail est prêt en 24 heures. Vous pouvez l’utiliser pour voyager vers tout autre lieu où vous avez planté une graine de portail. Un portail peut être détruit par n’importe quel dégât magique.</p>"
+      "name": "Graine-portail",
+      "description": "<p>Vous pouvez planter cette graine en terre pour faire pousser un portail. Il est prêt à l’emploi au bout de 24 h. Vous pouvez l’utiliser pour vous rendre dans tout autre endroit où vous avez déjà planté une graine-portail. Ces portails sont détruits dès qu’ils subissent le moindre dégât magique.</p>"
     },
     "Premium Bedroll": {
-      "name": "Sac de couchage de qualité",
-      "description": "<p>Pendant un repos, vous récupérez automatiquement un Stress.</p>",
+      "name": "Sac de couchage haut de gamme",
+      "description": "<p>Pendant une pause, vous effacez automatiquement un Stress.</p>",
       "actions": {
         "Xe0zhVbSzZLgX1nC": {
           "name": "Faire une sieste",
@@ -368,13 +684,31 @@
         }
       }
     },
+    "Quillshawl": {
+      "name": "Châle de piquants",
+      "description": "<p>Si un adversaire vous attaque en Mêlée, il doit réussir un jet de réaction (12) ou cocher un point de Blessure.</p>",
+      "actions": {
+        "bOTGYms5yiburnW8": {
+          "name": "Jet de réaction",
+          "description": ""
+        }
+      }
+    },
+    "Reliquary of the Sightless Saint": {
+      "name": "Reliquaire du saint aveugle",
+      "description": "<p>Vous gagnez un bonus de +1 à votre dé d’Espoir lorsque vous faites l’acte de mort Le tout pour le tout.</p>"
+    },
+    "Returning Ring": {
+      "name": "Anneau de retour",
+      "description": "<p>Lorsque vous lancez votre arme principale en portant cet anneau, l’arme réapparaît dans votre main immédiatement après l’attaque.</p>"
+    },
     "Ring of Resistance": {
       "name": "Anneau de résistance",
-      "description": "<p>Une fois par repos long, vous pouvez activer cet anneau après une attaque réussie contre vous afin d’en réduire les dégâts de moitié.</p>",
+      "description": "<p>Une fois par long repos, vous pouvez activer cet anneau après une attaque réussie contre vous pour réduire les dégâts de moitié.</p>",
       "effects": {
         "Sj7uGf560T7u4rlX": {
           "name": "Anneau de résistance",
-          "description": "<p>Une fois par repos long, vous pouvez activer cet anneau après une attaque réussie contre vous afin d’en réduire les dégâts de moitié.</p>"
+          "description": "<p>Une fois par long repos, vous pouvez activer cet anneau après une attaque réussie contre vous pour réduire les dégâts de moitié.</p>"
         }
       },
       "actions": {
@@ -386,23 +720,23 @@
     },
     "Ring of Silence": {
       "name": "Anneau de silence",
-      "description": "<p>Dépensez un Espoir pour activer cet anneau. Vos pas deviennent silencieux jusqu’à votre prochain repos.</p>",
+      "description": "<p>Dépensez un Espoir pour activer cet anneau. Vos pas sont silencieux jusqu’à votre prochain repos.</p>",
       "effects": {
         "9JSLRu7amQ4iuIO7": {
           "name": "Anneau de silence",
-          "description": "<p>Vos pas deviennent silencieux jusqu’à votre prochain repos.</p>"
+          "description": "<p>Vos pas sont silencieux jusqu’à votre prochain repos.</p>"
         }
       },
       "actions": {
         "Y4mvuJ4tncrKhyjY": {
           "name": "Activer",
-          "description": ""
+          "description": "<p>Dépensez un Espoir pour activer cet anneau. Vos pas sont silencieux jusqu’à votre prochain repos.</p>"
         }
       }
     },
     "Ring of Unbreakable Resolve": {
-      "name": "Anneau de résolution inébranlable",
-      "description": "<p>Une fois par session, lorsque le MJ dépense une Peur, vous pouvez dépenser 4 Espoirs pour annuler ses effets.</p>",
+      "name": "Anneau d’implacable résolution",
+      "description": "<p>Une fois par session, lorsque le MJ dépense une Peur, vous pouvez dépenser 4 Espoirs pour annuler les effets de sa dépense de Peur.</p>",
       "actions": {
         "R92d0DSVEwmqNJhM": {
           "name": "Utiliser",
@@ -410,9 +744,31 @@
         }
       }
     },
+    "Rings of Alliance": {
+      "name": "Anneaux d’alliance",
+      "description": "<p>Deux créatures peuvent porter cette paire d’anneaux en or rose. Une fois par session, vous pouvez déclencher un jet d’Équipe avec la personne qui porte l’autre anneau sans dépenser d’Espoir et sans que cela compte dans votre limite de jets d’Équipe de la session.</p>",
+      "actions": {
+        "maCcwSIizfVArFmH": {
+          "name": "Activer",
+          "description": ""
+        }
+      }
+    },
+    "Rings of Camaraderie": {
+      "name": "Anneaux de camaraderie",
+      "description": "<p>Deux créatures peuvent porter cette paire d’anneaux de bois. Vous pouvez cocher le Stress de la personne qui porte l’autre anneau (avec son accord) comme s’il s’agissait du vôtre.</p>"
+    },
+    "Rings of Friendship": {
+      "name": "Anneaux d’amitié",
+      "description": "<p>Deux créatures peuvent porter cette paire d’anneaux en forme de serpents lovés. Vous pouvez dépenser l’Espoir de la personne qui porte l’autre anneau (avec son accord) comme s’il s’agissait du vôtre.</p>"
+    },
+    "Self-Tying Rope": {
+      "name": "Corde qui se noue seule",
+      "description": "<p>Vous pouvez ordonner à cette corde de se nouer ou de se dénouer d’elle-même.</p>"
+    },
     "Shard of Memory": {
-      "name": "Éclat de mémoire",
-      "description": "<p>Une fois par repos long, vous pouvez <strong>dépenser 2 Espoirs</strong> pour rappeler une carte de domaine de votre Caveau sans payer son coût de rappel.</p>",
+      "name": "Éclat de souvenir",
+      "description": "<p>Une fois par long repos, vous pouvez <strong>dépenser 2 Espoirs</strong> pour rappeler une carte de domaine depuis votre caveau plutôt que de payer son Prix de rappel.</p>",
       "actions": {
         "YNRybKQC51muVHYH": {
           "name": "Utiliser",
@@ -420,52 +776,172 @@
         }
       }
     },
+    "Silee's Folding Knife": {
+      "name": "Couteau pliant de Silee",
+      "description": "<p>Cette lame de 7,5 cm tranche aisément tout, hormis le manche où on la range.</p>"
+    },
     "Skeleton Key": {
       "name": "Passe-partout",
-      "description": "<p>Lorsque vous utilisez cette clé pour ouvrir une porte verrouillée, vous obtenez l’avantage au Jet de Finesse.</p>",
+      "description": "<p>Lorsque vous utilisez ce passe-partout pour ouvrir une porte verrouillée, vous gagnez un avantage sur votre jet de Finesse.</p>",
       "actions": {
         "lV6W9M1CX6N8jSpt": {
-          "name": "Utiliser une clé",
+          "name": "Utiliser la clé",
+          "description": ""
+        }
+      }
+    },
+    "Sorcerer's Hat": {
+      "name": "Chapeau de l’ensorceleur",
+      "description": "<p>Ce chapeau conique bleu est constellé d’étoiles d’argent. Une fois par repos, vous pouvez lancer un sort de votre caveau dont le Prix de rappel est inférieur ou égal à votre palier. Cela ne fonctionne pas avec les cartes placées définitivement dans le caveau.</p>",
+      "actions": {
+        "GqZbEhbCJOCok3Ph": {
+          "name": "Utiliser",
+          "description": ""
+        }
+      }
+    },
+    "Soul-Twin Circlets": {
+      "name": "Diadèmes des âmes jumelles",
+      "description": "<p>Deux créatures peuvent porter cette paire de diadèmes. Vous pouvez dépenser un Espoir pour échanger votre place avec la personne qui porte l’autre diadème.</p>",
+      "actions": {
+        "2a8CN94tQarhPBO7": {
+          "name": "Dépenser 1 Espoir",
           "description": ""
         }
       }
     },
     "Speaking Orbs": {
-      "name": "Orbes parlantes",
-      "description": "<p>Cette paire d’orbes permet à toute créature qui les tient de communiquer entre elles, quelle que soit la distance.</p>"
+      "name": "Orbes de communication",
+      "description": "<p>Cette paire d’orbes permet aux créatures qui les détiennent de communiquer l’une avec l’autre, quelle que soit la distance qui les sépare.</p>"
     },
     "Stride Relic": {
-      "name": "Relique de marche",
-      "description": "<p>Vous gagnez un bonus de +1 en Agilité. Vous ne pouvez porter qu’une seule relique.</p>",
+      "name": "Relique de grande foulée",
+      "description": "<p>Vous gagnez un bonus de +1 à l’Agilité. Vous ne pouvez porter qu’une relique à la fois.</p>",
       "effects": {
         "7lHIbMyCDonSxSZf": {
-          "name": "Relique de marche",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +1 en Agilité.</span></p>"
+          "name": "Relique de grande foulée",
+          "description": "<p>Vous gagnez un bonus de +1 à l’Agilité.</p>"
         }
       }
     },
     "Suspended Rod": {
       "name": "Bâton suspendu",
-      "description": "<p>Cette tige plate est gravée de runes. Lorsque vous l’activez, elle reste suspendue dans les airs. Tant qu’elle est active, elle ne peut pas bouger, ignore la gravité et reste immobile.</p>"
+      "description": "<p>Ce bâton aplati est gravé de runes. Lorsque vous l’activez, il reste suspendu en l’air. Il est impossible de le déplacer tant qu’il n’a pas été désactivé car il n’obéit plus aux lois de la gravité et reste à sa place.</p>"
+    },
+    "Temporal Sanctuary": {
+      "name": "Sanctuaire temporel",
+      "description": "<p>Un PJ qui prend un repos dans le sanctuaire temporel peut choisir un acte de pause supplémentaire.</p>",
+      "effects": {
+        "K1ZreKqxSLXvANm5": {
+          "name": "Sanctuaire temporel",
+          "description": "<p>Un PJ qui prend un repos dans le sanctuaire temporel peut choisir un acte de pause supplémentaire.</p>"
+        }
+      }
+    },
+    "Thief's Compass": {
+      "name": "Boussole du voleur",
+      "description": "<p>Cette boussole indique la sortie la plus proche lorsque vous êtes à l’intérieur, et l’entrée la plus proche lorsque vous êtes dehors.</p>"
+    },
+    "Timekeeper's Pendant": {
+      "name": "Pendentif du gardien du temps",
+      "description": "<p>Vous pouvez choisir un acte de pause supplémentaire à chaque repos.</p>",
+      "effects": {
+        "RaFL9RF6M2Oa1Mc0": {
+          "name": "Pendentif du gardien du temps",
+          "description": "<p>Vous pouvez choisir un acte de pause supplémentaire à chaque repos.</p>"
+        }
+      }
+    },
+    "Titan's Girdle": {
+      "name": "Ceinturon du titan",
+      "description": "<p>Une fois par scène, vous pouvez activer ce ceinturon pour gagner un bonus de +1 à votre Compétence lors de votre prochaine attaque.</p>",
+      "effects": {
+        "YQFUsFB2APojHKbh": {
+          "name": "Ceinturon activé",
+          "description": "<p>Bonus de +1 à votre Compétence lors de votre prochaine attaque.</p>"
+        }
+      },
+      "actions": {
+        "bdJqnWHYKhzkQg7j": {
+          "name": "Activer le ceinturon",
+          "description": ""
+        }
+      }
+    },
+    "Traveler's Bell": {
+      "name": "Cloche du voyageur",
+      "description": "<p>Une fois par long repos, vous pouvez faire tinter cette cloche pour ouvrir par magie, pendant 1 heure, le chemin sûr le plus court à travers un terrain difficile.</p>",
+      "actions": {
+        "U3U0FAL95FouCQ8P": {
+          "name": "Faire tinter la cloche",
+          "description": ""
+        }
+      }
+    },
+    "Two-Faced Aegis Brooch": {
+      "name": "Broche d’égide à double face",
+      "description": "<p>Une fois par repos, [[/r 1d2]]{jouez à pile ou face}. Sur face, vous devenez immunisé contre les prochains dégâts physiques que vous subissez. Sur pile, vous devenez immunisé contre les prochains dégâts magiques que vous subissez.</p>",
+      "effects": {
+        "v4B2AXAw5ipJ3KG6": {
+          "name": "Face",
+          "description": "<p>Sur face, vous devenez immunisé contre les prochains dégâts physiques que vous subissez.</p>"
+        },
+        "pxrbpDOlTozFmTnr": {
+          "name": "Pile",
+          "description": "<p>Sur pile, vous devenez immunisé contre les prochains dégâts magiques que vous subissez.</p>"
+        }
+      },
+      "actions": {
+        "jO0d2urVgS7Sam8O": {
+          "name": "Face",
+          "description": ""
+        },
+        "MFe6wYWZt1D95fIU": {
+          "name": "Pile",
+          "description": ""
+        }
+      }
     },
     "Valorstone": {
-      "name": "Pierre de Vaillance",
-      "description": "<p>Vous pouvez fixer cette pierre à une armure qui ne possède pas déjà une spécificité. L’armure gagne la spécificité suivante.</p><p><strong>Résiliente</strong> : Avant de cocher votre dernier emplacement d’armure, lancez un d6. Sur un résultat de 6, réduisez la gravité d’un seuil sans cocher l’emplacement d’armure.</p>"
+      "name": "Pierre valeureuse",
+      "description": "<p>Vous pouvez fixer cette pierre sur une armure dépourvue d’aptitude. Elle gagne la suivante. Résilient. Lancez un d6 avant de cocher votre dernier Emplacement d’armure. Sur un 6, vous réduisez la gravité des dégâts d’un seuil sans cocher d’Emplacement.</p>"
     },
     "Vial of Darksmoke Recipe": {
-      "name": "Recette de fiole de fumée sombre",
-      "description": "<p>Lors d’une activité de repos, vous pouvez cocher un Stress pour fabriquer une fiole de fumée sombre.</p>"
+      "name": "Recette de Fiole de sombrefumée",
+      "description": "<p>Lors d’un acte de pause, vous pouvez cocher un Stress pour fabriquer une Fiole de sombrefumée.</p>"
+    },
+    "Warp Pendant": {
+      "name": "Pendentif de distorsion",
+      "description": "<p>Une fois par repos, cochez un Stress pour vous téléporter en un lieu que vous voyez clairement.</p>",
+      "actions": {
+        "B1xcdTjpaoK4TxI5": {
+          "name": "Cocher 1 Stress",
+          "description": ""
+        }
+      }
+    },
+    "Whisperstep Anklet": {
+      "name": "Chaînette de pas feutrés",
+      "description": "<p>Cette chaînette de cheville rend vos pas silencieux tant que vous ne vous déplacez pas plus vite qu’au pas.</p>"
+    },
+    "Wildrider's Saddle": {
+      "name": "Selle du cavalier sauvage",
+      "description": "<p>Cette selle permet à tout animal sur lequel on l’attache de comprendre les ordres de son cavalier.</p>"
+    },
+    "Windup Toy": {
+      "name": "Jouet mécanique",
+      "description": "<p>Ce petit mécanisme en forme de louveteau de loup-strix peut être programmé pour exécuter des tours simples.</p>"
     },
     "Woven Net": {
-      "name": "Filet tressé",
-      "description": "<p>Vous pouvez effectuer un Jet de Finesse avec ce filet pour piéger une petite créature. Une cible piégée peut se libérer avec un Jet d’Attaque réussi (16).</p>",
+      "name": "Filet tissé",
+      "description": "<p>Vous pouvez faire un jet de Finesse pour piéger une petite créature à l’aide de ce filet. Elle peut se libérer en réussissant un jet d’attaque (16).</p>",
       "effects": {
         "KjAianGutrQuJNs3": {
-          "name": "Filet tressé",
+          "name": "Filet tissé",
           "description": ""
         },
         "nY2UFMPZdoSUr6Ps": {
-          "name": "Filet tressé",
+          "name": "Filet tissé",
           "description": ""
         }
       },
@@ -475,6 +951,10 @@
           "description": ""
         }
       }
+    },
+    "Zephyr's Jar": {
+      "name": "Jarre de Zéphyr",
+      "description": "<p>Vous pouvez ouvrir cette jarre vide par mauvais temps pour capturer la tempête et laisser derrière vous un ciel dégagé. La tempête reste enfermée jusqu’à ce qu’on la libère en rouvrant la jarre.</p>"
     }
   }
 }

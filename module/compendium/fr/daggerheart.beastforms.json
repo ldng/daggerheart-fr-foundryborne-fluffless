@@ -17,16 +17,16 @@
     }
   },
   "folders": {
-    "Beastform Features": "Spécificités des Formes bestiales",
-    "Tier 1": "Rang 1",
-    "Tier 2": "Rang 2",
-    "Tier 3": "Rang 3",
-    "Tier 4": "Rang 4"
+    "Beastform Features": "Aptitudes des Formes bestiales",
+    "Tier 1": "Palier 1",
+    "Tier 2": "Palier 2",
+    "Tier 3": "Palier 3",
+    "Tier 4": "Palier 4"
   },
   "entries": {
     "Agile Scout": {
       "name": "Éclaireur agile",
-      "examples": "Renard, Souris, Belette, etc.",
+      "examples": "Renard, souris, belette, etc.",
       "effects": {
         "ehfx2SUKMiM6f5Pd": {
           "name": "Transformation en Forme bestiale",
@@ -35,19 +35,29 @@
       },
       "advantageOn": {
         "mtep5GS5Ruj6ZXk1": {
-          "value": "Déception"
+          "value": "Duper"
         },
         "HtQHzK88eiFGP1sW": {
-          "value": "Localisation"
+          "value": "Localiser"
         },
         "pq2OXeTmvgRVWTnM": {
-          "value": "Discrétion"
+          "value": "Se faufiler"
+        }
+      }
+    },
+    "Agile": {
+      "name": "Agile",
+      "description": "<p>Vos déplacements sont silencieux et vous pouvez <strong>dépenser un Espoir</strong> pour vous mouvoir jusqu’à Longue portée sans lancer les dés.</p>",
+      "actions": {
+        "4yQ56hSL5LBkzrV6": {
+          "name": "Dépenser 1 Espoir",
+          "description": "<p>Vos déplacements sont silencieux et vous pouvez <strong>dépenser un Espoir</strong> pour vous mouvoir jusqu’à Longue portée sans lancer les dés.</p>"
         }
       }
     },
     "Aquatic Predator": {
       "name": "Prédateur aquatique",
-      "examples": "Dauphin, Orque, Requin, etc.",
+      "examples": "Dauphin, orque, requin, etc.",
       "effects": {
         "7OTbmhQNtKhRAl59": {
           "name": "Transformation en Forme bestiale",
@@ -56,19 +66,19 @@
       },
       "advantageOn": {
         "1AcQrnvX9BKAWb0Y": {
-          "value": "Attaque"
+          "value": "Attaquer"
         },
         "BY5ht3SqyKw0dBr1": {
-          "value": "Natation"
+          "value": "Nager"
         },
         "4OW2JewIhcKpwzVE": {
-          "value": "Pistage"
+          "value": "Pister"
         }
       }
     },
     "Aquatic Scout": {
       "name": "Éclaireur aquatique",
-      "examples": "Anguille, Poisson, Poulpe, etc.",
+      "examples": "Anguille, poisson, poulpe, etc.",
       "effects": {
         "TsXyfEOCk0ma5tp9": {
           "name": "Transformation en Forme bestiale",
@@ -77,19 +87,23 @@
       },
       "advantageOn": {
         "OG0TnlIP9lKye1e9": {
-          "value": "Navigation"
+          "value": "Se repérer"
         },
         "q3yvEjEGqK6o4AYw": {
-          "value": "Discrétion"
+          "value": "Se faufiler"
         },
         "RWK8rni8s7nYVP7I": {
-          "value": "Natation"
+          "value": "Nager"
         }
       }
     },
+    "Aquatic": {
+      "name": "Aquatique",
+      "description": "<p>Vous respirez et vous déplacez normalement sous l’eau.</p>"
+    },
     "Armored Sentry": {
-      "name": "Sentinelle blindée",
-      "examples": "Tatou, Pangolin, Tortue, etc.",
+      "name": "Sentinelle caparaçonnée",
+      "examples": "Tatou, pangolin, tortue, etc.",
       "effects": {
         "hd0uVl6ZZeyPJn9O": {
           "name": "Transformation en Forme bestiale",
@@ -101,16 +115,108 @@
           "value": "Creuser"
         },
         "8GsRyXaQnfsGNGW6": {
-          "value": "Localisation"
+          "value": "Localiser"
         },
         "0ut15QizNIG254Vw": {
-          "value": "Protecteur"
+          "value": "Protéger"
+        }
+      }
+    },
+    "Armored Shell": {
+      "name": "Carapace blindée",
+      "description": "<p>Votre enveloppe extérieure endurcie vous offre une résistance contre les dégâts physiques. Vous pouvez également cocher un Emplacement d’armure pour vous réfugier dans votre carapace. Une fois à l’intérieur, les dégâts physiques sont réduits d’un montant égal à votre Valeur d’armure (après avoir appliqué la résistance), mais vous ne pouvez pas entreprendre d’autres actions tant que vous êtes ainsi protégé.</p>",
+      "effects": {
+        "XFmEC0kDQJNrGbtr": {
+          "name": "Carapace blindée",
+          "description": "<p>Votre enveloppe extérieure endurcie vous offre une résistance contre les dégâts physiques.</p>"
+        },
+        "OY3lEB3vuDKNLzxv": {
+          "name": "Rétracté",
+          "description": "<p>Une fois à l’intérieur, les dégâts physiques sont réduits d’un montant égal à votre Valeur d’armure (après avoir appliqué la résistance), mais vous ne pouvez pas entreprendre d’autres actions tant que vous êtes ainsi protégé.</p>"
+        }
+      },
+      "actions": {
+        "15XSCpCAZ2JLspmN": {
+          "name": "Se rétracter",
+          "description": "<p>Votre enveloppe extérieure endurcie vous offre une résistance contre les dégâts physiques. Vous pouvez également cocher un Emplacement d’armure pour vous réfugier dans votre carapace. Une fois à l’intérieur, les dégâts physiques sont réduits d’un montant égal à votre Valeur d’armure (après avoir appliqué la résistance), mais vous ne pouvez pas entreprendre d’autres actions tant que vous êtes ainsi protégé.</p>"
+        }
+      }
+    },
+    "Bird's-Eye View": {
+      "name": "Vue d’oiseau",
+      "description": "<p>Vous pouvez voler à volonté. Une fois par repos et alors que vous êtes en vol, vous pouvez poser une question au MJ à propos de la scène qui se déroule sous vos ailes sans faire de jet. La première fois qu’un personnage fait un jet car il agit en fonction de l’information obtenue, il gagne un avantage sur le jet.</p>",
+      "actions": {
+        "JRCE5826Yhh09aaI": {
+          "name": "Poser une question",
+          "description": "<p>Une fois par repos et alors que vous êtes en vol, vous pouvez poser une question au MJ à propos de la scène qui se déroule sous vos ailes sans faire de jet. La première fois qu’un personnage fait un jet car il agit en fonction de l’information obtenue, il gagne un avantage sur le jet.</p>"
+        }
+      }
+    },
+    "Cannonball": {
+      "name": "Boulet de canon",
+      "description": "<p><strong>Cochez un Stress</strong> pour permettre à un allié de vous lancer sur un adversaire. Ce dernier doit alors faire un jet d’attaque basé sur son Agilité ou sa Force (à lui de choisir) contre une cible à Courte portée. En cas de succès, l’adversaire subit <strong>d12+2</strong> dégâts physiques en utilisant la Compétence du lanceur. Vous pouvez <strong>dépenser un Espoir</strong> pour cibler un adversaire supplémentaire à Très courte portée du premier. La deuxième cible subit la moitié des dégâts infligés à la première.</p>",
+      "actions": {
+        "5Vxm8LyBHE1GYbsv": {
+          "name": "Boulet de canon",
+          "description": "<p><strong>Cochez un Stress</strong> pour permettre à un allié de vous lancer sur un adversaire. Ce dernier doit alors faire un jet d’attaque basé sur son Agilité ou sa Force (à lui de choisir) contre une cible à Courte portée. En cas de succès, l’adversaire subit <strong>d12+2</strong> dégâts physiques en utilisant la Compétence du lanceur.</p>"
+        },
+        "QCQzArBrajYi2D2I": {
+          "name": "Dépenser 1 Espoir",
+          "description": "<p>Vous pouvez <strong>dépenser un Espoir</strong> pour cibler un adversaire supplémentaire à Très courte portée du premier. La deuxième cible subit la moitié des dégâts infligés à la première.</p>"
+        }
+      }
+    },
+    "Carrier": {
+      "name": "Porteur",
+      "description": "<p>Vous pouvez transporter jusqu’à deux alliés consentants avec vous lorsque vous vous déplacez.</p>"
+    },
+    "Companion": {
+      "name": "Compagnon",
+      "description": "<p>Lorsque vous Aidez un allié, vous pouvez lancer un <strong>d8</strong> comme dé d’avantage.</p>"
+    },
+    "Deadly Raptor": {
+      "name": "Redoutable rapace",
+      "description": "<p>Vous pouvez voler à volonté et vous déplacer jusqu’à Longue portée lors de votre action. Lorsque vous vous déplacez en ligne droite, que vous arrivez en Mêlée par rapport à une cible alors que vous étiez au moins à Courte portée par rapport à elle et que vous l’attaquez, le tout lors de la même action, vous pouvez relancer tous les dés de dégâts qui ont donné un résultat inférieur à votre Compétence.</p>"
+    },
+    "Demolish": {
+      "name": "Démolir",
+      "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer en ligne droite au maximum jusqu’à Longue portée et faire une attaque contre toutes les cibles en Mêlée par rapport à cette ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+10</strong> dégâts physiques en utilisant votre Compétence et sont temporairement <em>Vulnérables</em>.</p>",
+      "effects": {
+        "FXdFgEgqVl5gIWJS": {
+          "name": "Démolir",
+          "description": ""
+        }
+      },
+      "actions": {
+        "5SXMT39vrZoK7GBM": {
+          "name": "Attaque",
+          "description": "<p>Dépensez un Espoir pour vous déplacer en ligne droite au maximum jusqu’à Longue portée et faire une attaque contre toutes les cibles en Mêlée par rapport à cette ligne. Les cibles contre lesquelles vous réussissez subissent d8+10 dégâts physiques en utilisant votre Compétence et sont temporairement Vulnérables.</p>"
+        }
+      }
+    },
+    "Devastating Strikes": {
+      "name": "Frappes dévastatrices",
+      "description": "<p>Lorsque vous infligez des dégâts Graves à une cible en Mêlée, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à cocher un point de Blessure de plus.</p>",
+      "actions": {
+        "EvdZLuP0wunF5cmq": {
+          "name": "Cocher 1 Stress",
+          "description": ""
+        }
+      }
+    },
+    "Elusive Prey": {
+      "name": "Proie insaisissable",
+      "description": "<p>Si un jet d’attaque contre vous devrait se solder par un succès, vous pouvez <strong>cocher un Stress</strong> et lancer un <strong>d4</strong> pour ajouter le résultat à votre Esquive contre cette attaque.</p>",
+      "actions": {
+        "9lvrqQKTEB3NRwvM": {
+          "name": "Cocher 1 Stress",
+          "description": ""
         }
       }
     },
     "Epic Aquatic Beast": {
       "name": "Bête aquatique épique",
-      "examples": "Calmar géant, Baleine, etc.",
+      "examples": "Calamar géant, baleine, etc.",
       "effects": {
         "zYUexUr2e3k4kzhw": {
           "name": "Transformation en Forme bestiale",
@@ -119,22 +225,36 @@
       },
       "advantageOn": {
         "DzjyAaegBTZSxhT4": {
-          "value": "Localisation"
+          "value": "Localiser"
         },
         "rRDzTGkLNCbStmih": {
-          "value": "Protecteur"
+          "value": "Protéger"
         },
         "0k26pAQLTjfEfviV": {
-          "value": "Effrayant"
+          "value": "Effrayer"
         },
         "zkEFnEqpAf4lqy5W": {
-          "value": "Pistage"
+          "value": "Pister"
         }
       }
     },
+    "Fleet": {
+      "name": "Rapide",
+      "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer à Longue portée sans lancer les dés.</p>",
+      "actions": {
+        "pn5p2ocVvVPzDyAX": {
+          "name": "Se déplacer",
+          "description": ""
+        }
+      }
+    },
+    "Fragile": {
+      "name": "Fragile",
+      "description": "<p>Vous perdez votre Forme bestiale lorsque vous subissez des dégâts Majeurs ou pires.</p>"
+    },
     "Great Predator": {
       "name": "Grand prédateur",
-      "examples": "Loup redoutable, Vélociraptor, Tigre à dents de sabre, etc.",
+      "examples": "Loup sinistre, vélociraptor, tigre à dents de sabre, etc.",
       "effects": {
         "TFzvHClwIAQUFxyP": {
           "name": "Transformation en Forme bestiale",
@@ -143,19 +263,19 @@
       },
       "advantageOn": {
         "WvQYbcASMk0IwESy": {
-          "value": "Attaque"
+          "value": "Attaquer"
         },
         "Hzr7zL547nyrZyZK": {
-          "value": "Discrétion"
+          "value": "Se faufiler"
         },
         "3wDuhdlzs3gOJ9l9": {
-          "value": "Course"
+          "value": "Sprinter"
         }
       }
     },
     "Great Winged Beast": {
       "name": "Grande bête ailée",
-      "examples": "Aigle géant, Faucon, etc.",
+      "examples": "Aigle géant, faucon géant, etc.",
       "effects": {
         "qGSm1QpICpxRZxLn": {
           "name": "Transformation en Forme bestiale",
@@ -164,19 +284,45 @@
       },
       "advantageOn": {
         "9J8GmsoqjBiXJLKE": {
-          "value": "Déception"
+          "value": "Duper"
         },
         "MkD8mmiirYPqs0oA": {
           "value": "Distraire"
         },
         "qzud50ZkqNJgYhRH": {
-          "value": "Localisation"
+          "value": "Localiser"
+        }
+      }
+    },
+    "Hobbling Strike": {
+      "name": "Frappe handicapante",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez <strong>cocher un Stress</strong> pour la rendre temporairement <em>Vulnérable</em>.</p>",
+      "effects": {
+        "2kKkV9zhfvqA2vlt": {
+          "name": "Frappe handicapante",
+          "description": ""
+        }
+      },
+      "actions": {
+        "p8DESOMGA6dLwEMz": {
+          "name": "Cocher 1 Stress",
+          "description": ""
+        }
+      }
+    },
+    "Hollow Bones": {
+      "name": "Os creux",
+      "description": "<p>Vous subissez un malus de −2 à vos seuils de dégâts.</p>",
+      "effects": {
+        "RM8wHu5GIF6zfF7V": {
+          "name": "Os creux",
+          "description": "<p>Vous subissez un malus de −2 à vos seuils de dégâts.</p>"
         }
       }
     },
     "Household Friend": {
       "name": "Ami domestique",
-      "examples": "Chat, Chien, Lapin, etc.",
+      "examples": "Chat, chien, lapin, etc.",
       "effects": {
         "CzMAMg2q5gL15JrZ": {
           "name": "Transformation en Forme bestiale",
@@ -185,13 +331,13 @@
       },
       "advantageOn": {
         "CXfEZDZ96ajdn5aU": {
-          "value": "Escalade"
+          "value": "Grimper"
         },
         "IojJaTrMIkT4xFSN": {
-          "value": "Localisation"
+          "value": "Localiser"
         },
         "IwwGzrAig49bAy8y": {
-          "value": "Protecteur"
+          "value": "Protéger"
         }
       }
     },
@@ -201,7 +347,7 @@
       "effects": {
         "cL4kH57pf2nGIxaK": {
           "name": "Transformation en Forme bestiale",
-          "description": "<p>Choisissez une option de Forme bestiale de Rang 1 et devenez une version plus grande et plus puissante de cette créature. Tant que vous êtes dans cette forme, vous conservez tous les traits et spécificités de la forme d’origine et gagnez les bonus suivants :</p><ul><li>Un bonus de +6 à vos jets de dégâts</li><li>Un bonus de +1 au trait utilisé par cette forme</li><li>Un bonus de +2 à l’Esquive</li></ul>"
+          "description": "<p>Choisissez une option de Forme bestiale de palier 1 : vous devenez une version plus imposante et plus puissante de cette créature. Tant que vous êtes ainsi, vous conservez tous les traits et toutes les aptitudes de la forme originale et vous gagnez les bonus suivants :</p><ul><li><p>Un bonus de +6 aux jets de dégâts</p></li><li><p>Un bonus de +1 au trait utilisé par cette forme</p></li><li><p>Un bonus de +2 à l’Esquive</p></li></ul>"
         }
       }
     },
@@ -211,13 +357,13 @@
       "effects": {
         "RbZKFWATkfLZm67j": {
           "name": "Transformation en Forme bestiale",
-          "description": "<p>Pour vous transformer en cette créature, <strong>cochez un Stress supplémentaire</strong>. Choisissez deux options de Forme bestiale parmi les Rangs 1 à 2. Choisissez au total quatre avantages et deux spécificités parmi ces options.</p>"
+          "description": "<p>Vous devez cocher un Stress supplémentaire pour vous transformer en une créature hybride. Choisissez deux options de Forme bestiale parmi les paliers 1 et 2. Choisissez un total de quatre avantages et deux aptitudes parmi ces options.</p>"
         }
       }
     },
     "Massive Behemoth": {
-      "name": "Colosse massif",
-      "examples": "Éléphant, Mammouth, Rhinocéros, etc.",
+      "name": "Béhémoth massif",
+      "examples": "Éléphant, mammouth, rhinocéros, etc.",
       "effects": {
         "RR6ySJU5zaC7ws6A": {
           "name": "Transformation en Forme bestiale",
@@ -226,22 +372,26 @@
       },
       "advantageOn": {
         "4dxvlv6F3kjurgJg": {
-          "value": "Localisation"
+          "value": "Localiser"
         },
         "WiskYFviMDpdKcR6": {
-          "value": "Protecteur"
+          "value": "Protéger"
         },
         "AoFiYKVbPxGalK8Y": {
-          "value": "Effrayant"
+          "value": "Effrayer"
         },
         "TMzWo667tWr355c9": {
-          "value": "Course"
+          "value": "Sprinter"
         }
       }
     },
+    "Massive Stride": {
+      "name": "Foulée gigantesque",
+      "description": "<p>Vous pouvez vous déplacer jusqu’à Longue portée sans lancer les dés. Grâce à votre taille, vous ignorez les difficultés liées au terrain (à la discrétion du MJ).</p>"
+    },
     "Mighty Lizard": {
-      "name": "Lézard puissant",
-      "examples": "Alligator, Crocodile, Monstre de Gila, etc.",
+      "name": "Puissant reptile",
+      "examples": "Alligator, crocodile, monstre de Gila, etc.",
       "effects": {
         "d13EzuP8Co04Jk8K": {
           "name": "Transformation en Forme bestiale",
@@ -250,19 +400,19 @@
       },
       "advantageOn": {
         "f5tUBKOfwDQKPrYP": {
-          "value": "Attaque"
+          "value": "Attaquer"
         },
         "XS1zEu9IJ6ec0mZ0": {
-          "value": "Discrétion"
+          "value": "Se faufiler"
         },
         "K0hUzxErOc7t0myx": {
-          "value": "Pistage"
+          "value": "Pister"
         }
       }
     },
     "Mighty Strider": {
-      "name": "Foulée puissante",
-      "examples": "Chameau, Cheval, Zèbre, etc.",
+      "name": "Grand marcheur",
+      "examples": "Dromadaire, cheval, zèbre, etc.",
       "effects": {
         "IWg2cWUdvucUOLAL": {
           "name": "Transformation en Forme bestiale",
@@ -271,19 +421,19 @@
       },
       "advantageOn": {
         "Az0LCAgV6NQMddlz": {
-          "value": "Saut"
+          "value": "Sauter"
         },
         "6Povd6wfN4USSgbL": {
-          "value": "Navigation"
+          "value": "Se repérer"
         },
         "wnHlu70U2vvDKNIo": {
-          "value": "Course"
+          "value": "Sprinter"
         }
       }
     },
     "Mythic Aerial Hunter": {
       "name": "Chasseur aérien mythique",
-      "examples": "Dragon, Ptéranodon, Roc, Vouivre, etc.",
+      "examples": "Dragon, ptérodactyle, roc, vouivre, etc.",
       "effects": {
         "hnKnaOaswWJdaYmf": {
           "name": "Transformation en Forme bestiale",
@@ -292,16 +442,16 @@
       },
       "advantageOn": {
         "wqIBmWSIbwwJdB07": {
-          "value": "Attaque"
+          "value": "Attaquer"
         },
         "wUjIM4ohI1309Qmy": {
-          "value": "Déception"
+          "value": "Duper"
         },
         "7YTz0VSytRCmpn3Y": {
-          "value": "Localisation"
+          "value": "Localiser"
         },
         "YyyzVE5FOevDKvAP": {
-          "value": "Navigation"
+          "value": "Se repérer"
         }
       }
     },
@@ -311,7 +461,7 @@
       "effects": {
         "vhwbPQ2YT64qD1t1": {
           "name": "Transformation en Forme bestiale",
-          "description": "<p>Choisissez une option de Forme bestiale de Rang 1 ou 2 et devenez une version plus grande et plus puissante de cette créature. Tant que vous êtes dans cette forme, vous conservez tous les traits et spécificités de la forme d’origine et gagnez les bonus suivants :</p><ul><li>Un bonus de +9 à vos jets de dégâts</li><li>Un bonus de +2 au trait utilisé par cette forme</li><li>Un bonus de +3 à l’Esquive</li><li>Votre dé de dégâts augmente d’une taille (d6 devient d8, d8 devient d10, etc.)</li></ul>"
+          "description": "<p>Choisissez une option de Forme bestiale de palier 1 ou 2 : vous devenez une version plus imposante et plus puissante de cette créature. Tant que vous êtes ainsi, vous conservez tous les traits et toutes les aptitudes de la forme originale et vous gagnez les bonus suivants :</p><ul><li><p>Un bonus de +9 aux jets de dégâts</p></li><li><p>Un bonus de +2 au trait utilisé par cette forme</p></li><li><p>Un bonus de +3 à l’Esquive</p></li><li><p>Votre dé de dégâts augmente d’une taille (d6 devient d8, d8 devient d10, etc.)</p></li></ul>"
         }
       }
     },
@@ -321,13 +471,13 @@
       "effects": {
         "HutJQ9HGtr1Eoibp": {
           "name": "Transformation en Forme bestiale",
-          "description": "<p>Pour vous transformer en cette créature, <strong>cochez 2 Stress supplémentaires</strong>. Choisissez trois options de Forme bestiale parmi les Rangs 1 à 3. Choisissez au total cinq avantages et trois spécificités parmi ces options.</p>"
+          "description": "<p>Vous devez cocher 2 Stress supplémentaires pour vous transformer en cette créature hybride. Choisissez trois options de Forme bestiale parmi les paliers 1 à 3. Choisissez un total de cinq avantages et trois aptitudes parmi ces options.</p>"
         }
       }
     },
     "Nimble Grazer": {
-      "name": "Brouteur agile",
-      "examples": "Cerf, Gazelle, Chèvre, etc.",
+      "name": "Herbivore agile",
+      "examples": "Daim, gazelle, chèvre, etc.",
       "effects": {
         "lIbJFb5XQ98Eaauu": {
           "name": "Transformation en Forme bestiale",
@@ -336,319 +486,19 @@
       },
       "advantageOn": {
         "pZh7UYwWgdddKX77": {
-          "value": "Saut"
+          "value": "Sauter"
         },
         "MVO36LtrjuSU4cAv": {
-          "value": "Discrétion"
+          "value": "Se faufiler"
         },
         "P9W2JIx0FJgQf6b6": {
-          "value": "Course"
+          "value": "Sprinter"
         }
       }
-    },
-    "Pack Predator": {
-      "name": "Prédateur en meute",
-      "examples": "Coyote, Hyène, Loup, etc.",
-      "effects": {
-        "amuFS9LlEnzZnaIN": {
-          "name": "Transformation en Forme bestiale",
-          "description": ""
-        }
-      },
-      "advantageOn": {
-        "WwCjWpa7n6KcP3kY": {
-          "value": "Attaque"
-        },
-        "oNzBOc2bkcb7CrQk": {
-          "value": "Course"
-        },
-        "wtz5CPetdNzXTyBA": {
-          "value": "Pistage"
-        }
-      }
-    },
-    "Pouncing Predator": {
-      "name": "Prédateur bondissant",
-      "examples": "Guépard, Lion, Panthère, etc.",
-      "effects": {
-        "GSmW6nJ3kyIoEK2H": {
-          "name": "Transformation en Forme bestiale",
-          "description": ""
-        }
-      },
-      "advantageOn": {
-        "q5bjThxdJ1JAuX2r": {
-          "value": "Attaque"
-        },
-        "paOxE0DUkqKYVbss": {
-          "value": "Escalade"
-        },
-        "nDnJf1tiImA6ryyy": {
-          "value": "Discrétion"
-        }
-      }
-    },
-    "Powerful Beast": {
-      "name": "Bête puissante",
-      "examples": "Ours, Taureau, Élan, etc.",
-      "effects": {
-        "AZGTvqzFVHa4wS1a": {
-          "name": "Transformation en Forme bestiale",
-          "description": ""
-        }
-      },
-      "advantageOn": {
-        "LhmE20iV5HBExx0A": {
-          "value": "Navigation"
-        },
-        "EP4KQJfmXWGomsVC": {
-          "value": "Protecteur"
-        },
-        "lMMv1eTry3N6rZCx": {
-          "value": "Effrayant"
-        }
-      }
-    },
-    "Stalking Arachnid": {
-      "name": "Arachnide traqueur",
-      "examples": "Tarentule, Araignée-loup, etc.",
-      "effects": {
-        "YkZX2yc2X0QDFPBG": {
-          "name": "Transformation en Forme bestiale",
-          "description": ""
-        }
-      },
-      "advantageOn": {
-        "udIR54Etg9sx2XbM": {
-          "value": "Attaque"
-        },
-        "6On5GDzLxq6bao36": {
-          "value": "Escalade"
-        },
-        "IZjCaeEmcRBzGeDn": {
-          "value": "Discrétion"
-        }
-      }
-    },
-    "Striking Serpent": {
-      "name": "Serpent frappeur",
-      "examples": "Cobra, Serpent à sonnette, Vipère, etc.",
-      "effects": {
-        "qGhLojWa5430zRd1": {
-          "name": "Transformation en Forme bestiale",
-          "description": ""
-        }
-      },
-      "advantageOn": {
-        "5bQks8eptInw0g9i": {
-          "value": "Escalade"
-        },
-        "j0mztP3MfVkA8KVL": {
-          "value": "Déception"
-        },
-        "yuIbmhAqfJmtzE6x": {
-          "value": "Course"
-        }
-      }
-    },
-    "Terrible Lizard": {
-      "name": "Dinomorphe",
-      "examples": "Brachiosaure, Tyrannosaure, etc.",
-      "effects": {
-        "qPtjZIkRVm68TGHN": {
-          "name": "Transformation en Forme bestiale",
-          "description": ""
-        }
-      },
-      "advantageOn": {
-        "onvcDZ0vtg88AjUn": {
-          "value": "Attaque"
-        },
-        "poo5ToKvpeI1Kvr3": {
-          "value": "Déception"
-        },
-        "oPA8ogGHNDvxrJps": {
-          "value": "Effrayant"
-        },
-        "BIdGziN8wJX0iaHQ": {
-          "value": "Pistage"
-        }
-      }
-    },
-    "Winged Beast": {
-      "name": "Bête ailée",
-      "examples": "Faucon, Hibou, Corbeau, etc.",
-      "effects": {
-        "Ln3atrxiqtPA0Wi6": {
-          "name": "Transformation en Forme bestiale",
-          "description": ""
-        }
-      },
-      "advantageOn": {
-        "DgZ77yPVJqNq7rxY": {
-          "value": "Déception"
-        },
-        "HCH9ogsxcP0r3fU2": {
-          "value": "Localisation"
-        },
-        "WST3bOmxoIeSHYqX": {
-          "value": "Effrayant"
-        }
-      }
-    },
-    "Agile": {
-      "name": "Agile",
-      "description": "<p>Votre déplacement est silencieux, et vous pouvez <strong>dépenser un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dés.</p>",
-      "actions": {
-        "4yQ56hSL5LBkzrV6": {
-          "name": "Dépenser un Espoir",
-          "description": ""
-        }
-      }
-    },
-    "Aquatic": {
-      "name": "Aquatique",
-      "description": "<p>Vous pouvez respirer et vous déplacer naturellement sous l’eau.</p>"
-    },
-    "Armored Shell": {
-      "name": "Carapace blindée",
-      "description": "<p>Votre carapace durcie vous confère une résistance aux dégâts physiques. De plus, <strong>cochez un emplacement d’armure</strong> pour vous rétracter dans votre carapace. Tant que vous êtes dans votre carapace, les dégâts physiques sont réduits d’un montant égal à votre score d’armure (après application des résistances), mais vous ne pouvez effectuer aucune autre action sans quitter cette forme.</p>",
-      "effects": {
-        "XFmEC0kDQJNrGbtr": {
-          "name": "Carapace blindée",
-          "description": "<p>Votre carapace durcie vous confère une résistance aux dégâts physiques</p>"
-        },
-        "OY3lEB3vuDKNLzxv": {
-          "name": "Rétractable",
-          "description": "<p>Tant que vous êtes dans votre carapace, les dégâts physiques sont réduits d’un montant égal à votre score d’armure (après application des résistances), mais vous ne pouvez effectuer aucune autre action sans quitter cette forme.</p>"
-        }
-      },
-      "actions": {
-        "15XSCpCAZ2JLspmN": {
-          "name": "Rétracter",
-          "description": "<p><strong>cochez un emplacement d’armure</strong> pour vous rétracter dans votre carapace. Tant que vous êtes dans votre carapace, les dégâts physiques sont réduits d’un montant égal à votre score d’armure (après application des résistances), mais vous ne pouvez effectuer aucune autre action sans quitter cette forme.</p>"
-        }
-      }
-    },
-    "Bird's-Eye View": {
-      "name": "Vue d’oiseau",
-      "description": "<p>Vous pouvez voler à volonté. Une fois par repos, tant que vous êtes en vol, vous pouvez poser au MJ une question sur la scène en contrebas sans lancer de dé. La première fois qu’un personnage effectue un jet pour agir en fonction de cette information, il a l’avantage sur ce jet.</p>",
-      "actions": {
-        "JRCE5826Yhh09aaI": {
-          "name": "Poser une question",
-          "description": "<p>Une fois par repos, tant que vous êtes en vol, vous pouvez poser au MJ une question sur la scène en contrebas sans lancer de dé. La première fois qu’un personnage effectue un jet pour agir en fonction de cette information, il a l’avantage sur ce jet.</p>"
-        }
-      }
-    },
-    "Cannonball": {
-      "name": "Boulet de canon",
-      "description": "<p><strong>Cochez un Stress</strong> pour permettre à un allié de vous lancer sur un adversaire. L’allié effectue un jet d’attaque utilisant Agilité ou Force (au choix) contre une cible à portée Courte. En cas de succès, la cible subit <strong>d12+2</strong> dégâts physiques selon la Maîtrise du lanceur. Vous pouvez <strong>dépenser un Espoir</strong> pour toucher une deuxième cible à portée Très courte de la première. La deuxième cible subit la moitié des dégâts infligés à la première cible.</p>",
-      "actions": {
-        "5Vxm8LyBHE1GYbsv": {
-          "name": "Boulet de canon",
-          "description": "<p><strong>Cochez un Stress</strong> pour permettre à un allié de vous lancer sur un adversaire. L’allié effectue un jet d’attaque utilisant Agilité ou Force (au choix) contre une cible à portée Courte. En cas de succès, la cible subit <strong>d12+2</strong> dégâts physiques selon la Maîtrise du lanceur.</p>"
-        },
-        "QCQzArBrajYi2D2I": {
-          "name": "Dépenser un Espoir",
-          "description": "<p>Vous pouvez <strong>dépenser un Espoir</strong> pour toucher une deuxième cible à portée Très courte de la première. La deuxième cible subit la moitié des dégâts infligés à la première cible.</p>"
-        }
-      }
-    },
-    "Carrier": {
-      "name": "Porteur",
-      "description": "<p>Vous pouvez transporter jusqu’à deux alliés consentants lorsque vous vous déplacez.</p>"
-    },
-    "Companion": {
-      "name": "Compagnon",
-      "description": "<p>Lorsque vous Aidez un allié, vous pouvez lancer un <strong>d8</strong> comme dé d’avantage.</p>"
-    },
-    "Deadly Raptor": {
-      "name": "Rapace mortel",
-      "description": "<p>Vous pouvez voler à volonté et vous déplacer jusqu'à la portée Longe dans le cadre de votre action. Lorsque vous vous déplacez en ligne droite jusqu'à la portée de Mêlée  d'une cible depuis au moins la portée Courte et que vous effectuez une attaque contre cette cible dans la même action, vous pouvez relancer tous les dés de dégâts qui ont obtenu un résultat inférieur à votre Maîtrise.</p>"
-    },
-    "Demolish": {
-      "name": "Démolition",
-      "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer en ligne droite jusqu’à portée Longue et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+10</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p><p>@Template[type:ray|range:f]</p>",
-      "effects": {
-        "FXdFgEgqVl5gIWJS": {
-          "name": "Démolition",
-          "description": ""
-        }
-      },
-      "actions": {
-        "5SXMT39vrZoK7GBM": {
-          "name": "Attaque",
-          "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer en ligne droite jusqu’à portée Longue et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+10</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p>"
-        }
-      }
-    },
-    "Devastating Strikes": {
-      "name": "Coups dévastateurs",
-      "description": "<p>Lorsque vous infligez des dégâts Graves à une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à cocher un Point de Vie supplémentaire.</p>",
-      "actions": {
-        "Il2C9zALU6a1gGrg": {
-          "name": "Cocher un Stress",
-          "description": "<p>Lorsque vous infligez des dégâts Graves à une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à cocher un Point de Vie supplémentaire.</p>"
-        }
-      }
-    },
-    "Elusive Prey": {
-      "name": "Proie insaisissable",
-      "description": "<p>Lorsque qu’un jet d’attaque contre vous réussit, vous pouvez <strong>cocher un Stress</strong> et lancer un <strong>d4</strong>. Ajoutez le résultat à votre Esquive contre cette attaque.</p>",
-      "actions": {
-        "9lvrqQKTEB3NRwvM": {
-          "name": "Cocher un Stress",
-          "description": ""
-        }
-      }
-    },
-    "Fleet": {
-      "name": "Vif",
-      "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dé.</p>",
-      "actions": {
-        "pn5p2ocVvVPzDyAX": {
-          "name": "Se déplacer",
-          "description": "<p><strong>Dépensez un Espoir</strong> pour vous déplacer jusqu’à portée Longue sans lancer de dé.</p>"
-        }
-      }
-    },
-    "Fragile": {
-      "name": "Fragile",
-      "description": "<p>Lorsque vous subissez des dégâts Majeurs ou Graves, vous sortez de votre Forme bestiale.</p>"
-    },
-    "Hobbling Strike": {
-      "name": "Coup estropiant",
-      "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour rendre la cible temporairement <em>Vulnérable</em>.</p>",
-      "effects": {
-        "2kKkV9zhfvqA2vlt": {
-          "name": "Coup estropiant",
-          "description": ""
-        }
-      },
-      "actions": {
-        "p8DESOMGA6dLwEMz": {
-          "name": "Cocher un Stress",
-          "description": ""
-        }
-      }
-    },
-    "Hollow Bones": {
-      "name": "Os creux",
-      "description": "<p>Vous subissez une pénalité de −2 à vos seuils de dégâts.</p>",
-      "effects": {
-        "RM8wHu5GIF6zfF7V": {
-          "name": "Os creux",
-          "description": "<p>Vous subissez une pénalité de −2 à vos seuils de dégâts.</p>"
-        }
-      }
-    },
-    "Massive Stride": {
-      "name": "Foulée massive",
-      "description": "<p>Vous pouvez vous déplacer jusqu’à portée Longue sans lancer de dés. Vous ignorez les terrains difficiles (à la discrétion du MJ) grâce à votre taille.</p>"
     },
     "Ocean Master": {
       "name": "Maître des océans",
-      "description": "<p>Vous pouvez respirer et vous déplacer naturellement sous l’eau. Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez l'<em>Entraver</em> temporairement.</p>",
+      "description": "<p>Vous respirez et vous déplacez normalement sous l’eau. Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez la <em>Bloquer</em> temporairement.</p>",
       "effects": {
         "6GBczj8REkDmgX2Q": {
           "name": "Maître des océans",
@@ -657,14 +507,35 @@
       },
       "actions": {
         "ge2koBRj4snhIzDA": {
-          "name": "Entraver",
-          "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez l'<em>Entraver</em> temporairement.</p>"
+          "name": "Bloquer",
+          "description": "<p>Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez la Bloquer temporairement.</p>"
         }
       }
     },
     "Pack Hunting": {
       "name": "Chasse en meute",
-      "description": "<p>Lorsque vous réussissez une attaque contre la même cible qu’un allié ayant agi immédiatement avant vous, ajoutez un <strong>d8</strong> à votre jet de dégâts.</p>"
+      "description": "<p>Lorsque vous réussissez une attaque contre la même cible qu’un allié qui a agi immédiatement avant vous, ajoutez <strong>d8</strong> à votre jet de dégâts.</p>"
+    },
+    "Pack Predator": {
+      "name": "Prédateur en meute",
+      "examples": "Coyote, hyène, loup, etc.",
+      "effects": {
+        "amuFS9LlEnzZnaIN": {
+          "name": "Transformation en Forme bestiale",
+          "description": ""
+        }
+      },
+      "advantageOn": {
+        "WwCjWpa7n6KcP3kY": {
+          "value": "Attaquer"
+        },
+        "oNzBOc2bkcb7CrQk": {
+          "value": "Sprinter"
+        },
+        "wtz5CPetdNzXTyBA": {
+          "value": "Pister"
+        }
+      }
     },
     "Physical Defense": {
       "name": "Défense physique",
@@ -676,51 +547,159 @@
         }
       }
     },
+    "Pouncing Predator": {
+      "name": "Prédateur bondissant",
+      "examples": "Guépard, lion, panthère, etc.",
+      "effects": {
+        "GSmW6nJ3kyIoEK2H": {
+          "name": "Transformation en Forme bestiale",
+          "description": ""
+        }
+      },
+      "advantageOn": {
+        "q5bjThxdJ1JAuX2r": {
+          "value": "Attaquer"
+        },
+        "paOxE0DUkqKYVbss": {
+          "value": "Grimper"
+        },
+        "nDnJf1tiImA6ryyy": {
+          "value": "Se faufiler"
+        }
+      }
+    },
+    "Powerful Beast": {
+      "name": "Bête puissante",
+      "examples": "Ours, taureau, élan, etc.",
+      "effects": {
+        "AZGTvqzFVHa4wS1a": {
+          "name": "Transformation en Forme bestiale",
+          "description": ""
+        }
+      },
+      "advantageOn": {
+        "LhmE20iV5HBExx0A": {
+          "value": "Se repérer"
+        },
+        "EP4KQJfmXWGomsVC": {
+          "value": "Protéger"
+        },
+        "lMMv1eTry3N6rZCx": {
+          "value": "Effrayer"
+        }
+      }
+    },
     "Rampage": {
-      "name": "Carnage",
-      "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez lancer un d10 et ajouter le résultat au jet de dégâts. De plus, avant de faire un jet d’attaque, vous pouvez <strong>cocher un Stress</strong> pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>",
+      "name": "Saccager",
+      "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez lancer un d10 et ajouter le résultat au jet de dégâts. De plus, avant de faire un jet d’attaque, vous pouvez <strong>cocher un Stress</strong> pour gagner un bonus de +1 à votre Compétence pour cette attaque.</p>",
       "effects": {
         "A7l4JEBC1FFQajsN": {
-          "name": "Carnage",
-          "description": "<p>Avant de faire un jet d’attaque, vous pouvez cocher un Stress pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>"
+          "name": "Saccager",
+          "description": "<p>Avant de faire un jet d’attaque, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque.</p>"
         }
       },
       "actions": {
         "N7IoOHpqcvcJNsJQ": {
-          "name": "Gain de Maîtrise",
-          "description": "<p>Avant de faire un jet d’attaque, vous pouvez cocher un Stress pour obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>"
+          "name": "Cocher 1 Stress",
+          "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez lancer un d10 et ajouter le résultat au jet de dégâts. De plus, avant de faire un jet d’attaque, vous pouvez <strong>cocher un Stress</strong> pour gagner un bonus de +1 à votre Compétence pour cette attaque.</p>"
         }
       }
     },
     "Snapping Strike": {
-      "name": "Frappe fulgurante",
-      "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour l’attraper dans vos crocs, la rendant temporairement <em>Entravée</em> et <em>Vulnérable</em>.</p>",
+      "name": "Morsure implacable",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour la serrer entre vos mâchoires, ce qui la rend temporairement <em>Bloquée</em> et <em>Vulnérable</em>.</p>",
       "effects": {
         "y3EsJuInxE7juNXT": {
-          "name": "Frappe fulgurante",
+          "name": "Morsure implacable",
           "description": ""
         }
       },
       "actions": {
         "ib94yYJ1HA0dm0VC": {
-          "name": "Dépenser un Espoir",
-          "description": "<pLorsque vous réussissez une attaque contre une cible à portée de Mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour l’attraper dans vos crocs, la rendant temporairement <em>Entravée</em> et <em>Vulnérable</em>.</p>"
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Stalking Arachnid": {
+      "name": "Arachnide traqueur",
+      "examples": "Tarentule, araignée-loup, etc.",
+      "effects": {
+        "YkZX2yc2X0QDFPBG": {
+          "name": "Transformation en Forme bestiale",
+          "description": ""
+        }
+      },
+      "advantageOn": {
+        "udIR54Etg9sx2XbM": {
+          "value": "Attaquer"
+        },
+        "6On5GDzLxq6bao36": {
+          "value": "Grimper"
+        },
+        "IZjCaeEmcRBzGeDn": {
+          "value": "Se faufiler"
+        }
+      }
+    },
+    "Striking Serpent": {
+      "name": "Serpent mordeur",
+      "examples": "Cobra, crotale, vipère, etc.",
+      "effects": {
+        "qGhLojWa5430zRd1": {
+          "name": "Transformation en Forme bestiale",
+          "description": ""
+        }
+      },
+      "advantageOn": {
+        "5bQks8eptInw0g9i": {
+          "value": "Grimper"
+        },
+        "j0mztP3MfVkA8KVL": {
+          "value": "Duper"
+        },
+        "yuIbmhAqfJmtzE6x": {
+          "value": "Sprinter"
         }
       }
     },
     "Takedown": {
       "name": "Mise à terre",
-      "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer à portée de Mêlée d’une cible et effectuer un jet d’attaque contre elle. En cas de succès, vous gagnez un bonus de +2 à votre Maîtrise pour cette attaque et la cible doit cocher un Stress.</p>",
+      "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer à portée de Mêlée d’une cible et effectuez un jet d’attaque contre elle. Sur un succès, vous gagnez un bonus de +2 à votre Compétence pour cette attaque et la cible doit cocher un Stress.</p>",
       "effects": {
-        "hE6ciIusvKEtUQ8U": {
+        "BuKQ4yMAFebxj83k": {
           "name": "Mise à terre",
-          "description": ""
+          "description": "<p>Vous gagnez un bonus de +2 à votre Compétence pour cette attaque et la cible doit cocher un Stress.</p>"
         }
       },
       "actions": {
-        "DKorr1QzvtBz7d9y": {
-          "name": "Attaque",
-          "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer à portée de Mêlée d’une cible et effectuer un jet d’attaque contre elle. En cas de succès, vous gagnez un bonus de +2 à votre Maîtrise pour cette attaque et la cible doit cocher un Stress.</p>"
+        "9H8KTVtqnSlEGoZ1": {
+          "name": "Cocher 1 Stress",
+          "description": ""
+        }
+      }
+    },
+    "Terrible Lizard": {
+      "name": "Reptile terrifiant",
+      "examples": "Brachiosaure, tyrannosaure, etc.",
+      "effects": {
+        "qPtjZIkRVm68TGHN": {
+          "name": "Transformation en Forme bestiale",
+          "description": ""
+        }
+      },
+      "advantageOn": {
+        "onvcDZ0vtg88AjUn": {
+          "value": "Attaquer"
+        },
+        "poo5ToKvpeI1Kvr3": {
+          "value": "Duper"
+        },
+        "oPA8ogGHNDvxrJps": {
+          "value": "Effrayer"
+        },
+        "BIdGziN8wJX0iaHQ": {
+          "value": "Pister"
         }
       }
     },
@@ -735,8 +714,8 @@
       }
     },
     "Trample": {
-      "name": "Piétinement",
-      "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer en ligne droite jusqu’à portée Courte et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+1</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p><p>@Template[type:ray|range:close]</p>",
+      "name": "Piétiner",
+      "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer en ligne droite jusqu’à Courte portée au maximum et faire une attaque contre toutes les cibles en Mêlée par rapport à cette ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+1</strong> dégâts physiques en utilisant votre Compétence et sont temporairement <em>Vulnérables</em>.</p>",
       "effects": {
         "LkekG4IngVW9rFjI": {
           "name": "Piétiner",
@@ -746,37 +725,37 @@
       "actions": {
         "YCOTIv9IVEKpumbJ": {
           "name": "Attaque",
-          "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer en ligne droite jusqu’à portée Courte et effectuer une attaque contre toutes les cibles à portée de Mêlée sur la ligne. Les cibles contre lesquelles vous réussissez subissent <strong>d8+1</strong> dégâts physiques en fonction de votre Maîtrise et deviennent temporairement <em>Vulnérables</em>.</p>"
+          "description": "<p><strong>Cochez un Stress</strong> pour vous déplacer en ligne droite jusqu’à Courte portée au maximum et faire une attaque contre toutes les cibles en Mêlée par rapport à cette ligne. Les cibles contre lesquelles vous réussissez subissent d8+1 dégâts physiques en utilisant votre Compétence et sont temporairement Vulnérables.</p>"
         }
       }
     },
     "Undaunted": {
-      "name": "Intrépide",
+      "name": "Téméraire",
       "description": "<p>Vous gagnez un bonus de +2 à tous vos seuils de dégâts.</p>",
       "effects": {
         "wVoUVQJ2Ik7CiUuV": {
-          "name": "Intrépide",
+          "name": "Téméraire",
           "description": "<p>Vous gagnez un bonus de +2 à tous vos seuils de dégâts.</p>"
         }
       }
     },
     "Unyielding": {
       "name": "Inébranlable",
-      "description": "<p>Lorsque vous devez cocher un emplacement d’armure, lancez <strong>1d6</strong>. Sur un résultat de 5 ou plus, réduisez la gravité d’un seuil sans cocher d’emplacement d’armure.</p>",
+      "description": "<p>Lorsque vous devriez cocher un Emplacement d’armure, lancez un <strong>d6</strong>. Sur un 5 ou plus, vous réduisez la gravité des dégâts d’un seuil sans cocher d’Emplacement.</p>",
       "actions": {
         "hiGZCQpdTVqE5W4B": {
-          "name": "Lancer 1d6",
-          "description": "<p>Lorsque vous devez cocher un emplacement d’armure, lancez <strong>1d6</strong>. Sur un résultat de 5 ou plus, réduisez la gravité d’un seuil sans cocher d’emplacement d’armure.</p>"
+          "name": "Lancer un d6",
+          "description": ""
         }
       }
     },
     "Venomous Bite": {
       "name": "Morsure venimeuse",
-      "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, la cible devient temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible en Mêlée, elle est temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>",
       "effects": {
         "TTyAKKoUCoYXSMs4": {
           "name": "Empoisonné",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Une créature empoisonnée subit </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"><strong>1d10</strong></span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> dégâts physiques directs à chaque fois qu’elle agit.</span></p>"
+          "description": "<p>Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>"
         }
       },
       "actions": {
@@ -787,8 +766,8 @@
       }
     },
     "Venomous Strike": {
-      "name": "Coup venimeux",
-      "description": "<p>Effectuez une attaque contre un nombre illimité de cibles à portée Très courte. En cas de succès, la cible est temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>",
+      "name": "Frappe venimeuse",
+      "description": "<p>Effectuez une attaque contre autant de cibles à Très courte portée que vous le souhaitez. En cas de succès, une cible est temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>",
       "effects": {
         "1iQPj96LqUNkRaxE": {
           "name": "Empoisonné",
@@ -798,49 +777,64 @@
       "actions": {
         "igRoXxgaTT9tBQS7": {
           "name": "Attaque",
-          "description": "<p>Effectuez une attaque contre un nombre illimité de cibles à portée Très courte. En cas de succès, la cible est temporairement Empoisonnée. Une créature Empoisonnée subit <strong>1d10</strong> dégâts physiques directs chaque fois qu’elle agit.</p>"
+          "description": ""
         }
       }
     },
     "Vicious Maul": {
-      "name": "Lacération vicieuse",
-      "description": "<p>Lorsque vous réussissez une attaque contre une cible, vous pouvez <strong>dépenser un Espoir</strong> pour la rendre temporairement Vulnérable et obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>",
+      "name": "Mutilation vicieuse",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible, vous pouvez <strong>dépenser un Espoir</strong> pour la rendre temporairement Vulnérable et gagner un bonus de +1 à votre Compétence pour cette attaque.</p>",
       "effects": {
         "MIAh9XNwDXGDktCm": {
-          "name": "Lacéré",
+          "name": "Mutilé",
           "description": ""
-        }
-      },
-      "actions": {
-        "Cc53vyYz5ggKdIbx": {
-          "name": "Dépenser un Espoir",
-          "description": "<p>Lorsque vous réussissez une attaque contre une cible, vous pouvez <strong>dépenser un Espoir</strong> pour la rendre temporairement Vulnérable et obtenir un bonus de +1 à votre Maîtrise pour cette attaque.</p>"
         }
       }
     },
     "Warning Hiss": {
-      "name": "Sifflement d’avertissement",
-      "description": "<p><strong>Cochez un Stress</strong> pour forcer un nombre illimité de cibles à portée de Mêlée à reculer jusqu’à portée Très courte.</p>",
+      "name": "Sifflement avertisseur",
+      "description": "<p><strong>Cochez un Stress</strong> pour obliger autant de cibles en Mêlée que vous le souhaitez à reculer à Très courte portée.</p>",
       "actions": {
         "D9YmUP1aeiCzNxcC": {
-          "name": "Cocher un Stress",
-          "description": "<p><strong>Cochez un Stress</strong> pour forcer un nombre illimité de cibles à portée de Mêlée à reculer jusqu’à portée Très courte.</p>"
+          "name": "Cocher 1 Stress",
+          "description": ""
         }
       }
     },
     "Webslinger": {
-      "name": "Tisseur de toiles",
-      "description": "<p>Vous pouvez créer une toile solide utile pour l’aventure et le combat. La toile peut supporter une créature. Vous pouvez temporairement <em>Entraver</em> une cible à portée Courte en réussissant un jet de Finesse contre elle.</p>",
+      "name": "Tisseur de fils",
+      "description": "<p>Vous savez créer une toile très solide, aussi utile pour se battre que pour partir à l’aventure. Elle est assez résistante pour supporter une seule créature. Vous pouvez temporairement <em>Bloquer</em> une cible à Courte portée si vous réussissez un jet de Finesse contre elle.</p>",
       "effects": {
         "cBJueH89gNvvDKfQ": {
-          "name": "Tisseur de toiles",
+          "name": "Tisseur de fils",
           "description": ""
         }
       },
       "actions": {
         "vRU6xutkp3VYxZ0i": {
-          "name": "Entraver",
+          "name": "Bloquer",
+          "description": "<p>Vous pouvez temporairement Bloquer une cible à Courte portée si vous réussissez un jet de Finesse contre elle.</p>"
+        }
+      }
+    },
+    "Winged Beast": {
+      "name": "Bête ailée",
+      "examples": "Faucon, hibou, corbeau, etc.",
+      "effects": {
+        "Ln3atrxiqtPA0Wi6": {
+          "name": "Transformation en Forme bestiale",
           "description": ""
+        }
+      },
+      "advantageOn": {
+        "DgZ77yPVJqNq7rxY": {
+          "value": "Duper"
+        },
+        "HCH9ogsxcP0r3fU2": {
+          "value": "Localiser"
+        },
+        "WST3bOmxoIeSHYqX": {
+          "value": "Effrayer"
         }
       }
     }

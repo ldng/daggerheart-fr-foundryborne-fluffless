@@ -12,8 +12,10 @@
     }
   },
   "folders": {
+    "Assassin": "Assassin",
     "Bard": "Barde",
-    "Class Features": "Spécificités de classe",
+    "Brawler": "Pugiliste",
+    "Class Features": "Aptitudes de classe",
     "Class Items": "Objets de classe",
     "Druid": "Druide",
     "Guardian": "Gardien",
@@ -22,57 +24,57 @@
     "Seraph": "Séraphin",
     "Sorcerer": "Ensorceleur",
     "Standard Take": "Objets de départ",
+    "Warlock": "Occultiste",
     "Warrior": "Guerrier",
+    "Witch": "Sorcière",
     "Wizard": "Magicien"
   },
   "entries": {
-    "Bard": {
-      "name": "Barde",
-      "description": "<p><strong>Remarque : au niveau 5, utilisez Ralliement (niveau 5) à la place de Ralliement dans les spécificités de classe. (L'automatisation sera implantée dans une prochaine version)</strong></p><p><br />Les bardes sont les personnes les plus charismatiques de tous les royaumes. Les membres de cette classe sont passés maîtres dans l'art de captiver leur public et se spécialisent dans divers types de performances, notamment le chant, la musique, la narration d'histoires fantastiques ou d'anecdotes humoristiques. Qu'ils se produisent devant un public ou s'adressent à un individu, les bardes s'épanouissent dans les situations sociales. Les membres de cette profession se lient et s'entraînent dans des écoles ou des guildes, mais un courant d'égocentrisme traverse ceux qui ont une prédilection pour le métier de barde. Bien qu'ils soient la classe la plus susceptible de rallier les gens, un barde de mauvaise humeur peut tout aussi facilement diviser un groupe.</p>"
+    "50ft of Rope": {
+      "name": "15 m de corde",
+      "description": ""
     },
-    "Druid": {
-      "name": "Druide",
-      "description": "<p>Devenir druide est plus qu'un métier, c'est une vocation pour ceux qui souhaitent apprendre de la magie de la nature sauvage et la protéger. Si l'on peut sous-estimer un druide bienveillant qui se consacre à la culture discrète des plantes, les druides qui canalisent les forces indomptées de la nature sont terrifiants à voir. Les druides cultivent leurs capacités en petits groupes, souvent liés par une philosophie ou un lieu spécifique, mais certains choisissent de travailler seuls. Grâce à des années d'étude et de dévouement, les druides peuvent apprendre à se transformer en bestiales et à façonner la nature elle-même.</p>"
+    "A Romance Novel": {
+      "name": "Un roman d’amour",
+      "description": ""
     },
-    "Guardian": {
-      "name": "Gardien",
-      "description": "<p>Le titre de gardien désigne toute une gamme de professions martiales, qui reflète davantage la boussole morale et la force inébranlable de ses détenteurs que leurs techniques de combat. Si de nombreux gardiens rejoignent des groupes militants pour défendre un pays ou une cause, ils sont plus enclins à suivre les quelques personnes qui leur sont chères, au mépris du reste. Les gardiens sont connus pour leur férocité au combat, même face à un ennemi supérieur en nombre, et pour leur dévouement sans faille envers leurs compagnons. Malheur à ceux qui s'en prennent à un allié d'un gardien, car celui- ci ripostera sans pitié.</p>"
+    "A Sharpening Stone": {
+      "name": "Une pierre à aiguiser",
+      "description": ""
     },
-    "Ranger": {
-      "name": "Rôdeur",
-      "description": "<p>Les Rôdeurs sont des chasseurs hautement qualifiés qui, malgré leurs compétences martiales, mettent rarement leurs talents au service d'une armée. Grâce à leur maîtrise du corps et à leur connaissance approfondie de la nature sauvage, les Rôdeurs deviennent des tacticiens rusés, poursuivant leurs proies avec habileté et patience. De nombreux Rôdeurs traquent et combattent aux côtés d'un animal de compagnie avec lequel ils ont tissé un lien spirituel puissant. En affinant leurs compétences dans la nature, les Rôdeurs deviennent des pisteurs experts, aussi aptes à piéger leurs ennemis qu'à les attaquer de front.</p>"
-    },
-    "Rogue": {
-      "name": "roublard",
-      "description": "<p>Les roublards sont des scélérats, tant dans leur attitude que dans leurs actes. Généralement connus pour être des menteurs et des voleurs, les meilleurs d'entre eux évoluent dans l'anonymat. Grâce à leur intelligence et à leur habileté au combat, les roublards manipulent leurs ennemis aussi facilement qu'ils crochètent des serrures, escaladent des fenêtres ou assènent des coups sournois. Ces maîtres de la magie manipulent les ombres et les mouvements, ajoutant ainsi à leur répertoire toute une gamme d'outils utiles et mortels. Les roublards créent souvent des guildes pour rencontrer de futurs complices, trouver des missions et perfectionner leurs compétences secrètes, prouvant ainsi qu'il existe un code d'honneur parmi les roublards pour ceux qui savent où chercher.</p>"
-    },
-    "Seraph": {
-      "name": "Séraphin",
-      "description": "<p>Les séraphins sont des guerriers et des guérisseurs divins animés d'une mission sacrée. Il existe une grande variété de divinités dans les royaumes, et ces dieux nomment donc de nombreux types de séraphins. Leur éthique s'aligne traditionnellement sur le domaine ou les objectifs de leur dieu, tels que défendre les faibles, exercer la vengeance, protéger une terre ou un artefact, ou défendre une foi particulière. Certains séraphins s'allient à une armée ou à une région, pour le plus grand bonheur de leurs dirigeants, mais d'autres croisés combattent les folies du royaume des mortels. Il vaut mieux être l'allié d'un séraphin que son ennemi, car ils sont des adversaires redoutables pour ceux qui défient leur mission.</p>"
-    },
-    "Sorcerer": {
-      "name": "Ensorceleur",
-      "description": "<p>Tous les utilisateurs de magie innée ne choisissent pas d'affiner leur art, mais ceux qui le font peuvent devenir de puissants ensorceleurs. Les dons de ces utilisateurs se transmettent de génération en génération, même si la famille ignore leur existence ou est réticente à les pratiquer. Les capacités d'un ensorceleur peuvent aller de l'élémentaire à l'illusoire et au-delà, et de nombreux praticiens se regroupent en collectifs en fonction de leurs talents. Devenir un ensorceleur redoutable ne consiste pas à acquérir des pouvoirs, mais à apprendre à cultiver et à contrôler ceux que l'on possède déjà. La magie d'un ensorceleur malavisé ou indiscipliné est en effet une force dangereuse.</p>"
-    },
-    "Warrior": {
-      "name": "Guerrier",
-      "description": "<p>Devenir un guerrier nécessite des années, voire toute une vie, d'entraînement et de dévouement pour maîtriser les armes et la violence. Alors que beaucoup de ceux qui cherchent à se battre ne font que perfectionner leur force, les guerriers comprennent l'importance d'un corps et d'un esprit agiles, ce qui fait d'eux les combattants les plus recherchés dans tous les royaumes. Souvent, les guerriers trouvent un emploi dans une armée, une bande de mercenaires ou même une garde royale, mais leur potentiel est gaspillé dans toute position où ils ne peuvent pas continuer à améliorer et à développer leurs compétences. Les guerriers sont connus pour avoir une arme préférée ; se mettre entre eux et leur lame serait une grave erreur.</p>"
-    },
-    "Wizard": {
-      "name": "Magicien",
-      "description": "<p>Que ce soit dans le cadre d'une institution ou d'études individuelles, ceux que l'on appelle les magiciens acquièrent et perfectionnent d'immenses pouvoirs magiques au fil d'années d'apprentissage à l'aide de divers outils, notamment des livres, des pierres, des potions et des herbes. Certains magiciens consacrent leur vie à la maîtrise d'une école de magie particulière, tandis que d'autres s'initient à un large éventail de disciplines. De nombreux magiciens deviennent des figures sages et puissantes au sein de leurs communautés, conseillant les dirigeants, fournissant des médicaments et des soins, et même dirigeant des conseils de guerre. Bien que tous ces mages travaillent dans le but commun d'acquérir des connaissances magiques, les magiciens sont souvent ceux qui connaissent le plus de conflits au sein de leurs propres rangs, car l'acquisition, la conservation et le partage de secrets puissants sont des sujets de débats intenses qui ont entraîné d'innombrables morts.</p>"
+    "A small, harmless pet": {
+      "name": "Un petit animal de compagnie inoffensif",
+      "description": ""
     },
     "Arcane Sense": {
       "name": "Sens arcanique",
-      "description": "<p>Vous sentez la présence de personnes et d’objets magiques à Courte portée.</p>"
+      "description": "<p>Vous pouvez sentir la présence de personnes et d’objets magiques à Courte portée.</p>"
+    },
+    "Assassin": {
+      "name": "Assassin",
+      "description": "<p>Les assassins sont passés maîtres dans l’art d’infliger des blessures mortelles par des frappes d’une grande précision. Contrairement à ceux qui ne voient dans la violence qu’un moyen d’arriver à leurs fins, les assassins abordent la mort comme un métier. Nombre d’entre eux tiennent leur art pour noble, voire sacré, et certains rejoignent des guildes afin de le perfectionner, d’affermir leurs convictions et de gagner leur vie. On loue leurs services dans toutes les couches de la société : souverains puissants soucieux d’éviter une guerre ouverte, négociants résolus à se débarrasser de la concurrence, ou simples gens désireux de régler un vieux compte. Bien souvent, l’assassin est le dernier recours contre ceux que l’on croyait impossibles à abattre. Si certains de ces redoutables professionnels élimineront quiconque se dresse sur leur chemin, pourvu que la cause ou le prix en vaillent la peine, d’autres obéissent à un code moral strict ou à des règles personnelles qui dictent le choix de leurs cibles. Quiconque devient la cible d’un assassin peut déjà se compter parmi les morts.</p>"
     },
     "Attack Of Opportunity": {
-      "name": "Attaque d'opportunité",
-      "description": "<p>Lorsqu’un adversaire en Mêlée tente de quitter cette portée, effectuez un jet de réaction en utilisant un trait de votre choix contre sa Difficulté. Choisissez un effet sur un succès, ou deux si vous remportez un succès critique :</p><ul><li><p>Il ne peut pas bouger de là où il se trouve.</p></li><li><p>Vous lui infligez des dégâts égaux à ceux de votre arme principale.</p></li><li><p>Vous vous déplacez avec lui.</p></li></ul>"
+      "name": "Attaque d’opportunité",
+      "description": "<p>Si un adversaire en Mêlée tente de passer au-delà de cette portée, effectuez un jet de réaction basé sur le trait de votre choix contre sa Difficulté. Choisissez l’un des effets suivants sur un succès ou deux d’entre eux sur un succès critique.</p><ul><li><p>L’adversaire ne peut pas quitter sa position.</p></li><li><p>Vous lui infligez des dégâts égaux à ceux de votre arme principale.</p></li><li><p>Vous vous déplacez avec lui.</p></li></ul>",
+      "actions": {
+        "SOuw91PqJqsFJUVO": {
+          "name": "Jet de réaction",
+          "description": ""
+        }
+      }
+    },
+    "Bard": {
+      "name": "Barde",
+      "description": "<p>Les bardes sont les individus les plus charismatiques des royaumes. Les membres de cette classe sont des maîtres de la fascination et se spécialisent dans toutes sortes de représentations, comme le chant, les instruments de musique, les récits, les blagues et autres. Qu’ils se produisent devant un parterre de spectateurs ou qu’ils s’adressent à une seule personne, les bardes sont à leur aise dans toutes les situations sociales. Les membres de cette profession se forment et forgent des liens dans des écoles ou des guildes, mais un égotisme sous-jacent court parmi eux. Ils ont beau être la classe la plus à même de rassembler des gens, il suffit d’un barde au mauvais caractère pour déchirer un groupe.</p>"
+    },
+    "Basic Supplies": {
+      "name": "Fournitures de base",
+      "description": ""
     },
     "Beastform": {
       "name": "Forme bestiale",
-      "description": "<p>Cochez un Stress pour vous transformer magiquement en une créature de votre niveau ou d'un niveau inférieur dans la liste des Formes bestiales. Vous pouvez abandonner cette forme à tout moment. Pendant la transformation, vous ne pouvez pas utiliser d'armes ni lancer de sorts à partir de cartes de domaine, mais vous pouvez toujours utiliser les autres caractéristiques ou spécificités auxquelles vous avez accès. Les sorts que vous lancez avant votre transformation restent actifs et durent pendant leur durée normale, et vous pouvez parler et communiquer normalement. De plus, vous gagnez les caractéristiques de la Forme bestiale, ajoutez son bonus d'Évasion à votre Évasion et utilisez le trait spécifié dans ses statistiques pour votre attaque. Lorsque vous êtes sous une Forme bestiale, votre armure fait partie de votre corps et vous cochez les emplacements d'armure comme d'habitude ; lorsque vous quittez une Forme bestiale, les emplacements d'armure cochés restent cochés. Si vous cochez votre dernier point de vie, vous quittez automatiquement cette forme.</p>",
+      "description": "<p>Cochez un Stress pour vous transformer par magie en une créature de votre palier ou d’un palier inférieur issue de la liste des Formes bestiales. Vous pouvez abandonner cette forme à tout instant. Tant que vous êtes transformé, vous ne pouvez pas utiliser d’arme ni lancer de sorts venant d’une carte de domaine, mais vous pouvez tout de même utiliser les autres capacités et aptitudes auxquelles vous avez accès. Les sorts que vous avez lancés avant votre transformation restent actifs pendant leur durée normale et vous pouvez encore parler et communiquer normalement. De plus, vous gagnez les aptitudes de la Forme bestiale, vous ajoutez son Esquive à la vôtre et utilisez les traits indiqués dans ses statistiques lors de vos attaques. Lorsque vous êtes sous Forme bestiale, votre armure se fond dans votre corps et vous cochez vos Emplacements d’armure comme à l’accoutumée. Lorsque vous quittez une Forme bestiale, ces Emplacements d’armure restent cochés. Si vous cochez votre dernier point de Blessure, vous quittez automatiquement la Forme bestiale.</p>",
       "actions": {
         "MN2U7f7ypnQeg1PY": {
           "name": "Forme bestiale",
@@ -80,159 +82,295 @@
         }
       }
     },
+    "Book about your secret hobby": {
+      "name": "Un livre sur votre passe-temps secret",
+      "description": ""
+    },
+    "Brawler": {
+      "name": "Pugiliste",
+      "description": "<p>Experts du combat à mains nues, les pugilistes font de leur corps une arme redoutable. Qu’ils aient suivi un enseignement en bonne et due forme, étudié auprès d’un mentor ou appris leur art au fil des combats, leur apprentissage est toujours exigeant, car il leur faut amener le corps et l’esprit à ne faire plus qu’un. Appréciés pour leur puissance et leur polyvalence, les pugilistes rejoignent généralement un groupe ou une cause lorsque le besoin ou l’envie s’en fait sentir. Leur corps étant leur meilleure arme, ils sont sans cesse en quête de nouveaux défis ou de partenaires d’entraînement réguliers, afin d’entretenir leur maîtrise et d’enrichir leur répertoire de nouvelles techniques. S’ils peuvent sembler inoffensifs à qui a l’habitude d’affronter des ennemis armés jusqu’aux dents, les pugilistes accomplissent souvent davantage à poings nus qu’un soldat ordinaire l’épée à la main.</p>"
+    },
+    "Broken Compass": {
+      "name": "Une boussole en apparence cassée",
+      "description": ""
+    },
+    "Bundle of Offerings": {
+      "name": "Un paquet d’offrandes",
+      "description": ""
+    },
+    "Carving that symbolizes your patron": {
+      "name": "Une sculpture qui symbolise votre protecteur",
+      "description": ""
+    },
     "Channel Raw Power": {
       "name": "Canaliser la puissance brute",
-      "description": "<p>Une fois par long repos, vous pouvez placer une carte de domaine de votre main dans votre Caveau et choisir de :</p><ul><li><p>Soit gagner un montant d’Espoir égal au niveau de la carte.</p></li><li><p>Soit améliorez un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal à deux fois le niveau de la carte.</p></li></ul>",
+      "description": "<p>Une fois par long repos, vous pouvez placer une carte de domaine de votre main dans votre caveau et choisir entre :</p><ul><li><p>Gagner un montant d’Espoir égal au niveau de la carte.</p></li><li><p>Améliorer un sort qui inflige des dégâts : il gagne un bonus au jet de dégâts égal à deux fois le niveau de la carte.</p></li></ul>",
       "actions": {
         "YFmqnbMx540su2Ni": {
           "name": "Canaliser",
-          "description": "<p><p>Une fois par long repos, vous pouvez placer une carte de domaine de votre main dans votre Caveau et choisir de :</p><ul><li><p>Soit gagner un montant d’Espoir égal au niveau de la carte.</p></li><li><p>Soit améliorez un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal à deux fois le niveau de la carte.</p></li></ul>"
+          "description": ""
         }
       }
     },
     "Cloaked": {
-      "name": "Dissimulé",
-      "description": "<p>À chaque fois que vous devriez être Caché, vous êtes à la place Dissimulé. En plus des avantages de l’état Caché, tant que vous êtes Dissimulé, vous restez invisible si vous demeurez immobile lorsqu’un adversaire se déplace jusqu’à un endroit d’où il devrait normalement vous voir. Après avoir effectué une attaque ou terminé un déplacement dans la ligne de vue d’un adversaire, vous n’êtes plus Dissimulé.</p>"
+      "name": "Camouflé",
+      "description": "<p>Chaque fois que vous devriez être Caché, vous êtes à la place Camouflé. En plus des avantages de l’état Caché, tant que vous êtes Camouflé et que vous restez immobile, vous êtes invisible aux yeux des adversaires qui se déplacent à un endroit où ils devraient normalement vous voir. Vous n’êtes plus Camouflé si vous entrez dans le champ de vision d’un adversaire, que vous vous y déplacez, ou si vous attaquez.</p>"
     },
     "Combat Training": {
       "name": "Entraînement au combat",
-      "description": "<p>Vous ignorez l'encombrement lorsque vous équipez des armes. Lorsque vous infligez des dégâts physiques, vous gagnez un bonus à votre jet de dégâts égal à votre niveau.</p>",
+      "description": "<p>Vous ignorez l’encombrement lorsque vous équipez des armes. Lorsque vous infligez des dégâts physiques, vous gagnez un bonus à votre jet de dégâts égal à votre niveau.</p>",
       "effects": {
         "Y7sTM0tw0VpgU6pC": {
           "name": "Entraînement au combat",
-          "description": "<p>Vous ignorez l'encombrement lorsque vous équipez des armes. Lorsque vous infligez des dégâts physiques, vous gagnez un bonus à votre jet de dégâts égal à votre niveau.</p>"
+          "description": "<p>Vous ignorez l’encombrement lorsque vous équipez des armes. Lorsque vous infligez des dégâts physiques, vous gagnez un bonus à votre jet de dégâts égal à votre niveau.</p>"
         }
       }
+    },
+    "Combo Strike": {
+      "name": "Enchaînement",
+      "description": "<p>Après avoir lancé les dégâts d’une attaque réussie avec une arme de Mêlée, vous pouvez <strong>cocher un Stress</strong> pour déclencher un enchaînement. Lancez alors votre dé d’Enchaînement et notez le résultat, puis continuez à le lancer jusqu’à ce que le dernier résultat obtenu soit inférieur au précédent. Vous infligez des dégâts supplémentaires égaux au total de tous les résultats de votre dé d’Enchaînement lors de cette attaque. Ces résultats ne peuvent être modifiés d’aucune manière.</p><p>Votre dé d’Enchaînement est au départ un <strong>d4</strong>. Une fois par palier, vous pouvez l’augmenter d’un cran en guise d’option de progression.</p>",
+      "actions": {
+        "ZRZ0l8WZQdzg656w": {
+          "name": "Cocher 1 Stress",
+          "description": ""
+        }
+      }
+    },
+    "Commune": {
+      "name": "Communion",
+      "description": "<p>Une fois par long repos, dans un moment de calme, vous pouvez communier avec un ancêtre, une divinité, un esprit ou un être d’un autre monde. Posez-lui une question, puis lancez un nombre de <strong>[[/r d6]]{d6}</strong> égal à votre trait d’Incantation. Choisissez l’un des résultats et reportez-vous à la table ci-dessous pour en connaître l’effet.</p><ul><li><p>1–3 : vous percevez une saveur, une odeur ou une sensation liée à la réponse.</p></li><li><p>4–5 : vous entendez des sons ou avez une vision liés à la réponse.</p></li><li><p>6 : vous vivez par l’esprit une scène liée à la réponse, comme si vous y étiez.</p></li></ul>",
+      "actions": {
+        "3KkvH8q9Gq7Rp0mT": {
+          "name": "Communier",
+          "description": ""
+        }
+      }
+    },
+    "Deadly Determination": {
+      "name": "Détermination implacable",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour effacer 2 Stress.</p>",
+      "actions": {
+        "Fa4zqtVtWA1abjHL": {
+          "name": "Dépenser 3 Espoirs",
+          "description": ""
+        }
+      }
+    },
+    "Drawing Of A Lover": {
+      "name": "Le portrait de l’être aimé",
+      "description": ""
+    },
+    "Druid": {
+      "name": "Druide",
+      "description": "<p>Devenir druide ce n’est pas un simple passe-temps, c’est une vocation pour tous ceux qui désirent recevoir l’enseignement magique de la nature et la protéger. On pourrait être tenté de sous-estimer un druide qui pratique l’art discret et délicat de la culture florale, mais un druide qui canalise les forces sauvages de la nature est un spectacle terrifiant. Les druides développent leurs capacités en petits groupes souvent liés par une éthique donnée ou regroupés au même endroit, mais certains préfèrent œuvrer seuls. Après des années d’étude et de dévouement, ils parviennent à se transformer en animaux et à façonner la nature elle-même.</p>"
     },
     "Evolution": {
       "name": "Évolution",
-      "description": "<p><strong>Dépensez 3 Espoirs pour vous transformer en Forme bestiale sans cocher de Stress. Lorsque vous le faites, choisissez un trait à augmenter de +1 jusqu’à ce que vous quittiez cette Forme bestiale.<br /><br /><strong>Remarque : augmentez manuellement votre trait sur la fiche de personnage si cela est en vigueur.</strong></p>",
-      "effects": {
-        "vQOqLZAxOltAzsVv": {
-          "name": "Évolution : Agilité",
-          "description": "<p>Activez cet effet pour obtenir +1 en Agilité lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
-        },
-        "cwEsO1NZpkQHuoTT": {
-          "name": "Évolution : Force",
-          "description": "<p>Activez cet effet pour obtenir +1 en Force lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
-        },
-        "8P0nwRHNsVnHVPjq": {
-          "name": "Évolution : Finesse",
-          "description": "<p>Activez cet effet pour obtenir +1 en Finesse lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
-        },
-        "i2GhNGo5TnGtLuA0": {
-          "name": "Évolution : Instinct",
-          "description": "<p>Activez cet effet pour obtenir +1 en Instinct lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
-        },
-        "APQF1in1LXjBZh9n": {
-          "name": "Évolution : Présence",
-          "description": "<p>Activez cet effet pour obtenir +1 en Présence lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
-        },
-        "WwOvGJYJb4d37cOy": {
-          "name": "Évolution : Savoir",
-          "description": "<p>Activez cet effet pour obtenir +1 en Savoir lorsque vous utilisez Évolution. Désactivez-le lorsque vous quittez la Forme bestiale.</p>"
-        }
-      },
+      "description": "<p><strong>Dépensez 3 points d’Espoir</strong> pour passer sous Forme bestiale sans cocher de Stress. Lorsque vous le faites, augmentez un trait de votre choix de +1 jusqu’à ce que vous abandonniez cette Forme bestiale.</p>",
       "actions": {
         "bj4m9E8ObFT0xDQ4": {
           "name": "Forme bestiale",
-          "description": "<p>Dépensez 3 Espoirs pour vous transformer en Forme bestiale sans cocher de Stress. Lorsque vous le faites, choisissez un trait à augmenter de +1 jusqu’à ce que vous quittiez cette Forme bestiale.</p>"
+          "description": "<p>Dépensez 3 points d’Espoir pour passer sous Forme bestiale sans cocher de Stress. Lorsque vous le faites, augmentez un trait de votre choix de +1 jusqu’à ce que vous abandonniez cette Forme bestiale.</p>"
         }
       }
     },
+    "Family Heirloom": {
+      "name": "Un objet de famille",
+      "description": ""
+    },
+    "Favor": {
+      "name": "Faveur",
+      "description": "<p>Vous commencez avec 3 Faveurs. Vous pouvez consacrer un acte de pause à rendre hommage à votre protecteur. Décrivez de quelle manière, puis gagnez un nombre de Faveurs égal à votre trait d’Incantation. De plus, lorsque vous réussissez un jet d’action avec Espoir, vous pouvez choisir de gagner une Faveur au lieu d’un Espoir.</p>"
+    },
     "Frontline Tank": {
       "name": "Tank en première ligne",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour récupérer 2 emplacements d’armure.</p>",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour effacer 2 Emplacements d’armure.</p>",
       "actions": {
         "pRMSzC9XDSKmmLqT": {
           "name": "Dépenser 3 Espoirs",
-          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour récupérer 2 emplacements d’armure.</p>"
+          "description": ""
+        }
+      }
+    },
+    "Get In & Get Out": {
+      "name": "Entrer et sortir",
+      "description": "<p><strong>Dépensez un Espoir</strong> pour demander au MJ un moyen rapide ou discret d’entrer dans un lieu que vous voyez, ou d’en sortir. Votre prochain jet qui s’appuie sur cette information bénéficie d’un avantage.</p>",
+      "actions": {
+        "hJ5WWwwlksMze0iP": {
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Grappling Hook": {
+      "name": "Un grappin",
+      "description": ""
+    },
+    "Guardian": {
+      "name": "Gardien",
+      "description": "<p>Le terme de gardien représente tout un éventail de professionnels des armes et symbolise plus leur boussole morale et leur incroyable résistance que leurs méthodes de combat. Bien que de nombreux gardiens rejoignent des groupes défenseurs d’un pays ou d’une cause, ils ont plus de chances de suivre les gens auxquels ils tiennent et d’envoyer au diable la majorité. Les gardiens sont réputés pour se battre avec une grande férocité, même quand tout joue en leur défaveur, et protéger leurs alliés avant tout. Malheur à celui qui blesse le camarade d’un gardien, car ce dernier rendra coup pour coup.</p>"
+    },
+    "Hand wraps from a mentor": {
+      "name": "Des bandages de mains offerts par un mentor",
+      "description": ""
+    },
+    "Hex": {
+      "name": "Maléfice",
+      "description": "<p><strong>Cochez un Stress</strong> pour frapper temporairement d’un <em>Maléfice</em> une cible à Longue portée. Tant qu’elle subit le <em>Maléfice</em>, la cible a un malus à ses jets de dégâts et à sa Difficulté égal à votre palier. Le nombre maximal de créatures que vous pouvez frapper d’un <em>Maléfice</em> en même temps est égal à votre trait d’Incantation.</p>",
+      "effects": {
+        "Pl35ZLKEWDU5nlUj": {
+          "name": "Maléfice",
+          "description": "<p>Tant qu’elle subit le <em>Maléfice</em>, la cible a un malus à ses jets de dégâts et à sa Difficulté égal à votre palier.</p>"
+        }
+      },
+      "actions": {
+        "tkcohPwyQpJ2Qj7G": {
+          "name": "Maléfice",
+          "description": ""
         }
       }
     },
     "Hold Them Off": {
-      "name": "N'avancez pas",
-      "description": "<p>Lorsque vous réussissez une attaque avec une arme. <strong>Dépensez 3 Espoirs</strong> et utilisez ce même jet contre deux adversaires supplémentaires à portée d’attaque.</p>",
+      "name": "N’avancez pas",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> lorsque vous réussissez une attaque à l’aide d’une arme pour appliquer le même jet contre deux adversaires supplémentaires à portée de l’attaque.</p>",
       "actions": {
         "yhVUna5biFAN0o2Y": {
           "name": "Dépenser 3 Espoirs",
-          "description": "<p>Lorsque vous réussissez une attaque avec une arme. Dépensez 3 Espoirs et utilisez ce même jet contre deux adversaires supplémentaires à portée d’attaque.</p>"
+          "description": ""
         }
       }
+    },
+    "I Am the Weapon": {
+      "name": "Je suis l’arme",
+      "description": "<p>Vos attaques à mains nues valent n’importe quelle lame. Tant que vous n’avez aucune autre arme active, vous êtes équipé d’une arme principale appelée Frappe du pugiliste. Elle utilise le trait de votre choix, a une portée de Mêlée et inflige <strong>d8+d6</strong> dégâts physiques basés sur votre Compétence (le <strong>d8</strong> comme le <strong>d6</strong> dépendent de votre Compétence). Tant que cette arme est active, vous gagnez un bonus de +1 à votre Esquive.</p>",
+      "effects": {
+        "bGHd7NfUn4fL6u1g": {
+          "name": "Je suis l’arme",
+          "description": "<p>Vos attaques à mains nues valent n’importe quelle lame. Tant que vous n’avez aucune autre arme active, vous êtes équipé d’une arme principale appelée Frappe du pugiliste. Elle utilise le trait de votre choix, a une portée de Mêlée et inflige <strong>d8+d6</strong> dégâts physiques basés sur votre Compétence (le <strong>d8</strong> comme le <strong>d6</strong> dépendent de votre Compétence). Tant que cette arme est active, vous gagnez un bonus de +1 à votre Esquive.</p>"
+        }
+      }
+    },
+    "Letter(Never Opened)": {
+      "name": "Une lettre jamais ouverte",
+      "description": ""
     },
     "Life Support": {
       "name": "Soutien vital",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour permettre à un allié à portée Courte de récupérer 1 Point de Vie.</p>",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour effacer un point de Blessure à un allié à Courte portée.</p>",
       "actions": {
         "7xzDLC2PrlK1E2XO": {
-          "name": "Soigner",
-          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour permettre à un allié à portée Courte de récupérer 1 Point de Vie.</p>"
+          "name": "Soins",
+          "description": ""
         }
       }
     },
+    "List of names with several marked off": {
+      "name": "Une liste de noms dont plusieurs sont barrés",
+      "description": ""
+    },
     "Make a Scene": {
-      "name": "Mise en scène",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour <strong>Distraire temporairement une cible</strong> à portée <strong>Courte</strong>, lui infligeant une <strong>pénalité de -2</strong> à sa difficulté.</p>",
+      "name": "Faire une scène",
+      "description": "<p>Dépensez <strong>3 Espoirs</strong> pour <strong>Distraire temporairement une cible</strong> à <strong>Courte</strong> portée, ce qui impose un <strong>malus de −2</strong> à sa Difficulté.</p>",
       "effects": {
         "8G9zDv1gac6dEHmS": {
-          "name": "Mise en scène",
-          "description": ""
+          "name": "Faire une scène",
+          "description": "<p>Impose un malus de −2 à sa Difficulté.</p>"
         }
       },
       "actions": {
         "T6sfMJ9DRvF0IQZ4": {
-          "name": "Dépenser 3 Espoirs",
+          "name": "Dépenser 1 Espoir",
           "description": ""
+        }
+      }
+    },
+    "Marked for Death": {
+      "name": "Marque de mort",
+      "description": "<p>Lorsque vous réussissez une attaque avec une arme, vous pouvez <strong>cocher un Stress</strong> pour apposer sur la cible une <em>Marque de mort</em>. Lorsque vous infligez des dégâts à une cible qui porte votre <em>Marque de mort</em>, ajoutez au jet de dégâts un nombre de <strong>d4</strong> égal à votre palier.</p><p>Un seul adversaire à la fois peut porter votre <em>Marque de mort</em>. Cet état dure jusqu’à ce que vous preniez un repos, que l’adversaire qui porte la <em>Marque de mort</em> soit vaincu, ou que le MJ dépense un nombre de Peurs égal à votre palier pour l’effacer.</p>",
+      "effects": {
+        "JLvo5LKRfs0mMHAj": {
+          "name": "Marque de mort",
+          "description": "<p>Lorsque vous infligez des dégâts à une cible qui porte votre <em>Marque de mort</em>, ajoutez au jet de dégâts un nombre de <strong>d4</strong> égal à votre palier.</p><p>Un seul adversaire à la fois peut porter votre <em>Marque de mort</em>. Cet état dure jusqu’à ce que vous preniez un repos, que l’adversaire qui porte la <em>Marque de mort</em> soit vaincu, ou que le MJ dépense un nombre de Peurs égal à votre palier pour l’effacer.</p>"
+        },
+        "DUy0e3sEGIzSdBWA": {
+          "name": "Marque de mort",
+          "description": "<p>Lorsque vous infligez des dégâts à une cible qui porte votre <em>Marque de mort</em>, ajoutez au jet de dégâts un nombre de <strong>d4</strong> égal à votre palier.</p>"
+        }
+      },
+      "actions": {
+        "oMIvhtdhs9xi7juE": {
+          "name": "Cocher 1 Stress",
+          "description": "<p>Lorsque vous réussissez une attaque avec une arme, vous pouvez <strong>cocher un Stress</strong> pour apposer sur la cible une <em>Marque de mort</em>. Lorsque vous infligez des dégâts à une cible qui porte votre <em>Marque de mort</em>, ajoutez au jet de dégâts un nombre de <strong>d4</strong> égal à votre palier.</p>"
         }
       }
     },
     "Minor Illusion": {
       "name": "Illusion mineure",
-      "description": "<p>Faites un <strong>Jet d'incantation (10)</strong>. Sur un succès, vous créez une illusion visuelle mineure pas plus grande que vous-même à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou plus loin.</p>",
+      "description": "<p>Effectuez un <strong>jet d’Incantation (10)</strong>. Sur un succès, vous créez une illusion visuelle mineure pas plus grande que vous à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou plus loin.</p>",
       "actions": {
         "gLjqQ6KgxVeJljRt": {
-          "name": "Incanter",
+          "name": "Lancer le sort",
           "description": ""
         }
       }
     },
     "No Mercy": {
-      "name": "Sans pitié",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +1 à vos jets d’attaque jusqu’à votre prochain repos.</p>",
+      "name": "Pas de pitié",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +1 sur vos jets d’attaque jusqu’à votre prochain repos.</p>",
       "effects": {
         "XK4cCcz9sRGDJr0q": {
-          "name": "Sans pitié",
-          "description": "<p><strong>Gagnez</strong> un bonus de +1 à vos jets d’attaque jusqu’à votre prochain repos.</p>"
+          "name": "Pas de pitié",
+          "description": "<p>Vous gagnez un bonus de +1 sur vos jets d’attaque jusqu’à votre prochain repos.</p>"
         }
       },
       "actions": {
         "Kwav1cV1xvVO13sR": {
           "name": "Dépenser 3 Espoirs",
-          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +1 à vos jets d’attaque jusqu’à votre prochain repos.</p>"
+          "description": ""
         }
       }
     },
     "Not This Time": {
       "name": "Pas cette fois",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obliger un adversaire situé à portée Longue à relancer un jet d'attaque ou de dégâts.</p>",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obliger un adversaire à Longue portée à relancer un jet de dégâts ou d’attaque.</p>",
       "actions": {
         "lX5FtnuXaKOdRlLF": {
           "name": "Dépenser 3 Espoirs",
-          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obliger un adversaire situé à portée Longue à relancer un jet d'attaque ou de dégâts.</p>"
+          "description": ""
+        }
+      }
+    },
+    "Patron's Boon": {
+      "name": "Bienfait du protecteur",
+      "description": "<p>Lorsque vous ratez un jet, vous pouvez <strong>dépenser 3 Espoirs</strong> pour le relancer avec un avantage.</p>",
+      "actions": {
+        "zpFHqkrFkUNhB5hB": {
+          "name": "Dépenser 3 Espoirs",
+          "description": ""
+        }
+      }
+    },
+    "Patron's Pact": {
+      "name": "Pacte du protecteur",
+      "description": "<p>Vous vous êtes voué à une entité surnaturelle, comme un dieu, une fée ou un démon, en échange de pouvoir. Inscrivez son nom sur votre feuille de personnage, puis déterminez avec le MJ sa sphère d’influence (par exemple la Nature, le Chaos, la Sagesse, la Malice, l’Amour, la Guerre, la Justice ou la Mort). Avant d’effectuer un jet d’action lié à la sphère d’influence de votre protecteur, vous pouvez <strong>dépenser une Faveur</strong> pour invoquer son aide : lancez alors votre dé de Protecteur et ajoutez-en le résultat au total. Votre dé de Protecteur est au départ un <strong>[[/r d6]]</strong> et devient un <strong>[[/r d8]]</strong> au niveau 5.</p>",
+      "actions": {
+        "7RijWCUdHjGQDkJv": {
+          "name": "Lancer le dé de Protecteur",
+          "description": "<p>Avant d’effectuer un jet d’action lié à la sphère d’influence de votre protecteur, vous pouvez <strong>dépenser une Faveur</strong> pour invoquer son aide : lancez alors votre dé de Protecteur et ajoutez-en le résultat au total. Votre dé de Protecteur est au départ un <strong>[[/r d6]]</strong> et devient un <strong>[[/r d8]]</strong> au niveau 5.</p>"
         }
       }
     },
     "Prayer Dice": {
-      "name": "Dé de prière",
-      "description": "<p>Au début de chaque session, lancez un nombre de dés d4 égal à la caractéristique d'Incantation de votre sous-classe et placez-les sur votre feuille de personnage dans l'espace prévu à cet effet. Ce sont vos dés de prière. Vous pouvez dépenser n'importe quel nombre de dés de prière pour vous aider ou aider un allié à portée longue. Vous pouvez utiliser la valeur d'un dé dépensé pour réduire les dégâts subis, ajouter au résultat d'un jet après que celui-ci ait été effectué, ou gagner un Espoir égal au résultat. À la fin de chaque session, retirez tous les dés de prière non dépensés.</p>"
+      "name": "Dés de Prière",
+      "description": "<p>Au début de chaque session, lancez un nombre de d4 égal à votre Trait d’incantation de sous-classe et posez-les sur votre feuille de personnage dans l’espace prévu. Ce sont vos dés de Prière. Vous pouvez en dépenser autant que vous voulez pour aider un allié situé au maximum à Longue portée ou pour vous aider vous-même. Vous pouvez utiliser la valeur d’un dé dépensé pour réduire les dégâts sur le point d’être infligés, l’ajouter au résultat d’un jet une fois ce jet effectué ou pour gagner un montant d’Espoir égal au résultat. À la fin de chaque session, les dés de Prière non dépensés sont perdus.</p>"
     },
     "Prestidigitation": {
       "name": "Prestidigitation",
-      "description": "<p>Vous pouvez créer des effets magiques subtils et inoffensifs à volonté. Par exemple, vous pouvez changer la couleur d'un objet, créer une odeur, allumer une bougie, faire flotter un petit objet, éclairer une pièce ou réparer de petits objets.</p>"
+      "description": "<p>Vous pouvez produire des effets magiques discrets et inoffensifs à volonté. Par exemple, vous pouvez modifier la couleur d’un objet, générer une odeur, allumer une bougie, faire flotter un objet minuscule, éclairer une pièce ou réparer un petit objet.</p>"
     },
     "Rally": {
       "name": "Ralliement",
-      "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou récupérer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de Ralliement non utilisés. Au niveau 5, votre dé de Ralliement passe à un d8.</p>",
+      "description": "<p>Une fois par session, décrivez comment vous ralliez votre groupe et offrez à vos alliés et vous-même un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer et ajouter le résultat à son jet d’action, de réaction ou de dégâts ou pour effacer un nombre de Stress égal au résultat. À la fin de chaque session, les dés de Ralliement non dépensés sont perdus. Au niveau 5, votre dé de Ralliement devient un d8.</p>",
       "effects": {
         "FrSJH9vzDHkFGYQL": {
           "name": "Ralliement",
@@ -241,171 +379,129 @@
       },
       "actions": {
         "vI4Fph3y9ygsya9e": {
-          "name": "Ralliez vos alliés !",
+          "name": "Ralliez vos alliés !",
           "description": ""
         }
       }
     },
-    "Rally (Level 5)": {
-      "name": "Ralliement (niveau 5)",
-      "description": "<p>Une fois par session, décrivez comment vous galvanisez le groupe et octroyez-vous ainsi qu'à chacun de vos alliés un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer, ajouter le résultat à son jet d'action, son jet de réaction, son jet de dégâts ou récupérer un nombre de points de Stress égal au résultat. À la fin de chaque session, supprimez tous les dés de Ralliement non utilisés. Au niveau 5, votre dé de Ralliement passe à un d8.</p>",
-      "effects": {
-        "8CFxYJV8zE6Wabwj": {
-          "name": "Ralliement (Level 5)",
-          "description": ""
-        }
-      },
-      "actions": {
-        "Z1KWFrpXOqZWuZD1": {
-          "name": "Ralliez vos alliés !",
-          "description": ""
-        }
-      }
+    "Ranger": {
+      "name": "Rôdeur",
+      "description": "<p>Les rôdeurs sont des chasseurs particulièrement talentueux qui, malgré leurs compétences martiales, mettent rarement leurs talents au service d’une armée. Grâce à leur grande maîtrise physique et leurs connaissances approfondies de la nature, ils deviennent des tacticiens rusés et traquent leur proie avec autant de patience que d’astuce. Nombre d’entre eux chassent et combattent aux côtés d’un compagnon animal avec qui ils ont noué un puissant lien spirituel. Ils ont tant affûté leurs talents dans les étendues sauvages qu’ils sont devenus des traqueurs d’exception, tout aussi susceptibles de piéger leur proie que de l’attaquer de front.</p>"
     },
     "Ranger's Focus": {
       "name": "Proie du rôdeur",
-      "description": "<p><strong>Dépensez un Espoir</strong> et lancez une attaque contre une cible. En cas de succès, vous infligez les dégâts normaux de votre attaque et votre cible devient temporairement votre Proie. Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous connaissez précisément la direction où se trouve la cible. </p></li><li><p>Lorsque vous lui infligez des dégâts, l’adversaire doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>",
+      "description": "<p>Dépensez un Espoir et effectuez une attaque contre une cible. Sur un succès, vous infligez les dégâts normaux de l’attaque et faites temporairement de votre cible votre Proie. Jusqu’à ce que cette aptitude se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle.</p><ul><li><p>Vous savez précisément dans quelle direction elle se trouve.</p></li><li><p>Lorsque vous lui infligez des dégâts, elle doit cocher un Stress.</p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à l’aptitude Proie du rôdeur pour relancer vos dés de Dualité.</p></li></ul>",
       "effects": {
         "SXi2dQWqpwY9fap4": {
           "name": "Proie du rôdeur",
-          "description": "<p>Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous connaissez précisément la direction où se trouve la cible. </p></li><li><p>Lorsque vous lui infligez des dégâts, l’adversaire doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>"
+          "description": "<p>Jusqu’à ce que cette aptitude se termine ou que le rôdeur prenne une autre créature pour Proie, il bénéficie des avantages suivants contre sa Proie :</p><ul><li><p>Il sait précisément dans quelle direction elle se trouve.</p></li><li><p>Lorsqu’il lui inflige des dégâts, l’adversaire doit cocher un Stress.</p></li><li><p>Lorsqu’il rate une attaque contre elle, il peut mettre fin à l’aptitude Proie du rôdeur pour relancer ses dés de Dualité.</p></li></ul>"
         }
       },
       "actions": {
         "dTkLqUxZpW4xOEKW": {
           "name": "Dépenser 1 Espoir",
-          "description": "<p><strong>Dépensez un Espoir</strong> et lancez une attaque contre une cible. En cas de succès, vous infligez les dégâts normaux de votre attaque et votre cible devient temporairement votre Proie. Jusqu’à ce que cette spécificité se termine ou que vous preniez une autre créature pour Proie, vous bénéficiez des avantages suivants contre elle. </p><ul><li><p>Vous connaissez précisément la direction où se trouve la cible. </p></li><li><p>Lorsque vous lui infligez des dégâts, l’adversaire doit cocher un Stress. </p></li><li><p>Lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à la spécificité Proie du rôdeur pour relancer vos dés de dualité.</p></li></ul>"
+          "description": ""
         }
       }
     },
+    "Ring you can't remove": {
+      "name": "Un anneau que vous ne pouvez retirer",
+      "description": ""
+    },
+    "Rogue": {
+      "name": "Roublard",
+      "description": "<p>Les roublards sont des crapules, autant dans leur attitude que dans leurs pratiques. Réputés menteurs et voleurs, les meilleurs d’entre eux veillent à rester dans l’anonymat. Mettant à profit leur intellect aussi affûté que leurs lames, les roublards ont autant de facilité à prendre leurs ennemis au piège de manipulations sociales qu’à crocheter une serrure, passer par une fenêtre ou user de coups bas en combat. Ces maîtres des arts magiques manipulent les ombres et les mouvements afin d’ajouter une palette d’outils aussi variés que dangereux à leur répertoire. Les roublards se regroupent souvent en guilde où rencontrer leurs futurs complices, trouver du travail et affiner leurs talents cachés, prouvant ainsi qu’il y a de l’honneur chez les voleurs pour ceux qui savent où chercher.</p>"
+    },
     "Rogue's Dodge": {
       "name": "Esquive du roublard",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +2 en Esquive jusqu'à ce qu'une attaque vous touche. Ce bonus persiste jusqu’à votre prochain repos.</p>",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obtenir un bonus de +2 à l’Esquive jusqu’à ce qu’une attaque vous touche. Sinon, ce bonus persiste jusqu’à votre prochain repos.</p>",
       "effects": {
         "hhVjBro2osGDTT5g": {
-          "name": "Esquive du Roublard",
-          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +2 en Esquive jusqu'à ce qu'une attaque vous touche. Ce bonus persiste jusqu’à votre prochain repos.</p>"
+          "name": "Esquive du roublard",
+          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour obtenir un bonus de +2 à l’Esquive jusqu’à ce qu’une attaque vous touche. Sinon, ce bonus persiste jusqu’à votre prochain repos.</p>"
         }
       },
       "actions": {
         "GbQca7YphTh7skHG": {
           "name": "Dépenser 3 Espoirs",
-          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour gagner un bonus de +2 en Esquive jusqu'à ce qu'une attaque vous touche. Ce bonus persiste jusqu’à votre prochain repos.</p>"
+          "description": ""
         }
       }
+    },
+    "Rusted blade inscribed with an insignia": {
+      "name": "Une lame rouillée gravée d’un emblème",
+      "description": ""
+    },
+    "Scrying stone": {
+      "name": "Une pierre de divination",
+      "description": ""
+    },
+    "Secret Key": {
+      "name": "Une clef secrète",
+      "description": ""
+    },
+    "Seraph": {
+      "name": "Séraphin",
+      "description": "<p>Les séraphins sont des combattants et des guérisseurs divins animés par un dessein sacré. Il existe une multitude de dieux dans les royaumes et donc tout autant de types de séraphins différents. Leur éthique est généralement harmonisée avec le domaine ou les objectifs de leur divinité : protéger les faibles, se venger, protéger un lieu ou un artefact, défendre une religion… Certains séraphins s’allient à une armée ou une région, pour le plus grand plaisir de son dirigeant, mais d’autres combattent les nombreuses folies du Royaume mortel. Mieux vaut être l’allié d’un séraphin que son ennemi, car ce sont des adversaires terrifiants pour ceux qui contreviennent à leurs desseins.</p>"
+    },
+    "Set of Forgery Tools": {
+      "name": "Des outils de faussaire",
+      "description": ""
+    },
+    "Sigil of Your God": {
+      "name": "Un sceau de votre dieu",
+      "description": ""
+    },
+    "Small Bag (Rocks & Bones)": {
+      "name": "Un petit sac de cailloux et d’ossements",
+      "description": ""
     },
     "Sneak Attack": {
       "name": "Attaque sournoise",
-      "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Dissimulé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>",
+      "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou alors qu’un allié se trouve à portée de Mêlée de votre cible, ajoutez à votre jet de dégâts un nombre de d6 égal à votre palier.</p><ul><li><p>Niveau 1 → Palier 1</p></li><li><p>Niveau 2 à 4 → Palier 2</p></li><li><p>Niveau 5 à 7 → Palier 3</p></li><li><p>Niveau 8 à 10 → Palier 4</p></li></ul>",
       "effects": {
         "380jFzw756qSy5ae": {
           "name": "Attaque sournoise",
-          "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Dissimulé ou alors qu’un allié est en Mêlée avec votre cible, ajoutez un nombre de d6 égal à votre rang à votre jet de dégâts. </p><ul><li><p>Niveau 1 -&gt; Rang 1</p></li><li><p>Niveaux 2–4 -&gt; Rang 2 </p></li><li><p>Niveaux 5–7 -&gt; Rang 3 </p></li><li><p>Niveaux 8–10 -&gt; Rang 4</p></li></ul>"
+          "description": "<p>Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou alors qu’un allié se trouve à portée de Mêlée de votre cible, ajoutez à votre jet de dégâts un nombre de d6 égal à votre palier.</p><ul><li><p>Niveau 1 → Palier 1</p></li><li><p>Niveau 2 à 4 → Palier 2</p></li><li><p>Niveau 5 à 7 → Palier 3</p></li><li><p>Niveau 8 à 10 → Palier 4</p></li></ul>"
         }
       }
     },
-    "Strange Patterns": {
-      "name": "Motifs étranges",
-      "description": "<p><p>Choisissez un nombre compris entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de Dualité, vous gagnez un Espoir ou vous récupérez un Stress.</p><p></p><p>Vous pouvez changer ce nombre lors d’un repos long.</p>",
-      "actions": {
-        "RkqPzF1bdWzPPMml": {
-          "name": "Récupérer 1 Espoir/Stress",
-          "description": "<p>Choisissez un nombre compris entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de Dualité, vous gagnez un Espoir ou vous récupérez un Stress.</p><p></p><p>Vous pouvez changer ce nombre lors d’un repos long.</p>"
-        }
-      }
+    "Sorcerer": {
+      "name": "Ensorceleur",
+      "description": "<p>Les gens doués d’une magie innée ne cherchent pas forcément à l’améliorer, mais ceux qui s’attellent à cette tâche peuvent devenir de puissants ensorceleurs. Ces dons se transmettent au sein de la famille, même si cette dernière ignore les posséder ou rechigne à les utiliser. Les capacités d’un ensorceleur vont de la magie des éléments à celle de l’illusion, et nombre de ces mages se rassemblent en collectifs basés sur leurs talents. Pour devenir un formidable ensorceleur, il ne s’agit pas d’acquérir du pouvoir, mais de cultiver et contrôler celui que l’on possède déjà. La magie d’un ensorceleur malavisé ou indiscipliné est d’ailleurs une force redoutable.</p>"
     },
-    "Unstoppable": {
-      "name": "Inarrêtable",
-      "description": "Une fois par Repos long, vous pouvez devenir <em>Inarrêtable</em>. Vous gagnez un <strong>dé Inarrêtable</strong>. Au niveau 1, votre dé Inarrêtable est un d4. Placez-le sur votre fiche de personnage dans l’espace prévu, avec la valeur 1 face visible. Après avoir effectué un jet de dégâts qui inflige au moins 1 Point de Vie à une cible, augmentez la valeur du dé Inarrêtable de un.</p><p>Lorsque la valeur du dé dépasserait sa valeur maximale ou lorsque la scène se termine, retirez le dé et vous cessez d’être Inarrêtable. Au niveau 5, votre dé Inarrêtable devient un d6.</p><p>Lorsque vous êtes Inarrêtable, vous gagnez les avantages suivants :</p><ul><li><p>Vous réduisez la gravité des dégâts physiques d’un seuil (Grave vers Majeur, Majeur vers Mineur, Mineur vers Aucun).</p></li><li><p>Vous ajoutez la valeur actuelle du dé Inarrêtable à votre jet de dégâts.</p></li><li><p>Vous ne pouvez pas être <em>Entravé</em> ni <em>Vulnérable</em>.</p></li></ul><blockquote><p>Astuce : Si votre dé Inarrêtable est un d4 et que la face 4 est visible, vous retirez le dé la prochaine fois que vous devriez l’augmenter. En revanche, si votre dé Inarrêtable est passé à un d6 et que la face 4 est visible, vous le passerez à 5 la prochaine fois qu’il doit augmenter. Dans ce cas, vous retirez le dé uniquement lorsque vous devriez augmenter sa valeur au-delà de 6.</p></blockquote>",
+    "Square Up": {
+      "name": "Toiser",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour intimider une cible à Courte portée et la rendre temporairement <em>Vulnérable</em>.</p>",
       "effects": {
-        "xzQtFSuDS48kUdAZ": {
-          "name": "Inarrêtable",
+        "h8qyEkcZV8tP9cle": {
+          "name": "Toiser",
           "description": ""
         }
       },
       "actions": {
-        "KZiZ8m8uqH5iG96d": {
-          "name": "Devenir Inarrêtable",
-          "description": "<p>Une fois par Repos long, vous pouvez devenir <em>Inarrêtable</em>. Vous gagnez un <strong>dé Inarrêtable</strong>. Au niveau 1, votre dé Inarrêtable est un d4. Placez-le sur votre fiche de personnage dans l’espace prévu, avec la valeur 1 face visible. Après avoir effectué un jet de dégâts qui inflige au moins 1 Point de Vie à une cible, augmentez la valeur du dé Inarrêtable de un.</p><p>Lorsque la valeur du dé dépasserait sa valeur maximale ou lorsque la scène se termine, retirez le dé et vous cessez d’être Inarrêtable. Au niveau 5, votre dé Inarrêtable devient un d6.</p><p>Lorsque vous êtes Inarrêtable, vous gagnez les avantages suivants :</p><ul><li><p>Vous réduisez la gravité des dégâts physiques d’un seuil (Grave vers Majeur, Majeur vers Mineur, Mineur vers Aucun).</p></li><li><p>Vous ajoutez la valeur actuelle du dé Inarrêtable à votre jet de dégâts.</p></li><li><p>Vous ne pouvez pas être <em>Entravé</em> ni <em>Vulnérable</em>.</p></li></ul><blockquote><p>Astuce : Si votre dé Inarrêtable est un d4 et que la face 4 est visible, vous retirez le dé la prochaine fois que vous devriez l’augmenter. En revanche, si votre dé Inarrêtable est passé à un d6 et que la face 4 est visible, vous le passerez à 5 la prochaine fois qu’il doit augmenter. Dans ce cas, vous retirez le dé uniquement lorsque vous devriez augmenter sa valeur au-delà de 6.</p></blockquote>"
-        }
-      }
-    },
-    "Volatile Magic": {
-      "name": "Magie volatile",
-      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour relancer autant de vos dés de dégâts que vous le souhaitez lors d’une attaque qui inflige des dégâts magiques.</p>",
-      "actions": {
-        "JQPMlMLYMs84rWIy": {
+        "XfoeOZCHYYL0phnw": {
           "name": "Dépenser 3 Espoirs",
-          "description": "<p><strong>Dépensez 3 Espoirs</strong> pour relancer autant de vos dés de dégâts que vous le souhaitez lors d’une attaque qui inflige des dégâts magiques.</p>"
+          "description": ""
         }
       }
-    },
-    "Wildtouch": {
-      "name": "Toucher sauvage",
-      "description": "<p>Vous pouvez créer à volonté des effets inoffensifs et subtils liés à la nature, comme faire pousser rapidement une fleur, provoquer une légère rafale de vent ou allumer un feu de camp.</p>"
-    },
-    "50ft of Rope": {
-      "name": "Corde de 15 m",
-      "description": ""
-    },
-    "A Romance Novel": {
-      "name": "Un roman d'amour",
-      "description": ""
-    },
-    "A Sharpening Stone": {
-      "name": "Une pierre à aiguiser",
-      "description": ""
-    },
-    "Basic Supplies": {
-      "name": "Fournitures de base",
-      "description": ""
-    },
-    "Broken Compass": {
-      "name": "Boussole cassée",
-      "description": ""
-    },
-    "Bundle of Offerings": {
-      "name": "Un lot d'offrandes",
-      "description": ""
-    },
-    "Drawing Of A Lover": {
-      "name": "Dessin d'un être cher",
-      "description": ""
-    },
-    "Family Heirloom": {
-      "name": "Héritage familial",
-      "description": ""
-    },
-    "Grappling Hook": {
-      "name": "Grappin",
-      "description": ""
-    },
-    "Letter(Never Opened)": {
-      "name": "Lettre (jamais ouverte)",
-      "description": ""
-    },
-    "Secret Key": {
-      "name": "Clef secrète",
-      "description": ""
-    },
-    "Set of Forgery Tools": {
-      "name": "Jeu d'outils de contrefaçon",
-      "description": ""
-    },
-    "Sigil of Your God": {
-      "name": "Sceau de votre dieu",
-      "description": ""
-    },
-    "Small Bag (Rocks & Bones)": {
-      "name": "Petit sac (pierres et os)",
-      "description": ""
     },
     "Strange Dirty Pendant": {
-      "name": "Étrange pendentif crasseux",
+      "name": "Un étrange pendentif trouvé par terre",
       "description": ""
     },
+    "Strange Patterns": {
+      "name": "Étranges schémas",
+      "description": "<p>Choisissez un nombre entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de Dualité, gagnez un Espoir ou effacez un Stress.</p><p>Vous pouvez modifier ce nombre lorsque vous prenez un long repos.</p>",
+      "actions": {
+        "RkqPzF1bdWzPPMml": {
+          "name": "Effacer un Stress",
+          "description": ""
+        }
+      }
+    },
     "Tiny Elemental Pet": {
-      "name": "Petit familier élémentaire",
+      "name": "Un petit animal de compagnie élémentaire inoffensif",
       "description": "<p>Un petit familier élémentaire</p>"
     },
     "Torch": {
@@ -413,20 +509,76 @@
       "description": ""
     },
     "Totem from Mentor": {
-      "name": "Totem de mentor",
+      "name": "Un totem reçu de votre mentor",
       "description": ""
     },
     "Trophy from your First Kill": {
-      "name": "Trophée de votre première victime",
+      "name": "Un trophée de votre première proie abattue",
       "description": ""
+    },
+    "Unstoppable": {
+      "name": "Inarrêtable",
+      "description": "<p>Une fois par long repos, vous pouvez devenir Inarrêtable. Vous gagnez alors un dé Inarrêtable. Au niveau 1, il s’agit d’un d4. Placez-le sur votre feuille de personnage dans l’espace prévu à cet effet, en mettant le 1 sur le dessus. Une fois que vous avez effectué un jet de dégâts qui inflige 1 point de Blessure ou plus à une cible, augmentez la valeur du dé Inarrêtable de 1. Lorsque la valeur de ce dé devrait dépasser sa valeur maximale ou à la fin de la scène, retirez le dé ce qui met fin à Inarrêtable. Au niveau 5, votre dé Inarrêtable devient un d6. Tant que vous êtes Inarrêtable, vous bénéficiez des avantages suivants :</p><ul><li><p>Vous réduisez la gravité des dégâts physiques d’un seuil (de Graves à Majeurs, de Majeurs à Mineurs, de Mineurs à Aucun).</p></li><li><p>Vous ajoutez la valeur actuelle du dé Inarrêtable à votre jet de dégâts.</p></li><li><p>Vous ne pouvez pas être Bloqué ni Vulnérable.</p></li></ul><blockquote><p>Astuce. Si votre dé Inarrêtable est un d4 et que le 4 est actuellement face visible, vous le retirez du jeu la prochaine fois que vous devrez augmenter sa valeur. Cependant, si votre dé Inarrêtable est devenu un d6 et que le 4 est actuellement face visible, vous le tournerez sur le 5 la prochaine fois que vous devrez augmenter sa valeur. Dans ce cas, vous le retirerez lorsque vous devrez le tourner avec un 7 sur le dessus.</p></blockquote>",
+      "effects": {
+        "xzQtFSuDS48kUdAZ": {
+          "name": "Inarrêtable",
+          "description": "<ul><li><p>Vous ajoutez la valeur actuelle du dé Inarrêtable à votre jet de dégâts.</p></li><li><p>Vous ne pouvez pas être Bloqué ni Vulnérable.</p></li><li><p>Vous réduisez la gravité des dégâts physiques d’un seuil (de Graves à Majeurs, de Majeurs à Mineurs, de Mineurs à Aucun).</p></li></ul>"
+        }
+      },
+      "actions": {
+        "KZiZ8m8uqH5iG96d": {
+          "name": "Devenir Inarrêtable",
+          "description": ""
+        }
+      }
     },
     "Untranslated Book": {
-      "name": "Livre non traduit",
+      "name": "Un livre que vous essayez de traduire",
       "description": "<p>Un livre que vous essayez de traduire.</p>"
     },
+    "Volatile Magic": {
+      "name": "Magie volatile",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> lors d’une attaque qui inflige des dégâts magiques pour relancer autant de vos dés de dégâts que vous le souhaitez.</p>",
+      "actions": {
+        "JQPMlMLYMs84rWIy": {
+          "name": "Dépenser 3 Espoirs",
+          "description": ""
+        }
+      }
+    },
+    "Warlock": {
+      "name": "Occultiste",
+      "description": "<p>On appelle occultistes ceux qui ont cédé leur vie, voire leur âme, à un protecteur venu d’un autre monde en échange d’un pouvoir prodigieux. Bien souvent, ces mortels en sont arrivés à un tel désespoir qu’ils ont consenti à ce sacrifice : ils espèrent se protéger ou sauver un être cher, venir en aide à leur communauté, assouvir une vengeance, s’élever dans le monde ou poursuivre d’autres ambitions. Les puissantes entités qu’ils implorent sont aussi diverses que les occultistes eux-mêmes : dieux, esprits, démons, ou d’autres êtres encore, inconnus du mortel même qui scelle le pacte. Chacune de ces entités possède sa propre sphère d’influence, qui définit la nature de son pouvoir, et celles qui collectionnent les âmes sont rarement réputées pour leur bienveillance. Le pouvoir d’un occultiste dépend donc de la relation qu’il entretient avec son bienfaiteur. Malgré leur terrifiante magie, les occultistes pourraient bien découvrir que quelqu’un, ou quelque chose, tire les ficelles à leur place.</p>"
+    },
+    "Warrior": {
+      "name": "Guerrier",
+      "description": "<p>Pour devenir un guerrier, il faut passer des années, voire une vie entière, à s’entraîner et à se consacrer à la maîtrise des armes et de la violence. Nombre de gens cherchant à combattre améliorent seulement leur force, alors que les guerriers comprennent l’importance d’un corps et d’un esprit agiles, ce qui en fait les combattants les plus recherchés des royaumes. Ils trouvent souvent un emploi au sein d’une armée, d’un groupe de mercenaires ou même d’une garde royale, mais leur potentiel est gâché s’ils se retrouvent à un poste qui ne leur permet pas de continuer à améliorer leurs talents. Les guerriers sont connus pour avoir une arme de prédilection et c’est une grave erreur que de se mettre entre leur lame et eux.</p>"
+    },
     "Whispering Orb": {
-      "name": "Orbe de chuchotement",
+      "name": "Un orbe murmurant",
       "description": ""
+    },
+    "Wildtouch": {
+      "name": "Contact naturel",
+      "description": "<p>Vous pouvez produire à volonté des effets discrets et inoffensifs impliquant la nature, comme faire éclore rapidement une fleur, faire souffler une légère brise, allumer un feu de camp…</p>"
+    },
+    "Witch": {
+      "name": "Sorcière",
+      "description": "<p>Les sorcières sont des praticiennes de la magie qui communient avec les forces de la nature et avec des entités venues d’autres royaumes. Elles appellent le pouvoir par leur art et mêlent le tangible à l’éphémère : elles lancent des sorts, murmurent des incantations, confectionnent des talismans, tissent des illusions et entretiennent bien d’autres pratiques qui leur sont propres. Elles peuvent protéger leurs alliés et frapper leurs ennemis en invoquant des forces qui les dépassent, des êtres surnaturels tels que des ancêtres, des divinités ou des aspects de la nature. Leur savoir magique leur est souvent transmis par ces entités, ou par de nombreuses générations de praticiennes réunies en petits cercles. Les sorcières sont souvent craintes et incomprises, car leurs méthodes peuvent paraître mystérieuses, étranges, voire macabres aux yeux des profanes. Quelle que soit la voie qu’elle emprunte, la sorcière arpente sans crainte la frontière entre la lumière et l’ombre.</p>"
+    },
+    "Witch's Charm": {
+      "name": "Charme de la sorcière",
+      "description": "<p>Lorsque vous ou un allié à Longue portée ratez un jet d’action, vous pouvez <strong>dépenser 3 Espoirs</strong> pour le changer en succès avec Peur.</p>",
+      "actions": {
+        "iQwgbgc04oIW6h8p": {
+          "name": "Dépenser 3 Espoirs",
+          "description": ""
+        }
+      }
+    },
+    "Wizard": {
+      "name": "Magicien",
+      "description": "<p>Que ce soit par le biais d’une institution ou d’études personnelles, les individus que l’on appelle des magiciens acquièrent et affinent une grande puissance magique au fil de longues années d’apprentissage basées sur l’utilisation de divers outils comme des livres, des pierres, des potions et des herbes. Certains consacrent leur vie à la maîtrise d’une école de magie donnée tandis que d’autres préfèrent étudier un large éventail de disciplines. Nombre de magiciens deviennent des personnalités sages et importantes dans leur communauté, conseillant les dirigeants, fournissant soins et médicaments ou même menant les conseils de guerre. Bien que les magiciens cherchent tous à amasser des connaissances magiques, ils ont de nombreux conflits dans leurs rangs car l’acquisition, la détention et le partage de puissants secrets sont toujours un sujet de débats houleux qui ont débouché sur un nombre de morts incalculable.</p>"
     }
   }
 }

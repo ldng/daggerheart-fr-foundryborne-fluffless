@@ -12,58 +12,82 @@
     }
   },
   "folders": {
-    "Community Features": "Spécificités de Communauté"
+    "Community Features": "Aptitudes de communauté"
   },
   "entries": {
-    "Highborne": {
-      "name": "Haute noblesse",
-      "description": "<p>Faire partie d’une communauté de haute noblesse signifie que vous êtes habitué à une vie d'élégance, d'opulence et de prestige au sein des hautes sphères de la société.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"800c54a3-5285-410c-9307-feabfc88540e\">Traditionnellement, les membres d'une communauté de haute noblesse possèdent d'incroyables richesses matérielles. Bien que celles-ci puissent prendre diverses formes selon la communauté (or et autres minéraux, terres ou contrôle des moyens de production), ce statut s'accompagne toujours de pouvoir et d'influence. Les nobles accordent une grande importance aux titres et aux possessions, et la mobilité sociale est très faible au sein de leurs rangs. Les nobles contrôlent souvent le statut politique et économique des régions dans lesquelles ils vivent grâce à leur capacité à influencer les gens et l'économie grâce à leur fortune considérable. La santé et la sécurité des personnes moins aisées qui vivent dans ces régions dépendent souvent de la capacité de cette caste dirigeante à privilégier le bien-être de ses sujets plutôt que le profit.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"02c8011b-a6fa-4300-ace4-9c0640cf0a90\"><em>Les nobles sont souvent aimables, francs, intrigants, entreprenants, ostentatoires et inflexibles.</em></p></p>"
-    },
-    "Loreborne": {
-      "name": "Érudite",
-      "description": "<p>Faire partie d’une communauté érudite signifie que vous venez d’une société qui favorise les prouesses académiques ou politiques.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"f75f439e-df5b-4c3a-b8b4-b59c8c05ebb8\">Les communautés érudites accordent une grande importance au savoir, souvent sous la forme de préservation historique, d'avancées politiques, d'études scientifiques, de développement des compétences ou de compilation de traditions et de mythologies. La plupart des membres de ces communautés mènent leurs recherches dans des institutions construites dans des bastions de civilisation, tandis que quelques éclectiques s'épanouissent en recueillant des informations dans le monde naturel. Certains peuvent être isolationnistes, opérant dans de petites enclaves, écoles ou guildes et suivant leur propre éthique. D'autres exercent leur savoir à plus grande échelle, manœuvrant habilement sur la scène politique gouvernementale.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"b2a2e82d-a5de-43c7-b9b8-16b5bd8e5b8b\"><em>Les érudits sont souvent directs, éloquents, curieux, patients, enthousiastes et spirituels.</em></p></p>"
-    },
-    "Orderborne": {
-      "name": "Ordre",
-      "description": "<p>Faire partie d'une communauté de l'Ordre signifie que vous appartenez à un collectif axé sur la discipline ou la foi, et que vous défendez un ensemble de principes qui reflètent votre expérience au sein de celui-ci.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"4da738f4-45e3-4bc6-b1f8-aef939b162ca\">Les communautés Gardiennes de l'Ordre comptent souvent parmi les plus puissantes des communautés environnantes. En alignant les membres de leur société autour d'une valeur ou d'un objectif commun, tel qu'un dieu, une doctrine, une éthique ou même une activité commerciale ou artisanale partagée, les instances dirigeantes de ces enclaves sont capables de mobiliser des populations plus importantes avec moins d'efforts. Si les communautés de l'Ordre prennent des formes diverses, certaines étant même profondément pacifistes, les plus redoutées sont peut-être celles qui s'organisent autour de la puissance militaire. Dans ce cas, il n'est pas rare que les ordonnés fournissent des soldats à louer à d'autres villes ou pays.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"6b261db5-6250-44a9-aebd-000cc9c9bcc5\"><em>Les membres de l'Ordre sont souvent ambitieux, bienveillants, réfléchis, prudents, sardoniques et stoïques.</em></p></p>"
-    },
-    "Ridgeborne": {
-      "name": "Montagnarde",
-      "description": "<p>Faire partie d'une communauté montagnarde signifie que vous avez élu domicile sur les pics rocheux et les falaises abruptes des montagnes.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"55b3205f-c5c5-4e9d-a207-d0fbb550cd8f\">Ceux qui ont vécu dans les montagnes se considèrent souvent comme plus résistants que la plupart des gens, car ils ont prospéré dans l'un des terrains les plus dangereux de nombreux continents. Ces groupes sont doués pour s'adapter et ont développé des technologies et des équipements uniques. pour transporter des personnes et des marchandises sur des terrains difficiles. Ainsi, les Montagnards grandissent en escaladant et en grimpant, ce qui les rend robustes et déterminés. Les localités des Montagnards se présentent sous différentes formes : certaines villes sont creusées à flanc de falaise, d'autres construisent des châteaux en pierre, et d'autres encore vivent dans de petites maisons perchées sur des pics balayés par le vent. Les forces extérieures ont souvent du mal à attaquer les groupes de Montagnards, car les petites milices et les grandes forces militaires des montagnes savent tirer parti de leur position sur les hauteurs.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"4c5ba38a-812d-4231-930c-23c9fc5a24cf\"><em>Les Montagnards sont souvent audacieux, robustes, indomptables, loyaux, réservés et têtus.</em></p></p>"
-    },
-    "Seaborne": {
-      "name": "Maritime",
-      "description": "<p>Faire partie d'une communauté maritime signifie que vous vivez sur ou près d'une grande étendue d'eau.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"f74526d3-8864-4794-a556-b1922778a20b\">Les communautés maritimes sont construites, tant physiquement que culturellement, autour des mers et des océans qu'elles considèrent comme leur foyer. Certaines de ces communautés vivent le long du littoral et construisent des ports pour les habitants et les voyageurs. Ces ports servent de centres commerciaux, d'attractions touristiques ou simplement d'endroits sûrs où se reposer après des semaines de voyage. D'autres communautés maritimes vivent sur l'eau, dans de petits bateaux ou de grands navires, et considèrent que leur « foyer » est le navire et son équipage, plutôt qu'une terre ferme. Quelle que soit leur emplacement exact, les communautés maritimes sont étroitement liées aux marées océaniques et aux créatures qui les peuplent. Les marins apprennent à pêcher dès leur plus jeune âge et s'entraînent dès leur naissance à retenir leur souffle et à nager même dans les eaux les plus tumultueuses. Les membres de ces communautés sont très recherchés pour leurs compétences en navigation, et beaucoup deviennent capitaines de navires, que ce soit au sein de leur propre communauté, au service d'une autre ou même à la tête d'une puissante opération navale.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"024de014-6fce-43b9-b88b-3489275c5ab3\"><em>Les marins sont souvent francs, coopératifs, exubérants, féroces, résolus et aguerris.</em></p></p>"
-    },
-    "Slyborne": {
-      "name": "Sournoise",
-      "description": "<p>Faire partie d’une communauté sournoise signifie que vous venez d’un groupe opérant en dehors des lois, regroupant toutes sortes de criminels, d’escrocs et d’arnaqueurs.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"f26534eb-503b-43ea-a768-8af00d09824e\">Les membres de ces communautés sont unis par des objectifs peu honorables et par l’ingéniosité dont ils font preuve pour les atteindre. Beaucoup possèdent une vaste gamme de compétences peu scrupuleuses : falsification, vol, contrebande, intimidation ou violence. Les sournois peuvent appartenir à toutes les couches sociales, qu’il s’agisse de riches influents ayant amassé fortune et pouvoir ou de miséreux sans un sou. Pour un regard extérieur, les sournois peuvent sembler n’être que des vauriens sans loyauté, mais leurs communautés possèdent certains des codes d’honneur les plus stricts et leur violation peut conduire à une fin terrifiante pour le contrevenant.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"9d607cb9-95df-4956-9794-d1e637683705\"><em>Les sournois sont souvent calculateurs, intelligents, redoutables, perspicaces, rusés et tenaces.</em></p></p>"
-    },
-    "Underborne": {
-      "name": "Souterraine",
-      "description": "<pFaire partie d’une communauté souterraine signifie que vous êtes issue d'une société vivant sous terre.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"46564ab7-2a3a-4033-a8a9-086d13dc5daf\">De nombreux natifs des souterrains vivent juste sous les villes et les villages d'autres communautés, tandis que certains vivent beaucoup plus profondément. Ces communautés vont de petits groupes familiaux vivant dans des terriers à d'immenses métropoles construites dans des cavernes rocheuses. Dans de nombreux endroits, les natifs des souterrains sont reconnus pour leur incroyable audace et leur habileté, qui leur permettent de réaliser de grands exploits architecturaux et techniques. Les natifs des souterrains sont régulièrement engagés pour leur bravoure, car même les moins téméraires d'entre eux ont probablement déjà rencontré de redoutables créatures souterraines, et apprendre à se débarrasser de ces créatures est une pratique courante dans ces sociétés. En raison des dangers de leur environnement, de nombreuses communautés natifs des souterrains ont développé des langages non verbaux uniques qui s'avèrent tout aussi utiles à la surface.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"49451b43-92e9-4a21-af72-316189cce38b\"><em>Les natifs des souterrains sont souvent posées, insaisissables, indomptables, innovantes, débrouillardes et sans prétention.</em></p></p>"
-    },
-    "Wanderborne": {
-      "name": "Voyageuse",
-      "description": "<p>Faire partie d’une communauté voyageuse signifie que vous avez vécu en nomade, renonçant à un foyer permanent et découvrant une grande variété de cultures.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"38ab3560-b379-4862-a54b-f68ee23ed464\">Contrairement à de nombreuses communautés définies par leur lieu d’origine, les voyageurs se définissent par leur mode de vie itinérant. En raison de leurs migrations fréquentes, ils accordent moins de valeur à l’accumulation de biens matériels, préférant acquérir des informations, des compétences et des relations. Si certains voyageurs sont unis par un idéal commun, tel qu’une religion ou un ensemble de valeurs politiques ou économiques, d’autres se rassemblent à la suite d’une tragédie partagée, comme la perte de leur foyer ou de leur terre. Quelle qu’en soit la raison, les dangers de la vie sur les routes et le choix de continuer à avancer ensemble font que les voyageurs sont réputés pour leur loyauté inébranlable.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"f8af6c80-2115-4d96-a1fc-3f425abafdd0\"><em>Les voyageurs sont souvent perçus comme impénétrables, magnanimes, enjoués, fiables, avisés et atypiques.</em></p></p>"
-    },
-    "Wildborne": {
-      "name": "Sylve",
-      "description": "<p>Faire partie d’une communauté Sylve signifie que vous avez vécu au cœur de la forêt.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"464fc297-99b7-420d-b160-66174eba215d\">Les communautés Sylves se caractérisent par leur dévouement à la préservation de leur territoire et beaucoup d'entre elles ont des liens religieux ou culturels très forts avec la faune qui les entoure. Cela se traduit par des avancées architecturales et technologiques uniques qui privilégient la durabilité plutôt que les résultats à court terme et à haut rendement. Les sociétés Sylves se caractérisent par l'intégration de leurs villages et de leurs villes dans l'environnement naturel et par le respect de la vie des plantes et des animaux. Certains construisent leurs habitations dans les branches des arbres, d'autres s'installent au sol, sous la canopée de la forêt. Il n'est pas rare que les Sylves restent reclus et cachés dans leurs maisons forestières.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"f30c9dcd-5b61-4997-b7a8-2b1684fb60b2\"><em>Les Sylves sont souvent robustes, loyaux, attentionnés, solitaires, sagaces et dynamiques.</em></p></p>"
-    },
-    "Dedicated": {
-      "name": "Dévoué",
-      "description": "<p>Notez trois proverbes ou valeurs que votre éducation vous a inculqués. Une fois par repos, lorsque vous décrivez comment vous incarnez l’un de ces principes à travers votre action actuelle, vous pouvez lancer un <strong>d20</strong> comme dé d'Espoir.</p>",
+    "Brave Face": {
+      "name": "Faire bonne figure",
+      "description": "<p>Une fois par session, lorsque vous devriez cocher un Stress, vous pouvez <strong>dépenser un Espoir</strong> à la place.</p>",
       "actions": {
-        "ZBVqSlsDUKf8uGrI": {
-          "name": "Utiliser",
-          "description": "<p>Notez trois proverbes ou valeurs que votre éducation vous a inculqués. Une fois par repos, lorsque vous décrivez comment vous incarnez l’un de ces principes à travers votre action actuelle, vous pouvez lancer un d20 comme votre dé d’Espoir.</p>"
+        "sguCcIhnp8FjwVZd": {
+          "name": "Dépenser un Espoir",
+          "description": ""
         }
       }
     },
+    "Close-Knit": {
+      "name": "Liens étroits",
+      "description": "<p>Une fois par long repos, vous pouvez <strong>dépenser autant d’Espoirs que vous le souhaitez</strong> pour en donner autant à un allié à Longue portée.</p>",
+      "actions": {
+        "OmflNw0H1vsGAQVp": {
+          "name": "Donner de l’Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Dedicated": {
+      "name": "Dévoué",
+      "description": "<p>Notez trois adages ou valeurs que votre éducation vous a inculqués. Une fois par repos, vous pouvez lancer un d20 comme dé d’Espoir à condition de décrire comment vous incarnez ces principes par votre action actuelle.</p>",
+      "actions": {
+        "ZBVqSlsDUKf8uGrI": {
+          "name": "Utiliser",
+          "description": ""
+        }
+      }
+    },
+    "Duneborne": {
+      "name": "Liée aux dunes",
+      "description": "<p>En tant que membre d’une communauté liée aux dunes, vous avez élu domicile parmi les dunes mouvantes, sous le climat aride du désert.</p>"
+    },
+    "Found Family": {
+      "name": "Famille de cœur",
+      "description": "<p>Une fois par repos, vous pouvez <strong>dépenser un Espoir</strong> pour utiliser l’Expérience d’un allié comme si elle était la vôtre. Lorsque vous le faites, décrivez comment le temps passé à ses côtés vous a préparé à cet instant.</p><p>Lorsque vous rejoignez une nouvelle communauté ou retrouvez la vôtre, vous pouvez échanger définitivement cette carte contre la sienne.</p>",
+      "actions": {
+        "jt9gOu3FQLcW1TFC": {
+          "name": "Dépenser un Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Freeborne": {
+      "name": "Liée à la liberté",
+      "description": "<p>En tant que membre d’une communauté liée à la liberté, vous êtes issu d’un peuple qui a longtemps vécu sous le joug d’un tyran, mais qui a aujourd’hui conquis sa liberté.</p>"
+    },
+    "Frostborne": {
+      "name": "Liée aux glaces",
+      "description": "<p>En tant que membre d’une communauté liée aux glaces, vous venez d’une terre de neige et de glace.</p>"
+    },
+    "Hardy": {
+      "name": "Endurci",
+      "description": "<p>Lorsque vous prenez un repos, vous effacez un point de Blessure.</p>",
+      "actions": {
+        "kMZnJpFvVJlloXGO": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    "Hearthborne": {
+      "name": "Liée au foyer",
+      "description": "<p>En tant que membre d’une communauté liée au foyer, vous êtes d’origine modeste et avez vécu dans un village sans prétention ou au cœur d’une campagne paisible.</p>"
+    },
+    "Highborne": {
+      "name": "Liée à la noblesse",
+      "description": "<p>Faire partie d’une communauté liée à la noblesse signifie que vous êtes habitué à une vie d’élégance, d’opulence et de prestige dans les échelons supérieurs de la société. Traditionnellement, les membres d’une telle communauté possèdent d’immenses richesses matérielles. Bien que cette richesse puisse revêtir diverses formes en fonction de la communauté (or et minéraux, terres, contrôle des moyens de production…), ce statut s’accompagne toujours de pouvoir et d’influence. Les gens liés à la noblesse accordent toujours une grande importance aux titres et aux biens, et il y a peu de mobilité sociale dans leurs rangs. Ils contrôlent souvent la politique et l’économie de leur région grâce à leur capacité à influer sur les habitants et l’économie via leur richesse. La santé et la sécurité des petites gens qui vivent dans de telles communautés dépendent généralement de la volonté de la classe dirigeante à prioriser ou non le bien‑être de ses sujets par rapport aux profits.</p><p>Les gens liés à la noblesse sont souvent affables, candides, sournois, entreprenants, ostentatoires et imperturbables.</p>"
+    },
     "Know the Tide": {
       "name": "Connaître la marée",
-      "description": "<p>vous percevez les flux et reflux de la vie. Lorsque vous faites un lancé de dé avec Peur, placez un jeton sur votre carte communautaire. Vous pouvez conserver un nombre de jetons égal à votre niveau. Avant d'effectuer un jet d'action, vous pouvez dépenser n'importe quel nombre de ces jetons pour obtenir un bonus de +1 au jet pour chaque jeton dépensé. À la fin de chaque session, retirez tous les jetons non dépensés.</p>",
+      "description": "<p>Vous percevez le flux et le reflux de la vie. Lorsque vous effectuez un jet avec Peur, posez un jeton sur votre carte de communauté. Vous pouvez y placer un nombre de jetons égal à votre niveau. Avant de faire un jet d’action, vous pouvez dépenser autant de ces jetons que vous le voulez. Chacun vous donne un bonus de +1 au jet. À la fin de chaque session, les jetons non dépensés sont perdus.</p>",
       "actions": {
         "tFlus34KotJjHfTe": {
           "name": "Connaître la marée",
@@ -73,73 +97,127 @@
     },
     "Lightfoot": {
       "name": "Pied léger",
-      "description": "<p>Vos mouvements sont naturellement silencieux. Vous avez un avantage sur les jets de bouger sans être entendu.</p>",
+      "description": "<p>Vos mouvements sont naturellement silencieux. Vous avez un avantage sur les jets visant à vous déplacer sans être entendu.</p>",
       "effects": {
         "4my9X5XC3uwDSx7B": {
           "name": "Pied léger",
-          "description": ""
+          "description": "<p>Vos mouvements sont naturellement silencieux. Vous avez un avantage sur les jets visant à vous déplacer sans être entendu.</p>"
         }
       }
     },
+    "Loreborne": {
+      "name": "Liée au savoir",
+      "description": "<p>Faire partie d’une communauté liée au savoir signifie que vous venez d’une société qui favorise les prouesses académiques ou politiques. Les communautés liées au savoir accordent une grande valeur à la connaissance, qu’elle se présente sous forme de préservation historique, d’avancées politiques, d’études scientifiques, de développement de compétences ou de compilation du folklore ou des mythes. La plupart des membres de ces communautés effectuent leurs recherches dans les institutions des bastions de la civilisation, mais quelques excentriques rassemblent des informations dans le monde naturel. Certains sont même des isolationnistes qui opèrent dans de petites enclaves, des écoles ou des guildes et suivent leur propre philosophie. D’autres encore utilisent leur savoir à plus grande échelle, effectuant d’habiles manœuvres politiques dans le paysage gouvernemental.</p><p>Les gens liés au savoir sont souvent directs, éloquents, curieux, patients, enthousiastes et spirituels.</p>"
+    },
     "Low-Light Living": {
       "name": "Vie dans la pénombre",
-      "description": "<p>Lorsque vous vous trouvez dans une zone où la lumière est faible ou l’ombre épaisse, vous avez un avantage sur les jets pour vous cacher, enquêter ou percevoir des détails dans cette zone.</p>",
+      "description": "<p>Lorsque vous vous trouvez dans une zone où la lumière est faible ou l’ombre épaisse, vous avez un avantage sur les jets visant à vous cacher, à enquêter ou à percevoir des détails dans cette zone.</p>",
       "effects": {
         "pCp32u7UwqxCI4WW": {
           "name": "Vie dans la pénombre",
-          "description": ""
+          "description": "<p>Lorsque vous vous trouvez dans une zone où la lumière est faible ou l’ombre épaisse, vous avez un avantage sur les jets visant à vous cacher, à enquêter ou à percevoir des détails dans cette zone.</p>"
         }
       }
     },
     "Nomadic Pack": {
-      "name": "Sac nomade",
-      "description": "<p>Ajoutez un sac nomade à votre inventaire. Une fois par session, vous pouvez dépenser un point d'espoir pour fouiller dans ce sac et en sortir un objet banal utile dans votre situation. Déterminez avec le MJ quel objet vous retirez du sac.</p>",
+      "name": "Sac de nomade",
+      "description": "<p>Ajoutez un Sac de nomade à votre inventaire. Une fois par session, vous pouvez dépenser un Espoir pour fouiller dedans et en sortir un objet courant utile dans votre situation. Voyez avec votre MJ pour déterminer quel objet vous en sortez.</p>",
       "actions": {
         "Jd9uVincqkIMAXgU": {
-          "name": "Saisir un objet",
+          "name": "Sortir un objet",
           "description": ""
         }
       }
+    },
+    "Oasis": {
+      "name": "Oasis",
+      "description": "<p>Pendant un court repos, vous ou un allié pouvez relancer un dé utilisé pour un acte de pause et conserver le résultat le plus élevé.</p>"
+    },
+    "Orderborne": {
+      "name": "Liée à l’ordre",
+      "description": "<p>Appartenir à une communauté liée à l’ordre, c’est appartenir à une collectivité qui se concentre sur la discipline ou la religion et respecter un ensemble de principes qui reflètent votre expérience en son sein. Les communautés liées à l’ordre font souvent partie des plus puissantes de leur région. En unissant les membres de leur société autour d’un objectif commun ou d’une valeur partagée, comme un dieu, une doctrine, une philosophie ou un même commerce, les dirigeants de ces enclaves parviennent à mobiliser une vaste population avec un minimum d’efforts. Les communautés liées à l’ordre revêtent une grande variété de formes (et certaines sont même profondément pacifistes), mais les plus redoutées sont celles construites autour des prouesses militaires. Il n’est pas rare que ces dernières louent les services de leurs soldats à d’autres villes ou pays.</p><p>Les gens liés à l’ordre sont souvent ambitieux, bienveillants, réfléchis, prudents, sardoniques et stoïques.</p>"
     },
     "Privilege": {
       "name": "Privilège",
-      "description": "<p>Vous avez un avantage à vos jets lorsque vous fréquentez des nobles, négociez un prix ou tirez parti de votre réputation pour obtenir ce que vous voulez.</p>",
+      "description": "<p>Vous avez un avantage sur vos jets lorsque vous fréquentez des nobles, négociez un prix ou tirez parti de votre réputation pour obtenir ce que vous voulez.</p>",
       "effects": {
         "xgtjykfgvg142urA": {
           "name": "Privilège",
-          "description": ""
+          "description": "<p>Vous avez un avantage sur vos jets lorsque vous fréquentez des nobles, négociez un prix ou tirez parti de votre réputation pour obtenir ce que vous voulez.</p>"
         }
       }
+    },
+    "Reborne": {
+      "name": "Liée au renouveau",
+      "description": "<p>Vous avez autrefois appartenu à une autre communauté, dont vous ne faites plus partie.</p>"
+    },
+    "Ridgeborne": {
+      "name": "Liée aux falaises",
+      "description": "<p>En tant que membre d’une communauté liée aux falaises, vous vous sentez chez vous parmi les pics rocheux et les falaises abruptes des montagnes. Les montagnards se considèrent souvent comme plus robustes que les autres parce qu’ils ont grandi dans l’un des environnements les plus dangereux que les continents ont à offrir. Ce sont des experts de l’adaptation qui développent des technologies uniques et un équipement de pointe pour déplacer leur population et leurs produits sur des terrains particulièrement difficiles. Les gens liés aux falaises ont passé leur enfance à grimper et crapahuter, ce qui les a rendus robustes et opiniâtres. Les localités liées aux falaises arborent des formes diverses : il y a des villes entièrement taillées dans les parois rocheuses, des châteaux de pierre et de petites maisons perdues sur des pics ventés. Les forces étrangères ont bien du mal à attaquer les groupes liés aux falaises car leurs petites milices comme leurs forces militaires plus importantes savent parfaitement utiliser le terrain à leur avantage et restent toujours en hauteur.</p><p>Les gens liés aux falaises sont souvent audacieux, robustes, indomptables, loyaux, réservés et têtus.</p>"
     },
     "Scoundrel": {
-      "name": "Scélérat",
-      "description": "<p>Vous bénéficiez d'un avantage lors de vos jets pour négocier avec des criminels, détecter des mensonges ou trouver un endroit sûr où vous cacher.</p>",
+      "name": "Crapule",
+      "description": "<p>Vous avez un avantage sur les jets visant à négocier avec des criminels, à repérer un mensonge ou à trouver un endroit sûr où se cacher.</p>",
       "effects": {
         "snkYmZ22Q8HHLY9M": {
-          "name": "Scélérat",
-          "description": ""
+          "name": "Crapule",
+          "description": "<p>Vous avez un avantage sur les jets visant à négocier avec des criminels, à repérer un mensonge ou à trouver un endroit sûr où se cacher.</p>"
         }
       }
     },
+    "Seaborne": {
+      "name": "Liée à la mer",
+      "description": "<p>Pour appartenir à une communauté liée à la mer, vous devez vivre près d’une vaste étendue d’eau. Que ce soit physiquement ou culturellement, une telle communauté se construit autour des eaux près desquelles elle réside. Certaines vivent sur le rivage et bâtissent des ports pour les locaux et les voyageurs, que ces ports soient des nœuds commerciaux, des attractions touristiques ou simplement des endroits sûrs où se reposer après des semaines de voyage. D’autres liés à la mer vivent sur de petits bateaux ou de grands navires, leur conception d’un « foyer » englobant le bâtiment et son équipage plutôt qu’un lopin de terre. Quel que soit leur emplacement exact, les communautés liées à la mer entretiennent des liens étroits avec les marées et les créatures des océans. Leurs membres apprennent très jeunes à pêcher et s’entraînent dès leur naissance à retenir leur respiration et nager dans les eaux les plus tumultueuses. Les gens liés à la mer sont très recherchés pour leurs talents de marin et beaucoup deviennent capitaines, que ce soit au sein de leur communauté, au service d’un tiers ou même à la tête d’une puissante opération navale.</p><p>Les gens liés à la mer sont souvent candides, coopératifs, exubérants, féroces, résolus et burinés.</p>"
+    },
+    "Slyborne": {
+      "name": "Liée à la ruse",
+      "description": "<p>Être originaire d’une communauté liée à la ruse implique que vous avez grandi au sein d’un groupe opérant en dehors de la loi, comme des criminels, des escrocs et des arnaqueurs. Si les membres des communautés liées à la ruse se rassemblent, c’est avant tout parce qu’ils ont tous des objectifs peu honorables et recourent à des méthodes astucieuses pour les atteindre. Ils ont souvent un éventail de talents peu recommandables, comme la contrefaçon, le vol, la contrebande et la violence. On trouve des gens de tous les milieux dans les communautés liées à la ruse, des individus disposant de vastes richesses et d’une grande influence comme de pauvres bougres sans le sou. Vue de l’extérieur, une communauté liée à la ruse semble n’être qu’un ramassis de ruffians sans foi ni loi, mais en réalité, elle possède l’un des codes d’honneur les plus stricts qui soient et applique une sentence terrifiante et souvent définitive pour ceux qui osent le briser.</p><p>Les gens liés à la ruse sont souvent calculateurs, intelligents, formidables, perspicaces, rusés et tenaces.</p>"
+    },
     "Steady": {
-      "name": "Pied sûr",
+      "name": "Assuré",
       "description": "<p>Vous avez un avantage sur les jets pour franchir des falaises et des corniches dangereuses, vous déplacer dans des environnements difficiles et utiliser votre savoir en matière de survie.</p>",
       "effects": {
         "QDf9LD8Mhd0Cw0CB": {
-          "name": "Pied sûr",
+          "name": "Assuré",
+          "description": "<p>Vous avez un avantage sur les jets pour franchir des falaises et des corniches dangereuses, vous déplacer dans des environnements difficiles et utiliser votre savoir en matière de survie.</p>"
+        }
+      }
+    },
+    "Unbound": {
+      "name": "Sans entraves",
+      "description": "<p>Une fois par session, lorsque vous obtenez un jet avec Peur, vous pouvez le changer en jet avec Espoir.</p>",
+      "actions": {
+        "L03g0jA9msxRiuXL": {
+          "name": "De la Peur à l’Espoir",
           "description": ""
         }
       }
     },
+    "Underborne": {
+      "name": "Liée aux souterrains",
+      "description": "<p>En tant que membre d’une communauté liée aux souterrains, vous avez grandi sous terre. Beaucoup de membres de ces communautés vivent juste sous la ville ou le village d’un autre groupe, mais certains résident beaucoup plus profondément. On trouve aussi bien des terriers abritant de petits groupes familiaux que d’immenses métropoles creusées dans la roche. Les gens liés aux souterrains sont connus pour leur incroyable témérité et leur talent pour l’ingénierie et l’architecture. Ils sont souvent engagés pour leur courage, car même le plus peureux d’entre eux a de grandes chances d’avoir déjà affronté de formidables créatures cavernicoles, sachant que l’art d’éliminer ces bêtes est couramment enseigné dans leurs sociétés. À cause des dangers inhérents à leur environnement, nombre de communautés liées aux souterrains développent un langage non verbal unique tout aussi efficace une fois à la surface.</p><p>Les gens liés aux souterrains sont souvent posés, évasifs, indomptables, novateurs, ingénieux et modestes.</p>"
+    },
+    "Wanderborne": {
+      "name": "Liée à l’errance",
+      "description": "<p>En tant que membre d’une communauté liée à l’errance, vous avez mené une vie nomade, sans foyer permanent, et rencontré de nombreuses cultures. Contrairement à la plupart des communautés qui se définissent par leur emplacement, celles liées à l’errance se caractérisent par leur style de vie itinérant. Comme elles se déplacent énormément, elles accordent moins de valeur à l’accumulation des biens matériels qu’à l’acquisition d’informations, de compétences et de contacts. Certaines communautés liées à l’errance sont unies par une même philosophie, comme une religion ou un ensemble de valeurs économiques ou politiques, mais certaines se rassemblent suite à une tragédie commune, comme la perte d’un foyer ou d’un pays. Dans tous les cas, les dangers inhérents à la vie sur les routes et la volonté de parcourir ces routes ensemble génèrent une grande loyauté entre les membres des communautés liées à l’errance.</p><p>Les gens liés à l’errance sont souvent impénétrables, magnanimes, joyeux, fiables, avisés et peu orthodoxes.</p>"
+    },
+    "Warborne": {
+      "name": "Liée à la guerre",
+      "description": "<p>En tant que membre d’une communauté liée à la guerre, vous venez d’une contrée que la guerre ravage, ou qu’elle a ravagée.</p>"
+    },
     "Well-Read": {
       "name": "Cultivé",
-      "description": "<p>Vous avez un avantage sur les jets qui impliquent l’histoire, la culture ou la politique liée à personne ou un lieu éminent.</p>",
+      "description": "<p>Vous avez un avantage sur les jets concernant l’histoire, la culture ou la politique liée à une personne ou un lieu éminent.</p>",
       "effects": {
         "RwhxYOAAKKlYZiz0": {
           "name": "Cultivé",
-          "description": ""
+          "description": "<p>Vous avez un avantage sur les jets concernant l’histoire, la culture ou la politique liée à une personne ou un lieu éminent.</p>"
         }
       }
+    },
+    "Wildborne": {
+      "name": "Liée à la nature",
+      "description": "<p>Faire partie d’une communauté liée à la nature c’est avoir grandi au cœur de la forêt. Les communautés liées à la nature se définissent par leur volonté de préserver leur foyer et beaucoup entretiennent d’étroits liens culturels ou religieux avec la faune qui les entoure. Il en résulte des avancées en matière d’architecture et de technologie basées sur la durabilité plutôt que les résultats à haut rendement à court terme. Les sociétés liées à la nature se reconnaissent à leurs villes et villages, parfaitement intégrés dans leur environnement naturel, afin de ne pas perturber la vie des plantes et des animaux. Certaines sont construites en hauteur dans les branches, tandis que d’autres se développent au sol sous la canopée. Il n’est pas rare que les communautés liées à la nature restent isolées et cachées au cœur de leurs forêts natales.</p><p>Les gens liés à la nature sont souvent robustes, loyaux, nourriciers, solitaires, sagaces et dynamiques.</p>"
     }
   }
 }

@@ -18,116 +18,180 @@
     "Physical Weapons": "Armes physiques",
     "Primary Weapons": "Armes principales",
     "Secondary Weapons": "Armes secondaires",
-    "Tier 1": "Rang 1",
-    "Tier 2": "Rang 2",
-    "Tier 3": "Rang 3",
-    "Tier 4": "Rang 4"
+    "Tier 1": "Palier 1",
+    "Tier 2": "Palier 2",
+    "Tier 3": "Palier 3",
+    "Tier 4": "Palier 4"
   },
   "entries": {
     "Aantari Bow": {
-      "name": "Arc d'aantari",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Arc d’Aantari",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
-        "nRNnU57i7RMJoklC": {
+        "c7kaHA5juEZGaGcM": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
+        }
+      }
+    },
+    "Adder's Fang": {
+      "name": "Croc de vipère",
+      "description": "<p><strong>Venimeux.</strong> Lorsque vous infligez des dégâts Majeurs ou plus avec cette arme, la cible devient temporairement Vulnérable.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "t6Qu6nt3bGnkTlXP": {
+          "name": "Venimeux",
+          "description": ""
+        }
+      },
+      "actions": {
+        "1nmjsSNRC9uHl2j4": {
+          "name": "Venimeux",
+          "description": "Lorsque vous infligez des dégâts Majeurs ou plus avec cette arme, la cible devient temporairement Vulnérable."
         }
       }
     },
     "Advanced Arcane-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis arcanique avancé",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Fauteuil roulant à armature magique perfectionné",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
         "VnV5X9MBMabhz47b": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
     },
     "Advanced Arcane Gauntlets": {
-      "name": "Gantelets arcaniques avancés",
+      "name": "Gantelets arcaniques perfectionnés",
       "description": "",
       "atkName": "Attaque"
     },
+    "Advanced Arcane Rifle": {
+      "name": "Fusil arcanique perfectionné",
+      "description": "<p><strong>Visée.</strong> Votre attaque subit un désavantage si la cible se trouve à Très courte portée de vous ou en Mêlée avec l’un de vos alliés. Vous pouvez cocher un Stress pour ignorer ce malus.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "LlGYNCSjPpaHCgkl": {
+          "name": "Visée",
+          "description": "Votre attaque subit un désavantage si la cible se trouve à Très courte portée de vous ou en Mêlée avec l’un de vos alliés. Vous pouvez cocher un Stress pour ignorer ce malus."
+        }
+      }
+    },
     "Advanced Battleaxe": {
-      "name": "Hache d'armes avancée",
+      "name": "Hache d’armes perfectionnée",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Advanced Brass Knuckles": {
+      "name": "Poing américain perfectionné",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Advanced Brightsword": {
+      "name": "Épée radieuse perfectionnée",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Broadsword": {
-      "name": "Épée large avancée",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Glaive perfectionné",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
-        "wu2AmDvgeWI3hmRQ": {
+        "wMyzeKXFaM2P4N05": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
     },
+    "Advanced Casting Dagger": {
+      "name": "Dague incantatrice perfectionnée",
+      "description": "",
+      "atkName": "Attaque"
+    },
     "Advanced Crossbow": {
-      "name": "Arbalète avancée",
+      "name": "Arbalète perfectionnée",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Cutlass": {
-      "name": "Coutelas avancé",
+      "name": "Coutelas perfectionné",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Dagger": {
-      "name": "Dague avancée",
+      "name": "Dague perfectionnée",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Dualstaff": {
-      "name": "Double bâton avancé",
+      "name": "Bâton double perfectionné",
       "description": "",
       "atkName": "Attaque"
     },
+    "Advanced Enchanted Chakram": {
+      "name": "Chakram enchanté perfectionné",
+      "description": "<p><strong>Rebond.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser avec cette attaque une autre créature à Très courte portée de la première cible.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "avUWKAVzjRuqSuxx": {
+          "name": "Rebond",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser avec cette attaque une autre créature à Très courte portée de la première cible."
+        }
+      }
+    },
+    "Advanced Fighting Cloak": {
+      "name": "Cape de combat perfectionnée",
+      "description": "<p><strong>Rembourré.</strong> @Resolve[@item.tier + 1|sign]{+2} aux seuils de dégâts.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "sqvQgVCVUFwF7iEK": {
+          "name": "Rembourré",
+          "description": "@Resolve[@item.tier + 1|sign]{+2} aux seuils de dégâts."
+        }
+      }
+    },
+    "Advanced Focus Runes": {
+      "name": "Runes de concentration perfectionnées",
+      "description": "<p><strong>Concentré.</strong> +1 aux dégâts de l’arme principale contre les cibles à Très courte portée.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "O9SelXMg3PlMtcnf": {
+          "name": "Concentré",
+          "description": "<p>+1 aux dégâts de l’arme principale contre les cibles à Très courte portée.</p>"
+        }
+      }
+    },
     "Advanced Glowing Rings": {
-      "name": "Anneaux lumineux avancés",
+      "name": "Anneaux luisants perfectionnés",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Grappler": {
-      "name": "Grappin avancé",
-      "description": "Accroché : Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée.",
-      "atkName": "Attaque",
-      "actions": {
-        "vpm0kyd1SFRuBaak": {
-          "name": "Accrocher",
-          "description": "Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée."
-        }
-      }
+      "name": "Grappin perfectionné",
+      "description": "<p><strong>Crochet.</strong> Sur une attaque réussie, vous pouvez tirer votre cible jusqu’à l’amener en Mêlée.</p>",
+      "atkName": "Attaque"
     },
     "Advanced Greatstaff": {
-      "name": "Grand bâton avancé",
-      "description": "Puissant : Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
-      "atkName": "Attaque",
-      "effects": {
-        "sGVVxSM68Fmr1sSM": {
-          "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
-        }
-      }
+      "name": "Grand bâton perfectionné",
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
+      "atkName": "Attaque"
     },
     "Advanced Greatsword": {
-      "name": "Épée à deux mains avancée",
-      "description": "Massive : −1 en Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "name": "Grande épée perfectionnée",
+      "description": "<p><strong>Massif.</strong> −1 à l’Esquive. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
       "atkName": "Attaque",
       "effects": {
-        "E0PjC15OP55vIype": {
-          "name": "Massive",
-          "description": "−1 en Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
+        "ouQRbD8XVCEEnuhx": {
+          "name": "Massif",
+          "description": "−1 à l’Esquive. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
         }
       }
     },
     "Advanced Halberd": {
-      "name": "Hallebarde avancée",
-      "description": "Encombrant : −1 en Finesse",
+      "name": "Hallebarde perfectionnée",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
       "atkName": "Attaque",
       "effects": {
         "pdRt0nO1ooGPO3cm": {
@@ -137,45 +201,67 @@
       }
     },
     "Advanced Hallowed Axe": {
-      "name": "Hache sacrée avancée",
+      "name": "Hache sacrée perfectionnée",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Hand Crossbow": {
-      "name": "Arbalète de poing avancée",
+      "name": "Arbalète de poing perfectionnée",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Hand Runes": {
-      "name": "Runes de poing avancées",
+      "name": "Runes de poing perfectionnées",
       "description": "",
       "atkName": "Attaque"
     },
+    "Advanced Hatchet": {
+      "name": "Hachette perfectionnée",
+      "description": "<p><strong>Poursuite.</strong> Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "s5EoYqyCvfuLNEqX": {
+          "name": "Poursuite",
+          "description": "Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque."
+        }
+      },
+      "actions": {
+        "6xZol0JjA03kazRt": {
+          "name": "Poursuite",
+          "description": "Lorsque vous réussissez une attaque avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence lors de cette attaque."
+        }
+      }
+    },
     "Advanced Heavy-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis renforcé avancé",
-      "description": "Lourd : −1 en Esquive",
+      "name": "Fauteuil roulant à armature lourde perfectionnée",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "1godgiqdDADyR0Tw": {
           "name": "Lourd",
-          "description": "−1 en Esquive"
+          "description": "−1 à l’Esquive"
+        }
+      }
+    },
+    "Advanced Katana": {
+      "name": "Katana perfectionné",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "ioC63eYWrrjhf6fW": {
+          "name": "Rapide",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée."
         }
       }
     },
     "Advanced Light-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis allégé avancé",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
-      "atkName": "Attaque",
-      "actions": {
-        "V1GupKWIUExrfrf9": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
-        }
-      }
+      "name": "Fauteuil roulant à armature légère perfectionnée",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
     },
     "Advanced Longbow": {
-      "name": "Arc long avancé",
-      "description": "Encombrant : −1 en Finesse",
+      "name": "Arc long perfectionné",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
       "atkName": "Attaque",
       "effects": {
         "CUpkNgCUE6CWAXc3": {
@@ -185,147 +271,207 @@
       }
     },
     "Advanced Longsword": {
-      "name": "Épée longue avancée",
+      "name": "Épée longue perfectionnée",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Mace": {
-      "name": "Masse avancée",
+      "name": "Masse perfectionnée",
       "description": "",
       "atkName": "Attaque"
     },
+    "Advanced Offhand Brass Knuckles": {
+      "name": "Poing américain secondaire perfectionné",
+      "description": "<p><strong>Apparié.</strong> Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "fwIRv0JhgzaawDwF": {
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
+        }
+      }
+    },
     "Advanced Quarterstaff": {
-      "name": "Bâton de combat avancé",
+      "name": "Bâton perfectionné",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Rapier": {
-      "name": "Rapière avancée",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
-      "atkName": "Attaque",
-      "actions": {
-        "bx2JFFD7JglAsVG6": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
-        }
-      }
+      "name": "Rapière perfectionnée",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
     },
     "Advanced Returning Blade": {
-      "name": "Lame boomerang avancée",
-      "description": "Boomerang : Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
+      "name": "Lame boomerang perfectionnée",
+      "description": "<p><strong>Boomerang.</strong> Lorsque vous lancez cette arme sans dépasser sa portée, elle réapparaît dans votre main immédiatement après l’attaque.</p>",
+      "atkName": "Attaque"
+    },
+    "Advanced Rope Dart": {
+      "name": "Dard à corde perfectionné",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Advanced Round Shield": {
+      "name": "Bouclier rond perfectionné",
+      "description": "<p><strong>Protecteur.</strong> +3 à la Valeur d’armure.</p>",
       "atkName": "Attaque",
-      "actions": {
-        "guRvZkjZnWrpH6HT": {
-          "name": "Boomerang",
-          "description": "Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque."
+      "effects": {
+        "7285CRGdZfHCEtT2": {
+          "name": "Protecteur",
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
         }
       }
     },
-    "Advanced Round Shield": {
-      "name": "Bouclier rond avancé",
-      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
+    "Advanced Rune Shield": {
+      "name": "Bouclier runique perfectionné",
+      "description": "<p><strong>Protecteur.</strong> Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure</p>",
       "atkName": "Attaque",
       "effects": {
-        "i5HfkF5aKQuUCTEG": {
+        "TqOWmUMXr5RnE8fY": {
           "name": "Protecteur",
-          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
+        }
+      }
+    },
+    "Advanced Runelock Pistol": {
+      "name": "Pistolet runique perfectionné",
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "a8XXgkfe64zMOY6R": {
+          "name": "Rechargement",
+          "description": "Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
         }
       }
     },
     "Advanced Scepter": {
-      "name": "Sceptre avancé",
-      "description": "Polyvalent : Cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+4.",
+      "name": "Sceptre perfectionné",
+      "description": "<p><strong>Polyvalent.</strong> Cette arme peut aussi s’utiliser avec les statistiques suivantes : Présence, Mêlée, d8+4.</p>",
+      "atkName": "Attaque"
+    },
+    "Advanced Scimitar": {
+      "name": "Cimeterre perfectionné",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Advanced Shadowblade": {
+      "name": "Lame d’ombre perfectionnée",
+      "description": "<p><strong>Mystique.</strong> Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques.</p>",
       "atkName": "Attaque",
-      "actions": {
-        "4w1WlA4yZzUcRMXA": {
-          "name": "Polyvalent",
-          "description": ""
+      "effects": {
+        "nDm8RkYXzxv1KBmQ": {
+          "name": "Mystique",
+          "description": "Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques."
         }
       }
     },
     "Advanced Shortbow": {
-      "name": "Arc court avancé",
+      "name": "Arc court perfectionné",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Shortstaff": {
-      "name": "Bâton court avancé",
+      "name": "Bâton court perfectionné",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Shortsword": {
-      "name": "Épée courte avancée",
-      "description": "Jumelé : Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "name": "Épée courte perfectionnée",
+      "description": "<p><strong>Apparié.</strong> +4 aux dégâts de l’arme principale pour les cibles en Mêlée.</p>",
       "atkName": "Attaque",
       "effects": {
         "zQMaG3JcUWJR9k2L": {
-          "name": "Jumelé",
-          "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée."
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
         }
       }
     },
     "Advanced Small Dagger": {
-      "name": "Petit poignard avancé",
-      "description": "Jumelé : Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "name": "Petite dague perfectionnée",
+      "description": "<p><strong>Apparié.</strong> +4 aux dégâts de l’arme principale pour les cibles en Mêlée.</p>",
       "atkName": "Attaque",
       "effects": {
         "6tJmTBsumbPmEwkY": {
-          "name": "Jumelé",
-          "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée."
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
         }
       }
     },
     "Advanced Spear": {
-      "name": "Lance avancée",
-      "description": "Encombrant : −1 en Finesse",
+      "name": "Lance perfectionnée",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Advanced Throwing Knives": {
+      "name": "Couteaux de lancer perfectionnés",
+      "description": "",
       "atkName": "Attaque"
     },
     "Advanced Tower Shield": {
-      "name": "Pavois avancé",
-      "description": "Barrière : Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive.",
+      "name": "Pavois perfectionné",
+      "description": "<p><strong>Barrière.</strong> +4 à la Valeur d’armure ; −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "87gedjJZGdFY81Mt": {
           "name": "Barrière",
-          "description": "Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive."
+          "description": "+4 à la Valeur d’armure ; −1 à l’Esquive"
+        },
+        "J0f7zqqOr61ADpdy": {
+          "name": "Barrière",
+          "description": "+4 à la Valeur d’armure ; −1 à l’Esquive"
         }
       }
     },
+    "Advanced Twisted Dagger": {
+      "name": "Dague torsadée perfectionnée",
+      "description": "",
+      "atkName": "Attaque"
+    },
     "Advanced Wand": {
-      "name": "Baguette avancée",
+      "name": "Baguette perfectionnée",
       "description": "",
       "atkName": "Attaque"
     },
     "Advanced Warhammer": {
-      "name": "Marteau de guerre avancé",
-      "description": "Lourd : −1 en Esquive",
+      "name": "Marteau de guerre perfectionné",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "S6jedo3xSQhFBQH0": {
           "name": "Lourd",
-          "description": "−1 en Esquive"
+          "description": "−1 à l’Esquive"
         }
       }
     },
     "Advanced Whip": {
-      "name": "Fouet avancé",
-      "description": "Saisissant : Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
+      "name": "Fouet perfectionné",
+      "description": "<p><strong>Surprenant.</strong> Cochez un Stress pour faire claquer le fouet et obliger tous les adversaires en Mêlée à reculer à Courte portée.</p>",
+      "atkName": "Attaque"
+    },
+    "Advanced Whipsword": {
+      "name": "Épée-fouet perfectionnée",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Arc Wand": {
+      "name": "Baguette fulgurante",
+      "description": "<p><strong>Ricochet.</strong> Cochez un Stress ou plus pour toucher autant de cibles à portée de l’attaque que de Stress cochés.</p>",
       "atkName": "Attaque",
       "actions": {
-        "9x82us4KqCFp2ds0": {
-          "name": "Saisir",
-          "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte."
+        "WbMKifYfcRQpDiP8": {
+          "name": "Ricochet",
+          "description": "Cochez un Stress ou plus pour toucher autant de cibles à portée de l’attaque que de Stress cochés."
         }
       }
     },
     "Arcane-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis arcanique",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Fauteuil roulant à armature magique",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
         "dXHsy9qr5FWZqsVq": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
     },
@@ -334,369 +480,543 @@
       "description": "",
       "atkName": "Attaque"
     },
-    "Axe of Fortunis": {
-      "name": "Hache de fortunis",
-      "description": "Chanceux : Lors d'une attaque échouée, vous pouvez cocher un Stress pour relancer votre attaque.",
+    "Arcane Rifle": {
+      "name": "Fusil arcanique",
+      "description": "<p><strong>Visée.</strong> Votre attaque subit un désavantage si la cible se trouve à Très courte portée de vous ou en Mêlée avec l’un de vos alliés. Vous pouvez cocher un Stress pour ignorer ce malus.</p>",
       "atkName": "Attaque",
       "actions": {
-        "AtVHF6Y00zLo8W5G": {
-          "name": "Chance",
-          "description": "Lors d'une attaque échouée, vous pouvez cocher un Stress pour relancer votre attaque."
+        "0BlWvjZi8EgnT6ln": {
+          "name": "Visée",
+          "description": "Votre attaque subit un désavantage si la cible se trouve à Très courte portée de vous ou en Mêlée avec l’un de vos alliés. Vous pouvez cocher un Stress pour ignorer ce malus."
         }
       }
     },
+    "Arquebus": {
+      "name": "Arquebuse",
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "t1BgFF5IT0L1QHGM": {
+          "name": "Rechargement",
+          "description": "Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
+        }
+      }
+    },
+    "Axe of Fortunis": {
+      "name": "Hache de Fortunis",
+      "description": "<p><strong>Chanceux.</strong> Si vous ratez une attaque, vous pouvez cocher un Stress pour refaire le jet.</p>",
+      "atkName": "Attaque"
+    },
     "Battleaxe": {
-      "name": "Hache d'armes",
+      "name": "Hache d’armes",
       "description": "",
       "atkName": "Attaque"
     },
+    "Bec de Corbin": {
+      "name": "Bec-de-corbin",
+      "description": "<p><strong>Dévastateur.</strong> Vous pouvez cocher un Stress avant de faire un jet d’attaque pour utiliser un d20 comme dé de dégâts.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "hsPKe9xRQlcMwR9v": {
+          "name": "Dévastateur",
+          "description": "Vous pouvez cocher un Stress avant de faire un jet d’attaque pour utiliser un d20 comme dé de dégâts."
+        }
+      }
+    },
     "Black Powder Revolver": {
       "name": "Revolver à poudre noire",
-      "description": "Rechargeable : Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque"
+    },
+    "Black Powder Serpentine": {
+      "name": "Serpentine à poudre noire",
+      "description": "<p><strong>Incendiaire.</strong> −1 à l’Agilité.</p>",
       "atkName": "Attaque",
+      "effects": {
+        "DQcdvMkGHEUycaBv": {
+          "name": "Incendiaire",
+          "description": "−1 à l’Agilité."
+        }
+      },
       "actions": {
-        "8BHprlLTXO0C71ps": {
-          "name": "Recharger",
-          "description": "Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau."
+        "pkg1z8LU5URZsQIe": {
+          "name": "Incendiaire",
+          "description": "Sur une attaque réussie, toutes les créatures à Très courte portée de la cible doivent cocher un point de Blessure."
         }
       }
+    },
+    "Blackblood Tendril": {
+      "name": "Vrille de sang noir",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Bladed Fan": {
+      "name": "Éventail tranchant",
+      "description": "<p><strong>Parade.</strong> Lorsque vous êtes attaqué, lancez le dé de dégâts de cette arme. Si l’un des dés de dégâts de l’attaquant donne la même valeur que le vôtre, il est retiré et ne compte pas dans le total des dégâts qui vous sont infligés.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "KrXsIpyvPDci7gXH": {
+          "name": "Parade",
+          "description": "Lorsque vous êtes attaqué, lancez le dé de dégâts de cette arme. Si l’un des dés de dégâts de l’attaquant donne la même valeur que le vôtre, il est retiré et ne compte pas dans le total des dégâts qui vous sont infligés."
+        }
+      }
+    },
+    "Bladed Star": {
+      "name": "Étoile tranchante",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Bladed Whip": {
-      "name": "Fouet à lames",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
-      "atkName": "Attaque",
-      "actions": {
-        "ss8Qu3f33HCTMwXB": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
-        }
-      }
+      "name": "Fouet tranchant",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
     },
     "Blessed Anlace": {
-      "name": "Poignard cérémoniel béni",
-      "description": "Guérison : pendant une période de repos, vous récupérez automatiquement un point de vie.",
+      "name": "Anelace béni",
+      "description": "<p><strong>Guérison.</strong> Pendant une pause, effacez automatiquement un point de Blessure.</p>",
+      "atkName": "Attaque"
+    },
+    "Blitz Hammer": {
+      "name": "Marteau éclair",
+      "description": "<p><strong>Accélérateur.</strong> Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>",
       "atkName": "Attaque",
+      "effects": {
+        "pAY6jFShsLHNjnRg": {
+          "name": "Accélérateur",
+          "description": "<p>Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>"
+        }
+      },
       "actions": {
-        "o18UvqLPWLe1A8XJ": {
-          "name": "Guérir",
-          "description": "Pendant une période de repos, vous récupérez automatiquement un point de vie."
+        "1KG5ZPmXmH5X7GVe": {
+          "name": "Accélérateur",
+          "description": "Une fois par scène, cochez un Stress pour vous déplacer jusqu’à Longue portée, puis effectuez une attaque. Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque."
         }
       }
     },
     "Bloodstaff": {
-      "name": "Bâton de sang",
-      "description": "Douloureux : À chaque fois que vous réussissez une attaque, vous devez cocher un Stress.",
-      "atkName": "Attaque",
-      "actions": {
-        "Unom5L1XimxLcXSp": {
-          "name": "Douleur",
-          "description": "À chaque fois que vous réussissez une attaque, vous devez cocher un Stress."
-        }
-      }
+      "name": "Bâton sanglant",
+      "description": "<p><strong>Douloureux.</strong> Vous devez cocher un Stress chaque fois que vous réussissez une attaque.</p>",
+      "atkName": "Attaque"
     },
     "Blunderbuss": {
       "name": "Tromblon",
-      "description": "Rechargeable : Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
-      "atkName": "Attaque",
-      "actions": {
-        "ah3BGmVtSTNNPZto": {
-          "name": "Recharger",
-          "description": "Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau."
-        }
-      }
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque"
+    },
+    "Brass Knuckles": {
+      "name": "Poing américain",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Braveshield": {
-      "name": "Bouclier du Courageux",
-      "description": "Abri : Lorsque vous cochez un emplacement d’armure, vous réduisez les dégâts pour vous et pour tous les alliés à portée de Mêlée ayant subi les mêmes dégâts.",
-      "atkName": "Attaque",
-      "actions": {
-        "Ctsyr3xDVCsDYbZ3": {
-          "name": "S'abriter",
-          "description": "Lorsque vous cochez un emplacement d’armure, vous réduisez les dégâts pour vous et pour tous les alliés à portée de Mêlée ayant subi les mêmes dégâts."
-        }
-      }
+      "name": "Bouclier du courage",
+      "description": "<p><strong>Abriter.</strong> Lorsque vous cochez un Emplacement d’armure, il réduit les dégâts que vous subissez, mais aussi ceux de vos alliés en Mêlée s’ils subissent les mêmes.</p>",
+      "atkName": "Attaque"
     },
     "Bravesword": {
-      "name": "Épée du Courageux",
-      "description": "Courageux : -1 en Esquive; +1 par Rang d'arme au seuil de dégâts Graves.",
+      "name": "Vaillantépée",
+      "description": "<p><strong>Brave.</strong> −1 à l’Esquive ; +3 au seuil de dégâts Graves</p>",
       "atkName": "Attaque",
       "effects": {
         "lLM5uyDAGk3zVxoa": {
-          "name": "Courageux",
-          "description": "-1 en Esquive; +1 par Rang d'arme au seuil de dégâts Graves."
+          "name": "Brave",
+          "description": "−1 à l’Esquive ; +3 au seuil de dégâts Graves"
         }
       }
     },
+    "Brightsword": {
+      "name": "Épée radieuse",
+      "description": "",
+      "atkName": "Attaque"
+    },
     "Broadsword": {
-      "name": "Épée large",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Glaive",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
-        "mqcpj2cFAprf2AmY": {
+        "dCE1ee7imaFHNqG5": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
     },
     "Buckler": {
-      "name": "Targe",
-      "description": "Déviant : Lorsque vous êtes attaqué, vous pouvez cocher un emplacement d’armure pour gagner un bonus à votre Esquive égal à votre score d’armure contre cette attaque.",
+      "name": "Rondache",
+      "description": "<p><strong>Déviation.</strong> Lorsque vous êtes attaqué, vous pouvez cocher un Emplacement d’armure pour gagner un bonus à l’Esquive égal à vos Emplacements d’armure disponibles contre cette attaque.</p>",
       "atkName": "Attaque",
       "effects": {
-        "Anbxt99bL9IWnlGh": {
-          "name": "Déviant",
-          "description": "Gagnez un bonus à votre Esquive égal à votre score d’armure contre cette attaque."
+        "iQdYFNjh3gM2KOJI": {
+          "name": "Déviation",
+          "description": "Vous gagnez contre l’attaque un bonus à l’Esquive égal à vos Emplacements d’armure disponibles"
         }
       },
       "actions": {
-        "BspGQXodaANPEQcl": {
-          "name": "Dévier",
-          "description": "Lorsque vous êtes attaqué, vous pouvez cocher un emplacement d’armure pour gagner un bonus à votre Esquive égal à votre score d’armure contre cette attaque."
+        "i3J91scBT82JWSM1": {
+          "name": "Déviation",
+          "description": "Lorsque vous êtes attaqué, vous pouvez cocher un Emplacement d’armure pour gagner un bonus à l’Esquive égal à vos Emplacements d’armure disponibles contre cette attaque."
         }
       }
     },
+    "Cane Sword": {
+      "name": "Canne-épée",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Casting Dagger": {
+      "name": "Dague incantatrice",
+      "description": "",
+      "atkName": "Attaque"
+    },
     "Casting Sword": {
-      "name": "Épée d’incantation",
-      "description": "Polyvalent : Cette arme peut également être utilisée avec les caractéristiques suivantes : Savoir, Long, d6+3.",
+      "name": "Épée incantatrice",
+      "description": "<p><strong>Polyvalent.</strong> Cette arme peut aussi s’utiliser avec les statistiques suivantes : Savoir, Longue, d6+3.</p>",
+      "atkName": "Attaque"
+    },
+    "Chained Scythe": {
+      "name": "Faux à chaîne",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
       "atkName": "Attaque",
       "actions": {
-        "jMGBWGhvcxDgVH86": {
-          "name": "Polyvalent",
-          "description": ""
+        "oS1KZo6N8KzUMxgt": {
+          "name": "Rapide",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée."
         }
       }
+    },
+    "Clockwork Crossbow": {
+      "name": "Arbalète mécanique",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "L7gm9rLjSswDoeg6": {
+          "name": "Rapide",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée."
+        }
+      }
+    },
+    "Collapsible Baton": {
+      "name": "Matraque télescopique",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Crossbow": {
       "name": "Arbalète",
       "description": "",
       "atkName": "Attaque"
     },
+    "Crystal Spear": {
+      "name": "Lance de cristal",
+      "description": "",
+      "atkName": "Attaque"
+    },
     "Curved Dagger": {
-      "name": "Dague courbée",
-      "description": "Dentelé : Lorsque vous obtenez un 1 sur un dé de dégâts, il inflige 8 dégâts à la place.",
-      "atkName": "Attaque",
-      "effects": {
-        "X3a0PAJ9Tk4zVyxz": {
-          "name": "Dentelé",
-          "description": "Lorsque vous obtenez un 1 sur un dé de dégâts, il inflige 8 dégâts à la place."
-        }
-      }
+      "name": "Dague incurvée",
+      "description": "<p><strong>Dentelé.</strong> Lorsque vous obtenez un 1 sur un dé de dégâts, considérez-le comme un 8.</p>",
+      "atkName": "Attaque"
     },
     "Cutlass": {
       "name": "Coutelas",
       "description": "",
       "atkName": "Attaque"
     },
+    "Cyrurgien's Scalpel": {
+      "name": "Scalpel du cyrurgien",
+      "description": "<p><strong>Effrayant.</strong> Sur une attaque réussie, la cible doit cocher un Stress.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "mmsWOr3NPsbUM4TB": {
+          "name": "Effrayant",
+          "description": "Sur une attaque réussie, la cible doit cocher un Stress."
+        }
+      }
+    },
     "Dagger": {
       "name": "Dague",
       "description": "",
       "atkName": "Attaque"
     },
+    "Demon's Edge": {
+      "name": "Lame du démon",
+      "description": "<p><strong>Troublant.</strong> Lorsque vous venez à bout d’une créature avec cette arme, tous les adversaires à Courte portée doivent cocher un Stress.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "HZfWsLRQkSlCt8iV": {
+          "name": "Troublant",
+          "description": "Lorsque vous venez à bout d’une créature avec cette arme, tous les adversaires à Courte portée doivent cocher un Stress."
+        }
+      }
+    },
     "Devouring Dagger": {
-      "name": "Dague dévorante",
-      "description": "Effrayant : Lors d’une attaque réussie, la cible doit cocher un Stress.",
-      "atkName": "Attaque",
-      "actions": {
-        "TKFadp8ZfOmB8PF8": {
-          "name": "Effrayer",
-          "description": "Lors d’une attaque réussie, la cible doit cocher un Stress."
-        }
-      }
+      "name": "Dague dévoreuse",
+      "description": "<p><strong>Effrayant.</strong> Sur une attaque réussie, la cible doit cocher un Stress.</p>",
+      "atkName": "Attaque"
     },
-    "Double Flail": {
-      "name": "Fléau double",
-      "description": "Puissant : Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
-      "atkName": "Attaque",
-      "effects": {
-        "DCie5eR1dZH2Qvln": {
-          "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
-        }
-      }
-    },
-    "Dual-Ended Sword": {
-      "name": "Épée double lame",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
-      "atkName": "Attaque",
-      "actions": {
-        "MCgtEP3nlCk86cGl": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
-        }
-      }
-    },
-    "Dualstaff": {
-      "name": "Double bâton",
+    "Displacement Razor": {
+      "name": "Rasoir de déplacement",
       "description": "",
       "atkName": "Attaque"
     },
-    "Ego Blade": {
-      "name": "Lame de l’orgueil",
-      "description": "Pompeux : Vous devez avoir une Présence de 0 ou moins pour utiliser cette arme.",
+    "Double Flail": {
+      "name": "Fléau double",
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
+      "atkName": "Attaque"
+    },
+    "Dual-Ended Sword": {
+      "name": "Épée à deux lames",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
+    },
+    "Dualstaff": {
+      "name": "Bâton double",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Echo Blade": {
+      "name": "Lame écho",
+      "description": "<p><strong>Doubler.</strong> Lorsque vous effectuez une attaque avec votre arme principale, vous pouvez infliger les mêmes dégâts à une autre cible en Mêlée.</p>",
       "atkName": "Attaque",
       "actions": {
-        "5etzGd1Hp6LxkrJX": {
-          "name": "Pompeux",
-          "description": "Vous devez avoir une Présence de 0 ou moins pour utiliser cette arme."
+        "NO0cfOXGO0Z3vTwd": {
+          "name": "Doubler",
+          "description": "Lorsque vous effectuez une attaque avec votre arme principale, vous pouvez infliger les mêmes dégâts à une autre cible en Mêlée."
         }
       }
     },
+    "Ego Blade": {
+      "name": "Lame d’ego",
+      "description": "<p><strong>Pompeuse.</strong> Vous devez avoir une Présence de 0 ou moins pour utiliser cette arme.</p>",
+      "atkName": "Attaque"
+    },
     "Elder Bow": {
-      "name": "Arc ancien",
-      "description": "Puissant : Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "name": "Arc ancestral",
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
+      "atkName": "Attaque"
+    },
+    "Eldritch Vambrace": {
+      "name": "Brassard occulte",
+      "description": "<p><strong>Déviation.</strong> Vous gagnez contre l’attaque un bonus à l’Esquive égal à vos Emplacements d’armure disponibles</p>",
       "atkName": "Attaque",
       "effects": {
-        "sZ1XotFlGdkPPDG4": {
-          "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
+        "ZTLJvEHo5LQa1Pla": {
+          "name": "Déviation",
+          "description": "Vous gagnez contre l’attaque un bonus à l’Esquive égal à vos Emplacements d’armure disponibles"
+        }
+      },
+      "actions": {
+        "eXTjCN7FiPPIG68X": {
+          "name": "Déviation",
+          "description": "Lorsque vous êtes attaqué, vous pouvez cocher un Emplacement d’armure pour gagner un bonus à l’Esquive égal à vos Emplacements d’armure disponibles contre cette attaque."
+        }
+      }
+    },
+    "Enchanted Chakram": {
+      "name": "Chakram enchanté",
+      "description": "<p><strong>Rebond.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser avec cette attaque une autre créature à Très courte portée de la première cible.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "oK1CHBxZLcmM37jR": {
+          "name": "Rebond",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser avec cette attaque une autre créature à Très courte portée de la première cible."
+        }
+      }
+    },
+    "Enchanted Lute": {
+      "name": "Luth enchanté",
+      "description": "<p><strong>Vivifiant.</strong> Sur une attaque réussie, lancez un d4. Sur un 4, effacez un Stress.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "EIwNjlroQWthm07Q": {
+          "name": "Vivifiant",
+          "description": "Sur une attaque réussie, lancez un d4. Sur un 4, effacez un Stress."
+        }
+      }
+    },
+    "Enchanted Shillelagh": {
+      "name": "Gourdin enchanté",
+      "description": "<p><strong>Protecteur.</strong> Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "tL0mow5BGsYS4wPp": {
+          "name": "Protecteur",
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
+        }
+      }
+    },
+    "Ethereal Zweihänder": {
+      "name": "Espadon éthéré",
+      "description": "<p><strong>Éthéré.</strong> Cette arme persiste jusqu’à la fin de la scène.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "MnQKsDs3DCwlqUQs": {
+          "name": "Éthéré",
+          "description": "Cette arme persiste jusqu’à la fin de la scène."
+        }
+      },
+      "actions": {
+        "XdQBnYfIX5Km5KqU": {
+          "name": "Éthéré",
+          "description": "Vous devez cocher un Stress pour faire apparaître cette arme. Elle persiste jusqu’à la fin de la scène."
         }
       }
     },
     "Extended Polearm": {
-      "name": "Arme d'hast allongée",
-      "description": "Longue portée : L'attaque de cette arme cible tous les adversaires alignés dans son champ d'action.",
+      "name": "Arme d’hast rallongée",
+      "description": "<p><strong>Longue.</strong> Une attaque de cette arme vise tous les adversaires à portée présents sur une même ligne.</p>",
+      "atkName": "Attaque"
+    },
+    "Fighting Cloak": {
+      "name": "Cape de combat",
+      "description": "<p><strong>Rembourré.</strong> @Resolve[@item.tier + 1|sign]{+2} aux seuils de dégâts.</p>",
       "atkName": "Attaque",
-      "actions": {
-        "NzpJeAJKyd4SItjH": {
-          "name": "Longue portée",
-          "description": "L'attaque de cette arme cible tous les adversaires alignés dans son champ d'action."
+      "effects": {
+        "CxilXxOVfmo18wTL": {
+          "name": "Rembourré",
+          "description": "@Resolve[@item.tier + 1|sign]{+2} aux seuils de dégâts."
         }
       }
     },
     "Finehair Bow": {
-      "name": "Arc à fine corde",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Arc à corde en crins de qualité",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
-        "7bvIKGGQvmSGeg4O": {
+        "mngO62y3Y6hYH7uB": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
     },
     "Firestaff": {
-      "name": "Bâton de feu",
-      "description": "Brûlure : Lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress.",
-      "atkName": "Attaque",
-      "actions": {
-        "9j81Lxp3sDskHFDS": {
-          "name": "Brûler",
-          "description": "Lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress."
-        }
-      }
+      "name": "Bâton ardent",
+      "description": "<p><strong>Combustion.</strong> Lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress.</p>",
+      "atkName": "Attaque"
     },
     "Flickerfly Blade": {
-      "name": "Lame en aile de Scintillule",
-      "description": "Aile acérée : Gagnez un bonus à vos jets de dégâts égal à votre Agilité.",
+      "name": "Lame volcillante",
+      "description": "<p><strong>Ailacéré.</strong> Vous gagnez un bonus à vos jets de dégâts égal à votre Agilité.</p>",
       "atkName": "Attaque",
       "effects": {
         "jMIrOhpPUncn7dWg": {
-          "name": "Aile acérée",
-          "description": "Gagnez un bonus à vos jets de dégâts égal à votre Agilité."
+          "name": "Ailacéré",
+          "description": "<p>Vous gagnez un bonus à vos jets de dégâts égal à votre Agilité.</p>"
         }
       }
     },
     "Floating Bladeshards": {
       "name": "Éclats de lame flottants",
-      "description": "Puissant : Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
       "atkName": "Attaque",
       "effects": {
         "T831j6kZiMnpMNmv": {
           "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
+          "description": "Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
+        }
+      }
+    },
+    "Focus Runes": {
+      "name": "Runes de concentration",
+      "description": "<p><strong>Concentré.</strong> +1 aux dégâts de l’arme principale contre les cibles à Très courte portée.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "vJzsPmp4JkV4QTDm": {
+          "name": "Concentré",
+          "description": "<p>+1 aux dégâts de l’arme principale contre les cibles à Très courte portée.</p>"
+        }
+      }
+    },
+    "Fury Gem": {
+      "name": "Gemme de fureur",
+      "description": "<p><strong>Combustion.</strong> Lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "XpE38Dn617zBvsiX": {
+          "name": "Combustion",
+          "description": "Lorsque vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress."
         }
       }
     },
     "Fusion Gloves": {
       "name": "Gants de fusion",
-      "description": "Pacte avec l’arme : Gagnez un bonus à vos jets de dégâts égal à votre niveau.",
+      "description": "<p><strong>Lié.</strong> Vous gagnez un bonus à votre jet de dégâts égal à votre niveau.</p>",
       "atkName": "Attaque",
       "effects": {
         "7ltP049dqxCaedyX": {
-          "name": "Pacte avec l’arme",
-          "description": "Gagnez un bonus à vos jets de dégâts égal à votre niveau."
+          "name": "Lié",
+          "description": "<p>Vous gagnez un bonus à votre jet de dégâts égal à votre niveau.</p>"
         }
       }
     },
     "Ghostblade": {
       "name": "Lame fantôme",
-      "description": "",
-      "atkName": "Attaque"
+      "description": "<p><strong>Mystique.</strong> Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "XlHX00XLEPQxMOwN": {
+          "name": "Mystique",
+          "description": "Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques."
+        }
+      }
     },
     "Gilded Bow": {
       "name": "Arc doré",
-      "description": "Auto-correction : Lorsque vous obtenez un 1 sur un dé de dégâts, celui-ci inflige 6 points de dégâts à la place.",
-      "atkName": "Attaque",
-      "effects": {
-        "zoWZsD4ogzfPSPi7": {
-          "name": "Auto-correction",
-          "description": "Lorsque vous obtenez un 1 sur un dé de dégâts, celui-ci inflige 6 points de dégâts à la place."
-        }
-      }
+      "description": "<p><strong>Autocorrection.</strong> Lorsque vous obtenez un 1 sur un dé de dégâts, considérez-le comme un 6.</p>",
+      "atkName": "Attaque"
     },
     "Gilded Falchion": {
       "name": "Fauchon doré",
-      "description": "Puissant : Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
-      "atkName": "Attaque",
-      "effects": {
-        "ir4iKLIQ4CH1Qckn": {
-          "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
-        }
-      }
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
+      "atkName": "Attaque"
     },
     "Glowing Rings": {
-      "name": "Anneaux lumineux",
+      "name": "Anneaux luisants",
       "description": "",
       "atkName": "Attaque"
     },
     "Grappler": {
       "name": "Grappin",
-      "description": "Accroché : Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée.",
+      "description": "<p><strong>Crochet.</strong> Sur une attaque réussie, vous pouvez tirer votre cible jusqu’à l’amener en Mêlée.</p>",
+      "atkName": "Attaque"
+    },
+    "Gravity Arbalest": {
+      "name": "Arbalète à gravité",
+      "description": "<p><strong>Magnétique.</strong> Lorsque vous effectuez une attaque avec cette arme, vous pouvez dépenser un Espoir pour obliger tous les adversaires à Très courte portée de la cible à effectuer un jet de réaction (16). Ceux qui échouent doivent cocher un Stress et sont attirés en Mêlée avec la cible.</p>",
       "atkName": "Attaque",
       "actions": {
-        "PaIPWLldOnp89Mfk": {
-          "name": "Accrocher",
-          "description": "Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée."
+        "R0DsdoMfAJNfGLy5": {
+          "name": "Magnétique",
+          "description": "Lorsque vous effectuez une attaque avec cette arme, vous pouvez dépenser un Espoir pour obliger tous les adversaires à Très courte portée de la cible à effectuer un jet de réaction (16). Ceux qui échouent doivent cocher un Stress et sont attirés en Mêlée avec la cible."
         }
       }
     },
     "Greatbow": {
       "name": "Grand arc",
-      "description": "",
-      "atkName": "Attaque",
-      "effects": {
-        "K4VgrDjVj1U1m9Ie": {
-          "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
-        }
-      }
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
+      "atkName": "Attaque"
     },
     "Greatstaff": {
       "name": "Grand bâton",
-      "description": "Puissant : Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
+      "atkName": "Attaque"
+    },
+    "Greatsword": {
+      "name": "Grande épée",
+      "description": "<p><strong>Massif.</strong> −1 à l’Esquive. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
       "atkName": "Attaque",
       "effects": {
-        "904orawScurM9GjG": {
-          "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
+        "1H1Bkj31KsAhMnDI": {
+          "name": "Massif",
+          "description": "−1 à l’Esquive. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
         }
       }
     },
-    "Greatsword": {
-      "name": "Épée à deux mains",
-      "description": "Massive : −1 en Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
-      "atkName": "Attaque",
-      "effects": {
-        "cffkpiwGpEGhjiUC": {
-          "name": "Massive",
-          "description": "−1 en Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
-        }
-      }
+    "Gunblade": {
+      "name": "Lame-fusil",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Halberd": {
       "name": "Hallebarde",
-      "description": "Encombrant : −1 en Finesse",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
       "atkName": "Attaque",
       "effects": {
         "YxaGOWcQEesO9zPR": {
@@ -711,37 +1031,25 @@
       "atkName": "Attaque"
     },
     "Hammer of Exota": {
-      "name": "Marteau d'exota",
-      "description": "Éruption : Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, tous les autres adversaires à portée Très courte doivent réussir un Jet de Réaction (14) ou subir la moitié des dégâts.",
-      "atkName": "Attaque",
-      "actions": {
-        "yrqmcBPVjCKmx1fp": {
-          "name": "Éruption",
-          "description": "Lorsque vous réussissez une attaque contre une cible à portée de Mêlée, tous les autres adversaires à portée Très courte doivent réussir un Jet de Réaction (14) ou subir la moitié des dégâts."
-        }
-      }
+      "name": "Marteau d’Exota",
+      "description": "<p><strong>Éruptif.</strong> En cas d’attaque réussie contre une cible en Mêlée, tous les autres adversaires à Très courte portée doivent réussir un jet de réaction (14), sinon ils subissent la moitié des dégâts.</p>",
+      "atkName": "Attaque"
     },
     "Hammer of Wrath": {
-      "name": "Marteau de la colère",
-      "description": "Dévastation : Avant d’effectuer un jet d’attaque, vous pouvez cocher un Stress afin d'utiliser un d20 comme dé de dégâts.",
+      "name": "Marteau de la fureur",
+      "description": "<p><strong>Dévastateur.</strong> Vous pouvez cocher un Stress avant de faire un jet d’attaque pour utiliser un d20 comme dé de dégâts.</p>",
       "atkName": "Attaque",
       "actions": {
-        "nTogna9Phzw7VjPr": {
-          "name": "Dévaster",
-          "description": "Avant d’effectuer un jet d’attaque, vous pouvez cocher un Stress afin d'utiliser un d20 comme dé de dégâts."
+        "b9Nl6rOzaIoGUX5v": {
+          "name": "Dévastateur",
+          "description": "Vous pouvez cocher un Stress avant de faire un jet d’attaque pour utiliser un d20 comme dé de dégâts."
         }
       }
     },
     "Hand Cannon": {
-      "name": "Canon de poing",
-      "description": "Rechargeable : Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
-      "atkName": "Attaque",
-      "actions": {
-        "fZ4lxZ9eXeCSVKrT": {
-          "name": "Recharger",
-          "description": "Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau."
-        }
-      }
+      "name": "Canon à main",
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque"
     },
     "Hand Crossbow": {
       "name": "Arbalète de poing",
@@ -754,57 +1062,56 @@
       "atkName": "Attaque"
     },
     "Hand Sling": {
-      "name": "Fronde de poing",
-      "description": "Polyvalent : Cette arme peut également être utilisée avec les caractéristiques suivantes : Finesse, Courte, d8+4.",
+      "name": "Fronde",
+      "description": "<p><strong>Polyvalent.</strong> Cette arme peut aussi s’utiliser avec les statistiques suivantes : Finesse, Courte, d8+4.</p>",
+      "atkName": "Attaque"
+    },
+    "Hatchet": {
+      "name": "Hachette",
+      "description": "<p><strong>Poursuite.</strong> Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>",
       "atkName": "Attaque",
+      "effects": {
+        "cLwG6tOV7LaFZDiF": {
+          "name": "Poursuite",
+          "description": "<p>Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>"
+        }
+      },
       "actions": {
-        "GgtsuUCtxGX9e4Kg": {
-          "name": "Polyvalent",
-          "description": ""
+        "9rorDndpgEXMAnaf": {
+          "name": "Poursuite",
+          "description": "Lorsque vous réussissez une attaque avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence lors de cette attaque."
         }
       }
     },
     "Heavy-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis renforcé",
-      "description": "Lourd : −1 en Esquive",
+      "name": "Fauteuil roulant à armature lourde",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "1godgiqdDADyR0Tw": {
           "name": "Lourd",
-          "description": "−1 en Esquive"
+          "description": "−1 à l’Esquive"
         }
       }
     },
     "Ilmari's Rifle": {
-      "name": "Fusil d'ilmari",
-      "description": "Rechargeable : Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
-      "atkName": "Attaque",
-      "actions": {
-        "BaU47zTo2F4PwjVT": {
-          "name": "Recharger",
-          "description": "Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau."
-        }
-      }
+      "name": "Fusil d’Ilmari",
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque"
     },
     "Impact Gauntlet": {
-      "name": "Gantelet d'impact",
-      "description": "Commotion : Lorsque vous réussissez une attaque, vous pouvez dépenser un Espoir pour repousser la cible à portée Longue.",
-      "atkName": "Attaque",
-      "actions": {
-        "wh1Op9x5dVDpwXyd": {
-          "name": "Commotion",
-          "description": "Lorsque vous réussissez une attaque, vous pouvez dépenser un Espoir pour repousser la cible à portée Longue."
-        }
-      }
+      "name": "Gantelet d’impact",
+      "description": "<p><strong>Commotion.</strong> Sur une attaque réussie, vous pouvez dépenser un Espoir pour repousser violemment la cible à Longue portée.</p>",
+      "atkName": "Attaque"
     },
     "Improved Arcane-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis arcanique amélioré",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Fauteuil roulant à armature magique amélioré",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
         "1f6fFhOLwZrmA6e5": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
     },
@@ -813,21 +1120,47 @@
       "description": "",
       "atkName": "Attaque"
     },
+    "Improved Arcane Rifle": {
+      "name": "Fusil arcanique amélioré",
+      "description": "<p><strong>Visée.</strong> Votre attaque subit un désavantage si la cible se trouve à Très courte portée de vous ou en Mêlée avec l’un de vos alliés. Vous pouvez cocher un Stress pour ignorer ce malus.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "wfUJ95m1Numktbyc": {
+          "name": "Visée",
+          "description": "Votre attaque subit un désavantage si la cible se trouve à Très courte portée de vous ou en Mêlée avec l’un de vos alliés. Vous pouvez cocher un Stress pour ignorer ce malus."
+        }
+      }
+    },
     "Improved Battleaxe": {
-      "name": "Hache d'armes améliorée",
+      "name": "Hache d’armes améliorée",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Improved Brass Knuckles": {
+      "name": "Poing américain amélioré",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Improved Brightsword": {
+      "name": "Épée radieuse améliorée",
       "description": "",
       "atkName": "Attaque"
     },
     "Improved Broadsword": {
-      "name": "Épée large améliorée",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Glaive amélioré",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
-        "228lcQpohdJ3Bbga": {
+        "Bq0nh6uMbsLNsKiB": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
+    },
+    "Improved Casting Dagger": {
+      "name": "Dague incantatrice améliorée",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Improved Crossbow": {
       "name": "Arbalète améliorée",
@@ -845,51 +1178,72 @@
       "atkName": "Attaque"
     },
     "Improved Dualstaff": {
-      "name": "Double bâton amélioré",
+      "name": "Bâton double amélioré",
       "description": "",
       "atkName": "Attaque"
     },
+    "Improved Enchanted Chakram": {
+      "name": "Chakram enchanté amélioré",
+      "description": "<p><strong>Rebond.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser avec cette attaque une autre créature à Très courte portée de la première cible.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "63LHxPGiZnKndZ6C": {
+          "name": "Rebond",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser avec cette attaque une autre créature à Très courte portée de la première cible."
+        }
+      }
+    },
+    "Improved Fighting Cloak": {
+      "name": "Cape de combat améliorée",
+      "description": "<p><strong>Rembourré.</strong> @Resolve[@item.tier + 1|sign]{+2} aux seuils de dégâts.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "CodCGSBBAQufpUJ4": {
+          "name": "Rembourré",
+          "description": "<p>@Resolve[@item.tier + 1|sign]{+2} aux seuils de dégâts.</p>"
+        }
+      }
+    },
+    "Improved Focus Runes": {
+      "name": "Runes de concentration améliorées",
+      "description": "<p><strong>Concentré.</strong> +1 aux dégâts de l’arme principale contre les cibles à Très courte portée.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "EBYlSiZrmwPd5G2J": {
+          "name": "Concentré",
+          "description": "<p>+1 aux dégâts de l’arme principale contre les cibles à Très courte portée.</p>"
+        }
+      }
+    },
     "Improved Glowing Rings": {
-      "name": "Anneaux lumineux améliorés",
+      "name": "Anneaux luisants améliorés",
       "description": "",
       "atkName": "Attaque"
     },
     "Improved Grappler": {
       "name": "Grappin amélioré",
-      "description": "Accroché : Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée.",
-      "atkName": "Attaque",
-      "actions": {
-        "HzrHPd2DgvhdCHkL": {
-          "name": "Accrocher",
-          "description": "Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée."
-        }
-      }
+      "description": "<p><strong>Crochet.</strong> Sur une attaque réussie, vous pouvez tirer votre cible jusqu’à l’amener en Mêlée.</p>",
+      "atkName": "Attaque"
     },
     "Improved Greatstaff": {
       "name": "Grand bâton amélioré",
-      "description": "Puissant : Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
-      "atkName": "Attaque",
-      "effects": {
-        "hnayB09P25ZW3gVY": {
-          "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
-        }
-      }
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
+      "atkName": "Attaque"
     },
     "Improved Greatsword": {
-      "name": "Épée à deux mains améliorée",
-      "description": "Massive : −1 en Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "name": "Grande épée améliorée",
+      "description": "<p><strong>Massif.</strong> −1 à l’Esquive. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
       "atkName": "Attaque",
       "effects": {
-        "2nl35v8sPAudiOIb": {
-          "name": "Massive",
-          "description": "−1 en Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
+        "5yXDeMBPcGMEtSNz": {
+          "name": "Massif",
+          "description": "−1 à l’Esquive. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
         }
       }
     },
     "Improved Halberd": {
       "name": "Hallebarde améliorée",
-      "description": "Encombrant : −1 en Finesse",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
       "atkName": "Attaque",
       "effects": {
         "POQepSxCro9T9OYT": {
@@ -913,31 +1267,53 @@
       "description": "",
       "atkName": "Attaque"
     },
+    "Improved Hatchet": {
+      "name": "Hachette améliorée",
+      "description": "<p><strong>Poursuite.</strong> Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "bNAAyWfT5h6KTW0b": {
+          "name": "Poursuite",
+          "description": "Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque."
+        }
+      },
+      "actions": {
+        "PPMmt3MyqylWoBPQ": {
+          "name": "Poursuite",
+          "description": "Lorsque vous réussissez une attaque avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence lors de cette attaque."
+        }
+      }
+    },
     "Improved Heavy-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis renforcé amélioré",
-      "description": "Lourd : −1 en Esquive",
+      "name": "Fauteuil roulant à armature lourde améliorée",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "1godgiqdDADyR0Tw": {
           "name": "Lourd",
-          "description": "−1 en Esquive"
+          "description": "−1 à l’Esquive"
+        }
+      }
+    },
+    "Improved Katana": {
+      "name": "Katana amélioré",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "Ph7QtVYXhBfHFl0D": {
+          "name": "Rapide",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée."
         }
       }
     },
     "Improved Light-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis allégé amélioré",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
-      "atkName": "Attaque",
-      "actions": {
-        "V1GupKWIUExrfrf9": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
-        }
-      }
+      "name": "Fauteuil roulant à armature légère améliorée",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
     },
     "Improved Longbow": {
       "name": "Arc long amélioré",
-      "description": "Encombrant : −1 en Finesse",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
       "atkName": "Attaque",
       "effects": {
         "TC4yGDrnOisOpDQu": {
@@ -956,52 +1332,88 @@
       "description": "",
       "atkName": "Attaque"
     },
+    "Improved Offhand Brass Knuckles": {
+      "name": "Poing américain secondaire amélioré",
+      "description": "<p><strong>Apparié.</strong> Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "K54TvFYeqh9tvGSS": {
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
+        }
+      }
+    },
     "Improved Quarterstaff": {
-      "name": "Bâton de combat amélioré",
+      "name": "Bâton amélioré",
       "description": "",
       "atkName": "Attaque"
     },
     "Improved Rapier": {
       "name": "Rapière améliorée",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
-      "atkName": "Attaque",
-      "actions": {
-        "zXJzLttPMezUzh49": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
-        }
-      }
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
     },
     "Improved Returning Blade": {
       "name": "Lame boomerang améliorée",
-      "description": "Boomerang : Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
-      "atkName": "Attaque",
-      "actions": {
-        "6nWKaQBWwjztIzCr": {
-          "name": "Boomerang",
-          "description": "Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque."
-        }
-      }
+      "description": "<p><strong>Boomerang.</strong> Lorsque vous lancez cette arme sans dépasser sa portée, elle réapparaît dans votre main immédiatement après l’attaque.</p>",
+      "atkName": "Attaque"
+    },
+    "Improved Rope Dart": {
+      "name": "Dard à corde amélioré",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Improved Round Shield": {
       "name": "Bouclier rond amélioré",
-      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
+      "description": "<p><strong>Protecteur.</strong> +2 à la Valeur d’armure.</p>",
       "atkName": "Attaque",
       "effects": {
-        "cXWSV50apzaNQkdA": {
+        "pZCrWd7zLTarvEQK": {
           "name": "Protecteur",
-          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
+        }
+      }
+    },
+    "Improved Rune Shield": {
+      "name": "Bouclier runique amélioré",
+      "description": "<p><strong>Protecteur.</strong> Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "2GJFRy7hXnzFe0Rz": {
+          "name": "Protecteur",
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
+        }
+      }
+    },
+    "Improved Runelock Pistol": {
+      "name": "Pistolet runique amélioré",
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "PP0Je3qdGdhYu53K": {
+          "name": "Rechargement",
+          "description": "Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
         }
       }
     },
     "Improved Scepter": {
       "name": "Sceptre amélioré",
-      "description": "Polyvalent : Cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+3.",
+      "description": "<p><strong>Polyvalent.</strong> Cette arme peut aussi s’utiliser avec les statistiques suivantes : Présence, Mêlée, d8+3.</p>",
+      "atkName": "Attaque"
+    },
+    "Improved Scimitar": {
+      "name": "Cimeterre amélioré",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Improved Shadowblade": {
+      "name": "Lame d’ombre améliorée",
+      "description": "<p><strong>Mystique.</strong> Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques.</p>",
       "atkName": "Attaque",
-      "actions": {
-        "1g3dZUkJPaGCfYN6": {
-          "name": "Polyvalent",
-          "description": ""
+      "effects": {
+        "V0e5hnCsPQQ3Tope": {
+          "name": "Mystique",
+          "description": "Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques."
         }
       }
     },
@@ -1017,41 +1429,55 @@
     },
     "Improved Shortsword": {
       "name": "Épée courte améliorée",
-      "description": "Jumelé : Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "description": "<p><strong>Apparié.</strong> +3 aux dégâts de l’arme principale pour les cibles en Mêlée.</p>",
       "atkName": "Attaque",
       "effects": {
         "UW2fqbhBqvnK1coG": {
-          "name": "Jumelé",
-          "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée."
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
         }
       }
     },
     "Improved Small Dagger": {
-      "name": "Petit poignard amélioré",
-      "description": "Jumelé : Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "name": "Petite dague améliorée",
+      "description": "<p><strong>Apparié.</strong> +3 aux dégâts de l’arme principale pour les cibles en Mêlée.</p>",
       "atkName": "Attaque",
       "effects": {
         "PMXG4l85UkXRf41E": {
-          "name": "Jumelé",
-          "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée."
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
         }
       }
     },
     "Improved Spear": {
       "name": "Lance améliorée",
-      "description": "Encombrant : −1 en Finesse",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Improved Throwing Knives": {
+      "name": "Couteaux de lancer améliorés",
+      "description": "",
       "atkName": "Attaque"
     },
     "Improved Tower Shield": {
       "name": "Pavois amélioré",
-      "description": "Barrière : Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive.",
+      "description": "<p><strong>Barrière.</strong> +3 à la Valeur d’armure ; −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "tkNEA1PO3jEFhKCa": {
           "name": "Barrière",
-          "description": "Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive."
+          "description": "+3 à la Valeur d’armure ; −1 à l’Esquive"
+        },
+        "XugJeHJdnC6IymSa": {
+          "name": "Barrière",
+          "description": "+3 à la Valeur d’armure ; −1 à l’Esquive"
         }
       }
+    },
+    "Improved Twisted Dagger": {
+      "name": "Dague torsadée améliorée",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Improved Wand": {
       "name": "Baguette améliorée",
@@ -1060,72 +1486,97 @@
     },
     "Improved Warhammer": {
       "name": "Marteau de guerre amélioré",
-      "description": "Lourd : −1 en Esquive",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "KvdwqkM3ErLxMzDq": {
           "name": "Lourd",
-          "description": "−1 en Esquive"
+          "description": "−1 à l’Esquive"
         }
       }
     },
     "Improved Whip": {
       "name": "Fouet amélioré",
-      "description": "Saisissant : Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
+      "description": "<p><strong>Surprenant.</strong> Cochez un Stress pour faire claquer le fouet et obliger tous les adversaires en Mêlée à reculer à Courte portée.</p>",
+      "atkName": "Attaque"
+    },
+    "Improved Whipsword": {
+      "name": "Épée-fouet améliorée",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Infinite Staff": {
+      "name": "Bâton infini",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Javelins": {
+      "name": "Javelots",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Katana": {
+      "name": "Katana",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
       "atkName": "Attaque",
       "actions": {
-        "itHKcDEckRlitu2z": {
-          "name": "Saisir",
-          "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte."
+        "gvtWBJWDlKyv1XyC": {
+          "name": "Rapide",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée."
         }
       }
     },
     "Keeper's Staff": {
       "name": "Bâton du gardien",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
-        "LvxPAfrKuRfgubGV": {
+        "Ah2Fgx3T8aARNa4N": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "<p>+1 sur les jets d’attaque</p>"
         }
       }
     },
     "Knuckle Blades": {
-      "name": "Lame coup-de-poing",
-      "description": "",
+      "name": "Lames de poing",
+      "description": "<p><strong>Brutal.</strong> Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.</p>",
       "atkName": "Attaque"
     },
     "Knuckle Claws": {
-      "name": "Griffes coup-de-poing",
-      "description": "Coup double : Lorsque vous attaquez avec votre arme principale, vous pouvez infliger des dégâts à une autre cible à portée de mêlée.",
+      "name": "Griffes de poing",
+      "description": "<p><strong>Doubler.</strong> Lorsque vous effectuez une attaque avec votre arme principale, vous pouvez infliger les mêmes dégâts à une autre cible en Mêlée.</p>",
+      "atkName": "Attaque"
+    },
+    "Labrys Axe": {
+      "name": "Labrys",
+      "description": "<p><strong>Protecteur.</strong> +1 à la Valeur d’armure.</p>",
       "atkName": "Attaque",
-      "actions": {
-        "B0uT1D1WRidiHxyh": {
-          "name": "Coup double",
-          "description": "Lorsque vous attaquez avec votre arme principale, vous pouvez infliger des dégâts à une autre cible à portée de mêlée."
+      "effects": {
+        "vT53HtlnRIJzmU89": {
+          "name": "Protecteur",
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
         }
       }
     },
-    "Labrys Axe": {
-      "name": "Hache de labrys",
-      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
+    "Lance": {
+      "name": "Lance de joute",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
       "atkName": "Attaque",
       "effects": {
-        "qTxADRsQnKiYfOiQ": {
-          "name": "Protecteur",
-          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
+        "zj1ddWCXh6TuGr3c": {
+          "name": "Encombrant",
+          "description": "−1 en Finesse"
         }
       }
     },
     "Legendary Arcane-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis arcanique légendaire",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Fauteuil roulant à armature magique légendaire",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
         "TvsoAiqHCwgtYat1": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
     },
@@ -1134,21 +1585,47 @@
       "description": "",
       "atkName": "Attaque"
     },
+    "Legendary Arcane Rifle": {
+      "name": "Fusil arcanique légendaire",
+      "description": "<p><strong>Visée.</strong> Votre attaque subit un désavantage si la cible se trouve à Très courte portée de vous ou en Mêlée avec l’un de vos alliés. Vous pouvez cocher un Stress pour ignorer ce malus.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "hYAHv9sRJB8FhWyF": {
+          "name": "Visée",
+          "description": "Votre attaque subit un désavantage si la cible se trouve à Très courte portée de vous ou en Mêlée avec l’un de vos alliés. Vous pouvez cocher un Stress pour ignorer ce malus."
+        }
+      }
+    },
     "Legendary Battleaxe": {
-      "name": "Hache d'armes légendaire",
+      "name": "Hache d’armes légendaire",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Legendary Brass Knuckles": {
+      "name": "Poing américain légendaire",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Legendary Brightsword": {
+      "name": "Épée radieuse légendaire",
       "description": "",
       "atkName": "Attaque"
     },
     "Legendary Broadsword": {
-      "name": "Épée large légendaire",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "name": "Glaive légendaire",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
-        "ujb6VAqjyXmfnnjy": {
+        "7X0E1KJOFj34mC44": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
+    },
+    "Legendary Casting Dagger": {
+      "name": "Dague incantatrice légendaire",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Crossbow": {
       "name": "Arbalète légendaire",
@@ -1156,7 +1633,7 @@
       "atkName": "Attaque"
     },
     "Legendary Cutlass": {
-      "name": "coutelas légendaire",
+      "name": "Coutelas légendaire",
       "description": "",
       "atkName": "Attaque"
     },
@@ -1166,51 +1643,72 @@
       "atkName": "Attaque"
     },
     "Legendary Dualstaff": {
-      "name": "Double bâton légendaire",
+      "name": "Bâton double légendaire",
       "description": "",
       "atkName": "Attaque"
     },
+    "Legendary Enchanted Chakram": {
+      "name": "Chakram enchanté légendaire",
+      "description": "<p><strong>Rebond.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser avec cette attaque une autre créature à Très courte portée de la première cible.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "DgcClkP4KaQpNhUD": {
+          "name": "Rebond",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser avec cette attaque une autre créature à Très courte portée de la première cible."
+        }
+      }
+    },
+    "Legendary Fighting Cloak": {
+      "name": "Cape de combat légendaire",
+      "description": "<p><strong>Rembourré.</strong> @Resolve[@item.tier + 1|sign]{+2} aux seuils de dégâts.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "GrtsRfCZH1IOkgje": {
+          "name": "Rembourré",
+          "description": "@Resolve[@item.tier + 1|sign]{+2} aux seuils de dégâts."
+        }
+      }
+    },
+    "Legendary Focus Runes": {
+      "name": "Runes de concentration légendaires",
+      "description": "<p><strong>Concentré.</strong> +1 aux dégâts de l’arme principale contre les cibles à Très courte portée.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "urUpY16MvP1UGWyK": {
+          "name": "Concentré",
+          "description": "<p>+1 aux dégâts de l’arme principale contre les cibles à Très courte portée.</p>"
+        }
+      }
+    },
     "Legendary Glowing Rings": {
-      "name": "Anneaux lumineux légendaires",
+      "name": "Anneaux luisants légendaires",
       "description": "",
       "atkName": "Attaque"
     },
     "Legendary Grappler": {
       "name": "Grappin légendaire",
-      "description": "Accroché : Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée.",
-      "atkName": "Attaque",
-      "actions": {
-        "swNMa4gW6guA8GaH": {
-          "name": "Accrocher",
-          "description": "Lors d'une attaque réussie, vous pouvez attirer la cible à portée de mêlée."
-        }
-      }
+      "description": "<p><strong>Crochet.</strong> Sur une attaque réussie, vous pouvez tirer votre cible jusqu’à l’amener en Mêlée.</p>",
+      "atkName": "Attaque"
     },
     "Legendary Greatstaff": {
       "name": "Grand bâton légendaire",
-      "description": "Puissant : Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
-      "atkName": "Attaque",
-      "effects": {
-        "OV1Ly7vX4owBUgLQ": {
-          "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
-        }
-      }
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
+      "atkName": "Attaque"
     },
     "Legendary Greatsword": {
-      "name": "Épée à deux mains légendaire",
-      "description": "Massive : −1 en Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
+      "name": "Grande épée légendaire",
+      "description": "<p><strong>Massif.</strong> −1 à l’Esquive. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
       "atkName": "Attaque",
       "effects": {
-        "oRCiXSElN5xufUfn": {
-          "name": "Massive",
-          "description": "−1 en Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
+        "1KL9dbLMzdmDqr6X": {
+          "name": "Massif",
+          "description": "−1 à l’Esquive. Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
         }
       }
     },
     "Legendary Halberd": {
       "name": "Hallebarde légendaire",
-      "description": "Encombrant : −1 en Finesse",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
       "atkName": "Attaque",
       "effects": {
         "MmVRlnSLFWBfNJlB": {
@@ -1234,31 +1732,53 @@
       "description": "",
       "atkName": "Attaque"
     },
+    "Legendary Hatchet": {
+      "name": "Hachette légendaire",
+      "description": "<p><strong>Poursuite.</strong> Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "r37xG24Qrx3q4ObR": {
+          "name": "Poursuite",
+          "description": "Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque."
+        }
+      },
+      "actions": {
+        "sE7LyJkbAZMXTGH3": {
+          "name": "Poursuite",
+          "description": "Lorsque vous réussissez une attaque avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence lors de cette attaque."
+        }
+      }
+    },
     "Legendary Heavy-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis renforcé légendaire",
-      "description": "Lourd : −1 en Esquive",
+      "name": "Fauteuil roulant à armature lourde légendaire",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "1godgiqdDADyR0Tw": {
           "name": "Lourd",
-          "description": "−1 en Esquive"
+          "description": "−1 à l’Esquive"
+        }
+      }
+    },
+    "Legendary Katana": {
+      "name": "Katana légendaire",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "VJCNMcl7MoJWwuFl": {
+          "name": "Rapide",
+          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée."
         }
       }
     },
     "Legendary Light-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis allégé légendaire",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
-      "atkName": "Attaque",
-      "actions": {
-        "V1GupKWIUExrfrf9": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
-        }
-      }
+      "name": "Fauteuil roulant à armature légère légendaire",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
     },
     "Legendary Longbow": {
       "name": "Arc long légendaire",
-      "description": "Encombrant : −1 en Finesse",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
       "atkName": "Attaque",
       "effects": {
         "004BkCQeQzuMVGS3": {
@@ -1277,52 +1797,88 @@
       "description": "",
       "atkName": "Attaque"
     },
+    "Legendary Offhand Brass Knuckles": {
+      "name": "Poing américain secondaire légendaire",
+      "description": "<p><strong>Apparié.</strong> Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "5vwZnbIvZmUi4tZM": {
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
+        }
+      }
+    },
     "Legendary Quarterstaff": {
-      "name": "Bâton de combat légendaire",
+      "name": "Bâton légendaire",
       "description": "",
       "atkName": "Attaque"
     },
     "Legendary Rapier": {
       "name": "Rapière légendaire",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
-      "atkName": "Attaque",
-      "actions": {
-        "AwoesSV7Nt5W0lbf": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
-        }
-      }
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
     },
     "Legendary Returning Blade": {
       "name": "Lame boomerang légendaire",
-      "description": "Boomerang : Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
-      "atkName": "Attaque",
-      "actions": {
-        "ZbZIFYeEfo0cpOEO": {
-          "name": "Boomerang",
-          "description": "Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque."
-        }
-      }
+      "description": "<p><strong>Boomerang.</strong> Lorsque vous lancez cette arme sans dépasser sa portée, elle réapparaît dans votre main immédiatement après l’attaque.</p>",
+      "atkName": "Attaque"
+    },
+    "Legendary Rope Dart": {
+      "name": "Dard à corde légendaire",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Round Shield": {
       "name": "Bouclier rond légendaire",
-      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
+      "description": "<p><strong>Protecteur.</strong> +4 à la Valeur d’armure.</p>",
       "atkName": "Attaque",
       "effects": {
-        "Z2p00q5h6x6seXys": {
+        "EixxJrRHyc6kj3Wg": {
           "name": "Protecteur",
-          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
+        }
+      }
+    },
+    "Legendary Rune Shield": {
+      "name": "Bouclier runique légendaire",
+      "description": "<p><strong>Protecteur.</strong> Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "rTFu4NUuHm9UiJr6": {
+          "name": "Protecteur",
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
+        }
+      }
+    },
+    "Legendary Runelock Pistol": {
+      "name": "Pistolet runique légendaire",
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "F5YMvafEsSwp8pqU": {
+          "name": "Rechargement",
+          "description": "Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
         }
       }
     },
     "Legendary Scepter": {
       "name": "Sceptre légendaire",
-      "description": "Polyvalent : Cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8+6.",
+      "description": "<p><strong>Polyvalent.</strong> Cette arme peut aussi s’utiliser avec les statistiques suivantes : Présence, Mêlée, d8+6.</p>",
+      "atkName": "Attaque"
+    },
+    "Legendary Scimitar": {
+      "name": "Cimeterre légendaire",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Legendary Shadowblade": {
+      "name": "Lame d’ombre légendaire",
+      "description": "<p><strong>Mystique.</strong> Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques.</p>",
       "atkName": "Attaque",
-      "actions": {
-        "h6UfUEGdR11jD6g4": {
-          "name": "Polyvalent",
-          "description": ""
+      "effects": {
+        "UHHgw8PZ4LfJ9d2f": {
+          "name": "Mystique",
+          "description": "Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques."
         }
       }
     },
@@ -1338,41 +1894,55 @@
     },
     "Legendary Shortsword": {
       "name": "Épée courte légendaire",
-      "description": "Jumelé : Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "description": "<p><strong>Apparié.</strong> +5 aux dégâts de l’arme principale pour les cibles en Mêlée.</p>",
       "atkName": "Attaque",
       "effects": {
         "ebloMf4gItx38xkZ": {
-          "name": "Jumelé",
-          "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée."
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
         }
       }
     },
     "Legendary Small Dagger": {
-      "name": "Petit poignard légendaire",
-      "description": "Jumelé : Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "name": "Petite dague légendaire",
+      "description": "<p><strong>Apparié.</strong> +5 aux dégâts de l’arme principale pour les cibles en Mêlée.</p>",
       "atkName": "Attaque",
       "effects": {
         "WAqE3sZFkTefglDq": {
-          "name": "Jumelé",
-          "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée."
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
         }
       }
     },
     "Legendary Spear": {
       "name": "Lance légendaire",
-      "description": "Encombrant : −1 en Finesse",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Legendary Throwing Knives": {
+      "name": "Couteaux de lancer légendaires",
+      "description": "",
       "atkName": "Attaque"
     },
     "Legendary Tower Shield": {
       "name": "Pavois légendaire",
-      "description": "Barrière : Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive.",
+      "description": "<p><strong>Barrière.</strong> +5 à la Valeur d’armure ; −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "lBJMzxdGO2nJdTQS": {
           "name": "Barrière",
-          "description": "Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive."
+          "description": "+5 à la Valeur d’armure ; −1 à l’Esquive"
+        },
+        "1fgUIaXl6VQrhP7j": {
+          "name": "Barrière",
+          "description": "+5 à la Valeur d’armure ; −1 à l’Esquive"
         }
       }
+    },
+    "Legendary Twisted Dagger": {
+      "name": "Dague torsadée légendaire",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Legendary Wand": {
       "name": "Baguette légendaire",
@@ -1381,40 +1951,33 @@
     },
     "Legendary Warhammer": {
       "name": "Marteau de guerre légendaire",
-      "description": "Lourd : −1 en Esquive",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "hKvwLqCltaPV1C7n": {
           "name": "Lourd",
-          "description": "−1 en Esquive"
+          "description": "−1 à l’Esquive"
         }
       }
     },
     "Legendary Whip": {
       "name": "Fouet légendaire",
-      "description": "Saisissant : Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
-      "atkName": "Attaque",
-      "actions": {
-        "0kcm7huG68hS7sRz": {
-          "name": "Saisir",
-          "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte."
-        }
-      }
+      "description": "<p><strong>Surprenant.</strong> Cochez un Stress pour faire claquer le fouet et obliger tous les adversaires en Mêlée à reculer à Courte portée.</p>",
+      "atkName": "Attaque"
+    },
+    "Legendary Whipsword": {
+      "name": "Épée-fouet légendaire",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Light-Frame Wheelchair": {
-      "name": "Fauteuil roulant à châssis allégé",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
-      "atkName": "Attaque",
-      "actions": {
-        "V1GupKWIUExrfrf9": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
-        }
-      }
+      "name": "Fauteuil roulant à armature légère",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
     },
     "Longbow": {
       "name": "Arc long",
-      "description": "Encombrant : −1 en Finesse",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
       "atkName": "Attaque",
       "effects": {
         "9gKDF96uId07289w": {
@@ -1428,201 +1991,264 @@
       "description": "",
       "atkName": "Attaque"
     },
+    "Möbius Orb": {
+      "name": "Orbe de Möbius",
+      "description": "",
+      "atkName": "Attaque"
+    },
     "Mace": {
       "name": "Masse",
       "description": "",
       "atkName": "Attaque"
     },
     "Mage Orb": {
-      "name": "Orbe de mage",
-      "description": "Puissant : Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.",
-      "atkName": "Attaque",
-      "effects": {
-        "2J6vzNUel78JFypp": {
-          "name": "Puissant",
-          "description": "Lors d'une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
-        }
-      }
+      "name": "Orbe du mage",
+      "description": "<p><strong>Puissant.</strong> Sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas.</p>",
+      "atkName": "Attaque"
     },
     "Magus Revolver": {
-      "name": "Revolver de magus",
-      "description": "Rechargeable : Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau.",
-      "atkName": "Attaque",
-      "actions": {
-        "242ZR9HyiRtJqhqG": {
-          "name": "Recharger",
-          "description": "Après avoir effectué une attaque, lancez un d6. Si le résultat est 1, vous devez cocher un Stress pour recharger cette arme afin de pouvoir tirer à nouveau."
-        }
-      }
+      "name": "Revolver du mage",
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque"
     },
     "Meridian Cutlass": {
       "name": "Coutelas méridien",
-      "description": "Dueliste : Lorsqu’aucune autre créature ne se trouve à portée Courte de la cible, vous avez l’avantage sur votre jet d’attaque contre elle.",
-      "atkName": "Attaque",
-      "actions": {
-        "KcmlvkOW0EbdCxTz": {
-          "name": "Duel",
-          "description": "Lorsqu’aucune autre créature ne se trouve à portée Courte de la cible, vous avez l’avantage sur votre jet d’attaque contre elle."
-        }
-      }
+      "description": "<p><strong>Duel.</strong> Quand il n’y a pas d’autre créature à Courte portée de la cible, vous gagnez un avantage sur vos jets d’attaque contre elle.</p>",
+      "atkName": "Attaque"
     },
     "Midas Scythe": {
-      "name": "Faux de midas",
-      "description": "Cupide : Dépensez une poignée d'or pour obtenir un bonus de +1 à votre compétence lors d'un jet de dégâts.",
+      "name": "Faux de Midas",
+      "description": "<p><strong>Avide.</strong> Dépensez une poignée d’or pour gagner un bonus de +1 à votre Compétence sur un jet de dégâts.</p>",
       "atkName": "Attaque",
       "effects": {
-        "1C5o1D5JYgLdt2eU": {
-          "name": "Cupide",
-          "description": "Dépensez une poignée d'or pour obtenir un bonus de +1 à votre compétence lors d'un jet de dégâts."
+        "zkfYb3BZcBjQJ9Bw": {
+          "name": "Avide",
+          "description": "<p>Dépensez une poignée d’or pour gagner un bonus de +1 à votre Compétence sur un jet de dégâts.</p>"
         }
       },
       "actions": {
-        "kKEAq1C1fz0WZmlZ": {
-          "name": "Cupidité",
-          "description": "Dépensez une poignée d'or pour obtenir un bonus de +1 à votre compétence lors d'un jet de dégâts."
+        "A6lC0N6hQhqFTqCx": {
+          "name": "Avide",
+          "description": "Dépensez une poignée d’or pour gagner un bonus de +1 à votre Compétence sur un jet de dégâts."
+        }
+      }
+    },
+    "Offhand Brass Knuckles": {
+      "name": "Poing américain secondaire",
+      "description": "<p><strong>Apparié.</strong> Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "I3wflHo4lw4LE4Gu": {
+          "name": "Apparié",
+          "description": "<p>Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée</p>"
         }
       }
     },
     "Parrying Dagger": {
       "name": "Dague de parade",
-      "description": "Parade : Lorsque vous êtes attaqué, lancez les dés de dégâts de cette arme. Pour chaque résultat identique entre vos dés et ceux de l’attaquant, retirez ce résultat des dés de dégâts de l’attaquant avant de calculer les dégâts finaux que vous subissez.",
-      "atkName": "Attaque",
-      "actions": {
-        "zcYv4uYbkMS4OLdc": {
-          "name": "Parer",
-          "description": "Lorsque vous êtes attaqué, lancez les dés de dégâts de cette arme. Pour chaque résultat identique entre vos dés et ceux de l’attaquant, retirez ce résultat des dés de dégâts de l’attaquant avant de calculer les dégâts finaux que vous subissez."
-        }
-      }
+      "description": "<p><strong>Parade.</strong> Lorsque vous êtes attaqué, lancez le dé de dégâts de cette arme. Si l’un des dés de dégâts de l’attaquant donne la même valeur que le vôtre, il est retiré et ne compte pas dans le total des dégâts qui vous sont infligés.</p>",
+      "atkName": "Attaque"
+    },
+    "Platinum Estoc": {
+      "name": "Estoc de platine",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Powered Gauntlet": {
-      "name": "Gantelet énergisé",
-      "description": "Charge : Cochez un Stress pour obtenir +1 à votre Maîtrise lors d’une attaque avec votre arme principale.",
+      "name": "Gantelet alimenté",
+      "description": "<p><strong>Chargé.</strong> Cochez un Stress pour gagner un bonus de +1 à votre Compétence sur une attaque avec votre arme principale.</p>",
       "atkName": "Attaque",
       "effects": {
-        "n5EB7pI0kv2Zx35G": {
-          "name": "Charge",
-          "description": "Cochez un Stress pour obtenir +1 à votre Maîtrise lors d’une attaque avec votre arme principale."
+        "U9VqbdZzzA1KZmME": {
+          "name": "Chargé",
+          "description": "Cochez un Stress pour gagner un bonus de +1 à votre Compétence sur une attaque avec votre arme principale."
         }
       },
       "actions": {
-        "GlA0PwKQSq5vwh7D": {
-          "name": "Charger",
-          "description": "Cochez un Stress pour obtenir +1 à votre Maîtrise lors d’une attaque avec votre arme principale."
+        "eEbxZKVYLmVRQ20C": {
+          "name": "Chargé",
+          "description": "Cochez un Stress pour gagner un bonus de +1 à votre Compétence sur une attaque avec votre arme principale."
         }
       }
     },
     "Primer Shard": {
-      "name": "Éclat primaire",
-      "description": "Assuré : Si votre attaque réussit, votre prochaine attaque contre la même cible avec votre arme principale réussit automatiquement.",
-      "atkName": "Attaque",
-      "actions": {
-        "dNN2KOfUxGzQ2yjY": {
-          "name": "Assurer",
-          "description": "Si votre attaque réussit, votre prochaine attaque contre la même cible avec votre arme principale réussit automatiquement."
-        }
-      }
+      "name": "Éclat primordial",
+      "description": "<p><strong>Cible verrouillée.</strong> Sur une attaque réussie, votre prochaine attaque effectuée avec votre arme principale contre la même cible est un succès automatique.</p>",
+      "atkName": "Attaque"
     },
     "Quarterstaff": {
-      "name": "Bâton de combat",
+      "name": "Bâton",
       "description": "",
       "atkName": "Attaque"
     },
     "Rapier": {
       "name": "Rapière",
-      "description": "Rapide : Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée.",
+      "description": "<p><strong>Rapide.</strong> Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour viser une autre créature à portée.</p>",
+      "atkName": "Attaque"
+    },
+    "Razor Wire": {
+      "name": "Fil tranchant",
+      "description": "<p><strong>Entravant.</strong> Sur une attaque réussie avec votre arme principale contre une cible à Très courte portée, vous pouvez dépenser un Espoir pour la rendre temporairement Vulnérable.</p>",
       "atkName": "Attaque",
+      "effects": {
+        "HzbHFY6UixXLRSNu": {
+          "name": "Entravant",
+          "description": ""
+        }
+      },
       "actions": {
-        "ojcL8L3CFPDGaki6": {
-          "name": "Rapidité",
-          "description": "Lorsque vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+        "WEj9asBFTeuvpcgu": {
+          "name": "Entravant",
+          "description": "Sur une attaque réussie avec votre arme principale contre une cible à Très courte portée, vous pouvez dépenser un Espoir pour la rendre temporairement Vulnérable."
         }
       }
     },
     "Retractable Saber": {
       "name": "Sabre rétractable",
-      "description": "Rétractable : La lame peut être dissimulée dans le manche pour éviter toute détection.",
-      "atkName": "Attaque",
-      "actions": {
-        "u5thk5lEvDuHXAHq": {
-          "name": "Rétractable",
-          "description": "La lame peut être dissimulée dans le manche pour éviter toute détection."
-        }
-      }
+      "description": "<p><strong>Rétractable.</strong> La lame peut se cacher dans la poignée pour passer inaperçue.</p>",
+      "atkName": "Attaque"
     },
     "Returning Axe": {
       "name": "Hache boomerang",
-      "description": "Boomerang : Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
-      "atkName": "Attaque",
-      "actions": {
-        "IjEUAtr4mOIfXPAU": {
-          "name": "Boomerang",
-          "description": "Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque."
-        }
-      }
+      "description": "<p><strong>Boomerang.</strong> Lorsque vous lancez cette arme sans dépasser sa portée, elle réapparaît dans votre main immédiatement après l’attaque.</p>",
+      "atkName": "Attaque"
     },
     "Returning Blade": {
       "name": "Lame boomerang",
-      "description": "Boomerang : Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque.",
+      "description": "<p><strong>Boomerang.</strong> Lorsque vous lancez cette arme sans dépasser sa portée, elle réapparaît dans votre main immédiatement après l’attaque.</p>",
+      "atkName": "Attaque"
+    },
+    "Ricochet Axes": {
+      "name": "Haches ricochets",
+      "description": "<p><strong>Ricochet.</strong> Cochez un Stress ou plus pour toucher autant de cibles à portée de l’attaque que de Stress cochés.</p>",
+      "atkName": "Attaque"
+    },
+    "Rime Scepter": {
+      "name": "Sceptre de givre",
+      "description": "<p><strong>Glaçant.</strong> Lorsqu’une attaque de cette arme fait cocher 2 PB ou plus à une cible, celle-ci devient temporairement Bloquée.</p>",
       "atkName": "Attaque",
+      "effects": {
+        "2iYaP8XdKTfwBw6A": {
+          "name": "Glaçant",
+          "description": ""
+        }
+      },
       "actions": {
-        "N6KlXpv5ug8Gk5Hl": {
-          "name": "Boomerang",
-          "description": "Lorsque cette arme est lancée dans son rayon d'action, elle revient immédiatement dans votre main après l'attaque."
+        "LYqVHYFcuJlf6omC": {
+          "name": "Glaçant",
+          "description": "Lorsqu’une attaque de cette arme fait cocher 2 PB ou plus à une cible, celle-ci devient temporairement Bloquée."
         }
       }
     },
-    "Ricochet Axes": {
-      "name": "Haches ricochet",
-      "description": "Ricochet : Cochez 1 ou plusieurs Stress pour toucher autant de cibles que possible dans la zone d'attaque.",
+    "Rocket Maul": {
+      "name": "Masse à réaction",
+      "description": "<p><strong>Commotion.</strong> Sur une attaque réussie, vous pouvez dépenser un Espoir pour repousser violemment la cible à Longue portée.</p>",
       "atkName": "Attaque",
       "actions": {
-        "x9cz8u1utQ6DtoKA": {
-          "name": "Ricocher",
-          "description": "Cochez 1 ou plusieurs Stress pour toucher autant de cibles que possible dans la zone d'attaque."
+        "xd2N3IRFkGcy9byh": {
+          "name": "Commotion",
+          "description": "Sur une attaque réussie, vous pouvez dépenser un Espoir pour repousser violemment la cible à Longue portée."
         }
       }
+    },
+    "Rope Dart": {
+      "name": "Dard à corde",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Round Shield": {
       "name": "Bouclier rond",
-      "description": "Protecteur : Ajoutez le Rang de votre personnage à votre score d’armure",
+      "description": "<p><strong>Protecteur.</strong> +1 à la Valeur d’armure.</p>",
       "atkName": "Attaque",
       "effects": {
-        "M70a81e0Mg66jHRL": {
+        "eV4lFIpQMiKERj4U": {
           "name": "Protecteur",
-          "description": "Ajoutez le Rang de votre personnage à votre score d’armure."
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
+        }
+      }
+    },
+    "Rune Shield": {
+      "name": "Bouclier runique",
+      "description": "<p><strong>Protecteur.</strong> Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "fvnsHVPTnaKhNLjH": {
+          "name": "Protecteur",
+          "description": "Ajoutez @Resolve[@item.itemFeatures.protective.config.value|sign]{le palier de l’objet} à votre Valeur d’armure"
+        }
+      }
+    },
+    "Runelock Pistol": {
+      "name": "Pistolet runique",
+      "description": "<p><strong>Rechargement.</strong> Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "BSjjwnxjP7knntm9": {
+          "name": "Rechargement",
+          "description": "Lancez un d6 après chaque attaque. Sur un 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
         }
       }
     },
     "Runes of Ruination": {
-      "name": "Runes de perte",
-      "description": "Douloureux : À chaque fois que vous réussissez une attaque, vous devez cocher un Stress.",
-      "atkName": "Attaque",
-      "actions": {
-        "pmnGErMlUT1lJFDL": {
-          "name": "Douloureux",
-          "description": "À chaque fois que vous réussissez une attaque, vous devez cocher un Stress."
-        }
-      }
+      "name": "Runes de ruine",
+      "description": "<p><strong>Douloureux.</strong> Vous devez cocher un Stress chaque fois que vous réussissez une attaque.</p>",
+      "atkName": "Attaque"
     },
     "Scepter": {
       "name": "Sceptre",
-      "description": "Polyvalent : Cette arme peut également être utilisée avec les caractéristiques suivantes : Présence, Mêlée, d8.",
+      "description": "<p><strong>Polyvalent.</strong> Cette arme peut aussi s’utiliser avec les statistiques suivantes : Présence, Mêlée, d8.</p>",
+      "atkName": "Attaque"
+    },
+    "Scepter of Elias": {
+      "name": "Sceptre d’Élias",
+      "description": "<p><strong>Vivifiant.</strong> Sur une attaque réussie, lancez un d4. Sur un 4, effacez un Stress.</p>",
+      "atkName": "Attaque"
+    },
+    "Scimitar": {
+      "name": "Cimeterre",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Segmented Staff": {
+      "name": "Bâton segmenté",
+      "description": "<p><strong>Double utilité.</strong> +1 à la Valeur d’armure ; +1 aux dégâts de l’arme principale en Mêlée</p>",
       "atkName": "Attaque",
-      "actions": {
-        "c7McXmzSWTNGOdHL": {
-          "name": "Polyvalent",
-          "description": ""
+      "effects": {
+        "DQ783nkboRdHiAdK": {
+          "name": "Double utilité",
+          "description": "+1 à la Valeur d’armure ; +1 aux dégâts de l’arme principale en Mêlée"
+        },
+        "iNCNhj2WdjpeJ0WX": {
+          "name": "Double utilité",
+          "description": "+1 à la Valeur d’armure ; +1 aux dégâts de l’arme principale en Mêlée"
         }
       }
     },
-    "Scepter of Elias": {
-      "name": "Sceptre d'elias",
-      "description": "Revigorant : Lors d'une attaque réussie, lancez un d4. Si le résultat est 4, supprimez un Stress.",
+    "Severed Dragon Claw": {
+      "name": "Griffe de dragon tranchée",
+      "description": "<p><strong>Destructeur.</strong> −1 à l’Agilité</p>",
       "atkName": "Attaque",
+      "effects": {
+        "BKjcjKaFtV4IGfe5": {
+          "name": "Destructeur",
+          "description": "−1 à l’Agilité"
+        }
+      },
       "actions": {
-        "LI0LkywSh5xjkWrf": {
-          "name": "Revigorer",
-          "description": "Lors d'une attaque réussie, lancez un d4. Si le résultat est 4, supprimez un Stress."
+        "BoXPTrrbKLZ2ZnHf": {
+          "name": "Destruction",
+          "description": "Sur une attaque réussie, tous les adversaires à Très courte portée doivent cocher un Stress."
+        }
+      }
+    },
+    "Shadowblade": {
+      "name": "Lame d’ombre",
+      "description": "<p><strong>Mystique.</strong> Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "z6IGOsdYUMPgaHMs": {
+          "name": "Mystique",
+          "description": "Sur une attaque réussie, vous pouvez infliger des dégâts magiques ou physiques."
         }
       }
     },
@@ -1638,147 +2264,228 @@
     },
     "Shortsword": {
       "name": "Épée courte",
-      "description": "Jumelé : Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "description": "<p><strong>Apparié.</strong> +2 aux dégâts de l’arme principale pour les cibles en Mêlée.</p>",
       "atkName": "Attaque",
       "effects": {
         "djNtNpasgNDRP8Dd": {
-          "name": "Jumelé",
-          "description": "<p>Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.</p>"
+          "name": "Apparié",
+          "description": "<p>Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée</p>"
+        }
+      }
+    },
+    "Singing Sword": {
+      "name": "Épée chantante",
+      "description": "<p><strong>Exaltant.</strong> Lorsque vous obtenez un succès critique sur une attaque, tous les PJ à Courte portée gagnent un Espoir.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "tD3OR33TwHpqDyGy": {
+          "name": "Exaltant",
+          "description": "Lorsque vous obtenez un succès critique sur une attaque, tous les PJ à Courte portée gagnent un Espoir."
         }
       }
     },
     "Siphoning Gauntlets": {
-      "name": "Gantelets siphonneurs",
-      "description": "Vol de vie : Sur une attaque réussie, lancez un d6. Sur un résultat de 6, gagnez un point de vie ou supprimez un Stress.",
-      "atkName": "Attaque",
-      "actions": {
-        "JdOTTVL4daHd7iGp": {
-          "name": "Vol de vie",
-          "description": "Sur une attaque réussie, lancez un d6. Sur un résultat de 6, gagnez un point de vie ou supprimez un Stress."
-        }
-      }
+      "name": "Gantelets siphons",
+      "description": "<p><strong>Voleur de vie.</strong> Sur une attaque réussie, lancez un d6. Sur un 6, effacez un point de Blessure ou un Stress.</p>",
+      "atkName": "Attaque"
     },
     "Sledge Axe": {
-      "name": "Merlin à fendre",
-      "description": "",
+      "name": "Merlin",
+      "description": "<p><strong>Destructeur.</strong> −1 à l’Agilité ; sur une attaque réussie, tous les adversaires à Très courte portée doivent cocher un Stress.</p>",
       "atkName": "Attaque",
       "effects": {
         "dhhIibfRBwCGZ6Ab": {
-          "name": "Destructeur"
-        }
-      },
-      "actions": {
-        "0qVTvNMfapVST3sQ": {
-          "name": "Détruire"
+          "name": "Destructeur",
+          "description": ""
         }
       }
     },
     "Small Dagger": {
-      "name": "Petit poignard",
-      "description": "Jumelé : Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée.",
+      "name": "Petite dague",
+      "description": "<p><strong>Apparié.</strong> +2 aux dégâts de l’arme principale pour les cibles en Mêlée.</p>",
       "atkName": "Attaque",
       "effects": {
         "HKh73AHxImdgxgTg": {
-          "name": "Jumelé",
-          "description": "Ajoutez +1 par Rang de l’arme secondaire aux dégâts de l'arme principale sur les cibles à portée de Mêlée."
+          "name": "Apparié",
+          "description": "Ajoutez le palier de cette arme secondaire + 1 aux dégâts de votre arme principale contre les cibles en Mêlée"
+        }
+      }
+    },
+    "Soldier's Pike": {
+      "name": "Pique de soldat",
+      "description": "<p><strong>Paré au choc.</strong> Lorsqu’un adversaire à portée de cette arme vous inflige des dégâts, vous pouvez cocher 2 Stress pour l’obliger à cocher un point de Blessure.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "Y5HGiYOQ5Nd3W4zo": {
+          "name": "Paré au choc",
+          "description": "Lorsqu’un adversaire à portée de cette arme vous inflige des dégâts, vous pouvez cocher 2 Stress pour l’obliger à cocher un point de Blessure."
+        }
+      }
+    },
+    "Soul Chain": {
+      "name": "Chaîne d’âme",
+      "description": "<p><strong>Épuisant.</strong> Sur une attaque réussie, vous pouvez dépenser un Espoir pour obliger la cible à cocher un Stress. Si elle le fait, vous effacez un Stress.</p>",
+      "atkName": "Attaque",
+      "actions": {
+        "cGTB3G8sp5XZhucX": {
+          "name": "Épuisant",
+          "description": "Sur une attaque réussie, vous pouvez dépenser un Espoir pour obliger la cible à cocher un Stress. Si elle le fait, vous effacez un Stress."
         }
       }
     },
     "Spear": {
       "name": "Lance",
-      "description": "Encombrant : −1 en Finesse",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Spellbound Bangles": {
+      "name": "Bracelets ensorcelés",
+      "description": "",
       "atkName": "Attaque"
     },
     "Spiked Bow": {
-      "name": "Arc épineux",
-      "description": "Polyvalent : Cette arme peut également être utilisée avec les caractéristiques suivantes : Agilité, Mêlée, d10+5.",
-      "atkName": "Attaque",
-      "actions": {
-        "WqhixEUWiKK4gwuG": {
-          "name": "Polyvalent",
-          "description": ""
-        }
-      }
+      "name": "Arc hérissé",
+      "description": "<p><strong>Polyvalent.</strong> Cette arme peut aussi s’utiliser avec les statistiques suivantes : Agilité, Mêlée, d10+5.</p>",
+      "atkName": "Attaque"
     },
     "Spiked Shield": {
       "name": "Bouclier à pointes",
-      "description": "Double fonction : +1 au score d’armure ; +1 aux dégâts de l’arme principale contre les cibles à portée de Mêlée.",
+      "description": "<p><strong>Double utilité.</strong> +1 à la Valeur d’armure ; +1 aux dégâts de l’arme principale en Mêlée</p>",
       "atkName": "Attaque",
       "effects": {
-        "d3TJtlpoHBCztbom": {
-          "name": "Double fonction",
-          "description": "+1 au score d’armure ; +1 aux dégâts de l’arme principale contre les cibles à portée de Mêlée."
+        "gz2f4hmXhl7hbM6p": {
+          "name": "Double utilité",
+          "description": "+1 à la Valeur d’armure ; +1 aux dégâts de l’arme principale en Mêlée"
+        },
+        "xLmqw1OcCztX7NI4": {
+          "name": "Double utilité",
+          "description": "+1 à la Valeur d’armure ; +1 aux dégâts de l’arme principale en Mêlée"
         }
       }
     },
+    "Splintershaft Bow": {
+      "name": "Arc aux hampes éclatées",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Staff of Augma": {
+      "name": "Bâton d’Augma",
+      "description": "<p><strong>Catalyseur.</strong> Vous bénéficiez d’un bonus de +3 à votre prochain jet d’attaque.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "Nqr49MytiiDO6mRq": {
+          "name": "Catalyseur",
+          "description": "Vous bénéficiez d’un bonus de +3 à votre prochain jet d’attaque."
+        }
+      },
+      "actions": {
+        "fdXtuFA7Sy6r2GOw": {
+          "name": "Catalyseur",
+          "description": "Lorsque vous réussissez une attaque, vous pouvez cocher un Stress pour accorder à un allié à Courte portée un bonus de +3 à son prochain jet d’attaque."
+        }
+      }
+    },
+    "Starmetal Blade": {
+      "name": "Lame de métal stellaire",
+      "description": "",
+      "atkName": "Attaque"
+    },
     "Steelforged Halberd": {
       "name": "Hallebarde en acier forgé",
-      "description": "Effrayant : Lors d'une attaque réussie, la cible doit cocher un Stress.",
+      "description": "<p><strong>Effrayant.</strong> Sur une attaque réussie, la cible doit cocher un Stress.</p>",
+      "atkName": "Attaque"
+    },
+    "Storm God's Greataxe": {
+      "name": "Grande hache du dieu des tempêtes",
+      "description": "<p><strong>Ricochet.</strong> Cochez un Stress ou plus pour toucher autant de cibles à portée de l’attaque que de Stress cochés.</p>",
       "atkName": "Attaque",
       "actions": {
-        "XJS4UHwz3j41g9Fc": {
-          "name": "Effrayer",
-          "description": "Lors d'une attaque réussie, la cible doit cocher un Stress."
+        "go6bchi8pFs20jTQ": {
+          "name": "Ricochet",
+          "description": "Cochez un Stress ou plus pour toucher autant de cibles à portée de l’attaque que de Stress cochés."
         }
       }
     },
     "Swinging Ropeblade": {
-      "name": "Lame de corde oscillante",
-      "description": "Agripper : Lors d'une attaque réussie, vous pouvez dépenser un Espoir pour immobiliser la cible ou l'attirer à portée de Mêlée.",
-      "atkName": "Attaque",
-      "actions": {
-        "VDbthRuLKgowyruc": {
-          "name": "Agripper",
-          "description": "Lors d'une attaque réussie, vous pouvez dépenser un Espoir pour immobiliser la cible ou l'attirer à portée de Mêlée."
-        }
-      }
+      "name": "Lame-fouet",
+      "description": "<p><strong>Empoignade.</strong> Sur une attaque réussie, vous pouvez dépenser un Espoir pour Bloquer la cible ou la tirer à vous jusqu’à la placer en Mêlée.</p>",
+      "atkName": "Attaque"
     },
     "Sword of Light & Flame": {
       "name": "Épée de lumière et de flammes",
-      "description": "Ardent : Cette arme tranche à travers les matériaux solides.",
-      "atkName": "Attaque",
-      "actions": {
-        "KRjyYdwb8WgPhDVt": {
-          "name": "S’embraser",
-          "description": "Cette arme tranche à travers les matériaux solides."
-        }
-      }
+      "description": "<p><strong>Chaud.</strong> Cette arme traverse toute matière solide.</p>",
+      "atkName": "Attaque"
     },
     "Talon Blades": {
-      "name": "Lames-serres",
-      "description": "",
+      "name": "Serres tranchantes",
+      "description": "<p><strong>Brutal.</strong> Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.</p>",
       "atkName": "Attaque"
     },
     "Thistlebow": {
       "name": "Arc chardon",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
-        "G9mMGxBSexwjWTYV": {
+        "8ZoLeBzHLXsGMUci": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
+        }
+      }
+    },
+    "Throwing Knives": {
+      "name": "Couteaux de lancer",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Tinker's Hammer": {
+      "name": "Marteau du bricoleur",
+      "description": "<p><strong>Éprouvé.</strong> +1 aux jets d’attaque effectués avec votre arme principale.</p>",
+      "atkName": "Attaque",
+      "effects": {
+        "RuT7WwcbaHVqK6it": {
+          "name": "Éprouvé",
+          "description": "<p>+1 aux jets d’attaque effectués avec votre arme principale.</p>"
         }
       }
     },
     "Tower Shield": {
       "name": "Pavois",
-      "description": "Barrière : Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive.",
+      "description": "<p><strong>Barrière.</strong> +2 à la Valeur d’armure ; −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "8r0TcKWXboFV0eqS": {
           "name": "Barrière",
-          "description": "Ajoutez (Rang de l’arme + 1) à votre score d’armure ; −1 en Esquive."
+          "description": "+2 à la Valeur d’armure ; −1 à l’Esquive"
+        },
+        "tLRc4UAnGuIq7er3": {
+          "name": "Barrière",
+          "description": "+2 à la Valeur d’armure ; −1 à l’Esquive"
         }
       }
     },
+    "Twisted Dagger": {
+      "name": "Dague torsadée",
+      "description": "",
+      "atkName": "Attaque"
+    },
     "Urok Broadsword": {
-      "name": "Épée large d'urok",
-      "description": "Mortel : Lorsque vous infligez des dégâts Graves, la cible doit cocher un point de vie supplémentaire.",
+      "name": "Glaive d’Urok",
+      "description": "<p><strong>Mortel.</strong> Lorsque vous infligez des dégâts Graves, la cible doit cocher un PB de plus.</p>",
+      "atkName": "Attaque"
+    },
+    "Void Needle": {
+      "name": "Aiguille du néant",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "Vorpal Shard": {
+      "name": "Éclat vorpal",
+      "description": "<p><strong>Ciblé.</strong> Lorsque vous ratez une attaque avec une arme, vous pouvez dépenser un Espoir pour réussir votre prochaine attaque avec une arme.</p>",
       "atkName": "Attaque",
       "actions": {
-        "mig52M2Mp3JDmH2p": {
-          "name": "Mortel",
-          "description": "Lorsque vous infligez des dégâts Graves, la cible doit cocher un point de vie supplémentaire."
+        "lwtLR9xWsREAonue": {
+          "name": "Ciblé",
+          "description": "Lorsque vous ratez une attaque avec une arme, vous pouvez dépenser un Espoir pour réussir votre prochaine attaque avec une arme."
         }
       }
     },
@@ -1788,78 +2495,83 @@
       "atkName": "Attaque"
     },
     "Wand of Enthrallment": {
-      "name": "Baguette d'envoûtement",
-      "description": "Persuader : Vous gagnez un bonus de +2 à vos jets de Présence.",
+      "name": "Baguette d’envoûtement",
+      "description": "<p><strong>Persuasif.</strong> Vous pouvez cocher un Stress avant un jet de Présence pour obtenir un bonus de +2 sur le résultat.</p>",
       "atkName": "Attaque",
       "effects": {
-        "hrJJzzepVs2BPYf5": {
-          "name": "Persuader",
-          "description": "Vous gagnez un bonus de +2 à vos jets de Présence."
+        "mlgTXtMVMC83kUaZ": {
+          "name": "Persuasif",
+          "description": "Vous pouvez cocher un Stress avant un jet de Présence pour obtenir un bonus de +2 sur le résultat."
         }
       },
       "actions": {
-        "vqTZBX2RHTG1h6hz": {
-          "name": "Persuader",
-          "description": "Avant de faire un jet de Présence, vous pouvez cocher un Stress pour gagner un bonus de +2 au résultat."
+        "weRZBt9v1kjNh6wI": {
+          "name": "Persuasif",
+          "description": "Vous pouvez cocher un Stress avant un jet de Présence pour obtenir un bonus de +2 sur le résultat."
         }
       }
     },
     "Wand of Essek": {
-      "name": "Baguette d'essek",
-      "description": "Distorsion temporelle : Vous choisissez la cible de votre attaque après avoir effectué votre jet d'attaque.",
+      "name": "Baguette d’Essek",
+      "description": "<p><strong>Torsion temporelle.</strong> Vous pouvez choisir la cible de votre attaque après votre jet d’attaque.</p>",
+      "atkName": "Attaque"
+    },
+    "War Dart": {
+      "name": "Dard de guerre",
+      "description": "",
+      "atkName": "Attaque"
+    },
+    "War Pick": {
+      "name": "Pic de guerre",
+      "description": "<p><strong>Mortel.</strong> Lorsque vous infligez des dégâts Graves, la cible doit cocher un PB de plus.</p>",
       "atkName": "Attaque",
       "actions": {
-        "TzNsQcYm4OVNFQyD": {
-          "name": "Distorsion temporelle"
+        "cLnI9hFkRUgW3VlN": {
+          "name": "Mortel",
+          "description": "Lorsque vous infligez des dégâts Graves, la cible doit cocher un PB de plus."
         }
       }
     },
     "War Scythe": {
       "name": "Faux de guerre",
-      "description": "Fiable : +1 aux jets d'attaque",
+      "description": "<p><strong>Fiable.</strong> +1 sur les jets d’attaque</p>",
       "atkName": "Attaque",
       "effects": {
-        "cOYeI9TxHXpDwszu": {
+        "md3xTiCMlyMcKg5S": {
           "name": "Fiable",
-          "description": "+1 aux jets d'attaque"
+          "description": "+1 sur les jets d’attaque"
         }
       }
     },
     "Warhammer": {
       "name": "Marteau de guerre",
-      "description": "Lourd : −1 en Esquive",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "atkName": "Attaque",
       "effects": {
         "HT0SAlTBGKwolAOp": {
           "name": "Lourd",
-          "description": "−1 en Esquive"
+          "description": "−1 à l’Esquive"
         }
       }
     },
     "Whip": {
       "name": "Fouet",
-      "description": "Saisissant : Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte.",
-      "atkName": "Attaque",
-      "actions": {
-        "N0CCc4o6N1HseQTn": {
-          "name": "Saisir",
-          "description": "Cochez un Stress pour faire claquer votre fouet et contraindre tous les adversaires à portée de Mêlée à reculer jusqu’à portée Courte."
-        }
-      }
+      "description": "<p><strong>Surprenant.</strong> Cochez un Stress pour faire claquer le fouet et obliger tous les adversaires en Mêlée à reculer à Courte portée.</p>",
+      "atkName": "Attaque"
+    },
+    "Whipsword": {
+      "name": "Épée-fouet",
+      "description": "",
+      "atkName": "Attaque"
     },
     "Widogast Pendant": {
-      "name": "Pendentif de widogast",
-      "description": "",
-      "atkName": "Attaque",
-      "actions": {
-        "gQFuVhPeKzNj93p6": {
-          "name": "Distorsion temporelle"
-        }
-      }
+      "name": "Pendentif de Widogast",
+      "description": "<p><strong>Torsion temporelle.</strong> Vous choisissez la cible de votre attaque après votre jet d’attaque.</p>",
+      "atkName": "Attaque"
     },
     "Yutari Bloodbow": {
-      "name": "Arc de sang yutari",
-      "description": "",
+      "name": "Arc sanglant de Yutari",
+      "description": "<p><strong>Brutal.</strong> Lorsque vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire.</p>",
       "atkName": "Attaque"
     }
   }

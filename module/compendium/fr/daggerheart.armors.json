@@ -12,60 +12,109 @@
     }
   },
   "folders": {
-    "Special": "Spéciale",
-    "Tier 1": "Rang 1",
-    "Tier 2": "Rang 2",
-    "Tier 3": "Rang 3",
-    "Tier 4": "Rang 4"
+    "Tier 1": "Palier 1",
+    "Tier 2": "Palier 2",
+    "Tier 3": "Palier 3",
+    "Tier 4": "Palier 4"
   },
   "entries": {
+    "Advanced Banded Armor": {
+      "name": "Armure à bandes perfectionnée",
+      "description": "<p><strong>Volumineux.</strong> −1 à l’Esquive ; lorsque vous subissez des dégâts Graves, vous devez cocher un Stress.</p>",
+      "effects": {
+        "clo7We2aUibWdsmD": {
+          "name": "Volumineux",
+          "description": "−1 à l’Esquive ; lorsque vous subissez des dégâts Graves, vous devez cocher un Stress."
+        }
+      }
+    },
+    "Advanced Brigandine Armor": {
+      "name": "Brigandine perfectionnée",
+      "description": "<p><strong>Doublé.</strong> Cochez un Stress pour annuler des dégâts Mineurs.</p>",
+      "effects": {
+        "Z1MLDyOdXJvYA0sr": {
+          "name": "Doublé",
+          "description": "Cochez un Stress pour annuler des dégâts Mineurs."
+        }
+      }
+    },
     "Advanced Chainmail Armor": {
-      "name": "Cotte de mailles avancée",
-      "description": "-1 en Esquive",
+      "name": "Cotte de mailles perfectionnée",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "effects": {
         "qlzHOAnpBYzosQxK": {
           "name": "Lourd",
-          "description": "-1 en Esquive"
+          "description": "−1 à l’Esquive"
         }
       }
     },
     "Advanced Full Plate Armor": {
-      "name": "Harnois avancée",
-      "description": "−2 en Esquive ; −1 en Agilité",
+      "name": "Armure de plates perfectionnée",
+      "description": "<p><strong>Très lourd.</strong> −2 à l’Esquive ; −1 à l’Agilité</p>",
       "effects": {
         "awdHgEaM54G3emOU": {
-          "name": "Très Lourd",
-          "description": "−2 en Esquive ; −1 en Agilité"
+          "name": "Très lourd",
+          "description": "−2 à l’Esquive ; −1 à l’Agilité"
         }
       }
     },
     "Advanced Gambeson Armor": {
-      "name": "Armure gambison avancée",
-      "description": "+1 en Esquive",
+      "name": "Gambison perfectionné",
+      "description": "<p><strong>Flexible.</strong> +1 à l’Esquive</p>",
       "effects": {
         "Fq9Q93IHCchhfSss": {
           "name": "Flexible",
-          "description": "+1 en Esquive"
+          "description": "+1 à l’Esquive"
         }
       }
     },
     "Advanced Leather Armor": {
-      "name": "Armure en cuir avancée",
+      "name": "Armure de cuir perfectionnée",
       "description": ""
     },
-    "Bare Bones": {
-      "name": "Sans armure",
-      "description": "<p></p><p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d'armure, vous disposez d'un score d'armure de base de 3 + votre force et utilisez les seuils de dégâts de base suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>",
+    "Advanced Mage Robes": {
+      "name": "Robe de mage perfectionnée",
+      "description": "<p><strong>Enchanté.</strong> Vous gagnez un bonus à vos seuils de dégâts égal à votre trait d’Incantation.</p>",
       "effects": {
-        "8ze88zUwdkQSKKJq": {
-          "name": "Sans armure",
-          "description": "<p></p><p class=\"Body-Foundation\">Lorsque vous choisissez de ne pas porter d'armure, vous disposez d'un score d'armure de base de 3 + votre force et utilisez les seuils de dégâts de base suivants :</p><ul><li class=\"vertical-card-list-found\"><em><strong>Rang 1:</strong></em> 9/19</li><li class=\"vertical-card-list-found\"><em><strong>Rang 2:</strong></em> 11/24</li><li class=\"vertical-card-list-found\"><em><strong>Rang 3:</strong></em> 13/31</li><li class=\"vertical-card-list-found\"><em><strong>Rang 4:</strong></em> 15/38</li></ul>"
+        "FdkTFA6u4HAKrwa2": {
+          "name": "Enchanté",
+          "description": "Vous gagnez un bonus à vos seuils de dégâts égal à votre trait d’Incantation."
+        }
+      }
+    },
+    "Advanced Scale Mail Armor": {
+      "name": "Armure d’écailles perfectionnée",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
+      "effects": {
+        "2uaDK1adL1aVP1Pg": {
+          "name": "Encombrant",
+          "description": "−1 en Finesse"
+        }
+      }
+    },
+    "Astral Raiment": {
+      "name": "Parure astrale",
+      "description": "<p><strong>Stellaire.</strong> Cochez un Stress pour obtenir un avantage sur un jet d’Incantation.</p>",
+      "actions": {
+        "1xXZfSn4U37AgDRB": {
+          "name": "Stellaire",
+          "description": "Cochez un Stress pour obtenir un avantage sur un jet d’Incantation."
+        }
+      }
+    },
+    "Banded Armor": {
+      "name": "Armure à bandes",
+      "description": "<p><strong>Volumineux.</strong> −1 à l’Esquive ; lorsque vous subissez des dégâts Graves, vous devez cocher un Stress.</p>",
+      "effects": {
+        "JkRfeN3ioW857m1p": {
+          "name": "Volumineux",
+          "description": "−1 à l’Esquive ; lorsque vous subissez des dégâts Graves, vous devez cocher un Stress."
         }
       }
     },
     "Bellamoi Fine Armor": {
-      "name": "Armure élégante bellamoi",
-      "description": "+1 à la Présence",
+      "name": "Élégante armure de Bellamoi",
+      "description": "<p><strong>Doré.</strong> +1 à la Présence</p>",
       "effects": {
         "Hy0sNtFS1JAXxgwC": {
           "name": "Doré",
@@ -74,274 +123,516 @@
       }
     },
     "Bladefare Armor": {
-      "name": "Armure de combat à lames",
-      "description": "Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts magiques.",
+      "name": "Armure des lames",
+      "description": "<p><strong>Physique.</strong> Vous ne pouvez pas cocher d’Emplacement d’armure pour réduire les dégâts magiques.</p>",
       "effects": {
         "s8KtTIngTjnOlaTP": {
           "name": "Physique",
-          "description": "Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts magiques."
+          "description": "Vous ne pouvez pas cocher d’Emplacement d’armure pour réduire les dégâts magiques."
+        }
+      }
+    },
+    "Bloodstone Plate Armor": {
+      "name": "Armure de plates en pierre de sang",
+      "description": "<p><strong>Vigueur sanguine.</strong> Lorsque vous obtenez un succès critique sur une attaque avec une arme en Mêlée, effacez un point de Blessure.</p>",
+      "actions": {
+        "LoUjBJNX5nvhKyZM": {
+          "name": "Effacer 1 PB",
+          "description": "Lorsque vous obtenez un succès critique sur une attaque avec une arme en Mêlée, effacez un point de Blessure."
+        }
+      }
+    },
+    "Brigandine Armor": {
+      "name": "Brigandine",
+      "description": "<p><strong>Doublé.</strong> Cochez un Stress pour annuler des dégâts Mineurs.</p>",
+      "effects": {
+        "Qqdax2Dl4UHB9TxB": {
+          "name": "Doublé",
+          "description": "Cochez un Stress pour annuler des dégâts Mineurs."
         }
       }
     },
     "Chainmail Armor": {
       "name": "Cotte de mailles",
-      "description": "-1 en Esquive",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "effects": {
         "ZfO5NjpqEIzZVlPq": {
           "name": "Lourd",
-          "description": "-1 en Esquive"
+          "description": "−1 à l’Esquive"
         }
       }
     },
     "Channeling Armor": {
-      "name": "Armure de canalisation",
-      "description": "+1 aux jets d'Incantation",
+      "name": "Armure canalisatrice",
+      "description": "<p><strong>Canalisation.</strong> +1 aux jets d’Incantation.</p>",
       "effects": {
         "8bwf1Ri3jYkjphEv": {
           "name": "Canalisation",
-          "description": "+1 aux jets d'Incantation"
+          "description": "+1 aux jets d’Incantation."
+        }
+      }
+    },
+    "Circle-Forged Dreadplate": {
+      "name": "Plate d’effroi forgée par le Cercle",
+      "description": "<p><strong>Maudit.</strong> Lorsqu’une attaque vous fait cocher des points de Blessure, quel qu’en soit le nombre, lancez un d4. Sur un 4, l’attaquant doit cocher autant de Stress.</p>",
+      "actions": {
+        "3io8jJeWVrwcKBcF": {
+          "name": "Maudit",
+          "description": "Lorsqu’une attaque vous fait cocher des points de Blessure, quel qu’en soit le nombre, lancez un d4. Sur un 4, l’attaquant doit cocher autant de Stress."
+        }
+      }
+    },
+    "Cloverweave Cloak": {
+      "name": "Cape tissée de trèfle",
+      "description": "<p><strong>Favorisé par la chance.</strong> Une fois par scène, vous pouvez changer un échec avec Espoir en succès avec Peur.</p>",
+      "actions": {
+        "0JzAOuMyJDSdEpy3": {
+          "name": "Favorisé par la chance",
+          "description": "Une fois par scène, vous pouvez changer un échec avec Espoir en succès avec Peur."
+        }
+      }
+    },
+    "Darkweave Shroud": {
+      "name": "Suaire tissé de ténèbres",
+      "description": "<p><strong>Passe-muraille.</strong> Une fois par repos, cochez un Stress pour vous déplacer jusqu’à Courte portée à travers les objets solides.</p>",
+      "actions": {
+        "5Hq0OZmmnGykxe6H": {
+          "name": "Passe-muraille",
+          "description": "Une fois par repos, cochez un Stress pour vous déplacer jusqu’à Courte portée à travers les objets solides."
+        }
+      }
+    },
+    "Deep-Forged Coral Armor": {
+      "name": "Armure de corail forgée dans les abysses",
+      "description": "<p><strong>Aquatique.</strong> Vous pouvez respirer sous l’eau et vous avez un avantage sur les jets d’Agilité lorsque vous êtes immergé.</p>",
+      "effects": {
+        "3lzAYwHLDaq0HiMs": {
+          "name": "Aquatique",
+          "description": "Vous pouvez respirer sous l’eau et vous avez un avantage sur les jets d’Agilité lorsque vous êtes immergé."
         }
       }
     },
     "Dragonscale Armor": {
       "name": "Armure en écailles de dragon",
-      "description": "Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress.",
-      "actions": {
-        "J1MCpcfXByKaSSgx": {
-          "name": "Impénétrable",
-          "description": "Une fois par repos court, lorsque vous vous apprêteriez à cocher votre dernier Point de Vie, vous pouvez à la place cocher un Stress."
-        }
-      }
+      "description": "<p><strong>Impénétrable.</strong> Une fois par court repos, vous pouvez cocher un Stress au lieu de votre dernier point de Blessure.</p>"
     },
     "Dunamis Silkchain": {
-      "name": "Chaîne de soie dunamis",
-      "description": "Lorsque vous cochez un emplacement d’armure, lancez un d4 et ajoutez son résultat comme bonus à votre Esquive contre une attaque imminente.",
-      "actions": {
-        "8PD5JQuS05IA6HJT": {
-          "name": "Ralentir",
-          "description": "Lorsque vous cochez un emplacement d’armure, lancez un d4 et ajoutez son résultat comme bonus à votre Esquive contre une attaque imminente."
-        }
-      }
+      "name": "Cotte de soie de Dunamis",
+      "description": "<p><strong>Temps ralenti.</strong> Cochez un Emplacement d’armure pour lancer un d4 et ajouter son résultat comme bonus à votre Esquive contre une attaque imminente.</p>"
     },
     "Elundrian Chain Armor": {
-      "name": "Cotte de mailles d'Elundrian",
-      "description": "",
+      "name": "Cotte de mailles d’Élundrian",
+      "description": "<p><strong>Défenseur.</strong> Vous réduisez les dégâts magiques imminents d’un montant égal à votre Valeur d’armure avant de les appliquer à vos seuils de dégâts.</p>",
       "effects": {
         "xGxqTCO8MjNq5Cw6": {
-          "name": "Protégé",
-          "description": "Vous réduisez les dégâts magiques subis d'un montant égal à votre Score d’armure avant de les appliquer à vos seuils de dégâts."
+          "name": "Défenseur",
+          "description": "<p>Vous réduisez les dégâts magiques imminents d’un montant égal à votre Valeur d’armure avant de les appliquer à vos seuils de dégâts.</p>"
         }
       }
     },
     "Emberwoven Armor": {
-      "name": "Armure tissée de braises",
-      "description": "Lorsqu'un adversaire vous attaque à portée de mêlée, il marque un Stress.",
+      "name": "Armure braisetissée",
+      "description": "<p><strong>Combustion.</strong> Quand un adversaire vous attaque en Mêlée, il doit cocher un Stress.</p>"
+    },
+    "Enchanter's Robes": {
+      "name": "Robe de l’enchanteur",
+      "description": "<p><strong>Mnémonique.</strong> Une fois par scène, vous pouvez rappeler une carte de domaine de votre caveau sans payer son prix de rappel.</p>",
       "actions": {
-        "L8mHf4A8SylyxsMH": {
-          "name": "Brûler",
-          "description": "Lorsqu'un adversaire vous attaque à portée de mêlée, il marque un Stress."
+        "SqJwukvzZAPDgCJy": {
+          "name": "Mnémonique",
+          "description": "Une fois par scène, vous pouvez rappeler une carte de domaine de votre caveau sans payer son Prix de rappel."
         }
       }
     },
     "Full Fortified Armor": {
-      "name": "Armure entièrement renforcée",
-      "description": "Lorsque vous marquez un emplacement d’armure, vous réduisez la gravité d’une attaque de deux seuils au lieu d’un seul.",
+      "name": "Plate fortifiée",
+      "description": "<p><strong>Fortifié.</strong> Lorsque vous cochez un Emplacement d’armure, vous réduisez la gravité de l’attaque de deux seuils au lieu d’un seul.</p>",
       "effects": {
         "QIefVb73cm9gYju8": {
-          "name": "Renforcée",
-          "description": "Lorsque vous marquez un emplacement d’armure, vous réduisez la gravité d’une attaque de deux seuils au lieu d’un seul."
+          "name": "Fortifié",
+          "description": "Lorsque vous cochez un Emplacement d’armure, vous réduisez la gravité de l’attaque de deux seuils au lieu d’un seul."
         }
       }
     },
     "Full Plate Armor": {
-      "name": "Harnois",
-      "description": "-2 en Esquive ; −1 en Agilité",
+      "name": "Armure de plates",
+      "description": "<p><strong>Très lourd.</strong> −2 à l’Esquive ; −1 à l’Agilité</p>",
       "effects": {
         "mfKMW9SX3Mnos1nY": {
-          "name": "Très Lourd",
-          "description": "-2 en Esquive ; −1 en Agilité"
+          "name": "Très lourd",
+          "description": "−2 à l’Esquive ; −1 à l’Agilité"
         }
       }
     },
     "Gambeson Armor": {
-      "name": "Armure gambison",
-      "description": "+1 en Esquive",
+      "name": "Gambison",
+      "description": "<p><strong>Flexible.</strong> +1 à l’Esquive</p>",
       "effects": {
         "v1FNEsypRF5W6vVc": {
           "name": "Flexible",
-          "description": "+1 en Esquive"
+          "description": "+1 à l’Esquive"
+        }
+      }
+    },
+    "Gilded Sunplate": {
+      "name": "Plate solaire dorée",
+      "description": "<p><strong>Resplendissant.</strong> Une fois par scène, lorsque vous dépensez de l’Espoir, vous pouvez effacer un Emplacement d’armure.</p>",
+      "actions": {
+        "d9r7VK4r3fb7KHMu": {
+          "name": "Resplendissant",
+          "description": "Une fois par scène, lorsque vous dépensez de l’Espoir, vous pouvez effacer un Emplacement d’armure."
+        }
+      }
+    },
+    "Godbound Laminar": {
+      "name": "Lamellaire liée aux dieux",
+      "description": "<p><strong>Faveur divine.</strong> Lorsque vous cochez un Emplacement d’armure, vous gagnez un Espoir.</p>",
+      "actions": {
+        "h7BCDsiPhLZxwllM": {
+          "name": "Gagner un Espoir",
+          "description": "Lorsque vous cochez un Emplacement d’armure, vous gagnez un Espoir."
+        }
+      }
+    },
+    "Granminster's Finery": {
+      "name": "Atours de Granminster",
+      "description": "<p><strong>Magnifique.</strong> Vous gagnez un bonus à votre Valeur d’armure égal à votre Présence.</p>",
+      "effects": {
+        "zvc1X0O4HyQE9yfV": {
+          "name": "Magnifique",
+          "description": "Vous gagnez un bonus à votre Valeur d’armure égal à votre Présence."
+        }
+      }
+    },
+    "Hallowed Heroplate": {
+      "name": "Plate héroïque sacrée",
+      "description": "<p><strong>Béni.</strong> Une fois par long repos, vous pouvez dépenser autant d’Espoirs que vous le souhaitez avant d’effectuer l’acte de mort Le tout pour le tout. Vous gagnez un bonus au résultat de votre dé d’Espoir égal au nombre d’Espoirs dépensés.</p>",
+      "actions": {
+        "BI0HMrVMByFTti3u": {
+          "name": "Béni",
+          "description": "Une fois par long repos, vous pouvez dépenser autant d’Espoirs que vous le souhaitez avant d’effectuer l’acte de mort Le tout pour le tout. Vous gagnez un bonus au résultat de votre dé d’Espoir égal au nombre d’Espoirs dépensés."
         }
       }
     },
     "Harrowbone Armor": {
-      "name": "Armure en os maudit",
-      "description": "Avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure.",
+      "name": "Armure d’ostriste",
+      "description": "<p><strong>Résilient.</strong> Lancez un d6 avant de cocher votre dernier Emplacement d’armure. Sur un 6, vous réduisez la gravité des dégâts d’un seuil sans cocher d’Emplacement.</p>"
+    },
+    "Hawkguard's Mantle": {
+      "name": "Mante du garde-faucon",
+      "description": "<p><strong>Planeur.</strong> Vous pouvez planer jusqu’à Longue portée et vous êtes immunisé contre les dégâts de chute.</p>",
       "actions": {
-        "IzM88FIxQ35P5VB2": {
-          "name": "Résister",
-          "description": "Avant de cocher votre dernier emplacement d’armure, lancez 1d6. Sur un résultat de 6, réduisez la gravité des dégâts d’un seuil sans cocher l’emplacement d’armure."
+        "DlCbxmVa5udw4wLA": {
+          "name": "Planeur",
+          "description": "Vous pouvez planer jusqu’à Longue portée et vous êtes immunisé contre les dégâts de chute."
+        }
+      }
+    },
+    "Improved Banded Armor": {
+      "name": "Armure à bandes améliorée",
+      "description": "<p><strong>Volumineux.</strong> −1 à l’Esquive ; lorsque vous subissez des dégâts Graves, vous devez cocher un Stress.</p>",
+      "effects": {
+        "ItHCEXGyY7KY3ODo": {
+          "name": "Volumineux",
+          "description": "−1 à l’Esquive ; lorsque vous subissez des dégâts Graves, vous devez cocher un Stress."
+        }
+      }
+    },
+    "Improved Brigandine Armor": {
+      "name": "Brigandine améliorée",
+      "description": "<p><strong>Doublé.</strong> Cochez un Stress pour annuler des dégâts Mineurs.</p>",
+      "effects": {
+        "qtuLYIIbHcUzeVpq": {
+          "name": "Doublé",
+          "description": "Cochez un Stress pour annuler des dégâts Mineurs."
         }
       }
     },
     "Improved Chainmail Armor": {
       "name": "Cotte de mailles améliorée",
-      "description": "-1 en Esquive",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "effects": {
         "JHupzYULxdQzFzuj": {
           "name": "Lourd",
-          "description": "-1 en Esquive"
+          "description": "−1 à l’Esquive"
         }
       }
     },
     "Improved Full Plate Armor": {
-      "name": "Harnois améliorée",
-      "description": "−2 en Esquive ; −1 en Agilité",
+      "name": "Armure de plates améliorée",
+      "description": "<p><strong>Très lourd.</strong> −2 à l’Esquive ; −1 à l’Agilité</p>",
       "effects": {
         "wstJ1aKKtmXgCwxB": {
-          "name": "Très Lourd",
-          "description": "−2 en Esquive ; −1 en Agilité"
+          "name": "Très lourd",
+          "description": "−2 à l’Esquive ; −1 à l’Agilité"
         }
       }
     },
     "Improved Gambeson Armor": {
-      "name": "Armure gambison améliorée",
-      "description": "+1 en Esquive",
+      "name": "Gambison amélioré",
+      "description": "<p><strong>Flexible.</strong> +1 à l’Esquive</p>",
       "effects": {
         "BFwU3ErPaajUSMUz": {
           "name": "Flexible",
-          "description": "+1 en Esquive"
+          "description": "+1 à l’Esquive"
         }
       }
     },
     "Improved Leather Armor": {
-      "name": "Armure en cuir améliorée",
+      "name": "Armure de cuir améliorée",
       "description": ""
     },
+    "Improved Mage Robes": {
+      "name": "Robe de mage améliorée",
+      "description": "<p><strong>Enchanté.</strong> Vous gagnez un bonus à vos seuils de dégâts égal à votre trait d’Incantation.</p>",
+      "effects": {
+        "68KNvbicN2lASHIo": {
+          "name": "Enchanté",
+          "description": "Vous gagnez un bonus à vos seuils de dégâts égal à votre trait d’Incantation."
+        }
+      }
+    },
+    "Improved Scale Mail Armor": {
+      "name": "Armure d’écailles améliorée",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
+      "effects": {
+        "bE8TfDWmibDVXlDK": {
+          "name": "Encombrant",
+          "description": "−1 en Finesse"
+        }
+      }
+    },
     "Irontree Breastplate Armor": {
-      "name": "Cuirasse en bois de fer",
-      "description": "Lorsque vous cochez votre dernier emplacement d’armure, augmentez vos seuils de dégâts de +2 jusqu’à ce qu’au moins 1 emplacement d’armure soit libéré.",
+      "name": "Cuirasse d’arbrefer",
+      "description": "<p><strong>Renforcé.</strong> Lorsque vous cochez votre dernier Emplacement d’armure, augmentez vos seuils de dégâts de +2 jusqu’à ce que vous effaciez au moins un Emplacement d’armure.</p>",
       "effects": {
         "P3aCN8PQgPXP4C9M": {
           "name": "Renforcé",
-          "description": "Lorsque vous cochez votre dernier emplacement d’armure, augmentez vos seuils de dégâts de +2 jusqu’à ce qu’au moins 1 emplacement d’armure soit libéré."
+          "description": "<p>Lorsque vous cochez votre dernier Emplacement d’armure, augmentez vos seuils de dégâts de +2 jusqu’à ce que vous effaciez au moins un Emplacement d’armure.</p>"
         }
       }
     },
     "Leather Armor": {
-      "name": "Armure en cuir",
+      "name": "Armure de cuir",
       "description": ""
+    },
+    "Legendary Banded Armor": {
+      "name": "Armure à bandes légendaire",
+      "description": "<p><strong>Volumineux.</strong> −1 à l’Esquive ; lorsque vous subissez des dégâts Graves, vous devez cocher un Stress.</p>",
+      "effects": {
+        "jTiOZCLUWkOdkkts": {
+          "name": "Volumineux",
+          "description": "−1 à l’Esquive ; lorsque vous subissez des dégâts Graves, vous devez cocher un Stress."
+        }
+      }
+    },
+    "Legendary Brigandine Armor": {
+      "name": "Brigandine légendaire",
+      "description": "<p><strong>Doublé.</strong> Cochez un Stress pour annuler des dégâts Mineurs.</p>",
+      "effects": {
+        "QOqo9BxoI3zEqakL": {
+          "name": "Doublé",
+          "description": "Cochez un Stress pour annuler des dégâts Mineurs."
+        }
+      }
     },
     "Legendary Chainmail Armor": {
       "name": "Cotte de mailles légendaire",
-      "description": "-1 en Esquive",
+      "description": "<p><strong>Lourd.</strong> −1 à l’Esquive</p>",
       "effects": {
         "8Oa6Y375X8UpcPph": {
           "name": "Lourd",
-          "description": "-1 en Esquive"
+          "description": "−1 à l’Esquive"
         }
       }
     },
     "Legendary Full Plate Armor": {
-      "name": "Harnois légendaire",
-      "description": "−2 en Esquive ; −1 en Agilité",
+      "name": "Armure de plates légendaire",
+      "description": "<p><strong>Très lourd.</strong> −2 à l’Esquive ; −1 à l’Agilité</p>",
       "effects": {
         "zvzkRX2Uevemmbz4": {
-          "name": "Très Lourd",
-          "description": "−2 en Esquive ; −1 en Agilité"
+          "name": "Très lourd",
+          "description": "−2 à l’Esquive ; −1 à l’Agilité"
         }
       }
     },
     "Legendary Gambeson Armor": {
-      "name": "Armure gambison légendaire",
-      "description": "+1 en Esquive",
+      "name": "Gambison légendaire",
+      "description": "<p><strong>Flexible.</strong> +1 à l’Esquive</p>",
       "effects": {
         "3AUNxBoj7mp1ziJQ": {
           "name": "Flexible",
-          "description": "+1 en Esquive"
+          "description": "+1 à l’Esquive"
         }
       }
     },
     "Legendary Leather Armor": {
-      "name": "Armure en cuir légendaire",
+      "name": "Armure de cuir légendaire",
       "description": ""
+    },
+    "Legendary Mage Robes": {
+      "name": "Robe de mage légendaire",
+      "description": "<p><strong>Enchanté.</strong> Vous gagnez un bonus à vos seuils de dégâts égal à votre trait d’Incantation.</p>",
+      "effects": {
+        "YEg4fgH21uRnKW7f": {
+          "name": "Enchanté",
+          "description": "Vous gagnez un bonus à vos seuils de dégâts égal à votre trait d’Incantation."
+        }
+      }
+    },
+    "Legendary Scale Mail Armor": {
+      "name": "Armure d’écailles légendaire",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
+      "effects": {
+        "yYHxeQ0YPiVl8Cbc": {
+          "name": "Encombrant",
+          "description": "−1 en Finesse"
+        }
+      }
+    },
+    "Mage Robes": {
+      "name": "Robe de mage",
+      "description": "<p><strong>Enchanté.</strong> Vous gagnez un bonus à vos seuils de dégâts égal à votre trait d’Incantation.</p>",
+      "effects": {
+        "wYHVkzegSmeXOsmn": {
+          "name": "Enchanté",
+          "description": "Vous gagnez un bonus à vos seuils de dégâts égal à votre trait d’Incantation."
+        }
+      }
     },
     "Monett's Cloak": {
       "name": "Cape de Monett",
-      "description": "Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts physiques.",
+      "description": "<p><strong>Magique.</strong> Vous ne pouvez pas cocher d’Emplacement d’armure pour réduire les dégâts physiques.</p>",
       "effects": {
         "3n4O7PyAWMEFdr5p": {
           "name": "Magique",
-          "description": "Vous ne pouvez pas cocher un emplacement d’armure pour réduire les dégâts physiques."
+          "description": "Vous ne pouvez pas cocher d’Emplacement d’armure pour réduire les dégâts physiques."
+        }
+      }
+    },
+    "Resonant Harness": {
+      "name": "Harnois résonnant",
+      "description": "<p><strong>Vitreux.</strong> Lorsque vous devriez subir des dégâts Graves ou plus, vous pouvez cocher 2 Emplacements d’armure pour annuler ces dégâts. Vous subissez alors un malus de −5 à vos seuils de dégâts jusqu’à ce que vous choisissiez de réparer votre armure lors d’un acte de pause.</p>",
+      "effects": {
+        "dzGZkBgtJjQh3JH1": {
+          "name": "Vitreux",
+          "description": "Vous subissez un malus de −5 à vos seuils de dégâts jusqu’à ce que vous choisissiez de réparer votre armure lors d’un acte de pause."
+        }
+      },
+      "actions": {
+        "iTv5QVsZaJ6KYEv3": {
+          "name": "Vitreux",
+          "description": "Lorsque vous devriez subir des dégâts Graves ou plus, vous pouvez cocher 2 Emplacements d’armure pour annuler ces dégâts. Vous subissez alors un malus de −5 à vos seuils de dégâts jusqu’à ce que vous choisissiez de réparer votre armure lors d’un acte de pause."
         }
       }
     },
     "Rosewild Armor": {
-      "name": "Armure de roses sauvages",
-      "description": "Lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place.",
-      "actions": {
-        "QRTnCYxJfuJHdnyV": {
-          "name": "Espérer",
-          "description": "Lorsque vous êtes sur le point de dépenser un point d’Espoir, vous pouvez cocher un emplacement d’armure à la place."
+      "name": "Armure de rosesauvage",
+      "description": "<p><strong>Optimiste.</strong> Lorsque vous devriez dépenser un Espoir, vous pouvez cocher un Emplacement d’armure à la place.</p>"
+    },
+    "Rune-Forged Exosuit": {
+      "name": "Exosquelette forgé de runes",
+      "description": "<p><strong>Harmonisé.</strong> Le nombre maximal de cartes de domaine dans votre main est réduit de un, mais vous gagnez un bonus à vos seuils de dégâts égal à votre palier.</p>",
+      "effects": {
+        "VSuoGIo7GpK3JLfA": {
+          "name": "Harmonisé",
+          "description": "Le nombre maximal de cartes de domaine dans votre main est réduit de un, mais vous gagnez un bonus à vos seuils de dégâts égal à votre palier."
         }
       }
     },
     "Runes of Fortification": {
       "name": "Runes de fortification",
-      "description": "Chaque fois que vous cochez un emplacement d’armure, vous devez également cocher un Stress.",
-      "actions": {
-        "37KLF2bim9nRdPTU": {
-          "name": "Douleur",
-          "description": "Chaque fois que vous cochez un emplacement d’armure, vous devez également cocher un Stress."
-        }
-      }
+      "description": "<p><strong>Douloureux.</strong> Vous devez cocher un Stress chaque fois que vous cochez un Emplacement d’armure.</p>"
     },
     "Runetan Floating Armor": {
       "name": "Armure flottante de Runetan",
-      "description": "Lorsqu’une attaque vous vise, vous pouvez cocher un emplacement d’armure pour que le jet d’attaque contre vous soit effectué avec un désavantage.",
-      "actions": {
-        "Nn33zCIcWe6LQMDH": {
-          "name": "Se décaler",
-          "description": "Lorsqu’une attaque vous vise, vous pouvez cocher un emplacement d’armure pour que le jet d’attaque contre vous soit effectué avec un désavantage."
-        }
-      }
+      "description": "<p><strong>Mouvant.</strong> Lorsque vous êtes la cible d’une attaque, vous pouvez cocher un Emplacement d’armure pour imposer un désavantage au jet d’attaque.</p>"
     },
     "Savior Chainmail": {
       "name": "Cotte de mailles du sauveur",
-      "description": "−1 à tous les traits de personnage et en Esquive.",
+      "description": "<p><strong>Difficile.</strong> −1 à tous les traits de personnage et à l’Esquive.</p>",
       "effects": {
         "rkrqlwqtR9REgRx7": {
           "name": "Difficile",
-          "description": "−1 à tous les traits de personnage et en Esquive."
+          "description": "−1 à tous les traits de personnage et à l’Esquive."
+        }
+      }
+    },
+    "Scale Mail Armor": {
+      "name": "Armure d’écailles",
+      "description": "<p><strong>Encombrant.</strong> −1 en Finesse</p>",
+      "effects": {
+        "2wGrVqcFO8jiTuDv": {
+          "name": "Encombrant",
+          "description": "−1 en Finesse"
+        }
+      }
+    },
+    "Skywarden's Lamellar": {
+      "name": "Lamellaire du gardien du ciel",
+      "description": "<p><strong>Vigilant.</strong> +2 à l’Esquive.</p>",
+      "effects": {
+        "P1bG8YNaWOUkRbn7": {
+          "name": "Vigilant",
+          "description": "+2 à l’Esquive."
+        }
+      }
+    },
+    "Spidersilk Tunic": {
+      "name": "Tunique en soie d’araignée",
+      "description": "<p><strong>Arachnéen.</strong> +1 à l’Esquive ; vous pouvez marcher sur les murs aussi facilement que sur le sol.</p>",
+      "effects": {
+        "a1I284B2QCnVEs7e": {
+          "name": "Arachnéen",
+          "description": "+1 à l’Esquive ; vous pouvez marcher sur les murs aussi facilement que sur le sol."
         }
       }
     },
     "Spiked Plate Armor": {
-      "name": "Armure de plate à pointes",
-      "description": "Lorsqu’une attaque réussie touche une cible à portée de mêlée, ajoutez un d4 au jet de dégâts.",
+      "name": "Armure de plates hérissée",
+      "description": "<p><strong>Acéré.</strong> Ajoutez un d4 au jet d’attaque lors d’une attaque réussie contre une cible en Mêlée.</p>",
       "effects": {
         "V8CcTcVAIxHq8KNd": {
-          "name": "Tranchant",
-          "description": "Lorsqu’une attaque réussie touche une cible à portée de mêlée, ajoutez un d4 au jet de dégâts."
+          "name": "Acéré",
+          "description": "Ajoutez un d4 au jet d’attaque lors d’une attaque réussie contre une cible en Mêlée."
+        }
+      }
+    },
+    "Stormthread Habit": {
+      "name": "Habit tissé d’orage",
+      "description": "<p><strong>Absorption d’orage.</strong> Une fois par scène, lorsque vous subissez des dégâts magiques, vous pouvez effacer un Emplacement d’armure.</p>",
+      "actions": {
+        "yOf6C8teHAmMhIF1": {
+          "name": "Effacer un Emplacement d’armure",
+          "description": "Une fois par scène, lorsque vous subissez des dégâts magiques, vous pouvez effacer un Emplacement d’armure."
+        }
+      }
+    },
+    "Trollhide Cuirass": {
+      "name": "Cuirasse en peau de troll",
+      "description": "<p><strong>Autoréparation.</strong> Lorsque vous prenez un repos, effacez un Emplacement d’armure.</p>",
+      "actions": {
+        "3KVzpGEV8ThH4jhu": {
+          "name": "Autoréparation",
+          "description": "Lorsque vous prenez un repos, effacez un Emplacement d’armure."
         }
       }
     },
     "Tyris Soft Armor": {
-      "name": "Armure souple tyris",
-      "description": "Vous gagnez un bonus de +2 aux jets pour vous déplacer en silencieusement.",
-      "actions": {
-        "Ch6IhuPewBeseGez": {
-          "name": "Discret",
-          "description": "Vous gagnez un bonus de +2 aux jets pour vous déplacer en silencieusement."
-        }
-      }
+      "name": "Douce armure de Tyris",
+      "description": "<p><strong>Silencieux.</strong> Vous gagnez un bonus de +2 aux jets pour vous déplacer en silence.</p>"
     },
     "Veritas Opal Armor": {
-      "name": "Armure en opale de vérité",
-      "description": "Cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge.",
+      "name": "Armure d’opale de Veritas",
+      "description": "<p><strong>Cherchevérité.</strong> L’armure luit quand une créature autre que vous située à Courte portée ment.</p>"
+    },
+    "Wyrdwood Splint Armor": {
+      "name": "Armure d’attelles en bois du destin",
+      "description": "<p><strong>Foulée vive.</strong> Vous ne pouvez pas être Bloqué et vous pouvez vous déplacer jusqu’à Longue portée dans le cadre d’un jet d’action.</p>",
       "actions": {
-        "sY3W5JYspN5Du5ag": {
-          "name": "Perspicace",
-          "description": "Cette armure brille lorsqu'une autre créature à portée Courte dit un mensonge."
+        "ajgzKFQYH5aUzmZk": {
+          "name": "Foulée vive",
+          "description": "Vous ne pouvez pas être Bloqué et vous pouvez vous déplacer jusqu’à Longue portée dans le cadre d’un jet d’action."
         }
       }
     }

@@ -12,84 +12,12 @@
     }
   },
   "folders": {
-    "Ancestry Features": "Spécificités d'Ascendance"
+    "Ancestry Features": "Aptitudes d’ascendance"
   },
   "entries": {
-    "Clank": {
-      "name": "Clank",
-      "description": "<p>Les clanks sont des êtres mécaniques doués de conscience, construits à partir de divers matériaux, notamment du métal, du bois et de la pierre.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"cf73a44a-bad6-493d-9d72-4007c4b803e7\">Ils peuvent ressembler à des humanoïdes, à des animaux ou même à des objets inanimés. Tout comme les êtres organiques, leurs corps peuvent être de tailles très variées. En raison de leur construction sur mesure, de nombreux clanks ont des configurations physiques hautement spécialisées. On peut citer par exemple des mains griffues pour saisir, des roues pour se déplacer ou des armes intégrées.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"89241f41-6ba6-40db-a272-c23b400e26e8\">De nombreux clanks adoptent des modifications corporelles pour des raisons esthétiques et fonctionnelles, et les membres d'autres lignées font souvent appel à des artisans clanks pour construire des aides à la mobilité et des ornements physiques personnalisés. D'autres ascendances peuvent créer des clanks, en s'inspirant même de leurs propres caractéristiques physiques, mais il est également courant que les clanks se construisent les uns les autres. La durée de vie d'un clank s'étend tant qu'il est capable d'acquérir ou de fabriquer de nouvelles pièces, ce qui rend sa forme physique pratiquement immortelle. Cela dit, leur esprit est soumis aux effets du temps et se détériore à mesure que la magie qui les anime perd de sa puissance.</p></p>"
-    },
-    "Drakona": {
-      "name": "Drakona",
-      "description": "<p>Les Drakona ressemblent à des dragons humanoïdes dépourvus d’ailes et possèdent un puissant souffle élémentaire.<br><br><p>Tous les drakona ont d'épaisses écailles qui leur fournissent une excellente armure naturelle contre les attaques et les forces de la nature. Ils sont de grande taille, mesurant en moyenne entre 1,50 m et 2,10 m, et ont de longues dents acérées. De nouvelles dents poussent tout au long de la vie d'un drakona, qui dure environ 350 ans, de sorte qu'ils ne risquent jamais de perdre définitivement une incisive. Contrairement à leurs ancêtres draconiques, les drakona n'ont pas d'ailes et ne peuvent voler sans aide magique. Les membres de cette lignée transmettent l'élément de leur souffle de génération en génération, bien que dans de rares cas, le pouvoir élémentaire d'un drakona diffère de celui du reste de sa famille.</p></p>"
-    },
-    "Dwarf": {
-      "name": "Nain",
-      "description": "<p>Les nains sont facilement reconnaissables : ce sont des humanoïdes de petite taille, au corps trapu, à la musculature dense et aux cheveux épais. <br><br><p>Leur taille moyenne varie entre 1,20 m et 1,65 m, et ils sont souvent larges par rapport à leur taille. Leur peau et leurs ongles contiennent une grande quantité de kératine, ce qui les rend naturellement résistants. Cela leur permet d'incruster des pierres précieuses dans leur corps et de se parer de tatouages ou de piercings. Leurs cheveux poussent en abondance, généralement sur la tête, mais certains nains ont également une pilosité fournie sur le reste du corps. Les nains, hommes ou femmes, peuvent avoir de la barbe, qu'ils coiffent souvent de manière élaborée. En général, les nains vivent jusqu'à 250 ans et conservent leur musculature jusqu'à un âge avancé.</p></p>"
-    },
-    "Elf": {
-      "name": "Elfe",
-      "description": "<p>Les elfes sont des humanoïdes de grande taille avec des oreilles pointues et des sens aiguisés.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"977fe91c-fa57-4a66-83e1-1f62a922f018\">La taille et la forme pointue de leurs oreilles varient, et avec l'âge, leurs extrémités commencent à s'affaisser. Bien que les elfes aient des morphologies très variées, ils sont tous assez grands, mesurant entre 1,80 m et 1,95 m. Tous les elfes ont la capacité de tomber dans une transe céleste plutôt que de dormir. Cela leur permet de se reposer efficacement en peu de temps.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"95498747-ff6e-4842-8706-a912c907bab6\">Certains elfes possèdent ce que l'on appelle une « forme mystique », qui apparaît lorsqu'un elfe se consacre si profondément à l'étude ou à la protection du monde naturel que son apparence physique se transforme. Ces caractéristiques peuvent inclure des taches de rousseur célestes, la présence de feuilles, de vignes ou de fleurs dans leurs cheveux, des yeux qui scintillent comme du feu, et bien plus encore. Ces traits sont parfois hérités des parents, mais si un elfe change d'environnement ou d'orientation magique, son apparence évolue avec le temps. Comme les elfes vivent environ 350 ans, ces traits peuvent changer plusieurs fois au cours de leur vie.</p></p>"
-    },
-    "Faerie": {
-      "name": "Fée",
-      "description": "<p>Les fées sont des créatures humanoïdes ailées dotées de caractéristiques insectoïdes.<br><br><p>Ces caractéristiques couvrent un large spectre allant de l'humanoïde à l'insectoïde : certaines possèdent des bras supplémentaires, des yeux composés, des organes lumineux, des exosquelettes chitineux ou des dards. En raison de leurs liens étroits avec le monde naturel, elles possèdent souvent des attributs qui leur permettent de se fondre dans diverses plantes. La taille moyenne d'une fée varie entre 60 cm et 1,50 m, mais certaines fées peuvent atteindre 2,10 m. Toutes les fées possèdent des ailes membraneuses et chacune d'entre elles passe par un processus de métamorphose. Le processus et les changements diffèrent d'une fée à l'autre, mais au cours de cette transformation, chaque individu manifeste l'apparence unique qu'il gardera pendant le reste de sa vie, soit environ 50 ans.</p></p>"
-    },
-    "Faun": {
-      "name": "Faune",
-      "description": "<p>Les faunes ressemblent à des chèvres humanoïdes avec des cornes recourbées, des pupilles carrées et des sabots fendus. <br><br><p>Bien que leur apparence puisse varier, la plupart des faunes ont un torse humanoïde et un bas du corps semblable à celui d'une chèvre, recouvert d'une fourrure dense. Le visage des faunes peut être plus caprin ou plus humain, et ils présentent une grande variété de formes de cornes et d’oreilles. Les cornes des faunes peuvent être courtes et peu recourbées ou beaucoup plus grandes et nettement recourbées. La taille moyenne d'un faune varie entre 1,20 m et 1,95 m, mais elle peut changer radicalement d'un moment à l'autre en fonction de sa posture. La plupart des faunes ont des membres proportionnellement longs, quelle que soit leur taille ou leur forme, et sont connus pour leur capacité à porter des coups puissants avec leurs sabots fendus. Les faunes vivent environ 225 ans et, à mesure qu'ils vieillissent, leur apparence peut devenir de plus en plus caprine.</p></p>"
-    },
-    "Firbolg": {
-      "name": "Firbolg",
-      "description": "<p>Les firbolgs sont des humanoïdes bovins généralement reconnaissables à leur large nez et à leurs longues oreilles tombantes. <br><br><p>Certains ont un visage qui est un mélange d'humanoïde et de bison, de bœuf, de vache ou d'autres créatures bovines. D'autres, souvent appelés minotaures, ont une tête semblable à celle d'un bovin. Ce sont des créatures grandes et musclées, mesurant entre 1,50 m et 2,10 m, et dotées d'une force remarquable quel que soit leur âge. Certains firbolgs sont connus pour utiliser cette force pour charger leurs adversaires, une action particulièrement efficace pour ceux qui possèdent l'une des nombreuses variétés de cornes que l'on trouve couramment chez cette espèce. Bien que leurs caractéristiques uniques puissent varier, tous les firbolgs sont recouverts de fourrure, qui peut être de couleur terne et terreuse, ou se décliner dans une variété de tons pastel, tels que des roses et des bleus doux. En moyenne, les firbolgs vivent environ 150 ans.</p></p>"
-    },
-    "Fungril": {
-      "name": "Fungril",
-      "description": "<p>Les fungrils ressemblent à des champignons humanoïdes.<br><br><p>Ils peuvent avoir une apparence plus humanoïde ou plus fongique, et se déclinent dans une gamme de couleurs allant des tons terreux aux rouges, jaunes, violets et bleus vifs. Les fungrils présentent une incroyable variété de corps, de visages et de membres, car il n'existe pas de forme commune parmi eux. Même leur taille varie de 60 cm à 2,10 m. Si la durée de vie moyenne d'un fungril est d'environ 300 ans, certains auraient vécu beaucoup plus longtemps. Ils peuvent communiquer de manière non verbale, et de nombreux membres de cette espèce utilisent un réseau mycélien pour échanger chimiquement des informations avec d'autres fungrils sur de longues distances.</p></p>"
-    },
-    "Galapa": {
-      "name": "Galapa",
-      "description": "<p>Les Galapa ressemblent à des tortues anthropomorphes dotées d'une grande carapace bombée dans laquelle elles peuvent se réfugier.<br><br><p>En moyenne, elles mesurent entre 1,20 m et 1,80 m de haut, et la forme de leur tête et de leur corps peut ressembler à celle de n'importe quel type de tortue. Les Galapa se déclinent dans une variété de tons ocres, le plus souvent dans des nuances de vert et de brun, et possèdent des motifs uniques sur leur carapace. Les membres de cette lignée peuvent rentrer leur tête, leurs bras et leurs jambes dans leur carapace pour se protéger et l'utiliser comme bouclier naturel lorsqu'ils ont besoin de se défendre. Certains renforcent la solidité ou améliorent l'apparence de leur carapace en y fixant une armure ou en y sculptant des motifs uniques, mais ce processus est extrêmement douloureux. La plupart des galapas se déplacent lentement, quel que soit leur âge, et peuvent vivre environ 150 ans.</p></p>"
-    },
-    "Giant": {
-      "name": "Géant",
-      "description": "<p>Les géants sont des humanoïdes imposants avec de larges épaules, de longs bras et un à trois yeux.<br><br><p>Les géants adultes mesurent entre 1,95 m et 2,55 m et sont naturellement musclés, quel que soit leur type de morphologie. Ils sont facilement reconnaissables à leur carrure large et à leurs bras et cous allongés. Bien qu'ils puissent avoir jusqu'à trois yeux, tous les géants naissent sans yeux et restent aveugles pendant leur première année de vie. Jusqu'à l'âge de 10 ans, lorsque leurs traits sont complètement développés, la formation des yeux des géants peut varier. Ceux qui n'ont qu'un seul œil sont communément appelés cyclopes. La durée de vie moyenne d'un géant est d'environ 75 ans.</p></p>"
-    },
-    "Goblin": {
-      "name": "Gobelin",
-      "description": "<p>Les gobelins sont de petits humanoïdes facilement reconnaissables à leurs grands yeux et leurs oreilles membraneuses imposantes.<br><br><p>Dotés d'une ouïe fine et d'une vue perçante, ils perçoivent les détails à grande distance et dans l'obscurité, ce qui leur permet de se déplacer facilement dans des environnements difficile d'accès. La couleur de leur peau et de leurs yeux est incroyablement variée, sans qu'aucune teinte, vive ou discrète, ne domine les autres. Un gobelin mesure généralement entre 90 cm et 1,20 m, et chacune de ses oreilles est à peu près de la taille de sa tête. Les gobelins sont connus pour utiliser la position de leurs oreilles à des fins très spécifiques lorsqu'ils communiquent de manière non verbale. La durée de vie d'un gobelin est d'environ 100 ans, et beaucoup conservent leur ouïe et leur vue perçantes jusqu'à un âge avancé.</p></p>"
-    },
-    "Halfling": {
-      "name": "Halfelin",
-      "description": "<p>Les halfelins sont de petits humanoïdes dotés de grands pieds velus et d'oreilles arrondies proéminentes. En moyenne, les halfelins mesurent entre 90 cm et 1,20 m, et leurs oreilles, leur nez et leurs pieds sont plus grands par rapport au reste de leur corps. Les membres de cette ascendance vivent environ 150 ans, et l'apparence d'un halfelin est susceptible de rester jeune même lorsqu'il passe d'adulte à âgé. Les halfelins sont naturellement sensibles aux champs magnétiques du royaume des mortels, ce qui leur confère un sens de l'orientation très développé. Ils possèdent également un ouïe et un odorat très développés, et parviennent souvent à détecter les personnes qu'ils connaissent grâce au bruit de leurs mouvements.</p></p>"
-    },
-    "Human": {
-      "name": "Humain",
-      "description": "<p>Les humains sont facilement reconnaissables à leurs mains habiles, à leurs oreilles arrondies et à leur corps conçu pour l’endurance.<br><br><p>Leur taille moyenne varie entre 1,50 m et 1,95 m. Leur morphologie est très variée : certains sont assez corpulents, d'autres plus minces, et beaucoup se situent entre les deux. Les humains s'adaptent facilement à leur environnement physique et s'acclimatent relativement facilement aux climats rigoureux. En général, ils vivent jusqu'à environ 100 ans, leur corps subissant des changements spectaculaires entre leur plus jeune âge et leur vieillesse.</p></p>"
-    },
-    "Infernis": {
-      "name": "Infernis",
-      "description": "<p>Les infernis sont des humanoïdes dotés de canines acérées, d'oreilles pointues et de cornes. Ils sont les descendants des démons des Cercles inférieurs.<br><br><p class=\"green Body-Styles_Body\" chunk_id=\"2472bb3d-27fb-4638-a3e6-210e0f852235\">Les infernis sont des humanoïdes dotés de canines acérées, d'oreilles pointues et de cornes. Ils sont les descendants des démons des Cercles inférieurs. En moyenne, les infernis mesurent entre 1,50 m et 2,10 m et sont connus pour leurs longs doigts et leurs ongles pointus. Certains ont une longue queue fine et lisse qui se termine en pointe, en fourche ou en pointe de flèche. Il est courant que les infernis aient deux ou quatre cornes, bien que certains aient une multitude de cornes ou une seule. Ces cornes peuvent également pousser de manière asymétrique, formant des formes uniques, souvent courbées, que les infernis embellissent par des sculptures et des ornements. Leur peau, leurs cheveux et leurs cornes se déclinent dans une gamme de couleurs qui peut inclure des tons pastel doux, des tons vifs ou des teintes éclatantes, telles que le rouge écarlate, le violet profond et le noir de jais.</p>\n<p class=\"green Body-Styles_Body\" chunk_id=\"d470cbaf-01bb-42ad-bb35-ac20f32b4825\">Les infernis possèdent un « visage effrayant » qui se manifeste soit involontairement, par exemple lorsqu'ils éprouvent de la peur ou d'autres émotions fortes, soit délibérément, par exemple lorsqu'ils souhaitent intimider un adversaire. Ce visage peut modifier brièvement leur apparence de diverses manières, notamment en allongeant leurs dents et leurs ongles, en changeant la couleur de leurs yeux, en tordant leurs cornes ou en augmentant leur taille. En moyenne, les infernis vivent jusqu'à 350 ans, certains attribuant cette longévité à leur lignée démoniaque.</p></p>"
-    },
-    "Katari": {
-      "name": "Katari",
-      "description": "<p>Les Katari sont des humanoïdes félins dotés de griffes rétractables, de pupilles verticales et d'oreilles triangulaires dressées.<br><br><p>Ils peuvent également avoir de petites canines pointues, une fourrure douce et de longues moustaches qui les aident à percevoir leur environnement et à s'orienter. Leurs oreilles peuvent pivoter à près de 180 degrés pour détecter les sons, ce qui renforce leurs sens déjà très développés. Les Katari peuvent avoir une apparence plus ou moins féline ou humanoïde, avec des attributs félins tels que des poils, des moustaches et un museau. Environ la moitié de la population katari a une queue. Leur peau et leur fourrure se déclinent dans une large gamme de teintes et de motifs, notamment des couleurs unies, des tons calico, des rayures tabby et toute une série de taches, de marques, de marbrures ou de bandes. Leur taille varie entre environ 90 cm et 1,95 m, et ils vivent environ 150 ans.</p></p>"
-    },
-    "Orc": {
-      "name": "Orc",
-      "description": "<p>Les orcs sont des humanoïdes facilement reconnaissables à leurs traits anguleux et à leurs défenses semblables à celles d'un sanglier qui dépassent de leur mâchoire inférieure. <br><br><p>Les défenses sont de tailles variées et, bien qu'elles ressortent de la bouche, elles ne servent pas à manger. Au contraire, de nombreux orcs choisissent de les orner de décorations significatives. Les orcs vivent généralement 125 ans et, à moins d'être altérées, leurs défenses continuent de pousser tout au long de leur vie. Leurs oreilles sont pointues et leurs cheveux et leur peau ont généralement des tons verts, bleus, roses ou gris. Les orcs ont tendance à avoir une corpulence musclée et leur taille moyenne varie entre 1,50 m et 1,95 m.</p></p>"
-    },
-    "Ribbet": {
-      "name": "Ribbet",
-      "description": "<p>Les Ribbets ressemblent à des grenouilles anthropomorphes aux yeux saillants et aux mains et pieds palmés.<br><br><p>Ils ont une peau lisse (bien que parfois verruqueuse) et humide, et leurs yeux sont situés de chaque côté de leur tête. Certains Ribbets ont des pattes arrière qui font plus de deux fois la longueur de leur torse, tandis que d'autres ont des membres courts. Quelle que soit leur taille (qui varie entre 90 cm et 1,37 m), les Ribbets se déplacent principalement en sautillant. Tous les Ribbets ont des appendices palmés qui leur permettent de nager facilement. Certains Ribbets possèdent un camouflage naturel vert et brun, tandis que d'autres sont de couleurs vives avec des motifs audacieux. Quelle que soit leur apparence, tous les Ribbets naissent d'œufs pondus dans l'eau, éclosent sous forme de têtards et, après environ 6 à 7 ans, deviennent des amphibiens capables de se déplacer sur terre. Les Ribbets vivent environ 100 ans.</p></p>"
-    },
-    "Simiah": {
-      "name": "Simiah",
-      "description": "<p>Les Simiah ressemblent à des singes anthropomorphes dotés de longs membres et de pieds préhensiles. Bien que leur apparence reflète celle de toutes les créatures simiennes, du plus grand gorille au plus petit ouistiti, leur taille ne correspond pas à celle de leurs congénères animaliers, puisqu'ils peuvent mesurer entre 60 cm et 1,80 m. Tous les Simiah peuvent utiliser leurs pieds agiles pour communiquer de manière non verbale, travailler et combattre. De plus, certains ont également une queue préhensile qui leur permet de saisir des objets ou de maintenir leur équilibre lors de manœuvres difficiles. Ces caractéristiques confèrent aux membres de cette lignée une agilité unique qui les aide dans diverses tâches physiques. Les simiah sont notamment d'habiles grimpeurs et peuvent facilement passer d'un déplacement bipède à une marche à quatre pattes, puis à l'escalade, et inversement. En moyenne, les simiah vivent environ 100 ans.</p></p>"
-    },
     "Adaptability": {
       "name": "Adaptabilité",
-      "description": "<p>Lorsque vous ratez un jet basé sur une de vos Expériences, vous pouvez <strong>cocher un Stress</strong> pour relancer les dés.</p>",
+      "description": "<p>Lorsque vous ratez un jet mettant à profit l’une de vos Expériences, vous pouvez <strong>cocher un Stress</strong> pour relancer les dés.</p>",
       "actions": {
         "D7EE2L2Y96nfrfTW": {
           "name": "Cocher 1 Stress",
@@ -97,13 +25,17 @@
         }
       }
     },
+    "Aetheris": {
+      "name": "Aetheris",
+      "description": "<p>Les aetheris sont des humanoïdes que l’on reconnaît d’abord à leurs ailes et à leurs marques sacrées.</p>"
+    },
     "Amphibious": {
       "name": "Amphibie",
-      "description": "<p>Vous pouvez respirer et vous déplacer naturellement sous l’eau.</p>"
+      "description": "<p>Vous respirez et vous déplacez naturellement sous l’eau.</p>"
     },
     "Caprine Leap": {
       "name": "Saut caprin",
-      "description": "<p>Vous pouvez sauter n'importe où à portée courte comme si vous utilisiez un mouvement normal, ce qui vous permet de franchir des obstacles, de sauter par-dessus des fossés ou d'escalader des barrières avec aisance.</p>"
+      "description": "<p>Vous pouvez sauter n’importe où à Courte portée comme si vous vous déplaciez normalement, mais cela vous permet de sauter par-dessus les obstacles, les fossés ou les barrières.</p>"
     },
     "Celestial Trance": {
       "name": "Transe céleste",
@@ -111,13 +43,23 @@
       "effects": {
         "LqQvZJJLNMnFkt1D": {
           "name": "Transe céleste",
+          "description": "<p>Pendant un repos, vous pouvez entrer en transe pour choisir un acte de pause supplémentaire.</p>"
+        }
+      }
+    },
+    "Celestial Wings": {
+      "name": "Ailes célestes",
+      "description": "<p>Vous possédez des ailes qui vous permettent de voler. Une fois par scène, en vol, vous pouvez <strong>dépenser un Espoir</strong> au lieu de cocher un Emplacement d’armure.</p>",
+      "actions": {
+        "UWBrm5byhRrJpu4x": {
+          "name": "Dépenser 1 Espoir",
           "description": ""
         }
       }
     },
     "Charge": {
       "name": "Charge",
-      "description": "<p>Lorsque vous réussissez un jet d'agilité pour passer d'une portée Longue ou très Longue à une portée de Mêlée avec une ou plusieurs cibles, vous pouvez <strong>cocher un Stress</strong> pour infliger <strong>1d12</strong> points de dégâts physiques à toutes les cibles situées à portée de Mêlée.</p>",
+      "description": "<p>Lorsque vous réussissez un jet d’Agilité pour vous déplacer depuis une portée Longue ou Très longue jusqu’à être en Mêlée par rapport à une ou plusieurs cibles, vous pouvez <strong>cocher un Stress</strong> pour infliger <strong>1d12</strong> dégâts physiques à toutes les cibles en Mêlée.</p>",
       "actions": {
         "KLg0T6I1w24sfIbH": {
           "name": "Dégâts",
@@ -125,9 +67,13 @@
         }
       }
     },
+    "Clank": {
+      "name": "Clank",
+      "description": "<p>Les clanks sont des créatures mécaniques douées de conscience construites à partir de divers matériaux, comme le métal, le bois et la pierre. Ils peuvent ressembler à des humanoïdes, des animaux ou même des objets inanimés. Comme les êtres organiques, leurs corps sont de tailles très diverses. Comme chacun est conçu sur mesure, ils ont souvent des configurations physiques très spécialisées. On trouve par exemple des mains dotées de griffes préhensiles, des roues pour faciliter le déplacement ou des armes intégrées. Beaucoup de clanks apprécient autant les modifications corporelles esthétiques que fonctionnelles, et les membres des autres ascendances se tournent donc souvent vers les artisans clanks pour se faire fabriquer des aides à la mobilité personnalisées et des décorations physiques. Il n’est pas rare qu’un clank en construise un autre, même si les autres ascendances le peuvent aussi, en s’inspirant souvent de leurs propres caractéristiques physiques. Un clank vit aussi longtemps qu’il peut acquérir ou se fabriquer de nouvelles pièces, ce qui rend son enveloppe physique immortelle. Cela dit, son esprit est sujet au passage du temps et se détériore quand la magie qui l’anime perd de sa puissance.</p>"
+    },
     "Danger Sense": {
-      "name": "Sens du danger",
-      "description": "<p>Une fois par repos, <strong>cocher un Stress</strong> pour obliger un adversaire à relancer un jet d'attaque contre vous ou un allié à portée Très courte.</p>",
+      "name": "Pressentir le danger",
+      "description": "<p>Une fois par repos, <strong>cochez un Stress</strong> pour obliger un adversaire à refaire un jet d’attaque contre vous ou un allié à Très courte portée.</p>",
       "actions": {
         "V2K3pMWOCVwBUnjq": {
           "name": "Cocher 1 Stress",
@@ -136,8 +82,8 @@
       }
     },
     "Death Connection": {
-      "name": "Connexion mortelle",
-      "description": "<p>Lorsque vous touchez un cadavre récemment décédé, vous pouvez <strong>cocher un Stress</strong> pour extraire du cadavre un souvenir lié à une émotion ou une sensation spécifique de votre choix.</p>",
+      "name": "Connexion macabre",
+      "description": "<p>Vous pouvez <strong>cocher un Stress</strong> en touchant un cadavre pour en extraire un souvenir lié à une émotion ou une sensation spécifique de votre choix.</p>",
       "actions": {
         "0RdKeWfbPRTHcAMf": {
           "name": "Extraire",
@@ -145,49 +91,93 @@
         }
       }
     },
+    "Drakona": {
+      "name": "Drakona",
+      "description": "<p>Les drakonas ressemblent à des dragons sans ailes de forme humanoïde dotés d’un puissant souffle élémentaire. Tous les drakonas sont pourvus d’épaisses écailles qui leur offrent une excellente protection contre les attaques et les éléments naturels. Ils sont imposants, mesurent entre 1,5 et 2,1 m et possèdent de longs crocs acérés. De nouvelles dents poussent tout au long de leur vie, qui est d’approximativement 350 ans, ils ne risquent donc jamais d’être définitivement privés d’une incisive. Contrairement à leurs ancêtres les dragons, les drakonas n’ont pas d’ailes et ne</p><p>peuvent pas voler sans l’aide de la magie. L’élément composant le souffle des drakonas se transmet de génération en génération, bien qu’il arrive (rarement) que le pouvoir élémentaire d’un drakona diffère de celui du reste de sa famille.</p>"
+    },
     "Dread Visage": {
-      "name": "Visage terrifiant",
-      "description": "<p>Vous bénéficiez d'un avantage sur les jets pour intimider les créatures hostiles.</p>",
+      "name": "Visage effrayant",
+      "description": "<p>Vous avez un avantage sur les jets visant à intimider des créatures hostiles.</p>",
       "effects": {
         "2Gd6iHQX521aAZqC": {
-          "name": "Visage terrifiant",
-          "description": "<p>Vous bénéficiez d'un avantage sur les jets pour intimider les créatures hostiles.</p>"
+          "name": "Visage effrayant",
+          "description": "<p>Vous avez un avantage sur les jets visant à intimider des créatures hostiles.</p>"
         }
       }
     },
+    "Dwarf": {
+      "name": "Nain",
+      "description": "<p>Les nains sont facilement décrits comme des humanoïdes de petite taille à la stature trapue, à la musculature dense et à l’épaisse chevelure. Ils mesurent en moyenne de 1,2 à 1,6 m et sont souvent très larges pour leur taille. Leur peau et leurs ongles contiennent une proportion très élevée de kératine, ce qui les rend naturellement très résistants. Grâce à cela, ils peuvent incruster des gemmes sur leur corps et se parer de tatouages et de piercings. Ils ont des cheveux très fournis et quelques nains ont même une pilosité générale particulièrement dense. Tous les nains peuvent se laisser pousser la moustache et la barbe, quel que soit leur genre, et ils les arrangent souvent en coiffures élaborées. Un nain vit typiquement dans les 250 ans et conserve sa masse musculaire jusqu’à un âge très avancé.</p>"
+    },
+    "Earthkin": {
+      "name": "Enfant de la terre",
+      "description": "<p>Les enfants de la terre sont des humanoïdes dont le corps est fait de chair et de terre.</p>"
+    },
     "Efficient": {
       "name": "Efficace",
-      "description": "<p>Lorsque vous prenez un repos court, vous pouvez choisir un Acte de repos long à la place d'un Acte de repos court.</p>",
+      "description": "<p>Lorsque vous prenez un court repos, vous pouvez choisir un acte de pause de long repos au lieu d’un acte de pause de court repos.</p>",
       "effects": {
         "EEryWN2nE33ppGHi": {
           "name": "Efficace",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Lorsque vous prenez un repos court, vous pouvez choisir un Acte de repos long à la place d'un Acte de repos court.</span></p>"
+          "description": "<p>Lorsque vous prenez un court repos, vous pouvez choisir un acte de pause de long repos au lieu d’un acte de pause de court repos.</p>"
         }
       }
     },
     "Elemental Breath": {
       "name": "Souffle élémentaire",
-      "description": "<p>Choisissez un élément pour votre souffle (tel que l'électricité, le feu ou la glace). Vous pouvez utiliser ce souffle contre une cible ou un groupe de cibles à portée Très courte, en le traitant comme une arme d'Instinct qui inflige <strong>d8</strong> points de dégâts magiques en utilisant votre Maîtrise.</p>",
+      "description": "<p>Choisissez un élément pour votre souffle (comme l’électricité, le feu ou la glace). Vous pouvez utiliser ce souffle contre une cible ou un groupe de cibles à Très courte portée. Vous le considérez comme une arme d’Instinct infligeant <strong>d8</strong> dégâts magiques basés sur votre Compétence.</p>",
       "actions": {
         "a6WROv0OKx0lbYVa": {
           "name": "Attaque",
-          "description": "<p>Choisissez un élément pour votre souffle (tel que l'électricité, le feu ou la glace). Vous pouvez utiliser ce souffle contre une cible ou un groupe de cibles à portée Très courte, en le traitant comme une arme d'Instinct qui inflige <strong>d8</strong> points de dégâts magiques en utilisant votre Maîtrise.</p>"
+          "description": ""
         }
       }
+    },
+    "Elf": {
+      "name": "Elfe",
+      "description": "<p>Les elfes sont généralement des humanoïdes de haute taille avec des oreilles pointues et des sens affûtés. La taille de leurs oreilles et la forme de leur pointe varient d’un individu à l’autre, mais ils ont tous tendance à voir cette pointe s’affaisser avec l’âge. Les elfes présentent toutes sortes de morphologies, mais ils sont tous plutôt grands, entre 1,8 et 2 m. Tous les elfes savent se plonger dans la transe céleste, ce qui remplace le sommeil et leur permet de se reposer efficacement en peu de temps. Quelques elfes possèdent ce qu’ils appellent une « forme mystique », qu’ils développent lorsqu’ils se sont si pleinement dédiés à l’étude ou la protection du monde naturel que leur physique en vient à changer. Ils présentent alors des taches de rousseur célestes, des feuilles ou des fleurs dans leurs cheveux, des yeux qui luisent comme des flammes, etc. Ces traits sont parfois un héritage parental, mais si l’elfe change d’environnement ou de centre d’intérêt magique, son apparence se modifie au fil du temps. Comme les elfes vivent près de 350 ans, leurs traits peuvent se modifier plusieurs fois au cours de leur vie.</p>"
+    },
+    "Emberkin": {
+      "name": "Enfant des braises",
+      "description": "<p>Les enfants des braises sont des humanoïdes dont le corps est fait de chair et de feu.</p>"
     },
     "Endurance": {
       "name": "Endurance",
-      "description": "<p>Vous gagnez un emplacement de Point de vie supplémentaire à la création du personnage.</p>",
+      "description": "<p>Vous gagnez un emplacement de point de Blessure supplémentaire lors de la création du personnage.</p>",
       "effects": {
         "db8W2Q0Qty84XV0x": {
-          "name": "De base",
-          "description": "<p>Gagnez un emplacement de Point de Vie supplémentaire à la création de personnage.</p>"
+          "name": "Endurance",
+          "description": "<p>Vous gagnez un emplacement de point de Blessure supplémentaire lors de la création du personnage.</p>"
         }
       }
     },
+    "Eye of the Storm": {
+      "name": "Œil du cyclone",
+      "description": "<p><strong>Dépensez 2 Espoirs</strong> pour accorder, à vous ou à un allié en Mêlée, un bonus de +1 en Esquive jusqu’à ce que vous subissiez des dégâts Graves ou utilisiez de nouveau cette aptitude.</p>",
+      "effects": {
+        "2XEJf5yXdvk1r81V": {
+          "name": "Œil du cyclone",
+          "description": "<p>Bonus de +1 en Esquive.</p>"
+        }
+      },
+      "actions": {
+        "q5tGBckJzCGyIbmu": {
+          "name": "Dépenser 2 Espoirs",
+          "description": ""
+        }
+      }
+    },
+    "Faerie": {
+      "name": "Fée",
+      "description": "<p>Les fées sont des créatures humanoïdes ailées dotées de caractéristiques insectoïdes. Elles couvrent un très large spectre allant de l’humain à l’insecte : certaines possèdent des membres supplémentaires, des yeux à facettes, des organes luminescents, un exosquelette chitineux ou un dard. Comme elles sont très proches du monde naturel, elles possèdent souvent des attributs leur permettant de se fondre parmi les plantes. Les fées mesurent en général de 60 cm à 1,5 m, mais certaines font jusqu’à 2,1 m. Toutes les fées possèdent des ailes membraneuses et elles passent toutes par une phase de métamorphose. Le processus et les modifications varient d’une fée à l’autre, mais lors de cette transformation, chaque individu développe l’apparence unique qu’il conservera pour le reste de ses jours, son espérance de vie étant d’une cinquantaine d’années.</p>"
+    },
+    "Faun": {
+      "name": "Faune",
+      "description": "<p>Les faunes ressemblent à des chèvres humanoïdes, avec des cornes incurvées, des pupilles rectangulaires et des sabots fourchus. Bien que leur apparence varie, la plupart ont un torse humanoïde et la moitié inférieure d’une chèvre couverte d’une épaisse toison. Leur visage peut tirer sur l’humain ou le caprin, et cette ascendance présente un large éventail de formes d’oreille et de cornes. Ces cornes peuvent aller du petit et relativement droit au très long avec une belle incurvation. Un faune mesure d’ordinaire entre 1,2 et 2 m, mais sa taille peut changer drastiquement d’un instant à l’autre en fonction de sa posture. La plupart des faunes ont de longs membres proportionnellement à leur taille, quelle qu’elle soit, et sont connus pour leur capacité à donner de puissants coups de leurs sabots fourchus. Les faunes vivent dans les 225 ans et prennent une apparence de plus en plus caprine en vieillissant.</p>"
+    },
     "Fearless": {
       "name": "Intrépide",
-      "description": "<p>Lorsque vous lancez le dé avec Peur, vous pouvez <strong>cocher 2 Stress</strong> pour le transformer en un lancer avec Espoir à la place.</p>",
+      "description": "<p>Lorsque vous effectuez un jet avec Peur, vous pouvez <strong>cocher 2 Stress</strong> pour transformer cela en jet avec Espoir.</p>",
       "actions": {
         "G1H7k5RdvS1EJgFu": {
           "name": "Cocher 2 Stress",
@@ -197,7 +187,7 @@
     },
     "Feline Instincts": {
       "name": "Instincts félins",
-      "description": "<p>Lorsque vous effectuez un Jet d’Agilité, vous pouvez <strong>dépenser 2 Espoirs</strong> pour relancer votre dé d’Espoir.</p>",
+      "description": "<p>Lorsque vous effectuez un jet d’Agilité, vous pouvez <strong>dépenser 2 Espoirs</strong> pour relancer votre dé d’Espoir.</p>",
       "actions": {
         "ALsGHOy0q5THGxz5": {
           "name": "Dépenser 2 Espoirs",
@@ -205,9 +195,31 @@
         }
       }
     },
+    "Firbolg": {
+      "name": "Firbolg",
+      "description": "<p>Les firbolgs sont des humanoïdes bovins reconnaissables à leur large museau et leurs oreilles tombantes. Le visage de certains est un mélange d’humanoïde et de bison, de bœuf, de vache ou d’autre créature bovine. D’autres, souvent appelés minotaures, ont une tête entièrement bovine. Les firbolgs sont de grandes créatures musculeuses mesurant de 1,5 à 2,1 m et dotées d’une grande force physique, quel que soit leur âge. Certains firbolgs sont connus pour mettre cette puissance à profit pour charger leurs adversaires, une technique particulièrement efficace pour les individus dotés de l’une des nombreuses variantes de cornes si répandues dans leur ascendance. Les caractéristiques précises diffèrent d’une personne à l’autre, mais tous les firbolgs sont couverts de fourrure, qui peut être discrète, d’une couleur terreuse, ou dans des tons pastel, comme un rose ou un bleu pâle. Un firbolg vit en moyenne 150 ans.</p>"
+    },
+    "Fireproof": {
+      "name": "Ignifugé",
+      "description": "<p>Vous êtes immunisé contre les dégâts causés par les flammes, qu’elles soient magiques ou ordinaires.</p>"
+    },
+    "Flicker Step": {
+      "name": "Pas fugace",
+      "description": "<p>Une fois par scène, vous pouvez vous téléporter jusqu’à un autre point visible à Longue portée.</p>",
+      "actions": {
+        "Mm3kdZ1AOYnDY0E9": {
+          "name": "Se téléporter",
+          "description": ""
+        }
+      }
+    },
+    "Fungril": {
+      "name": "Fongile",
+      "description": "<p>Les fongiles ressemblent à des champignons humanoïdes. Leur apparence tire plus sur l’humanoïde ou plus sur le champignon en fonction des individus, et leurs couleurs varient de teintes terreuses à des couleurs aussi vives que le rouge, le jaune, le violet ou le bleu. Ils présentent un incroyable éventail de corps, de visages et de membres, à tel point qu’il est impossible de donner une forme commune à cette ascendance. Même en termes de taille, ils vont de 60 cm à 2,1 m. Leur espérance de vie est d’environ 300 ans, mais certains sont connus pour être beaucoup plus âgés. Les fongiles peuvent communiquer sans recourir à la parole et nombre d’entre eux utilisent un réseau mycélien pour échanger des informations par voie chimique sur de longues distances.</p>"
+    },
     "Fungril Network": {
-      "name": "Réseau Fungril",
-      "description": "<p>Effectuez un <strong>Jet d'Instinct (12)</strong> pour utiliser votre réseau mycélien afin de communiquer avec vos ancêtres. Si vous réussissez, vous pouvez communiquer quelle que soit la distance.</p>",
+      "name": "Réseau fongile",
+      "description": "<p>Effectuez un <strong>jet d’Instinct (12)</strong> pour utiliser votre réseau mycélien et communiquer avec d’autres membres de votre ascendance. Sur un succès, vous parvenez à communiquer sur n’importe quelle distance.</p>",
       "actions": {
         "ZYfigAyUdDUteczO": {
           "name": "Communiquer",
@@ -215,19 +227,83 @@
         }
       }
     },
-    "High Stamina": {
-      "name": "Endurance élevée",
-      "description": "<p>Gagnez un emplacement de Stress supplémentaire à la création de votre personnage.</p>",
-      "effects": {
-        "Xl3TsKUJcl6vi1ly": {
-          "name": "Endurance élevée",
-          "description": "<p>Gagnez un emplacement de Stress supplémentaire à la création de votre personnage.</p>"
+    "Galapa": {
+      "name": "Galapa",
+      "description": "<p>Les galapas ressemblent à des tortues anthropomorphes, avec une grande carapace en forme de dôme dans laquelle ils peuvent se réfugier. Ils mesurent en moyenne entre 1,2 et 1,8 m et présentent une tête et un corps semblables à ceux de n’importe quelle tortue. Ils sont généralement de teinte terreuse, le plus souvent verte ou marron, avec des motifs propres à chaque individu sur la carapace. Ils peuvent rétracter leur tête, leurs bras et leurs jambes dans leur carapace qui leur sert de bouclier naturel lorsqu’ils ont besoin de se défendre. Certains améliorent l’efficacité ou l’apparence de cette carapace en lui ajoutant des pièces d’armure ou en gravant dessus des motifs uniques, mais ce processus est extrêmement douloureux. La plupart des galapas se déplacent lentement, quel que soit leur âge, et peuvent vivre jusqu’à 150 ans.</p>"
+    },
+    "Gale Force": {
+      "name": "Force des bourrasques",
+      "description": "<p><strong>Cochez un Stress</strong> pour faire naître une bourrasque qui vous emporte, vous ou un allié à Très courte portée, jusqu’à Très longue portée. De plus, vous pouvez toujours maîtriser la vitesse de vos chutes.</p>",
+      "actions": {
+        "3WRpmFBVS5HvCcOG": {
+          "name": "Cocher 1 Stress",
+          "description": ""
         }
       }
     },
+    "Giant": {
+      "name": "Géant",
+      "description": "<p>Les géants sont d’imposants humanoïdes aux larges épaules, avec de longs bras et un à trois yeux. Les adultes mesurent entre 1,9 et 2,5 m. Ils sont naturellement musclés, quelle que soit leur morphologie. On les reconnaît facilement à leur stature imposante et leurs bras et leur cou allongés. Bien qu’ils puissent avoir jusqu’à trois yeux, ils naissent sans et restent aveugles la première année de leur vie. La formation des yeux est susceptible de fluctuer tant que le géant n’a pas atteint ses 10 ans, âge où ses globes oculaires sont complètement formés. Ceux qui n’ont qu’un seul œil sont communément appelés cyclopes. La durée de vie moyenne d’un géant est d’environ 75 ans.</p>"
+    },
+    "Gnome": {
+      "name": "Gnome",
+      "description": "<p>Les gnomes sont des humanoïdes généralement de petite taille, à la tête conique, capables de se téléporter sur de courtes distances.</p>"
+    },
+    "Goblin": {
+      "name": "Gobelin",
+      "description": "<p>Les gobelins sont de petits humanoïdes que l’on reconnaît facilement à leurs grands yeux et leurs impressionnantes oreilles membraneuses. Grâce à leur ouïe développée et leur regard perçant, ils perçoivent les détails aussi bien de loin que dans l’obscurité, ce qui leur permet de se déplacer facilement dans un environnement difficile. Leur peau et leurs yeux couvrent une palette de couleurs incroyablement variées, aucune teinte ne prenant l’ascendant sur les autres, qu’elle soit vive ou terne. Un gobelin mesure typiquement entre 90 cm et 1,2 m et chacune de ses oreilles est presque aussi large que sa tête. La position des oreilles joue un rôle très spécifique dans la communication non verbale des gobelins. Les gobelins vivent près d’un siècle et conservent leurs pleines facultés visuelles et auditives jusqu’à un âge très avancé.</p>"
+    },
+    "Halfling": {
+      "name": "Halfelin",
+      "description": "<p>Les halfelins sont de petits humanoïdes aux grands pieds poilus et aux larges oreilles rondes. En moyenne, ils mesurent de 90 cm à 1,2 m et possèdent un nez, des oreilles et des pieds d’une largeur disproportionnée par rapport au reste de leur corps. Ils vivent dans les 150 ans et conservent une apparence juvénile même quand ils passent de l’âge adulte à un âge avancé. Les halfelins sont naturellement réceptifs aux champs magnétiques du Royaume mortel, ce qui les dote d’une boussole innée. Ils possèdent aussi une ouïe et un odorat développés et reconnaissent les gens qui leur sont familiers au bruit de leurs mouvements.</p>"
+    },
+    "Hallowed Aura": {
+      "name": "Aura sacrée",
+      "description": "<p>Une fois par long repos, lorsqu’un allié à Courte portée effectue un jet avec Peur, vous pouvez le transformer en jet avec Espoir.</p>",
+      "actions": {
+        "NBKcarcNqeWCqCHG": {
+          "name": "De la Peur à l’Espoir",
+          "description": ""
+        }
+      }
+    },
+    "High Stamina": {
+      "name": "Résilience élevée",
+      "description": "<p>Vous gagnez un emplacement de Stress supplémentaire lors de la création du personnage.</p>",
+      "effects": {
+        "Xl3TsKUJcl6vi1ly": {
+          "name": "Résilience élevée",
+          "description": "<p>Vous gagnez un emplacement de Stress supplémentaire lors de la création du personnage.</p>"
+        }
+      }
+    },
+    "Human": {
+      "name": "Humain",
+      "description": "<p>Les humains se reconnaissent surtout à leurs mains habiles, leurs oreilles arrondies et leur corps bâti pour l’endurance. Ils mesurent en moyenne entre 1,5 m et 2 m. Ils ont des morphologies assez diverses, certains étant plutôt larges, d’autres plutôt minces, le reste occupant tout l’éventail entre les deux. Leur physique adaptable leur permet de tolérer des climats très rudes sans grande difficulté. En général, ils vivent près d’un siècle, leur corps changeant radicalement entre leur enfance et la fin de leur vie.</p>"
+    },
+    "Ignition": {
+      "name": "Embrasement",
+      "description": "<p><strong>Cochez un Stress</strong> pour envelopper de flammes votre arme principale jusqu’à la fin de la scène. Tant que l’arme brûle, elle répand une vive lumière et vous gagnez un bonus de <strong>1d6</strong> à vos jets de dégâts avec elle.</p>",
+      "effects": {
+        "YWiD5AGYLBKvajs2": {
+          "name": "Embrasement",
+          "description": "<p>Tant que l’arme brûle, elle répand une vive lumière et vous gagnez un bonus de <strong>1d6</strong> à vos jets de dégâts avec elle.</p>"
+        }
+      },
+      "actions": {
+        "uMtBNRpIZ67EyWxD": {
+          "name": "Cocher 1 Stress",
+          "description": ""
+        }
+      }
+    },
+    "Immovable": {
+      "name": "Inébranlable",
+      "description": "<p>Tant que vous touchez le sol, vous ne pouvez être ni soulevé ni déplacé contre votre gré.</p>"
+    },
     "Increased Fortitude": {
       "name": "Vigueur accrue",
-      "description": "<p><strong>Dépenser 3 Espoirs</strong> réduit de moitié les dégâts physiques subis.</p>",
+      "description": "<p><strong>Dépensez 3 Espoirs</strong> pour réduire de moitié des dégâts physiques imminents.</p>",
       "actions": {
         "pFPbjyexOPx5gog6": {
           "name": "Dépenser 3 Espoirs",
@@ -235,13 +311,21 @@
         }
       }
     },
+    "Infernis": {
+      "name": "Infernis",
+      "description": "<p>Les infernis sont des humanoïdes dotés d’une dentition canine, d’oreilles pointues et de cornes. Ils descendent des démons des Cercles inférieurs. Ils mesurent en moyenne de 1,5 à 2,1 m et sont connus pour leurs longs doigts et leurs ongles pointus. Certains possèdent une longue queue lisse et effilée qui se termine en forme de pointe, de fourche ou de tête de flèche. Nombre d’infernis possèdent deux ou quatre cornes, mais certains n’en ont qu’une seule tandis que d’autres arborent une véritable couronne de protubérances osseuses. Ces cornes sont parfois asymétriques et possèdent toujours une forme unique, souvent incurvée, que les infernis décorent de gravures ou d’ornements. La peau, les cheveux et les cornes des infernis couvrent un vaste éventail de couleurs dont de doux tons pastel, des teintes contrastées ou des couleurs vives, comme un rouge écarlate, un violet profond ou un noir de jais.</p><p>Chaque infernis possède un « visage effrayant » qui se manifeste involontairement quand il a peur ou ressent une autre émotion violente, ou bien volontairement, par exemple pour intimider un adversaire. Son visage change alors brièvement d’apparence : ses dents et ses ongles s’allongent, ses yeux changent de couleur, ses cornes se torsadent, sa taille augmente… En moyenne, un infernis vit jusqu’à 350 ans, certaines personnes attribuant sa longévité à son sang démoniaque.</p>"
+    },
     "Internal Compass": {
       "name": "Boussole interne",
-      "description": "<p>Lorsque vous obtenez un 1 sur votre dé d'Espoir, vous pouvez le relancer.</p>"
+      "description": "<p>Lorsque vous obtenez un 1 sur votre dé d’Espoir, vous pouvez le relancer.</p>"
+    },
+    "Katari": {
+      "name": "Shatari",
+      "description": "<p>Les shataris sont des humanoïdes félins avec des griffes rétractiles, des pupilles fendues verticalement et de hautes oreilles triangulaires. Ils sont aussi parfois dotés de dents pointues comme celles de chiens, d’une douce fourrure et de longues vibrisses qui les aident à percevoir leur environnement et à s’y déplacer. Leurs oreilles pivotent presque à 180° pour détecter les sons, ce qui améliore encore leurs sens, déjà très développés. L’apparence du shatari est plus ou moins humanoïde ou féline, selon les individus, les attributs félins se présentant sous forme de poils, de vibrisses et d’un museau. Environ la moitié de la population shatarie a une queue. La peau et la fourrure des shataris offrent une grande diversité de teintes et de motifs dont des robes unies, des tricolores, des tigrés et tout un assortiment avec des taches, des points, des zébrures… Ils mesurent entre 90 cm et 2 m et vivent près de 150 ans.</p>"
     },
     "Kick": {
       "name": "Coup de pied",
-      "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez cocher un Stress pour la repousser d’un coup de pied, infligeant 2d6 dégâts supplémentaires et projetant soit vous-même, soit la cible à portée très courte.</p>",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez <strong>cocher un Stress</strong> pour vous éloigner d’elle d’un coup de pied, ce qui lui inflige <strong>2d6</strong> dégâts de plus et repousse votre personne ou votre cible à Très courte portée.</p>",
       "actions": {
         "bXbQ57CB1Hfj5XrS": {
           "name": "Dégâts",
@@ -249,9 +333,19 @@
         }
       }
     },
+    "Lifespring": {
+      "name": "Source de vie",
+      "description": "<p>Une fois par repos, lorsque vous disposez d’un peu d’eau, vous pouvez <strong>cocher un Stress</strong> pour effacer un point de Blessure, sur vous ou sur un allié à Très courte portée.</p>",
+      "actions": {
+        "xIWHvlsLjznMLrGX": {
+          "name": "Cocher 1 Stress",
+          "description": ""
+        }
+      }
+    },
     "Long Tongue": {
       "name": "Longue langue",
-      "description": "<p>Vous pouvez utiliser votre longue langue pour vous agripper à des objets à Courte portée. <strong>cocher un Stress</strong> pour utiliser votre langue comme une arme de Finesse à Courte portée qui inflige <strong>d12</strong> dégâts physiques en utilisant votre Compétence.</p>",
+      "description": "<p>Vous pouvez utiliser votre longue langue pour vous agripper à des objets à Courte portée. <strong>Cochez un Stress</strong> pour utiliser votre langue comme une arme de Finesse à Courte portée qui inflige <strong>d12</strong> dégâts physiques basés sur votre Compétence.</p>",
       "actions": {
         "MhAWv7tuvkfOf7wQ": {
           "name": "Attaque",
@@ -261,7 +355,7 @@
     },
     "Luckbender": {
       "name": "Porte-chance",
-      "description": "<p>Une fois par séance, après que vous ou un allié consentant à portée Courte a effectué un jet d’action, vous pouvez dépenser 3 Espoir pour relancer le dé de Dualité.</p>",
+      "description": "<p>Une fois par session, après que vous ou un allié à Courte portée avez fait un jet d’action, vous pouvez <strong>dépenser 3 Espoirs</strong> pour relancer les dés de Dualité.</p>",
       "actions": {
         "l1wUmqMzG8YF9sqb": {
           "name": "Utiliser",
@@ -280,32 +374,46 @@
       }
     },
     "Natural Climber": {
-      "name": "Grimpeur naturel",
-      "description": "<p>Vous bénéficiez d'un avantage aux Jets d’Agilité impliquant l’équilibre ou l’escalade.</p>",
+      "name": "Grimpeur né",
+      "description": "<p>Vous avez un avantage sur les jets d’Agilité pour vous équilibrer ou grimper.</p>",
       "effects": {
         "HQeQH9gUfrjlWWcg": {
-          "name": "Grimpeur naturel",
-          "description": "<p>Vous bénéficiez d'un avantage aux Jets d’Agilité impliquant l’équilibre ou l’escalade.</p>"
+          "name": "Grimpeur né",
+          "description": "<p>Vous avez un avantage sur les jets d’Agilité pour vous équilibrer ou grimper.</p>"
         }
       }
     },
     "Nimble": {
-      "name": "Agile",
-      "description": "<p>Gagnez un bonus permanent de +1 à votre Esquive à la création de votre personnage.</p>",
+      "name": "Leste",
+      "description": "<p>Vous gagnez un bonus permanent de +1 à l’Esquive lors de la création du personnage.</p>",
       "effects": {
         "zaxVYqKzUYDJ3SDq": {
-          "name": "Agile",
-          "description": "<p>Gagnez un bonus permanent de +1 à votre Esquive à la création de votre personnage.</p>"
+          "name": "Leste",
+          "description": "<p>Vous gagnez un bonus permanent de +1 à l’Esquive lors de la création du personnage.</p>"
         }
       }
     },
+    "Nimble Fingers": {
+      "name": "Doigts agiles",
+      "description": "<p>Lorsque vous effectuez un jet de Finesse, vous pouvez <strong>dépenser 2 Espoirs</strong> pour relancer votre dé d’Espoir.</p>",
+      "actions": {
+        "eIaosYhBPLBmFMSr": {
+          "name": "Dépenser 2 Espoirs",
+          "description": ""
+        }
+      }
+    },
+    "Orc": {
+      "name": "Orc",
+      "description": "<p>Les orcs sont des humanoïdes reconnaissables à leur visage carré doté de défenses de sanglier qui dépassent de leur mâchoire inférieure. Ces défenses sont de différentes tailles et, bien qu’elles se trouvent dans leur bouche, elles ne servent pas à la consommation des aliments. De nombreux orcs choisissent de les décorer d’ornements ostentatoires. Un orc vit dans les 125 ans et, à moins d’une intervention extérieure, ses défenses poussent tout au long de sa vie. Les orcs ont des oreilles pointues et des cheveux et une peau d’ordinaire verte, bleue, rose ou grise. Ils sont généralement musculeux et mesurent entre 1,5 et 2 m.</p>"
+    },
     "Purposeful Design": {
       "name": "Conception réfléchie",
-      "description": "<p>Décidez qui vous a créé et dans quel but. à la création de votre personnage, choisissez l'une de vos expériences qui correspond le mieux à cet objectif et obtenez un bonus permanent de +1 pour celle-ci.</p>"
+      "description": "<p>Décidez qui vous a fabriqué et pourquoi. Lorsque vous créez votre personnage, choisissez parmi vos Expériences la plus adaptée à ce but et ajoutez-lui un bonus permanent de +1.</p><section id=\"secret-buVzWddXKTJlXDpq\" class=\"secret\"><p>Remarque : le bonus permanent n’est pas automatisé. Augmentez vous-même l’Expérience concernée dans son champ de modification.</p></section>"
     },
     "Quick Reactions": {
       "name": "Réactions rapides",
-      "description": "<p><strong>cocher un Stress</strong> pour avoir un avantage lors d’un jet de réaction.</p>",
+      "description": "<p><strong>Cochez un Stress</strong> pour gagner un avantage sur un jet de réaction.</p>",
       "actions": {
         "6Av1Y8JXWDkteLhc": {
           "name": "Cocher 1 Stress",
@@ -315,15 +423,15 @@
     },
     "Reach": {
       "name": "Allonge",
-      "description": "<p>Traitez toute arme, capacité, sort ou autre spécificité qui a une portée de Mêlée comme si elle avait une portée Très courte à la place.</p>"
+      "description": "<p>Vous traitez toute arme, capacité, sort ou autre aptitude dont la portée est Mêlée comme si elle était à la place Très courte.</p>"
     },
     "Retract": {
       "name": "Se rétracter",
-      "description": "<p><strong>cocher un Stress</strong>. Vous vous réfugiez dans votre carapace. Tant que vous êtes dans votre carapace, vous bénéficiez d'une résistance aux dégâts physiques, mais vous subissez un désavantage sur vos jets d'action et vous ne pouvez pas vous déplacer.</p>",
+      "description": "<p><strong>Cochez un Stress</strong> pour vous réfugier dans votre carapace. Tant que vous êtes à l’intérieur, vous êtes résistant aux dégâts physiques, vous êtes désavantagés sur les jets d’action et vous ne pouvez pas vous déplacer.<br><br>(Lorsque vous cochez le Stress, activez vous-même l’effet Se rétracter dans l’onglet des effets et appliquez le désavantage à chacun de vos jets d’action. Lorsque vous sortez de votre carapace, désactivez cet effet de la même manière.)</p>",
       "effects": {
         "3V4FPoyjJUnFP9WS": {
           "name": "Se rétracter",
-          "description": "<p>Tant que vous êtes dans votre carapace, vous bénéficiez d'une résistance aux dégâts physiques, mais vous subissez un désavantage sur vos jets d'action et vous ne pouvez pas vous déplacer.</p>"
+          "description": "<p>Cochez un Stress pour vous réfugier dans votre carapace. Tant que vous êtes à l’intérieur, vous êtes résistant aux dégâts physiques, vous êtes désavantagés sur les jets d’action et vous ne pouvez pas vous déplacer.</p>"
         }
       },
       "actions": {
@@ -334,11 +442,11 @@
       }
     },
     "Retracting Claws": {
-      "name": "Griffes rétractables",
-      "description": "<p>Effectuez un <strong>Jet d'Agilité</strong> pour griffer une cible en Mêlée. En cas de succès, elle devient temporairement Vulnérables.</p>",
+      "name": "Griffes rétractiles",
+      "description": "<p>Effectuez un <strong>jet d’Agilité</strong> pour griffer une cible en Mêlée. Sur un succès, elle devient temporairement Vulnérable.</p>",
       "effects": {
         "pO76svFkmWmZ6LjC": {
-          "name": "Griffes rétractables",
+          "name": "Griffes rétractiles",
           "description": ""
         }
       },
@@ -349,63 +457,89 @@
         }
       }
     },
+    "Ribbet": {
+      "name": "Côa",
+      "description": "<p>Les côas ressemblent à des grenouilles anthropomorphes avec des yeux saillants et des mains et des pieds palmés. Ils ont une peau moite et lisse (bien que parfois verruqueuse) et des yeux positionnés de chaque côté de leur tête. Certains côas ont des jambes deux fois plus longues que leur torse tandis que d’autres ont des membres très courts. Quelle que soit leur taille (de 90 cm à 1,4 m), les côas se déplacent principalement par bonds. Tous les côas ont des appendices palmés et sont donc</p><p>bons nageurs. Certains côas possèdent une teinte brun vert qui leur offre un camouflage naturel tandis que d’autres arborent des couleurs vives avec des motifs voyants. Quelle que soit leur apparence, tous les côas naissent dans des œufs pondus dans l’eau. Ils éclosent sous forme de têtards et se transforment en amphibiens capables de se déplacer sur la terre ferme au bout de 6 à 7 ans. Les côas vivent environ 100 ans.</p>"
+    },
     "Scales": {
       "name": "Écailles",
-      "description": "<p>Vos écailles vous protègent naturellement. Lorsque vous devriez subir des dégâts Graves, vous pouvez <strong>cocher un stress</strong> pour cocher 1 Point de Vie de moins.</p>",
+      "description": "<p>Vos écailles forment une protection naturelle. Lorsque vous devriez subir des dégâts Graves, vous pouvez <strong>cocher un Stress</strong> pour cocher un point de Blessure de moins.</p>",
       "effects": {
         "b6Pkwwk7pgBeeUTe": {
-          "name": "De base",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Lorsque vous devriez subir des dégâts Graves, vous pouvez </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">cocher un stress</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> pour cocher 1 Point de Vie de moins.</span></p>"
+          "name": "Écailles",
+          "description": "<p>Vos écailles forment une protection naturelle. Lorsque vous devriez subir des dégâts Graves, vous pouvez cocher un Stress pour cocher un point de Blessure de moins.</p>"
         }
       }
     },
     "Shell": {
       "name": "Carapace",
-      "description": "<p>Gagnez un bonus à vos seuils de dégâts égal à votre Maîtrise.</p>",
+      "description": "<p>Vous gagnez un bonus à vos seuils de dégâts égal à votre Compétence.</p>",
       "effects": {
         "41uiZKXzSSomf9YD": {
           "name": "Carapace",
-          "description": "<p>Gagnez un bonus à vos seuils de dégâts égal à votre Maîtrise.</p>"
+          "description": "<p>Vous gagnez un bonus à vos seuils de dégâts égal à votre Compétence.</p>"
+        }
+      }
+    },
+    "Simiah": {
+      "name": "Simiah",
+      "description": "<p>Les simiahs ressemblent à de petits singes ou des primates anthropomorphes avec de longs membres et des pieds préhensiles. Bien que leur apparence couvre le même spectre que celle des créatures simiesques, de l’imposant gorille ou minuscule marmouset, leur taille ne copie pas leurs homologues animaux et ils mesurent de 60 cm à 1,8 m. Tous les simiahs savent utiliser leurs pieds agiles pour la communication non verbale, le travail et le combat. Certains ont aussi une queue préhensile capable de tenir des objets ou d’aider à garder l’équilibre lors de manœuvres délicates. Ces caractéristiques leur confèrent une agilité unique qui les aide dans de nombreuses tâches physiques. Les simiahs sont particulièrement doués pour grimper et passent aisément d’une posture bipède à un déplacement sur les phalanges ou à l’escalade et inversement. Ils vivent en moyenne une centaine d’années.</p>"
+    },
+    "Skykin": {
+      "name": "Enfant du ciel",
+      "description": "<p>Les enfants du ciel sont des humanoïdes dont le corps est fait de chair et d’air.</p>"
+    },
+    "Stoneskin": {
+      "name": "Peau de pierre",
+      "description": "<p>À la création du personnage, vous gagnez un bonus permanent de +1 à votre Valeur d’armure et à vos seuils de dégâts.</p>",
+      "effects": {
+        "XVc542D7mVNeoRCb": {
+          "name": "Peau de pierre",
+          "description": "<p>À la création du personnage, vous gagnez un bonus permanent de +1 à votre Valeur d’armure et à vos seuils de dégâts.</p>"
         }
       }
     },
     "Sturdy": {
-      "name": "Robuste",
-      "description": "<p>Lorsque vous n'avez plus qu'un seul point de vie, les attaques contre vous ont un désavantage.</p>"
+      "name": "Solide",
+      "description": "<p>Lorsqu’il vous reste seulement 1 point de Blessure, les attaques contre vous s’accompagnent d’un désavantage.</p>"
     },
     "Surefooted": {
       "name": "Pied sûr",
-      "description": "<p>vous ne subissez pas de désavantage sur les jets d'agilité.</p>"
+      "description": "<p>Vous ignorez tout désavantage sur les jets d’Agilité.</p>"
     },
     "Thick Skin": {
-      "name": "Peau épaisse",
-      "description": "<p>Lorsque vous subissez des dégâts mineurs, vous pouvez <strong>cocher 2 Stress</strong> au lieu de cocher un point de vie.</p>",
+      "name": "Épiderme épais",
+      "description": "<p>Lorsque vous subissez des dégâts Mineurs, vous pouvez <strong>cocher 2 Stress</strong> au lieu d’un point de Blessure.</p>",
       "effects": {
         "4Lc40mNnRInTKMC5": {
-          "name": "Peau épaisse",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Lorsque vous subissez des dégâts mineurs, vous pouvez </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">cocher 2 Stress</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> au lieu de cocher un point de vie.</span></p>"
+          "name": "Épiderme épais",
+          "description": "<p>Lorsque vous subissez des dégâts Mineurs, vous pouvez cocher 2 Stress au lieu d’un point de Blessure.</p>"
         }
       }
     },
+    "Tidekin": {
+      "name": "Enfant des marées",
+      "description": "<p>Les enfants des marées sont des humanoïdes dont le corps est fait de chair et d’eau.</p>"
+    },
     "Tusks": {
       "name": "Défenses",
-      "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour empaler la cible avec vos défenses, infligeant ainsi <strong>1d6</strong> points de dégâts supplémentaires.</p>",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour l’éventrer avec vos défenses, ce qui lui inflige <strong>1d6</strong> dégâts de plus.</p>",
       "effects": {
         "klEyAxQa5YHXVnrl": {
           "name": "Défenses",
-          "description": "<p>Vous <span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">empalez la cible avec vos défenses, infligeant </span><span style=\"box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">1d6</span><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\"> dégâts supplémentaires.</span></p>"
+          "description": "<p>Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez dépenser un Espoir pour l’éventrer avec vos défenses, ce qui lui inflige 1d6 dégâts de plus.</p>"
         }
       },
       "actions": {
         "ytSFDCONRi5L4THz": {
           "name": "Dépenser 1 Espoir",
-          "description": "<p>Lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez <strong>dépenser un Espoir</strong> pour empaler la cible avec vos défenses, infligeant ainsi <strong>1d6</strong> points de dégâts supplémentaires.</p>"
+          "description": ""
         }
       }
     },
     "Unshakeable": {
-      "name": "Inébranlable",
-      "description": "<p>Lorsque vous cocher un Stress, lancez un <strong>d6</strong>. Sur un 6, ne le cochez pas.</p>",
+      "name": "Impassible",
+      "description": "<p>Lorsque vous devez cocher un Stress, lancez un <strong>d6</strong>. Sur un 6, ne le cochez pas.</p>",
       "actions": {
         "x8xbjyCrJ0okOpIU": {
           "name": "Utiliser",
@@ -415,11 +549,11 @@
     },
     "Wings": {
       "name": "Ailes",
-      "description": "<p>Vous pouvez voler. Pendant que vous volez, vous pouvez <strong>cocher un Stress</strong> après qu'un adversaire vous ait attaqué pour gagner un bonus de +2 à votre Esquive contre cette attaque.</p>",
+      "description": "<p>Vous pouvez voler. Lorsque vous volez, vous pouvez <strong>cocher un Stress</strong> après qu’un adversaire a fait une attaque contre vous pour gagner un bonus de +2 à l’Esquive contre cette attaque.</p>",
       "effects": {
         "zD3xVdwkEQi2ivOn": {
           "name": "Ailes",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.376);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Vous gagnez un bonus de +2 à votre Esquive contre l’attaque de l’adversaire.</span></p>"
+          "description": "<p>Vous pouvez voler. Lorsque vous volez, vous pouvez cocher un Stress après qu’un adversaire a fait une attaque contre vous pour gagner un bonus de +2 à l’Esquive contre cette attaque.</p>"
         }
       },
       "actions": {

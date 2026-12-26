@@ -6,9 +6,16 @@
 /* Repository: https://gitlab.com/sasmira/daggerheart-fr-foundryborne
 /* ------------------------------------------------------ */
 
-import { MODULE_ID, SETTINGS } from "./constants.mjs";
+import { MODULE_ID, SETTINGS, JOURNAL_MISE_A_JOUR } from "./constants.mjs";
 import { registerSettings } from "./settings.mjs";
+import { registerMiseAJour } from "./mise-a-jour.mjs";
+import { addMenuButton } from "./menu.mjs";
 const { getProperty, setProperty } = foundry.utils;
+
+// Mise à jour des mondes : à chaque nouvelle version, propose de mettre à jour les documents du monde venus des
+// compendiums traduits, sans remplacer ce que la table a modifié (voir mise-a-jour.mjs et empreintes.json). Chaque
+// mise à jour est consignée dans le journal du monde.
+registerMiseAJour(MODULE_ID, { journal: JOURNAL_MISE_A_JOUR });
 
 /* -------------------------------------------- */
 /*  Foundry VTT Initialization
@@ -106,6 +113,9 @@ Hooks.once("init", () => {
     });
   }
 });
+
+// Bouton de relance de la mise à jour dans l'onglet Menu Daggerheart
+Hooks.on("renderDaggerheartMenu", addMenuButton);
 
 /* -------------------------------------------- */
 /*  Utilities

@@ -10,9 +10,9 @@
   "changelog": "https://github.com/ldng/daggerheart-fr-foundryborne-fluffless/-/releases",
   "bugs": "https://github.com/ldng/daggerheart-fr-foundryborne-fluffless/-/issues",
   "compatibility": {
-    "minimum": "13",
-    "verified": "13",
-    "maximum": "13"
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
   },
   "authors": [
     {
@@ -42,7 +42,7 @@
         "id": "daggerheart",
         "type": "system",
         "compatibility": {
-          "minimum": "1.8.0"
+          "minimum": "2.12.0"
         }
       },
       {

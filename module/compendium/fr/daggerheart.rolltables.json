@@ -1,0 +1,794 @@
+{
+  "label": "Rolltables",
+  "folders": {
+    "Core Rules": "Règles de base",
+    "Hope & Fear": "Espoir & Peur"
+  },
+  "entries": {
+    "Additional Consumables": {
+      "name": "Consommables d’Espoir & Peur",
+      "results": {
+        "1-1": {
+          "name": "Chandelle de garde"
+        },
+        "2-2": {
+          "name": "Poussière iridienne"
+        },
+        "3-3": {
+          "name": "Graine verglacière"
+        },
+        "4-4": {
+          "name": "Bézoard de l’échanson"
+        },
+        "5-5": {
+          "name": "Potion de manteau de mousse"
+        },
+        "6-6": {
+          "name": "Pastille d’oiseau-lyre"
+        },
+        "7-7": {
+          "name": "Fiole de chute de plume"
+        },
+        "8-8": {
+          "name": "Salive de chimère"
+        },
+        "9-9": {
+          "name": "Sachet de poussière céleste"
+        },
+        "10-10": {
+          "name": "Herbe à pipe"
+        },
+        "11-11": {
+          "name": "Poudre du voyant des morts"
+        },
+        "12-12": {
+          "name": "Sel du tueur"
+        },
+        "13-13": {
+          "name": "Lait de yakamel"
+        },
+        "14-14": {
+          "name": "Champignon de mousse luisante"
+        },
+        "15-15": {
+          "name": "Huile de vase rouge"
+        },
+        "16-16": {
+          "name": "Campement instantané"
+        },
+        "17-17": {
+          "name": "Botte de pattes d’araignée"
+        },
+        "18-18": {
+          "name": "Flacon de brume ciscane"
+        },
+        "19-19": {
+          "name": "Graine d’épines vives"
+        },
+        "20-20": {
+          "name": "Bouteille de lutin"
+        },
+        "21-21": {
+          "name": "Bombe gravitationnelle"
+        },
+        "22-22": {
+          "name": "Fleur commère"
+        },
+        "23-23": {
+          "name": "Jeton de déplacement"
+        },
+        "24-24": {
+          "name": "Poussière de la sorcière de la nuit"
+        },
+        "25-25": {
+          "name": "Fil autocousant"
+        },
+        "26-26": {
+          "name": "Fortune du maçon"
+        },
+        "27-27": {
+          "name": "Potion mnémonique"
+        },
+        "28-28": {
+          "name": "Baume de salamandre"
+        },
+        "29-29": {
+          "name": "Huile de vase verte"
+        },
+        "30-30": {
+          "name": "Orbe de lumière du jour"
+        },
+        "31-31": {
+          "name": "Orbe de clair de lune"
+        },
+        "32-32": {
+          "name": "Flasque de Midas"
+        },
+        "33-33": {
+          "name": "Bâton d’inversion"
+        },
+        "34-34": {
+          "name": "Breuvage du berserker"
+        },
+        "35-35": {
+          "name": "Éclat de braisite"
+        },
+        "36-36": {
+          "name": "Éclat d’arcticite"
+        },
+        "37-37": {
+          "name": "Éclat de fulgurite"
+        },
+        "38-38": {
+          "name": "Philtre du démiurge"
+        },
+        "39-39": {
+          "name": "Thé de griffe de coq"
+        },
+        "40-40": {
+          "name": "Potion de vigilance"
+        },
+        "41-41": {
+          "name": "Mixture cacophonique"
+        },
+        "42-42": {
+          "name": "Hydromel de cauchemar"
+        },
+        "43-43": {
+          "name": "Pieu d’abjuration"
+        },
+        "44-44": {
+          "name": "Suaire du psychopompe"
+        },
+        "45-45": {
+          "name": "Fiole d’encre des profondeurs"
+        },
+        "46-46": {
+          "name": "Tonique de l’hypnotiseur"
+        },
+        "47-47": {
+          "name": "Potion d’invisibilité"
+        },
+        "48-48": {
+          "name": "Sérum formoïde"
+        },
+        "49-49": {
+          "name": "Baume peau-d’acier"
+        },
+        "50-50": {
+          "name": "Pomélo divin"
+        },
+        "51-51": {
+          "name": "Eau-de-vie de mue"
+        },
+        "52-52": {
+          "name": "Malédiction du mage"
+        },
+        "53-53": {
+          "name": "Tranche-quintessence"
+        },
+        "54-54": {
+          "name": "Masque du reflet de soi"
+        },
+        "55-55": {
+          "name": "Cloche du nécro-coursier"
+        },
+        "56-56": {
+          "name": "Manteau de drake"
+        },
+        "57-57": {
+          "name": "Erreur du parieur"
+        },
+        "58-58": {
+          "name": "Tonique cœur-de-lion"
+        },
+        "59-59": {
+          "name": "Larmes du héros immortel"
+        },
+        "60-60": {
+          "name": "Potion de pas de plume"
+        }
+      },
+      "description": "<p>Cette table regroupe les consommables de l’extension Espoir &amp; Peur.</p>"
+    },
+    "Additional Items": {
+      "name": "Objets d’Espoir & Peur",
+      "results": {
+        "1-1": {
+          "name": "Chausse-trapes"
+        },
+        "2-2": {
+          "name": "Crochet d’escalade"
+        },
+        "3-3": {
+          "name": "Billes d’acier"
+        },
+        "4-4": {
+          "name": "Boîte de poudre de dragon"
+        },
+        "5-5": {
+          "name": "Anneau du pilleur nocturne"
+        },
+        "6-6": {
+          "name": "Longue-vue elfique"
+        },
+        "7-7": {
+          "name": "Granules de gourmet"
+        },
+        "8-8": {
+          "name": "Perche pliante"
+        },
+        "9-9": {
+          "name": "Plume d’aile noire"
+        },
+        "10-10": {
+          "name": "Couteau pliant de Silee"
+        },
+        "11-11": {
+          "name": "Jouet mécanique"
+        },
+        "12-12": {
+          "name": "Dés pipés"
+        },
+        "13-13": {
+          "name": "Cor d’écorce creuse"
+        },
+        "14-14": {
+          "name": "Corde qui se noue seule"
+        },
+        "15-15": {
+          "name": "Boussole du voleur"
+        },
+        "16-16": {
+          "name": "Cloche du voyageur"
+        },
+        "17-17": {
+          "name": "Torche mandragorienne"
+        },
+        "18-18": {
+          "name": "Bottes de souplesse mystique"
+        },
+        "19-19": {
+          "name": "Jarre de Zéphyr"
+        },
+        "20-20": {
+          "name": "Anneau de retour"
+        },
+        "21-21": {
+          "name": "Filet du martin-pêcheur"
+        },
+        "22-22": {
+          "name": "Ceinturon du titan"
+        },
+        "23-23": {
+          "name": "Voile de fer"
+        },
+        "24-24": {
+          "name": "Sac de boules de poils"
+        },
+        "25-25": {
+          "name": "Chaînette de pas feutrés"
+        },
+        "26-26": {
+          "name": "Loupe de l’enchanteur"
+        },
+        "27-27": {
+          "name": "Sphère miroir d’Escher"
+        },
+        "28-28": {
+          "name": "Pièce du tricheur"
+        },
+        "29-29": {
+          "name": "Cloche du gardien des tombes"
+        },
+        "30-30": {
+          "name": "Reliquaire du saint aveugle"
+        },
+        "31-31": {
+          "name": "Carte de révélation"
+        },
+        "32-32": {
+          "name": "Ardoise d’obsidienne de Dagginae"
+        },
+        "33-33": {
+          "name": "Sac à dos de Gadiman"
+        },
+        "34-34": {
+          "name": "Pièce de l’éclipse"
+        },
+        "35-35": {
+          "name": "Chapeau de l’ensorceleur"
+        },
+        "36-36": {
+          "name": "Gants en peau de goule"
+        },
+        "37-37": {
+          "name": "Gants d’alacrité"
+        },
+        "38-38": {
+          "name": "Amulette de l’insomniaque"
+        },
+        "39-39": {
+          "name": "Selle du cavalier sauvage"
+        },
+        "40-40": {
+          "name": "Diadèmes des âmes jumelles"
+        },
+        "41-41": {
+          "name": "Oracle du nommeur"
+        },
+        "42-42": {
+          "name": "Lunettes du creuset"
+        },
+        "43-43": {
+          "name": "Broche d’égide à double face"
+        },
+        "44-44": {
+          "name": "Bracelets de recul"
+        },
+        "45-45": {
+          "name": "Disque de force"
+        },
+        "46-46": {
+          "name": "Moufles patte-de-taupe"
+        },
+        "47-47": {
+          "name": "Pendentif du gardien du temps"
+        },
+        "48-48": {
+          "name": "Pendentif à dague de fer"
+        },
+        "49-49": {
+          "name": "Collier d’élévation"
+        },
+        "50-50": {
+          "name": "Sanctuaire temporel"
+        },
+        "51-51": {
+          "name": "Heaume du héros"
+        },
+        "52-52": {
+          "name": "Anneaux d’amitié"
+        },
+        "53-53": {
+          "name": "Anneaux de camaraderie"
+        },
+        "54-54": {
+          "name": "Anneaux d’alliance"
+        },
+        "55-55": {
+          "name": "Diadème du phobophage"
+        },
+        "56-56": {
+          "name": "Châle de piquants"
+        },
+        "57-57": {
+          "name": "Pendentif de distorsion"
+        },
+        "58-58": {
+          "name": "Cadres portails"
+        },
+        "59-59": {
+          "name": "Relique de communion"
+        },
+        "60-60": {
+          "name": "Relique de l’augure"
+        }
+      },
+      "description": "<p>Cette table regroupe les objets de l’extension Espoir &amp; Peur.</p>"
+    },
+    "Core Set Consumables": {
+      "name": "Consommables du livre de base",
+      "results": {
+        "1-1": {
+          "name": "Potion de grande foulée"
+        },
+        "2-2": {
+          "name": "Potion de renforcement"
+        },
+        "3-3": {
+          "name": "Potion de contrôle"
+        },
+        "4-4": {
+          "name": "Potion d’harmonie"
+        },
+        "5-5": {
+          "name": "Potion de charme"
+        },
+        "6-6": {
+          "name": "Potion d’illumination"
+        },
+        "7-7": {
+          "name": "Potion de santé mineure"
+        },
+        "8-8": {
+          "name": "Potion de résilience mineure"
+        },
+        "9-9": {
+          "name": "Venin de grincedent"
+        },
+        "10-10": {
+          "name": "Feuilles de Varik"
+        },
+        "11-11": {
+          "name": "Fiole de goutte de lune"
+        },
+        "12-12": {
+          "name": "Éclat arcanique instable"
+        },
+        "13-13": {
+          "name": "Potion de stabilité"
+        },
+        "14-14": {
+          "name": "Venin de grincedent amélioré"
+        },
+        "15-15": {
+          "name": "Argile de remodelage"
+        },
+        "16-16": {
+          "name": "Fiole de sombrefumée"
+        },
+        "17-17": {
+          "name": "Racine bondissante"
+        },
+        "18-18": {
+          "name": "Poudre d’anxiété"
+        },
+        "19-19": {
+          "name": "Potion de santé"
+        },
+        "20-20": {
+          "name": "Potion de résilience"
+        },
+        "21-21": {
+          "name": "Réparateur d’armure"
+        },
+        "22-22": {
+          "name": "Baume de branchies"
+        },
+        "23-23": {
+          "name": "Parchemin de duplication"
+        },
+        "24-24": {
+          "name": "Éclat arcanique amélioré"
+        },
+        "25-25": {
+          "name": "Potion de grande foulée majeure"
+        },
+        "26-26": {
+          "name": "Potion de renforcement majeure"
+        },
+        "27-27": {
+          "name": "Potion de contrôle majeure"
+        },
+        "28-28": {
+          "name": "Potion d’harmonie majeure"
+        },
+        "29-29": {
+          "name": "Potion de charme majeure"
+        },
+        "30-30": {
+          "name": "Potion d’illumination majeure"
+        },
+        "31-31": {
+          "name": "Sang du yorgi"
+        },
+        "32-32": {
+          "name": "Potion secrète d’Homet"
+        },
+        "33-33": {
+          "name": "Salive de rougépine"
+        },
+        "34-34": {
+          "name": "Pierre de canalisation"
+        },
+        "35-35": {
+          "name": "Poussière mythique"
+        },
+        "36-36": {
+          "name": "Pâte acide"
+        },
+        "37-37": {
+          "name": "Flamboiement d’espérance"
+        },
+        "38-38": {
+          "name": "Éclat arcanique majeur"
+        },
+        "39-39": {
+          "name": "Os aérifère"
+        },
+        "40-40": {
+          "name": "Cercle de vide"
+        },
+        "41-41": {
+          "name": "Sève d’arbre solaire"
+        },
+        "42-42": {
+          "name": "Poison de croc dégoulinant"
+        },
+        "43-43": {
+          "name": "Potion de santé majeure"
+        },
+        "44-44": {
+          "name": "Potion de résilience majeure"
+        },
+        "45-45": {
+          "name": "Musc d’ogre"
+        },
+        "46-46": {
+          "name": "Poussailes"
+        },
+        "47-47": {
+          "name": "Jarre des voix perdues"
+        },
+        "48-48": {
+          "name": "Thé de fleur de dragon"
+        },
+        "49-49": {
+          "name": "Graine de pont"
+        },
+        "50-50": {
+          "name": "Sève somnifère"
+        },
+        "51-51": {
+          "name": "Festin de Xurie"
+        },
+        "52-52": {
+          "name": "Miel adhésif"
+        },
+        "53-53": {
+          "name": "Potion de rétrécissement"
+        },
+        "54-54": {
+          "name": "Potion de croissance"
+        },
+        "55-55": {
+          "name": "Pierre de la connaissance"
+        },
+        "56-56": {
+          "name": "Mousse sucrée"
+        },
+        "57-57": {
+          "name": "Orbe aveuglant"
+        },
+        "58-58": {
+          "name": "Thé mortel"
+        },
+        "59-59": {
+          "name": "Miroir de la renoncule"
+        },
+        "60-60": {
+          "name": "Goutte d’étoile"
+        }
+      },
+      "description": "<p>Cette table regroupe les consommables du livre de base de Daggerheart.</p>"
+    },
+    "Core Set Items": {
+      "name": "Objets du livre de base",
+      "results": {
+        "1-1": {
+          "name": "Sac de couchage haut de gamme"
+        },
+        "2-2": {
+          "name": "Sifflet du joueur de flûte"
+        },
+        "3-3": {
+          "name": "Carquois de chargement"
+        },
+        "4-4": {
+          "name": "Torche d’Alistair"
+        },
+        "5-5": {
+          "name": "Orbes de communication"
+        },
+        "6-6": {
+          "name": "Menottes"
+        },
+        "7-7": {
+          "name": "Cape magique"
+        },
+        "8-8": {
+          "name": "Filet tissé"
+        },
+        "9-9": {
+          "name": "Jarre ardente"
+        },
+        "10-10": {
+          "name": "Bâton suspendu"
+        },
+        "11-11": {
+          "name": "Galet glamour"
+        },
+        "12-12": {
+          "name": "Coffre vide"
+        },
+        "13-13": {
+          "name": "Caisse de transport"
+        },
+        "14-14": {
+          "name": "Flèches perforantes"
+        },
+        "15-15": {
+          "name": "Pierre valeureuse"
+        },
+        "16-16": {
+          "name": "Passe-partout"
+        },
+        "17-17": {
+          "name": "Prisme arcanique"
+        },
+        "18-18": {
+          "name": "Recette de potion de résilience mineure"
+        },
+        "19-19": {
+          "name": "Recette de potion de santé mineure"
+        },
+        "20-20": {
+          "name": "Boussoles appariées"
+        },
+        "21-21": {
+          "name": "Lutin conseiller"
+        },
+        "22-22": {
+          "name": "Gants du gecko"
+        },
+        "23-23": {
+          "name": "Mémorandum"
+        },
+        "24-24": {
+          "name": "Recette de Fiole de sombrefumée"
+        },
+        "25-25": {
+          "name": "Pierre de sang"
+        },
+        "26-26": {
+          "name": "Pierre de grandeur"
+        },
+        "27-27": {
+          "name": "Planeur"
+        },
+        "28-28": {
+          "name": "Anneau de silence"
+        },
+        "29-29": {
+          "name": "Pendentif apaisant"
+        },
+        "30-30": {
+          "name": "Fiole double"
+        },
+        "31-31": {
+          "name": "Sac de sable changeant"
+        },
+        "32-32": {
+          "name": "Anneau de résistance"
+        },
+        "33-33": {
+          "name": "Plume de phénix"
+        },
+        "34-34": {
+          "name": "Boîte des nombreux articles"
+        },
+        "35-35": {
+          "name": "Charme de lame d’air"
+        },
+        "36-36": {
+          "name": "Graine-portail"
+        },
+        "37-37": {
+          "name": "Chaîne du parangon"
+        },
+        "38-38": {
+          "name": "Amulette de furtivité"
+        },
+        "39-39": {
+          "name": "Médaillon d’espoir"
+        },
+        "40-40": {
+          "name": "Sac infini"
+        },
+        "41-41": {
+          "name": "Relique de grande foulée"
+        },
+        "42-42": {
+          "name": "Relique de renforcement"
+        },
+        "43-43": {
+          "name": "Relique de contrôle"
+        },
+        "44-44": {
+          "name": "Relique d’harmonie"
+        },
+        "45-45": {
+          "name": "Relique de charme"
+        },
+        "46-46": {
+          "name": "Relique d’illumination"
+        },
+        "47-47": {
+          "name": "Relique d’optimisation"
+        },
+        "48-48": {
+          "name": "Pendentif volcillant"
+        },
+        "49-49": {
+          "name": "Bottes de marchelac"
+        },
+        "50-50": {
+          "name": "Compagnon d’argile"
+        },
+        "51-51": {
+          "name": "Recette de Poussière mythique"
+        },
+        "52-52": {
+          "name": "Éclat de souvenir"
+        },
+        "53-53": {
+          "name": "Gemme d’alacrité"
+        },
+        "54-54": {
+          "name": "Gemme de puissance"
+        },
+        "55-55": {
+          "name": "Gemme de précision"
+        },
+        "56-56": {
+          "name": "Gemme de perspicacité"
+        },
+        "57-57": {
+          "name": "Gemme d’audace"
+        },
+        "58-58": {
+          "name": "Gemme de sagacité"
+        },
+        "59-59": {
+          "name": "Anneau d’implacable résolution"
+        },
+        "60-60": {
+          "name": "Ceinture d’unité"
+        }
+      },
+      "description": "<p>Cette table regroupe les objets du livre de base de Daggerheart.</p>"
+    },
+    "Random Objectives": {
+      "name": "Tableau de génération des objectifs",
+      "results": {
+        "1-1": {
+          "description": "<p>Acquérir (obtenir ou voler) un ou des objets importants.</p>"
+        },
+        "2-2": {
+          "description": "<p>Capturer un ou plusieurs ennemis.</p>"
+        },
+        "3-3": {
+          "description": "<p>Activer un objet magique.</p>"
+        },
+        "4-4": {
+          "description": "<p>Piéger un personnage ou salir sa réputation.</p>"
+        },
+        "5-5": {
+          "description": "<p>Acculer un ennemi ou le pousser dans une embuscade.</p>"
+        },
+        "6-6": {
+          "description": "<p>Arrêter un rituel magique, une cérémonie officielle ou un sort dépendant du temps passé.</p>"
+        },
+        "7-7": {
+          "description": "<p>Tenir une position : empêcher l’ennemi d’atteindre une zone ou un groupe spécifique.</p>"
+        },
+        "8-8": {
+          "description": "<p>Glisser des preuves ou un traceur sur une cible.</p>"
+        },
+        "9-9": {
+          "description": "<p>Sécuriser un lieu avant l’arrivée d’un groupe rival.</p>"
+        },
+        "10-10": {
+          "description": "<p>Harceler un ennemi pour épuiser ses ressources ou l’occuper.</p>"
+        },
+        "11-11": {
+          "description": "<p>Détruire un élément d’architecture, une statue, un autel ou une arme.</p>"
+        },
+        "12-12": {
+          "description": "<p>Enquêter sur une situation pour confirmer ou infirmer une information.</p>"
+        }
+      }
+    }
+  }
+}

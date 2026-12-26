@@ -12,48 +12,61 @@
     }
   },
   "folders": {
+    "Assassin": "Assassin",
     "Bard": "Barde",
+    "Brawler": "Pugiliste",
     "Druid": "Druide",
-    "Foundation Features": "Spécificités de base",
+    "Foundation Features": "Aptitudes de base",
     "Guardian": "Gardien",
-    "Mastery Features": "Spécificités de maîtrise",
+    "Martial Stances": "Postures martiales",
+    "Mastery Features": "Aptitudes de maîtrise",
     "Ranger": "Rôdeur",
     "Rogue": "Roublard",
     "Seraph": "Séraphin",
     "Sorcerer": "Ensorceleur",
-    "Specialization Features": "Spécificités de spécialisation",
-    "Subclass Features": "Spécificités de sous-classe",
+    "Specialization Features": "Aptitudes de spécialisation",
+    "Subclass Features": "Aptitudes de sous-classe",
+    "Tier 1": "Palier 1",
+    "Tier 2": "Palier 2",
+    "Tier 3": "Palier 3",
+    "Tier 4": "Palier 4",
+    "Warlock": "Occultiste",
     "Warrior": "Guerrier",
+    "Witch": "Sorcière",
     "Wizard": "Magicien"
   },
   "entries": {
     "Accomplished": {
       "name": "Accompli",
-      "description": "<p>Prenez une carte de domaine supplémentaire de votre niveau ou inférieur, provenant d’un domaine auquel vous avez accès.</p>"
+      "description": "<p>Prenez une carte de domaine supplémentaire d’un niveau égal ou inférieur au vôtre dans un domaine auquel vous avez accès.</p>"
     },
     "Act of Reprisal": {
-      "name": "Acte de représailles",
-      "description": "<p>Lorsqu’un adversaire inflige des dégâts à un allié à portée de Mêlée, vous gagnez un bonus de +1 en Maîtrise lors de votre prochaine attaque réussie contre cet adversaire.</p>",
+      "name": "En représailles",
+      "description": "<p>Lorsqu’un adversaire blesse un allié en Mêlée par rapport à vous, vous gagnez un bonus de +1 à la Compétence lors de votre prochaine attaque contre cet adversaire.</p>",
       "effects": {
         "9Uo0yOYGn3vandPp": {
-          "name": "Acte de représailles",
+          "name": "En représailles",
           "description": ""
         }
       },
       "actions": {
         "yalzg4VRmZvakshJ": {
-          "name": "Marquer l’adversaire",
-          "description": "<p>Lorsqu’un adversaire inflige des dégâts à un allié à portée de Mêlée, vous gagnez un bonus de +1 en Maîtrise lors de votre prochaine attaque réussie contre cet adversaire.</p>"
+          "name": "Prioriser un adversaire",
+          "description": ""
         }
       }
     },
+    "Adder's Blessing": {
+      "name": "Bénédiction de la vipère",
+      "description": "<p>Vous êtes immunisé contre les poisons et autres toxines.</p>"
+    },
     "Adept": {
       "name": "Adepte",
-      "description": "<p>Lorsque vous utilisez une Expérience, vous pouvez <strong>cocher un Stress</strong> au lieu de dépenser un Espoir. Si vous le faites, doublez votre modificateur d’Expérience pour ce jet.</p>",
+      "description": "<p>Lorsque vous utilisez une Expérience, vous pouvez <strong>cocher un Stress</strong> au lieu de dépenser un Espoir. Dans ce cas, doublez le modificateur d’Expérience pour ce jet.</p>",
       "actions": {
         "FOl7kaOG6DFWIpMm": {
           "name": "Cocher 1 Stress",
-          "description": "<p>Lorsque vous utilisez une Expérience, vous pouvez <strong>cocher un Stress</strong> au lieu de dépenser un Espoir. Si vous le faites, doublez votre modificateur d’Expérience pour ce jet.</p>"
+          "description": ""
         }
       }
     },
@@ -68,130 +81,198 @@
       }
     },
     "Advanced Training": {
-      "name": "Entraînement avancé",
-      "description": "<p>Choisissez deux options de montée de niveau supplémentaires pour votre Compagnon.</p>",
+      "name": "Entraînement optimal",
+      "description": "<p>Choisissez deux options de montée de niveau supplémentaires pour votre compagnon.</p>",
       "effects": {
         "bKOuMxhB2Jth3j2T": {
-          "name": "Entraînement avancé",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.565);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Choisissez deux options de montée de niveau supplémentaires pour votre Compagnon.</span></p>"
+          "name": "Entraînement optimal",
+          "description": "<p>Choisissez deux options de montée de niveau supplémentaires pour votre compagnon.</p>"
+        }
+      }
+    },
+    "Aggressive": {
+      "name": "Agressive",
+      "description": "<p>Vous subissez un malus de −1 à votre Esquive. Lorsque vous réussissez une attaque, lancez un dé de dégâts supplémentaire et écartez le résultat le plus faible.</p>",
+      "effects": {
+        "SbL1r4YtyDX6eYLe": {
+          "name": "Posture : Agressive",
+          "description": "<p>Vous subissez un malus de −1 à votre Esquive. Lorsque vous réussissez une attaque, lancez un dé de dégâts supplémentaire et écartez le résultat le plus faible.</p>"
+        }
+      },
+      "actions": {
+        "9AsdA0xwYlajciA0": {
+          "name": "Adopter la posture",
+          "description": ""
+        }
+      }
+    },
+    "Ambush": {
+      "name": "Embuscade",
+      "description": "<p>Votre aptitude « Marque de mort » utilise des <strong>d6</strong> au lieu des d4.</p>"
+    },
+    "Anchored": {
+      "name": "Ancrée",
+      "description": "<p>Vous gagnez un bonus de +2 à vos seuils de dégâts. Tant que vous gardez cette posture, vous ne pouvez pas être déplacé contre votre gré.</p>",
+      "effects": {
+        "lIOscgRKYhFlGa9y": {
+          "name": "Posture : Ancrée",
+          "description": "<p>Vous gagnez un bonus de +2 à vos seuils de dégâts. Tant que vous gardez cette posture, vous ne pouvez pas être déplacé contre votre gré.</p>"
+        }
+      },
+      "actions": {
+        "ZwzPSA5XCwLCzUJw": {
+          "name": "Adopter la posture",
+          "description": ""
         }
       }
     },
     "Apex Predator": {
-      "name": "Prédateur suprême",
-      "description": "<p>Avant d’effectuer un jet d’attaque contre votre Cible, vous pouvez dépenser un Espoir. En cas d’attaque réussie, vous retirez une Peur de la réserve de Peur du MJ.</p>",
+      "name": "Superprédateur",
+      "description": "<p>Vous pouvez dépenser un Espoir avant de faire un jet d’attaque contre votre Proie. Si elle est réussie, vous retirez une Peur de la réserve de votre MJ.</p>",
       "actions": {
         "LHDsuveQznbcFUhV": {
           "name": "Dépenser 1 Espoir",
-          "description": "<p>Avant d’effectuer un jet d’attaque contre votre Cible, vous pouvez dépenser un Espoir. En cas d’attaque réussie, vous retirez une Peur de la réserve de Peur du MJ.</p>"
+          "description": ""
         }
       }
     },
     "Arcane Charge": {
       "name": "Charge arcanique",
-      "description": "<p>Vous pouvez canaliser l’énergie magique pour renforcer vos capacités. Lorsque vous subissez des dégâts magiques, vous devenez Chargé. Vous pouvez aussi dépenser 2 Espoirs pour devenir Chargé. Lorsque vous réussissez une attaque qui inflige des dégâts magiques alors que vous êtes Chargé, vous pouvez dissiper votre Charge pour soit obtenir un bonus de +10 à votre jet de dégâts, soit obtenir un bonus de +3 à la Difficulté d’un jet de Réaction que le sort impose à la cible. Vous cessez d’être Chargé lors de votre prochain repos long.</p>",
+      "description": "<p>Vous pouvez rassembler de l’énergie magique pour améliorer vos capacités. Lorsque vous subissez des dégâts magiques, vous devenez Chargé. Sinon, vous pouvez dépenser 2 Espoirs pour devenir Chargé. Lorsque vous êtes Chargé et que vous réussissez une attaque qui inflige des dégâts magiques, vous pouvez effacer votre Charge pour gagner soit un bonus de +10 au jet de dégâts, soit un bonus de +3 à la Difficulté d’un jet de réaction suscité par le sort et effectué par sa cible. Vous n’êtes plus Chargé dès votre prochain long repos.</p>",
       "effects": {
         "z49V45ir45HGHOBB": {
           "name": "Chargé",
-          "description": "<p>Lorsque vous réussissez une attaque qui inflige des dégâts magiques alors que vous êtes Chargé, vous pouvez dissiper votre Charge pour soit obtenir un bonus de +10 à votre jet de dégâts, soit obtenir un bonus de +3 à la Difficulté d’un jet de Réaction que le sort impose à la cible. Vous cessez d’être Chargé lors de votre prochain repos long.</p>"
+          "description": "<p>Lorsque vous êtes Chargé et que vous réussissez une attaque qui inflige des dégâts magiques, vous pouvez effacer votre Charge pour gagner soit un bonus de +10 au jet de dégâts, soit un bonus de +3 à la Difficulté d’un jet de réaction suscité par le sort et effectué par sa cible. Vous n’êtes plus Chargé dès votre prochain long repos.</p>"
         }
       }
     },
     "Ascendant": {
       "name": "Ascendant",
-      "description": "<p>Gagnez un bonus permanent de +4 à votre seuil de dégâts Graves.</p>",
+      "description": "<p>Vous gagnez un bonus permanent de +4 à votre seuil de dégâts Graves.</p>",
       "effects": {
         "7M8UsvVweRtT3E85": {
           "name": "Ascendant",
-          "description": "<p>Gagnez un bonus permanent de +4 à votre seuil de dégâts Graves.</p>"
+          "description": "<p>Vous gagnez un bonus permanent de +4 à votre seuil de dégâts Graves.</p>"
         }
       }
     },
     "At Ease": {
-      "name": "À l’aise",
-      "description": "<p>Gagnez un emplacement de Stress supplémentaire.</p>",
+      "name": "Détendu",
+      "description": "<p>Vous gagnez un emplacement de Stress supplémentaire.</p>",
       "effects": {
         "xbS4Lr3dWpXUCHEi": {
-          "name": "À l’aise",
-          "description": "<p>Gagnez un emplacement de Stress supplémentaire.</p>"
+          "name": "Détendu",
+          "description": "<p>Vous gagnez un emplacement de Stress supplémentaire.</p>"
         }
       }
     },
+    "Backstab": {
+      "name": "Coup dans le dos",
+      "description": "<p>Votre aptitude « Marque de mort » utilise des <strong>d8</strong> au lieu des d6.</p>"
+    },
     "Battle-Bonded": {
-      "name": "Lien de bataille",
-      "description": "<p>Lorsqu’un adversaire vous attaque alors qu’il se trouve à portée de Mêlée de votre Compagnon, vous gagnez un bonus de +2 à votre Esquive contre cette attaque.</p>",
+      "name": "Liés dans la bataille",
+      "description": "<p>Lorsqu’un adversaire vous attaque alors qu’il se trouve en Mêlée par rapport à votre compagnon, vous gagnez un bonus de +2 à l’Esquive contre cette attaque.</p>",
       "effects": {
         "IZhakv6EuG8DO4a3": {
-          "name": "Lien de bataille",
-          "description": "<p>Lorsqu’un adversaire vous attaque alors qu’il se trouve à portée de Mêlée de votre Compagnon, vous gagnez un bonus de +2 à votre Esquive contre cette attaque.</p>"
+          "name": "Liés dans la bataille",
+          "description": "<p>Lorsqu’un adversaire vous attaque alors qu’il se trouve en Mêlée par rapport à votre compagnon, vous gagnez un bonus de +2 à l’Esquive contre cette attaque.</p>"
         }
       }
     },
     "Battle Ritual": {
       "name": "Rituel de combat",
-      "description": "<p>Une fois par repos long, avant de tenter quelque chose d’incroyablement dangereux ou d’affronter un ennemi qui vous surpasse clairement, décrivez le rituel que vous effectuez ou les préparatifs que vous faites. Cela vous permet d’effacer 2 Stress et de gagner 2 Espoirs.</p>",
+      "description": "<p>Une fois par long repos, avant de tenter quelque chose d’incroyablement dangereux ou d’affronter un ennemi qui vous surpasse clairement, décrivez le rituel ou les préparatifs que vous effectuez. Cela vous permet d’effacer 2 Stress et de gagner 2 Espoirs.</p>",
       "actions": {
         "UdZx74Vcz6ip4Plh": {
-          "name": "Préparer",
-          "description": "<p>Une fois par repos long, avant de tenter quelque chose d’incroyablement dangereux ou d’affronter un ennemi qui vous surpasse clairement, décrivez le rituel que vous effectuez ou les préparatifs que vous faites. Cela vous permet d’effacer 2 Stress et de gagner 2 Espoirs.</p>"
+          "name": "Se préparer",
+          "description": ""
         }
       }
     },
     "Battlemage": {
       "name": "Mage de bataille",
-      "description": "<p>Vous avez concentré vos études pour devenir une force invincible sur le champ de bataille. Gagnez un emplacement de Point de Vie supplémentaire.</p>",
+      "description": "<p>Vous avez axé vos études sur la domination du champ de bataille. Vous gagnez un emplacement de point de Blessure supplémentaire.</p>",
       "effects": {
         "6jjKzvBxAJTHHGoX": {
           "name": "Mage de bataille",
-          "description": "<p>Gagnez un emplacement de Point de Vie supplémentaire.</p>"
+          "description": "<p>Vous gagnez un emplacement de point de Blessure supplémentaire.</p>"
         }
       }
     },
+    "Beastbound": {
+      "name": "Compagnon des bêtes",
+      "description": "<p>Incarnez le Compagnon des bêtes si vous voulez nouer une relation profonde avec un allié animal.</p>"
+    },
     "Brilliant": {
       "name": "Brillant",
-      "description": "<p>Prenez une carte de domaine supplémentaire de votre niveau ou inférieur, provenant d’un domaine auquel vous avez accès.</p>"
+      "description": "<p>Prenez une carte de domaine supplémentaire d’un niveau égal ou inférieur au vôtre dans un domaine auquel vous avez accès.</p>"
+    },
+    "Call Of The Brave": {
+      "name": "Appel du brave",
+      "description": "<p>Optez pour l’Appel du brave si vous voulez utiliser la puissance de vos ennemis pour alimenter la vôtre.</p>"
+    },
+    "Call Of The Slayer": {
+      "name": "Appel du tueur",
+      "description": "<p>Optez pour l’Appel du tueur si vous voulez terrasser violemment vos ennemis.</p>"
+    },
+    "Circle of Power": {
+      "name": "Cercle de pouvoir",
+      "description": "<p>Une fois par repos, tracez sur le sol un cercle délimitant une zone à Très courte portée autour de vous, et placez sur cette carte un nombre de jetons égal à votre trait d’Incantation. Vos alliés et vous, tant que vous vous trouvez dans ce cercle, gagnez un bonus de +2 à vos seuils de dégâts, à vos jets d’attaque et à votre Esquive. Retirez un jeton chaque fois que vous ou un allié présent dans le cercle effectuez un jet d’action ou esquivez une attaque. Ce sort dure jusqu’à ce que le dernier jeton soit retiré ou que vous sortiez du cercle.</p>",
+      "effects": {
+        "YMhiEmt31R0s5MH0": {
+          "name": "Cercle de pouvoir",
+          "description": "<p>Vos alliés et vous, tant que vous vous trouvez dans ce cercle, gagnez un bonus de +2 à vos seuils de dégâts, à vos jets d’attaque et à votre Esquive. Retirez un jeton chaque fois que vous ou un allié présent dans le cercle effectuez un jet d’action ou esquivez une attaque. Ce sort dure jusqu’à ce que le dernier jeton soit retiré ou que vous sortiez du cercle.</p>"
+        }
+      },
+      "actions": {
+        "eakpQUeo64jPWjaU": {
+          "name": "Tracer le cercle",
+          "description": ""
+        }
+      }
     },
     "Clarity of Nature": {
       "name": "Clarté de la nature",
-      "description": "<p>Une fois par repos long, vous pouvez créer un espace de sérénité naturelle à portée Courte. Lorsque vous restez quelques minutes à vous reposer dans cet espace, vous pouvez récupérer un nombre de Stress égal à votre score d’Instinct, que vous répartissez librement entre vous et vos alliés.</p>",
+      "description": "<p>Une fois par long repos, vous pouvez créer un espace de sérénité naturelle à Courte portée. Après quelques minutes à vous y reposer, effacez un nombre de Stress égal à votre Instinct, sachant que vous pouvez répartir ces Stress entre vos alliés et vous.</p>",
       "actions": {
         "az7YUpxy1ysn12tO": {
-          "name": "Récupérer du Stress",
-          "description": "<p>Une fois par repos long, vous pouvez créer un espace de sérénité naturelle à portée Courte. Lorsque vous restez quelques minutes à vous reposer dans cet espace, vous pouvez récupérer un nombre de Stress égal à votre score d’Instinct, que vous répartissez librement entre vous et vos alliés.</p>"
+          "name": "Effacer un Stress",
+          "description": ""
         }
       }
     },
     "Comaraderie": {
       "name": "Camaraderie",
-      "description": "<p>Votre bravoure inébranlable constitue un point de ralliement pour vos alliés. Vous pouvez initier un jet d’équipe une fois supplémentaire par session. De plus, lorsqu’un allié initie un jet d’équipe avec vous, il n’a besoin de dépenser que 2 Espoirs pour le faire.</p>",
+      "description": "<p>Votre bravoure inébranlable rallie vos alliés. Vous pouvez déclencher un jet d’Équipe une fois de plus par session. De plus, un allié ne doit dépenser que 2 Espoirs pour déclencher un jet d’Équipe avec vous.</p>",
       "actions": {
         "eBSXC0l2IrRb1F8f": {
           "name": "Camaraderie",
-          "description": "<p>Vous pouvez initier un jet d’équipe une fois supplémentaire par session.</p>"
+          "description": "<p>Vous pouvez déclencher un jet d’Équipe une fois de plus par session.</p>"
         }
       }
     },
     "Companion": {
       "name": "Compagnon",
-      "description": "<p>Vous disposez d’un compagnon animal de votre choix (selon la discrétion du MJ). Il reste à vos côtés sauf si vous lui ordonnez autrement. Utilisez la fiche de Compagnon du Rôdeur. Lorsque votre personnage gagne un niveau, choisissez également une option de progression pour votre compagnon depuis cette fiche.</p>"
+      "description": "<p>Vous avez un compagnon animal de votre choix (à l’approbation du MJ). Il reste à vos côtés à moins que vous ne lui disiez le contraire. Prenez la feuille de Compagnon du rôdeur. Lorsque votre personnage gagne un niveau, choisissez aussi une option de montée de niveau pour votre compagnon sur cette feuille et cochez-la.</p>"
     },
     "Conjure Shield": {
-      "name": "Conjuration de bouclier",
-      "description": "<p>Vous pouvez maintenir une barrière protectrice de magie. Tant que vous avez au moins 2 Espoirs, vous ajoutez votre Maîtrise à votre Esquive.</p>",
+      "name": "Invocation de bouclier",
+      "description": "<p>Vous maintenez une barrière protectrice magique. Tant que vous avez au moins 2 Espoirs, vous ajoutez votre Compétence à votre Esquive.</p>",
       "effects": {
         "0i7GVOvjH6bK5AUM": {
-          "name": "Conjuration de bouclier",
-          "description": "<p>Tant que vous avez au moins 2 Espoirs, vous ajoutez votre Maîtrise à votre Esquive.</p>"
+          "name": "Invocation de bouclier",
+          "description": "<p>Tant que vous avez au moins 2 Espoirs, vous ajoutez votre Compétence à votre Esquive.</p>"
         }
       }
     },
     "Contacts Everywhere": {
-      "name": "Un ami dans chaque ville",
-      "description": "<p>Une fois par session, vous pouvez faire appel brièvement à un contact peu recommandable. Choisissez l’un des bénéfices suivants et décrivez ce qui l’a amené à vous aider à ce moment : </p><ul><li><p>Il fournit une poignée d’or, un outil unique ou un objet ordinaire dont la situation a besoin.</p></li><li><p>Lors de votre prochain jet d’action, son aide apporte un bonus de +3 au résultat de votre dé d’Espoir ou de Peur.</p></li><li><p>La prochaine fois que vous infligez des dégâts, il tire depuis l’ombre, ajoutant 2d8 à votre jet de dégâts.</p></li></ul>",
+      "name": "Contacts multiples",
+      "description": "<p>Une fois par session, vous pouvez faire brièvement appel à un contact douteux. Choisissez l’un des avantages suivants et expliquez ce qui l’a poussé à vous aider à ce moment.</p><ul><li><p>Il vous fournit une poignée d’or, un outil ou un objet ordinaire indispensable dans votre situation.</p></li><li><p>Lors de votre prochain jet d’action, son aide vous donne un bonus de +3 sur le résultat de votre dé de Peur ou d’Espoir.</p></li><li><p>La prochaine fois que vous infligez des dégâts, il tire depuis les ombres, ajoutant 2d8 à votre jet de dégâts.</p></li></ul>",
       "actions": {
         "GZDYjtPh0lCJ5VNq": {
-          "name": "Utiliser la spécificité",
-          "description": "<p>Une fois par session, vous pouvez faire appel brièvement à un contact peu recommandable. Choisissez l’un des bénéfices suivants et décrivez ce qui l’a amené à vous aider à ce moment : </p><ul><li><p>Il fournit une poignée d’or, un outil unique ou un objet ordinaire dont la situation a besoin.</p></li><li><p>Lors de votre prochain jet d’action, son aide apporte un bonus de +3 au résultat de votre dé d’Espoir ou de Peur.</p></li><li><p>La prochaine fois que vous infligez des dégâts, il tire depuis l’ombre, ajoutant 2d8 à votre jet de dégâts.</p></li></ul>"
+          "name": "Utiliser l’aptitude",
+          "description": ""
         }
       }
     },
@@ -199,156 +280,276 @@
       "name": "Courage",
       "description": "<p>Lorsque vous ratez un jet avec Peur, vous gagnez un Espoir.</p>"
     },
+    "Crushing": {
+      "name": "Écrasante",
+      "description": "<p>Lorsque vous infligez des dégâts Graves, vous pouvez <strong>dépenser un Espoir</strong> pour obliger la cible à cocher un point de Blessure supplémentaire.</p>",
+      "effects": {
+        "wTLu5PCb5tVANoXR": {
+          "name": "Posture : Écrasante",
+          "description": "<p>Lorsque vous infligez des dégâts Graves, vous pouvez <strong>dépenser un Espoir</strong> pour obliger la cible à cocher un point de Blessure supplémentaire.</p>"
+        }
+      },
+      "actions": {
+        "TAnFMnKyuU8AvRvm": {
+          "name": "Adopter la posture",
+          "description": ""
+        },
+        "SNQbyaTZxSfPUjyx": {
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Damage Sink": {
+      "name": "Absorption",
+      "description": "<p>Une fois par repos, vous pouvez <strong>dépenser une Faveur</strong> pour réduire de moitié des dégâts imminents.</p>",
+      "actions": {
+        "3F3GvruTdowsgQAU": {
+          "name": "Dépenser une Faveur",
+          "description": ""
+        }
+      }
+    },
+    "Dark Aegis": {
+      "name": "Égide ténébreuse",
+      "description": "<p>Une fois par long repos, lorsque vous devriez subir des dégâts, vous pouvez <strong>dépenser une Faveur</strong> au lieu de cocher des points de Blessure.</p>",
+      "actions": {
+        "2mZaz1jTPjAQK6ZM": {
+          "name": "Dépenser une Faveur",
+          "description": ""
+        }
+      }
+    },
     "Dark Cloud": {
-      "name": "Nuage sombre",
-      "description": "<p>Effectuez <strong>un Jet d’Incantation (15)</strong>. En cas de réussite, créez un nuage sombre temporaire couvrant une zone à portée Courte. Toute personne dans ce nuage ne peut rien voir à l’extérieur, et toute personne à l’extérieur ne peut rien voir à l’intérieur. Vous êtes considéré comme Dissimulé pour tout adversaire pour lequel le nuage bloque la ligne de vue.</p><p>@Template[type:emanation|range:c]</p>",
+      "name": "Nuage noir",
+      "description": "<p>Effectuez un <strong>jet d’Incantation (15)</strong>. Sur un succès, vous créez un nuage noir temporaire qui couvre la surface de votre choix sans dépasser une Courte portée. Toute personne présente dans le nuage ne voit pas ce qu’il y a au-delà et inversement. Vous êtes considéré comme Camouflé vis-à-vis de tout adversaire au champ de vision bloqué par le nuage.</p>",
       "actions": {
         "nIgBwYfAVAJ98lzb": {
-          "name": "Incantation : Nuage sombre",
-          "description": "<p>Effectuez <strong>un Jet d’Incantation (15)</strong>. En cas de réussite, créez un nuage sombre temporaire couvrant une zone à portée Courte. Toute personne dans ce nuage ne peut rien voir à l’extérieur, et toute personne à l’extérieur ne peut rien voir à l’intérieur. Vous êtes considéré comme Dissimulé pour tout adversaire pour lequel le nuage bloque la ligne de vue.</p><p>@Template[type:emanation|range:c]</p>"
+          "name": "Incantation : Nuage noir",
+          "description": ""
+        }
+      }
+    },
+    "Deadly Vengeance": {
+      "name": "Vengeance mortelle",
+      "description": "<p>Lorsqu’une attaque vous fait cocher des points de Blessure, quel qu’en soit le nombre, vous pouvez <strong>dépenser une Faveur</strong> pour lancer autant de dés de Protecteur. Pour chaque résultat de 4 ou plus, l’attaquant coche un point de Blessure.</p>",
+      "actions": {
+        "g1nxHBuHbeRc60qc": {
+          "name": "Dépenser une Faveur",
+          "description": ""
+        }
+      }
+    },
+    "Death Strike": {
+      "name": "Coup fatal",
+      "description": "<p>Lorsque vous infligez des dégâts Graves à une créature, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à cocher un point de Blessure supplémentaire.</p>",
+      "actions": {
+        "9oSm12oXjIl7Xi6m": {
+          "name": "Cocher 1 Stress",
+          "description": ""
+        }
+      }
+    },
+    "Deathless Embrace": {
+      "name": "Étreinte immortelle",
+      "description": "<p>Une fois par repos, <strong>dépensez autant de Faveurs que vous le souhaitez</strong> pour lancer autant de dés de Protecteur. Pour chaque résultat de 4 ou plus, effacez un point de Blessure.</p>",
+      "actions": {
+        "MESGNBGIReGomg5u": {
+          "name": "Dépenser une Faveur",
+          "description": ""
         }
       }
     },
     "Defender": {
       "name": "Défenseur",
-      "description": "<p>Votre transformation bestiale incarne un esprit gardien guérisseur. Lorsque vous êtes en Forme bestiale et qu’un allié à portée Courte doit cocher 2 Points de Vie ou plus, vous pouvez cocher 1 Stress pour réduire de 1 le nombre de Points de Vie qu’il coche.</p>",
+      "description": "<p>Votre transformation animale vous change en esprit gardien guérisseur. Lorsque vous êtes sous Forme bestiale et qu’un allié à Courte portée doit cocher 2 points de Blessure ou plus, vous pouvez cocher un Stress pour réduire les points cochés de 1.</p>",
       "actions": {
         "9WxcZ3BuXUKfqUMz": {
           "name": "Cocher 1 Stress",
-          "description": "<p>Lorsque vous êtes en Forme bestiale et qu’un allié à portée Courte doit cocher 2 Points de Vie ou plus, vous pouvez cocher 1 Stress pour réduire de 1 le nombre de Points de Vie qu’il coche.</p>"
+          "description": "<p>Lorsque vous êtes sous Forme bestiale et qu’un allié à Courte portée doit cocher 2 points de Blessure ou plus, vous pouvez cocher un Stress pour réduire les points cochés de 1.</p>"
+        }
+      }
+    },
+    "Defensive": {
+      "name": "Défensive",
+      "description": "<p>Les jets d’attaque qui vous visent depuis la Mêlée subissent un désavantage, à moins que l’attaquant ne coche un Stress pour l’annuler.</p>",
+      "effects": {
+        "cEi6RO2te92zNqm2": {
+          "name": "Posture : Défensive",
+          "description": "<p>Les jets d’attaque qui vous visent depuis la Mêlée subissent un désavantage, à moins que l’attaquant ne coche un Stress pour l’annuler.</p>"
+        }
+      },
+      "actions": {
+        "syX0fPaPNwVqpwBP": {
+          "name": "Adopter la posture",
+          "description": ""
         }
       }
     },
     "Devout": {
-      "name": "Pieux",
-      "description": "<p>Lorsque vous lancez vos Dés de Prière, vous pouvez lancer un dé supplémentaire et ignorer le résultat le plus bas. De plus, vous pouvez utiliser votre spécificité « Toucher délicat » deux fois au lieu d’une seule fois par repos long.</p>"
+      "name": "Dévot",
+      "description": "<p>Lorsque vous lancez vos dés de Prière, vous pouvez lancer un dé de plus et éliminer celui qui a donné le résultat le plus bas. De plus, vous pouvez utiliser « Contact salvateur » deux fois par long repos au lieu d’une seule.</p>"
+    },
+    "Diminish My Foes": {
+      "name": "Affaiblir mes ennemis",
+      "description": "<p>Lorsque vous réussissez avec Espoir un jet d’action contre une cible, vous pouvez <strong>dépenser autant de Faveurs que vous le souhaitez</strong> pour l’obliger à cocher autant de Stress.</p>",
+      "actions": {
+        "kE9BQUrMetyVIMw4": {
+          "name": "Dépenser une Faveur",
+          "description": ""
+        }
+      }
+    },
+    "Divine Wielder": {
+      "name": "Arme divine",
+      "description": "<p>Optez pour l’Arme divine si vous voulez dominer le champ de bataille en maniant une arme légendaire.</p>"
+    },
+    "Draining Bane": {
+      "name": "Fléau épuisant",
+      "description": "<p>Lorsqu’un adversaire prend pour cible d’une attaque vous-même ou un allié à Très courte portée, vous pouvez <strong>dépenser une Faveur</strong> pour l’<em>Épuiser</em>. Il doit alors cocher un Stress, et vous pouvez effacer un Stress. Tant qu’elle est <em>Épuisée</em>, la cible lance un <strong>d12</strong> au lieu d’un d20 pour ses jets d’attaque (y compris pour l’avantage ou le désavantage), jusqu’à ce qu’elle rate un jet.</p>",
+      "effects": {
+        "kXd9hPnE1W5SHw1T": {
+          "name": "Épuisé",
+          "description": "<p>Tant qu’elle est <em>Épuisée</em>, la cible lance un <strong>d12</strong> au lieu d’un d20 pour ses jets d’attaque (y compris pour l’avantage ou le désavantage), jusqu’à ce qu’elle rate un jet.</p>"
+        }
+      },
+      "actions": {
+        "9uGvYN7h6mlUAsiQ": {
+          "name": "Dépenser une Faveur",
+          "description": ""
+        }
+      }
     },
     "Elemental Aura": {
       "name": "Aura élémentaire",
-      "description": "<p>Une fois par repos, tant que vous Canalisez, vous pouvez prendre une aura correspondant à votre élément. L’aura affecte les cibles à portée Courte jusqu’à la fin de votre Canalisation.</p><ul><li><p><strong>Feu</strong> : Lorsqu’un adversaire coche 1 ou plusieurs Points de Vie, il doit également cocher 1 Stress.</p></li><li><p><strong>Terre</strong> : Vos alliés gagnent un bonus de +1 en Force.</p></li><li><p><strong>Eau</strong> : Lorsqu’un adversaire vous inflige des dégâts, vous pouvez cocher 1 Stress pour le déplacer n’importe où à portée Très courte de sa position actuelle.</p></li><li><p><strong>Air</strong> : Lorsque vous ou un allié subissez des dégâts provenant d'une attaque depuis une distance supérieure à la portée de Mêlée, réduisez les dégâts de 1d8.</p></li></ul>",
+      "description": "<p>Une fois par repos, lorsque vous Canalisez, vous pouvez émettre une aura accordée à votre élément. Elle affecte les cibles à Courte portée jusqu’à la fin de votre Canalisation.</p><ul><li><p><strong>Feu</strong>. Lorsqu’un adversaire coche 1 ou plusieurs points de Blessure, il doit aussi cocher un Stress.</p></li><li><p><strong>Terre</strong>. Vos alliés gagnent un bonus de +1 à la Force.</p></li><li><p><strong>Eau</strong>. Lorsqu’un adversaire vous inflige des dégâts, vous pouvez cocher un Stress pour le déplacer n’importe où à Très courte portée de là où il se trouve.</p></li><li><p><strong>Air</strong>. Lorsque vous ou un de vos alliés subissez des dégâts issus d’une attaque d’une portée supérieure à Mêlée, réduisez ces dégâts de 1d8.</p></li></ul>",
       "effects": {
-        "WRuijfHxmUscAa69": {
-          "name": "Aura élémentaire (Terre)",
-          "description": ""
-        },
         "H7W52ps5d3UGmaFr": {
           "name": "Aura élémentaire (Eau)",
-          "description": ""
+          "description": "<p>Lorsqu’un adversaire vous inflige des dégâts, vous pouvez cocher un Stress pour le déplacer n’importe où à Très courte portée de là où il se trouve.</p>"
         },
         "WX5AMEpmUAutB9Hm": {
           "name": "Aura élémentaire (Feu)",
-          "description": ""
+          "description": "<p>Lorsqu’un adversaire coche 1 ou plusieurs points de Blessure, il doit aussi cocher un Stress.</p>"
         },
-        "mJBA2QTyM9SM5NVS": {
+        "yvpWNCNobg0LLjey": {
+          "name": "Aura élémentaire (Terre)",
+          "description": "<p>Vos alliés gagnent un bonus de +1 à la Force.</p>"
+        },
+        "I7zovLpRwEEbM1pO": {
           "name": "Aura élémentaire (Air)",
-          "description": ""
+          "description": "<p>Lorsque vous ou un de vos alliés subissez des dégâts issus d’une attaque d’une portée supérieure à Mêlée, réduisez ces dégâts de 1d8.</p>"
         }
       },
       "actions": {
         "AdOnKhi7g6zQu2iv": {
           "name": "Feu",
-          "description": "<p>Lorsqu’un adversaire coche 1 ou plusieurs Points de Vie, il doit également cocher 1 Stress.</p>"
+          "description": "<p>Lorsqu’un adversaire coche 1 ou plusieurs points de Blessure, il doit aussi cocher un Stress.</p>"
         },
         "xDBLH5TWidvrYF7z": {
           "name": "Terre",
-          "description": "<p>Vos alliés gagnent un bonus de +1 en Force.</p>"
+          "description": "<p>Vos alliés gagnent un bonus de +1 à la Force.</p>"
         },
         "S4t5HlgxWlHwaBDw": {
           "name": "Eau",
-          "description": "<p>Lorsqu’un adversaire vous inflige des dégâts, vous pouvez cocher 1 Stress pour le déplacer n’importe où à portée Très courte de sa position actuelle.</p>"
+          "description": "<p>Lorsqu’un adversaire vous inflige des dégâts, vous pouvez cocher un Stress pour le déplacer n’importe où à Très courte portée de là où il se trouve.</p>"
         },
-        "hAsKFFewtTqd1gg9": {
+        "Z5jBzKtGiWh6y1KS": {
           "name": "Air",
-          "description": "<p>Lorsque vous ou un allié subissez des dégâts provenant d'une attaque depuis une distance supérieure à la portée de Mêlée, réduisez les dégâts de 1d8.</p>"
+          "description": "<p>Lorsque vous ou un de vos alliés subissez des dégâts issus d’une attaque d’une portée supérieure à Mêlée, réduisez ces dégâts de 1d8.</p>"
         }
       }
     },
     "Elemental Dominion": {
-      "name": "Domination élémentaire",
-      "description": "<p>Vous incarnez davantage votre élément. Lorsque vous Canalisez, vous bénéficiez des avantages suivants :</p><ul><li><p><strong>Feu</strong> : Vous gagnez un bonus de +1 en Maîtrise pour les attaques et sorts infligeant des dégâts.</p></li><li><p><strong>Terre</strong> : Lorsque vous devez cocher des Points de Vie, lancez 1d6 pour chacun. Pour chaque résultat de 6, réduisez de 1 le nombre de Points de Vie réellement cochés.</p></li><li><p><strong>Eau</strong> : Lorsqu’une attaque contre vous réussit, vous pouvez cocher 1 Stress pour rendre l’attaquant temporairement Vulnérable.</p></li><li><p><strong>Air</strong> : Vous gagnez un bonus de +1 en Esquive et pouvez voler.</p></li></ul>",
+      "name": "Territoire élémentaire",
+      "description": "<p>Vous incarnez encore plus intensément votre élément. Tant que vous Canalisez, vous bénéficiez de l’avantage suivant :</p><ul><li><p><strong>Feu</strong>. Vous gagnez un bonus de +1 à la Compétence pour les attaques et les sorts qui infligent des dégâts.</p></li><li><p><strong>Terre</strong>. Lorsque vous devez cocher des points de Blessure, lancez un d6 par point à cocher. Pour chaque 6 obtenu sur le dé, réduisez le nombre de points de Blessure cochés de 1.</p></li><li><p><strong>Eau</strong>. Lorsqu’une attaque vous touche, vous pouvez cocher un Stress pour que votre assaillant soit temporairement Vulnérable.</p></li><li><p><strong>Air</strong>. Vous gagnez un bonus de +1 à l’Esquive et pouvez voler.</p></li></ul>",
       "effects": {
         "FoBFRSXRfGa1zkiX": {
-          "name": "Domination élémentaire (Feu)",
-          "description": "<p>Vous gagnez un bonus de +1 en Maîtrise pour les attaques et sorts infligeant des dégâts.</p>"
+          "name": "Territoire élémentaire (Feu)",
+          "description": "<p>Vous gagnez un bonus de +1 à la Compétence pour les attaques et les sorts qui infligent des dégâts.</p>"
         },
         "bGwFZZT4juuaIRmZ": {
-          "name": "Domination élémentaire (Eau)",
-          "description": "<p>Lorsqu’une attaque contre vous réussit, vous pouvez cocher 1 Stress pour rendre l’attaquant temporairement Vulnérable.</p>"
+          "name": "Territoire élémentaire (Eau)",
+          "description": "<p>Lorsqu’une attaque vous touche, vous pouvez cocher un Stress pour que votre assaillant soit temporairement Vulnérable.</p>"
         },
         "edF2zvvlcGf54r2n": {
-          "name": "Domination élémentaire (Air)",
-          "description": "<p>Vous gagnez un bonus de +1 en Esquive et pouvez voler.</p>"
+          "name": "Territoire élémentaire (Air)",
+          "description": "<p>Vous gagnez un bonus de +1 à l’Esquive et pouvez voler.</p>"
         },
         "p5FoUb4JKQFP405d": {
-          "name": "Domination élémentaire (Terre)",
-          "description": "<p>Lorsque vous devez cocher des Points de Vie, lancez 1d6 pour chacun. Pour chaque résultat de 6, réduisez de 1 le nombre de Points de Vie réellement cochés.</p>"
+          "name": "Territoire élémentaire (Terre)",
+          "description": "<p>Lorsque vous devez cocher des points de Blessure, lancez un d6 par point à cocher. Pour chaque 6 obtenu sur le dé, réduisez le nombre de points de Blessure cochés de 1.</p>"
         }
       },
       "actions": {
         "ofdSzqY7IfAy5ayv": {
           "name": "Feu",
-          "description": "<p>Vous gagnez un bonus de +1 en Maîtrise pour les attaques et sorts infligeant des dégâts.</p>"
+          "description": "<p>Vous gagnez un bonus de +1 à la Compétence pour les attaques et les sorts qui infligent des dégâts.</p>"
         },
         "knGm3snaplWYDaue": {
           "name": "Terre",
-          "description": "<p>Lorsque vous devez cocher des Points de Vie, lancez 1d6 pour chacun. Pour chaque résultat de 6, réduisez de 1 le nombre de Points de Vie réellement cochés.</p>"
+          "description": "<p>Lorsque vous devez cocher des points de Blessure, lancez un d6 par point à cocher. Pour chaque 6 obtenu sur le dé, réduisez le nombre de points de Blessure cochés de 1.</p>"
         },
         "MocaqHUdyVwH0ZFu": {
           "name": "Eau",
-          "description": "<p>Lorsqu’une attaque contre vous réussit, vous pouvez cocher 1 Stress pour rendre l’attaquant temporairement Vulnérable.</p>"
+          "description": "<p>Lorsqu’une attaque vous touche, vous pouvez cocher un Stress pour que votre assaillant soit temporairement Vulnérable.</p>"
         },
         "AQMNJRmVyhJTSCfR": {
           "name": "Air",
-          "description": "<p>Vous gagnez un bonus de +1 en Esquive et pouvez voler.</p>"
+          "description": "<p>Vous gagnez un bonus de +1 à l’Esquive et pouvez voler.</p>"
         }
       }
     },
     "Elemental Incarnation": {
       "name": "Incarnation élémentaire",
-      "description": "<p>Cochez 1 Stress pour Canaliser l’un des éléments suivants jusqu’à ce que vous subissiez des dégâts Graves ou jusqu’à votre prochain repos :</p><ul><li><p><strong>Feu</strong> : Lorsqu’un adversaire à portée de Mêlée vous inflige des dégâts, il subit 1d10 dégâts magiques.</p></li><li><p><strong>Terre</strong> : Gagnez un bonus à vos seuils de dégâts égal à votre Maîtrise.</p></li><li><p><strong>Eau</strong> : Lorsque vous infligez des dégâts à un adversaire à portée de Mêlée, tous les autres adversaires à portée Très courte doivent cocher 1 Stress.</p></li><li><p><strong>Air</strong> : Vous pouvez planer, bénéficiant d’un avantage à vos jets d’Agilité.</p></li></ul>",
+      "description": "<p>Cochez un Stress pour Canaliser l’un des éléments suivants jusqu’à ce que vous subissiez des dégâts Graves ou jusqu’à votre prochain repos.</p><ul><li><p><strong>Feu</strong>. Lorsqu’un adversaire en Mêlée vous inflige des dégâts, il subit 1d10 dégâts magiques.</p></li><li><p><strong>Terre</strong>. Ajoutez un bonus égal à votre Compétence à vos seuils de dégâts.</p></li><li><p><strong>Eau</strong>. Lorsque vous infligez des dégâts à un adversaire en Mêlée, tous les autres adversaires à Très courte portée doivent cocher un Stress.</p></li><li><p><strong>Air</strong>. Vous pouvez planer sur place, gagnant ainsi un avantage sur les Jets d’Agilité.</p></li></ul>",
       "effects": {
         "7xyUtUbBk5jbNnqY": {
           "name": "Incarnation élémentaire (Terre)",
-          "description": ""
+          "description": "<p>Ajoutez un bonus égal à votre Compétence à vos seuils de dégâts.</p>"
         },
         "3ck6CeapLxQVjE2W": {
           "name": "Incarnation élémentaire (Air)",
-          "description": "<p>Vous pouvez planer, bénéficiant d’un avantage à vos jets d’Agilité.</p>"
+          "description": "<p>Vous pouvez planer sur place, gagnant ainsi un avantage sur les Jets d’Agilité.</p>"
         },
         "Jy6dpEbzkZ2eRDf5": {
           "name": "Incarnation élémentaire (Eau)",
-          "description": ""
+          "description": "<p>Lorsque vous infligez des dégâts à un adversaire en Mêlée, tous les autres adversaires à Très courte portée doivent cocher un Stress.</p>"
         },
         "ANle8tuOEZIevTWv": {
           "name": "Incarnation élémentaire (Feu)",
-          "description": ""
+          "description": "<p>Lorsqu’un adversaire en Mêlée vous inflige des dégâts, il subit 1d10 dégâts magiques.</p>"
         }
       },
       "actions": {
         "wVGSzAnJGs5eXKqI": {
           "name": "Feu",
-          "description": "<p>Lorsqu’un adversaire à portée de Mêlée vous inflige des dégâts, il subit 1d10 dégâts magiques.</p>"
+          "description": "<p>Lorsqu’un adversaire en Mêlée vous inflige des dégâts, il subit @Damage[type:magical|value:1d10].</p>"
         },
         "6QXTThhnJpGDIvhJ": {
           "name": "Terre",
-          "description": "<p>Gagnez un bonus à vos seuils de dégâts égal à votre Maîtrise.</p>"
+          "description": "<p>Ajoutez un bonus égal à votre Compétence à vos seuils de dégâts.</p>"
         },
         "pY2EdEMoyLGYWjK5": {
           "name": "Eau",
-          "description": "<p>Lorsque vous infligez des dégâts à un adversaire à portée de Mêlée, tous les autres adversaires à portée Très courte doivent cocher 1 Stress.</p><p>@Template[type:emanation|range:vc]</p>"
+          "description": "<p>Lorsque vous infligez des dégâts à un adversaire en Mêlée, tous les autres adversaires à Très courte portée doivent cocher un Stress.</p><p>@Template[type:emanation|range:vc]</p>"
         },
         "uk8EgHMxCgoWENzt": {
           "name": "Air",
-          "description": "<p>Vous pouvez planer, bénéficiant d’un avantage à vos jets d’Agilité.</p>"
+          "description": "<p>Vous pouvez planer sur place, gagnant ainsi un avantage sur les Jets d’Agilité.</p>"
         }
       }
     },
+    "Elemental Origin": {
+      "name": "Origine élémentaire",
+      "description": "<p>Optez pour l’Origine élémentaire si vous voulez canaliser une magie brute et prendre la forme d’un élément particulier.</p>"
+    },
     "Elementalist": {
       "name": "Élémentaliste",
-      "description": "<p>Choisissez l’un des éléments suivants à la création du personnage : air, terre, feu, foudre, eau.</p><p>Vous pouvez façonner cet élément en effets inoffensifs. De plus, <strong>dépensez 1 Espoir</strong> et décrivez comment votre maîtrise de cet élément aide un jet d’action que vous vous apprêtez à effectuer, puis obtenez soit un bonus de +2 à votre jet, soit un bonus de +3 aux dégâts de ce jet.</p>",
+      "description": "<p>Choisissez l’un des éléments suivants lorsque vous créez votre personnage : air, eau, feu, foudre, terre. Vous pouvez façonner cet élément pour créer des effets inoffensifs. Vous pouvez aussi <strong>dépenser un Espoir</strong> et décrire comment le contrôle que vous exercez sur cet élément vous aide sur un jet d’action que vous vous apprêtez à faire, ce qui vous donne soit un bonus de +2 au jet, soit un bonus de +3 aux dégâts qui en découlent.</p>",
       "effects": {
         "EY87mY6ULfIt3XC8": {
-          "name": "Bonus à un jet",
+          "name": "Bonus au jet",
           "description": "<p>+2 à un jet d’action</p>"
         },
         "WwibpgaO6Kkks7aZ": {
@@ -358,560 +559,1190 @@
       },
       "actions": {
         "rxuFLfHP1FILDpds": {
-          "name": "Bonus à un jet",
-          "description": "<p><strong>Dépensez 1 Espoir</strong> et décrivez comment votre maîtrise de cet élément aide un jet d’action que vous vous apprêtez à effectuer. Gagnez un bonus de +2 à votre jet.</p>"
+          "name": "Bonus au jet",
+          "description": "<p><strong>Dépensez un Espoir</strong> et décrivez comment le contrôle que vous exercez sur cet élément vous aide sur un jet d’action que vous vous apprêtez à faire, ce qui vous donne un bonus de +2 au jet.</p>"
         },
         "S7HvFD3qIR3ifJRL": {
           "name": "Bonus aux dégâts",
-          "description": "<p><strong>Dépensez 1 Espoir</strong> et décrivez comment votre maîtrise de cet élément aide un jet d’action que vous vous apprêtez à effectuer. Gagnez un bonus de +3 aux dégâts pour ce jet.</p>"
+          "description": "<p><strong>Dépensez un Espoir</strong> et décrivez comment le contrôle que vous exercez sur cet élément vous aide sur un jet d’action que vous vous apprêtez à faire, ce qui vous donne un bonus de +3 aux dégâts qui en découlent.</p>"
         }
       }
     },
     "Eloquent": {
       "name": "Éloquent",
-      "description": "<p>Vos paroles inspirantes remontent le moral. Une fois par session, lorsque vous encouragez un allié, vous pouvez effectuer l'une des actions suivantes :</p><ul><li><p>Permettez-lui de trouver un objet ou un outil usuel dont il a besoin.</p></li><li><p>Aidez un allié sans dépenser d’Espoir.</p></li><li><p>Donnez-lui un Acte supplémentaire pendant son prochain repos.</p></li></ul>",
+      "description": "<p>Vos paroles émouvantes remontent le moral. Une fois par session, lorsque vous encouragez un allié, vous pouvez accomplir l’une des choses suivantes :</p><ul><li><p>Permettre à l’allié de trouver un objet ou un outil ordinaire dont il a besoin.</p></li><li><p>Aider un allié sans dépenser d’Espoir.</p></li><li><p>Donner à l’allié un acte de pause supplémentaire lors de son prochain repos.</p></li></ul>",
       "actions": {
         "o1MWnafbLsXnvSUl": {
-          "name": "Utiliser la spécificité",
+          "name": "Utiliser l’aptitude",
           "description": ""
         }
       }
     },
     "Elusive Predator": {
       "name": "Prédateur insaisissable",
-      "description": "<p>Lorsque votre Proie vous attaque, vous bénéficiez d'un bonus de +2 à votre Esquive contre cette attaque.</p>",
+      "description": "<p>Lorsque votre Proie lance une attaque contre vous, vous gagnez un bonus de +2 à l’Esquive contre cette attaque.</p>",
       "effects": {
         "X4llFOcAcdJLbear": {
           "name": "Prédateur insaisissable",
-          "description": "<p>Lorsque votre Proie vous attaque, vous bénéficiez d'un bonus de +2 à votre Esquive contre cette attaque.</p>"
+          "description": "<p>Lorsque votre Proie lance une attaque contre vous, vous gagnez un bonus de +2 à l’Esquive contre cette attaque.</p>"
         }
       }
     },
     "Enchanted Aid": {
       "name": "Aide enchantée",
-      "description": "<p>Vous pouvez renforcer la magie des autres grâce à votre essence. Lorsque vous aidez un allié à effectuer un Jet d’Incantation, vous pouvez lancer un <strong>d8</strong> comme dé d’avantage. Une fois par repos long, après qu’un allié a effectué un Jet d’Incantation avec votre aide, vous pouvez échanger les résultats de ses Dés de Dualité.</p>",
+      "description": "<p>Vous pouvez utiliser votre propre essence pour améliorer la magie des autres. Lorsque vous Aidez un allié sur un jet d’Incantation, vous pouvez lancer un <strong>d8</strong> comme dé d’avantage. Une fois par long repos, une fois qu’un allié a fait un jet d’Incantation avec votre aide, vous pouvez échanger le résultat de ses dés de Dualité.</p>",
       "actions": {
         "n8wSqR967o0pZDLR": {
-          "name": "Échanger les résultats des dés",
-          "description": "<p>Une fois par repos long, après qu’un allié a effectué un Jet d’Incantation avec votre aide, vous pouvez échanger les résultats de ses Dés de Dualité.</p>"
+          "name": "Échanger les résultats",
+          "description": "<p>Une fois par long repos, une fois qu’un allié a fait un jet d’Incantation avec votre aide, vous pouvez échanger le résultat de ses dés de Dualité.</p>"
+        }
+      }
+    },
+    "Enchanted Talisman": {
+      "name": "Talisman enchanté",
+      "description": "<p>Une fois par repos, vous pouvez imprégner un petit objet de votre essence protectrice. <strong>Dépensez autant d’Espoirs que vous le souhaitez</strong> pour placer autant de jetons sur cette carte. Lorsque le porteur du talisman subit des dégâts, dépensez un jeton pour réduire de 1 le nombre de points de Blessure qu’il coche. Retirez tous les jetons de cette carte lorsque vous prenez un repos.</p>",
+      "actions": {
+        "9joeFXWM5FAzoRCd": {
+          "name": "Dépenser des Espoirs",
+          "description": ""
         }
       }
     },
     "Epic Poetry": {
       "name": "Poésie épique",
-      "description": "<p>Votre dé de Ralliement passe à un d10. De plus, lorsque vous aidez un allié, vous pouvez narrer le moment comme si vous écriviez le récit de son héroïsme dans un mémoire. Lorsque vous le faites, lancez un d10 comme dé d’avantage.</p>",
+      "description": "<p>Votre dé de Ralliement devient un d10. De plus, lorsque vous Aidez un allié, vous pouvez raconter ce moment comme si vous écriviez l’histoire de son héroïsme dans un mémoire. Lancez alors un d10 comme dé d’avantage.</p>",
       "effects": {
         "RSmscgGyuHJucF6C": {
-          "name": "Ralliement : d10",
-          "description": "<p>Le dé de Ralliement passe à un d10.</p>"
+          "name": "Ralliement : d10",
+          "description": "<p>Votre dé de Ralliement devient un d10.</p>"
         }
       }
     },
     "Ethereal Visage": {
       "name": "Visage éthéré",
-      "description": "<p>Votre apparence surnaturelle inspire à la fois crainte et respect. Lorsque vous volez, vous avez l’avantage aux Jets de Présence. Lorsque vous réussissez un Jet de Présence grâce à un Espoir, vous pouvez retirer une Peur de la réserve de Peur du MJ au lieu de gagner un Espoir.</p>",
+      "description": "<p>Votre visage surnaturel suscite émerveillement et terreur. Lorsque vous volez, vous avez un avantage lors de vos jets de Présence. Lorsque vous réussissez un jet de Présence avec Espoir, vous pouvez retirer une Peur de la réserve du MJ au lieu de gagner un Espoir.</p>",
       "effects": {
         "Ns1DcQ8wo47LhlL3": {
           "name": "Visage éthéré",
-          "description": "<p>Lorsque vous volez, vous avez l’avantage aux Jets de Présence.</p>"
+          "description": "<p>Lorsque vous volez, vous avez un avantage lors de vos jets de Présence.</p>"
         }
       }
     },
+    "Exacting": {
+      "name": "Rigoureuse",
+      "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez le considérer comme la valeur la plus haute du dé.</p>",
+      "effects": {
+        "lDRAICtZPyjMWKgB": {
+          "name": "Posture : Rigoureuse",
+          "description": "<p>Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez le considérer comme la valeur la plus haute du dé.</p>"
+        }
+      },
+      "actions": {
+        "HJqhV6t6uDlh7aWd": {
+          "name": "Adopter la posture",
+          "description": ""
+        }
+      }
+    },
+    "Executioners Guild": {
+      "name": "Guilde des bourreaux",
+      "description": "<p>Optez pour la Guilde des bourreaux si vous voulez abattre vos cibles avec une précision mortelle.</p>"
+    },
     "Expert Training": {
-      "name": "Entraînement expert",
-      "description": "<p>Choisissez une option de montée de niveau supplémentaire pour votre compagnon.</p>",
+      "name": "Entraînement poussé",
+      "description": "<p>Choisissez une option de montée de niveau supplémentaire pour votre compagnon et cochez-la.</p>",
       "effects": {
         "rknTONvaUDZ2Yz1W": {
-          "name": "Entraînement expert",
-          "description": "<p><span style=\"color:rgb(239, 230, 216);font-family:Montserrat, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(24, 22, 46, 0.565);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">Choisissez une option de montée de niveau supplémentaire pour votre compagnon.</span></p>"
+          "name": "Entraînement poussé",
+          "description": "<p>Choisissez une option de montée de niveau supplémentaire pour votre compagnon et cochez-la.</p>"
+        }
+      }
+    },
+    "Eye for an Eye": {
+      "name": "Œil pour œil",
+      "description": "<p>Une fois par repos, lorsqu’un adversaire en Mêlée vous oblige à cocher des points de Blessure, vous pouvez <strong>cocher un Stress</strong> pour l’obliger à en cocher autant.</p>",
+      "actions": {
+        "ka7wdfcKZgPaK80a": {
+          "name": "Cocher 1 Stress",
+          "description": ""
         }
       }
     },
     "Face Your Fear": {
-      "name": "Affrontez votre peur",
-      "description": "<p>Lorsque vous réussissez un jet d’attaque avec Peur, vous infligez <strong>1d10</strong> dégâts magiques supplémentaires.</p>"
+      "name": "Affronter ses peurs",
+      "description": "<p>Lorsque vous réussissez un jet d’attaque avec Peur, vous infligez <strong>1d10</strong> dégâts magiques de plus.</p>"
+    },
+    "Favored": {
+      "name": "Privilégiée",
+      "description": "<p>Vous gagnez à vos jets de dégâts un bonus égal à l’un de vos traits, au choix.</p>",
+      "effects": {
+        "M3HdEjgCvl15S9HO": {
+          "name": "Posture : Privilégiée",
+          "description": "<p>Vous gagnez à vos jets de dégâts un bonus égal à l’un de vos traits, au choix.</p>"
+        }
+      },
+      "actions": {
+        "ohod7ZWfrILMq3dc": {
+          "name": "Adopter la posture",
+          "description": ""
+        }
+      }
+    },
+    "Fearsome Attack": {
+      "name": "Attaque redoutable",
+      "description": "<p><strong>Dépensez une Faveur</strong> pour relancer autant de dés de dégâts que vous le souhaitez. Vous pouvez continuer à dépenser des Faveurs pour utiliser cette aptitude sur le même jet de dégâts.</p>",
+      "actions": {
+        "Fp4Gb6o5Ac9nAv9a": {
+          "name": "Dépenser une Faveur",
+          "description": ""
+        }
+      }
+    },
+    "First Strike": {
+      "name": "Premier coup",
+      "description": "<p>La première fois que vous réussissez une attaque au cours d’une scène, vous infligez le double des dégâts.</p>"
     },
     "Fleeting Shadow": {
-      "name": "Ombre fugitive",
-      "description": "<p>Gagnez un bonus permanent de +1 en Esquive. Vous pouvez utiliser votre spécificité « Pas de l’ombre » pour vous déplacer à portée Très longue.</p>",
+      "name": "Ombre fugace",
+      "description": "<p>Vous gagnez un bonus permanent de +1 à l’Esquive. Vous pouvez utiliser l’aptitude « Pas des ombres » pour vous déplacer à Très longue portée.</p>",
       "effects": {
         "hsEwoHkNr2qVwm2H": {
-          "name": "Ombre fugitive",
-          "description": "<p>Gagnez un bonus permanent de +1 en Esquive. Vous pouvez utiliser votre spécificité « Pas de l’ombre » pour vous déplacer à portée Très longue.</p>"
+          "name": "Ombre fugace",
+          "description": "<p>Vous gagnez un bonus permanent de +1 à l’Esquive. Vous pouvez utiliser l’aptitude « Pas des ombres » pour vous déplacer à Très longue portée.</p>"
+        }
+      }
+    },
+    "Flow State": {
+      "name": "État de grâce",
+      "description": "<p>Vous pouvez <strong>cocher un Stress</strong> au lieu de dépenser un Souffle pour changer de posture. De plus, vous pouvez <strong>dépenser un Souffle</strong> au lieu de cocher un Stress pour déclencher un enchaînement.</p>"
+    },
+    "Focus Cannon": {
+      "name": "Souffle dévastateur",
+      "description": "<p><strong>Dépensez un Souffle</strong> pour effectuer un jet d’Instinct contre un adversaire à Longue portée. Sur un succès, vous lui infligez <strong>d20+3</strong> dégâts magiques basés sur votre Compétence.</p>",
+      "actions": {
+        "5L3mq00RlEDPC0oQ": {
+          "name": "Dépenser un Souffle",
+          "description": ""
         }
       }
     },
     "Fueled by Fear": {
-      "name": "Poussé par la peur",
-      "description": "<p>Les dégâts magiques supplémentaires de votre spécificité « Affrontez votre peur » passent à <strong>2d10</strong>.</p>"
+      "name": "Attisé par la peur",
+      "description": "<p>Les dégâts magiques supplémentaires de l’aptitude « Affronter ses peurs » passent à <strong>2d10</strong>.</p>"
     },
     "Gifted Performer": {
-      "name": "Interprète talentueux",
-      "description": "<p>Vous pouvez jouer trois types de chansons différentes, une fois par repos long ; décrivez comment vous jouez pour que les autres bénéficient de l’avantage indiqué :</p><ul><li><p><strong>Chanson relaxante :</strong> vous et tous vos alliés à portée Courte récupérez 1 Point de Vie.</p></li><li><p><strong>Chanson épique :</strong> une cible à portée Courte devient temporairement Vulnérable.</p></li><li><p><strong>Chanson déchirante :</strong> vous et tous vos alliés à portée Courte gagnez 1 Espoir.</p></li></ul>",
+      "name": "Artiste talentueux",
+      "description": "<p>Décrivez comment vous donnez une représentation pour les autres. Vous pouvez jouer chaque chanson une fois par long repos :</p><ul><li><p><strong>Chant émouvant</strong>. Vous et tous vos alliés à Courte portée gagnez un Espoir.</p></li><li><p><strong>Chant épique</strong>. Vous rendez une cible à Courte portée temporairement Vulnérable.</p></li><li><p><strong>Chant relaxant</strong>. Vous et tous vos alliés à Courte portée effacez un point de Blessure.</p></li></ul>",
       "effects": {
         "FK4IdbxluRErfYor": {
-          "name": "Chanson épique",
-          "description": "<p>Une cible à portée Courte devient temporairement Vulnérable.</p>"
+          "name": "Chant épique",
+          "description": "<p>Vous rendez une cible à Courte portée temporairement Vulnérable.</p>"
         }
       },
       "actions": {
         "xvs7ZKm93AlnZD3F": {
-          "name": "Chanson relaxante",
-          "description": "<p><strong>Vous et tous vos alliés</strong> à portée <strong>Courte</strong> <strong>récupérez 1 Point de Vie</strong>.</p>"
+          "name": "Chant relaxant",
+          "description": "<p><strong>Vous et tous vos alliés</strong> à <strong>Courte</strong> portée <strong>effacez un point de Blessure</strong>.</p>"
         },
         "nvfJ8rOx8baI6POZ": {
-          "name": "Chanson épique",
-          "description": "<p><strong>Une cible</strong> à portée <strong>Courte</strong> devient temporairement <strong>Vulnérable</strong>.</p>"
+          "name": "Chant épique",
+          "description": "<p>Vous rendez <strong>une cible</strong> à <strong>Courte</strong> portée temporairement <strong>Vulnérable</strong>.</p>"
         },
         "QTTgKnhpNE2XHz4u": {
-          "name": "Chanson déchirante",
-          "description": "<p><strong>Vous et tous vos alliés</strong> à portée <strong>Courte</strong> <strong>gagnez 1 Espoir</strong>.</p>"
+          "name": "Chant émouvant",
+          "description": "<p><strong>Vous et tous vos alliés</strong> à <strong>Courte</strong> portée <strong>gagnez un Espoir</strong>.</p>"
+        }
+      }
+    },
+    "Grappling": {
+      "name": "Agrippante",
+      "description": "<p>Lorsque vous réussissez une attaque en Mêlée, vous pouvez <strong>dépenser un Souffle</strong> ou <strong>cocher un Stress</strong> pour <em>Bloquer</em> temporairement la cible, ou la projeter jusqu’à Courte portée.</p>",
+      "effects": {
+        "zmML95HUwWUM8RqY": {
+          "name": "Posture : Agrippante",
+          "description": "<p>Lorsque vous réussissez une attaque en Mêlée, vous pouvez <strong>dépenser un Souffle</strong> ou <strong>cocher un Stress</strong> pour <em>Bloquer</em> temporairement la cible, ou la projeter jusqu’à Courte portée.</p>"
+        },
+        "0aPQdN2Anbw7WLph": {
+          "name": "Agrippé",
+          "description": ""
+        }
+      },
+      "actions": {
+        "K7VYEEaUWQN0hifO": {
+          "name": "Adopter la posture",
+          "description": ""
+        },
+        "ruHvEPZuzierWilg": {
+          "name": "Agripper",
+          "description": ""
+        }
+      }
+    },
+    "Harrowing Invocation": {
+      "name": "Invocation terrifiante",
+      "description": "<p>Lorsqu’un adversaire prend pour cible d’une attaque vous-même ou un allié à Très courte portée, vous pouvez <strong>dépenser une Faveur</strong> pour lui imposer un désavantage sur ce jet. S’il rate son jet, il doit en outre cocher un Stress.</p>",
+      "actions": {
+        "lFYB6s51xECMdYaB": {
+          "name": "Dépenser une Faveur",
+          "description": ""
         }
       }
     },
     "Have No Fear": {
-      "name": "N'ayez crainte",
-      "description": "<p>Les dégâts magiques supplémentaires infligés par votre spécificité « Affrontez votre peur » passent à <strong>3d10</strong>.</p>"
+      "name": "Sans peur",
+      "description": "<p>Les dégâts magiques supplémentaires dus à l’aptitude « Affronter ses peurs » passent à <strong>3d10</strong>.</p>"
     },
     "Heart of a Poet": {
-      "name": "Cœur d’un poète",
-      "description": "<p>Après avoir effectué un jet d’action pour impressionner, persuader ou offenser quelqu’un, vous pouvez dépenser 1 Espoir pour ajouter 1d4 au jet.</p>",
+      "name": "Cœur de poète",
+      "description": "<p>Une fois que vous avez fait un jet d’action pour impressionner quelqu’un, le persuader ou l’offenser, vous pouvez dépenser un Espoir pour ajouter un d4 au jet.</p>",
       "actions": {
         "pHSfMDmfVQSgqk39": {
           "name": "Dépenser 1 Espoir",
-          "description": "<p>Après avoir effectué un jet d’action pour impressionner, persuader ou offenser quelqu’un, vous pouvez dépenser 1 Espoir pour ajouter 1d4 au jet.</p>"
+          "description": "<p>Une fois que vous avez fait un jet d’action pour impressionner quelqu’un, le persuader ou l’offenser, vous pouvez dépenser un Espoir pour ajouter un [[/r d4]] au jet.</p>"
         }
       }
     },
+    "Hedge": {
+      "name": "Sorcière des haies",
+      "description": "<p>Optez pour la Sorcière des haies si vous voulez mettre votre art au service de votre propre force et de celle de votre groupe.</p>"
+    },
+    "Herbal Remedies": {
+      "name": "Herboristerie",
+      "description": "<p>Lorsque vous ou un allié présent dans la scène effacez un ou plusieurs points de Blessure ou de Stress grâce à un consommable, augmentez de 1 le nombre de points effacés.</p>"
+    },
     "Honed Expertise": {
-      "name": "Expertise affinée",
-      "description": "<p>Lorsque vous utilisez une Expérience, lancez 1d6. Sur un résultat de 5 ou plus, vous pouvez l’utiliser sans dépenser d’Espoir.</p>",
+      "name": "Expertise optimale",
+      "description": "<p>Lorsque vous utilisez une Expérience, lancez un <strong>d6</strong>. Sur un 5 ou plus, vous pouvez l’utiliser sans dépenser d’Espoir.</p>",
       "actions": {
         "zCTrqPtGARSZ06CU": {
-          "name": "Lancer 1d6",
-          "description": "<p>Lorsque vous utilisez une Expérience, lancez 1d6. Sur un résultat de 5 ou plus, vous pouvez l’utiliser sans dépenser d’Espoir.</p>"
+          "name": "Lancer un d6",
+          "description": ""
+        }
+      }
+    },
+    "Honed": {
+      "name": "Affûtée",
+      "description": "<p><strong>Dépensez un Souffle</strong> avant d’effectuer un jet d’attaque pour gagner un bonus de +1 à votre Compétence lors de cette attaque.</p>",
+      "effects": {
+        "HkFjCOTppPwFhoDD": {
+          "name": "Posture : Affûtée",
+          "description": "<p><strong>Dépensez un Souffle</strong> avant d’effectuer un jet d’attaque pour gagner un bonus de +1 à votre Compétence lors de cette attaque.</p>"
+        },
+        "dyHrEgxlTrZPrV0p": {
+          "name": "Affûtée",
+          "description": "<p>Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>"
+        }
+      },
+      "actions": {
+        "Xs4xgmFwibfOp6Ky": {
+          "name": "Adopter la posture",
+          "description": ""
+        },
+        "InclNwt5wzExUNUc": {
+          "name": "Dépenser un Souffle",
+          "description": ""
+        }
+      }
+    },
+    "Invigorating": {
+      "name": "Revigorante",
+      "description": "<p>Lorsque vous réussissez une attaque, lancez un d4. Sur un 4, vous gagnez un Souffle.</p>",
+      "effects": {
+        "ZW4pQL4QoTFKL7Ry": {
+          "name": "Posture : Revigorante",
+          "description": "<p>Lorsque vous réussissez une attaque, lancez un d4. Sur un 4, vous gagnez un Souffle.</p>"
+        }
+      },
+      "actions": {
+        "1xtWty9JmQwHDr5p": {
+          "name": "Adopter la posture",
+          "description": ""
+        },
+        "8ZmPagKI9BmHtAS6": {
+          "name": "Lancer un d4",
+          "description": ""
+        }
+      }
+    },
+    "Ire of Pale Light": {
+      "name": "Courroux de la pâle lumière",
+      "description": "<p>Lorsqu’une créature frappée d’un <em>Maléfice</em> et située à Très longue portée rate une attaque, elle doit cocher un Stress.</p>",
+      "actions": {
+        "SVwe0haug3EXagQx": {
+          "name": "Dégâts de Stress",
+          "description": ""
         }
       }
     },
     "Iron Will": {
       "name": "Volonté de fer",
-      "description": "<p>Lorsque vous subissez des dégâts physiques, vous pouvez <strong>cocher un emplacement d’armure supplémentaire</strong> pour réduire leur gravité.</p>",
+      "description": "<p>Lorsque vous subissez des dégâts physiques, vous pouvez <strong>cocher un Emplacement d’armure supplémentaire</strong> pour réduire leur gravité.</p>",
       "effects": {
         "htEDIjCEWYtznpRV": {
           "name": "Volonté de fer",
-          "description": "<p>Lorsque vous subissez des dégâts physiques, vous pouvez <strong>cocher un emplacement d’armure supplémentaire</strong> pour réduire leur gravité.</p>"
+          "description": "<p>Lorsque vous subissez des dégâts physiques, vous pouvez <strong>cocher un Emplacement d’armure supplémentaire</strong> pour réduire leur gravité.</p>"
+        }
+      }
+    },
+    "Isolating": {
+      "name": "Isolante",
+      "description": "<p>Vous avez un avantage sur vos jets d’attaque lorsqu’aucune autre créature ne se trouve à Très courte portée de vous ou de votre cible.</p>",
+      "effects": {
+        "GcjxmDtqCU7J0IU3": {
+          "name": "Posture : Isolante",
+          "description": "<p>Vous avez un avantage sur vos jets d’attaque lorsqu’aucune autre créature ne se trouve à Très courte portée de vous ou de votre cible.</p>"
+        }
+      },
+      "actions": {
+        "ZqZgI5Pc2qFFBt5o": {
+          "name": "Adopter la posture",
+          "description": ""
+        }
+      }
+    },
+    "Juggernaut": {
+      "name": "Colosse",
+      "description": "<p>Optez pour le Colosse si vous voulez pulvériser vos adversaires sous des coups dévastateurs.</p>"
+    },
+    "Keen Defenses": {
+      "name": "Défenses aiguisées",
+      "description": "<p>Lorsqu’une attaque vous prend pour cible, vous pouvez <strong>dépenser un Souffle</strong> pour gagner contre elle un bonus à votre Esquive égal à votre palier.</p>",
+      "effects": {
+        "GxKR2SLh9jsTyC4h": {
+          "name": "Défenses aiguisées",
+          "description": "<p>Vous bénéficiez contre cette attaque d’un bonus à votre Esquive égal à votre palier.</p>"
+        }
+      },
+      "actions": {
+        "QWp62rFUuDVqGqOe": {
+          "name": "Dépenser un Souffle",
+          "description": ""
+        }
+      }
+    },
+    "Limit Breaker": {
+      "name": "Au-delà des limites",
+      "description": "<p>Une fois par repos, vous pouvez accomplir un prodige athlétique, comme courir sur l’eau, bondir d’un toit à un autre très éloigné ou escalader un bâtiment, sans avoir à lancer les dés. Vous gagnez alors un Espoir et effacez un Stress.</p>",
+      "actions": {
+        "ffLopQU2mXJxig9l": {
+          "name": "Repousser ses limites",
+          "description": ""
         }
       }
     },
     "Loyal Friend": {
-      "name": "Ami loyal",
-      "description": "<p>Une fois par repos long, lorsque les dégâts d’une attaque devraient cocher le dernier Stress de votre Compagnon ou votre dernier Point de Vie et que vous êtes à portée Courte l’un de l’autre, vous ou votre Compagnon pouvez vous précipiter aux côtés de l’autre et subir ces dégâts à sa place.</p>",
+      "name": "Ami fidèle",
+      "description": "<p>Une fois par long repos, lorsqu’une attaque devrait obliger votre compagnon à cocher son dernier Stress ou vous obliger à cocher votre dernier point de Blessure et que vous vous trouvez à Courte portée l’un de l’autre, vous pouvez tous deux vous précipiter aux côtés de l’autre et subir les dégâts à sa place.</p>",
       "actions": {
         "Z82YQzYWo4eektMa": {
           "name": "Se précipiter",
-          "description": "<p>Une fois par repos long, lorsque les dégâts d’une attaque devraient cocher le dernier Stress de votre Compagnon ou votre dernier Point de Vie et que vous êtes à portée Courte l’un de l’autre, vous ou votre Compagnon pouvez vous précipiter aux côtés de l’autre et subir ces dégâts à sa place.</p>"
+          "description": ""
         }
       }
     },
     "Loyal Protector": {
-      "name": "Protecteur loyal",
-      "description": "<p>Lorsqu’un allié à portée Courte a 2 Points de Vie ou moins et devrait subir des dégâts, vous pouvez <strong>cocher 1 Stress</strong> pour courir à ses côtés et subir les dégâts à sa place.</p>",
+      "name": "Loyal protecteur",
+      "description": "<p>Lorsqu’un allié à Courte portée a 2 points de Blessure ou moins et devrait recevoir des dégâts, vous pouvez <strong>cocher un Stress</strong> pour vous précipiter à ses côtés et subir les dégâts à sa place.</p>",
       "actions": {
         "Dxnu3gPSTSysJnb8": {
           "name": "Cocher 1 Stress",
-          "description": "<p>Lorsqu’un allié à portée Courte a 2 Points de Vie ou moins et devrait subir des dégâts, vous pouvez <strong>cocher 1 Stress</strong> pour courir à ses côtés et subir les dégâts à sa place.</p>"
+          "description": ""
+        }
+      }
+    },
+    "Lunar Phases": {
+      "name": "Phases lunaires",
+      "description": "<p>Au début de chaque session, lancez un <strong>[[/r d6]]</strong> et placez-le sur cette carte. Vous bénéficiez de l’effet correspondant jusqu’à la fin de la session.</p><table><thead><tr><td><p>Jet</p></td><td><p>Phase</p></td><td><p>Effet</p></td></tr></thead><tbody><tr><td><p><strong>1</strong></p></td><td><p>Nouvelle lune</p></td><td><p>Dépensez un Espoir pour annuler des dégâts Mineurs.</p></td></tr><tr><td><p><strong>2–3</strong></p></td><td><p>Croissante</p></td><td><p>+2 aux jets de dégâts</p></td></tr><tr><td><p><strong>4</strong></p></td><td><p>Pleine lune</p></td><td><p>+3 aux seuils de dégâts</p></td></tr><tr><td><p><strong>5–6</strong></p></td><td><p>Décroissante</p></td><td><p>+1 à l’Esquive</p></td></tr></tbody></table><p>Une fois par repos, vous pouvez <strong>dépenser un Espoir</strong> pour augmenter de 1 la valeur de ce dé. Si vous augmentez un 6, il devient un 1.</p>",
+      "effects": {
+        "K7xu1KI8zehJ8kkY": {
+          "name": "Croissante",
+          "description": "<p>+2 aux jets de dégâts</p>"
+        },
+        "7V75lzCjChYmZaZ5": {
+          "name": "Pleine lune",
+          "description": "<p>+3 aux seuils de dégâts</p>"
+        },
+        "b60bHY67KMfRJOrU": {
+          "name": "Décroissante",
+          "description": "<p>+1 à l’Esquive</p>"
+        }
+      },
+      "actions": {
+        "k5KPbB12hfutbvTj": {
+          "name": "Nouvelle lune : dépenser un Espoir",
+          "description": ""
         }
       }
     },
     "Maestro": {
       "name": "Maestro",
-      "description": "<p>Vos chants galvanisants renforcent le courage de ceux qui les écoutent. Lorsque vous donnez un <strong>dé de Ralliement</strong> à un allié, il peut <strong>gagner 1 Espoir</strong> ou <strong>récupérer 1 Stress</strong>.</p>"
+      "description": "<p>Vos chants de ralliement décuplent le courage de ceux qui les écoutent. Lorsque vous accordez un <strong>dé de Ralliement</strong> à un allié, il peut <strong>gagner un Espoir</strong> ou <strong>effacer un Stress</strong>.</p>"
     },
     "Manipulate Magic": {
       "name": "Manipuler la magie",
-      "description": "<p>Votre origine primordiale vous permet de modifier l’essence de la magie elle-même. Après avoir lancé un sort ou effectué une attaque avec une arme qui inflige des dégâts magiques, vous pouvez cocher 1 Stress pour effectuer l’une des actions suivantes :</p><ul><li><p>Augmenter la portée du sort ou de l’attaque d’un cran</p></li><li><p>Gagner un bonus de +2 au résultat du jet d’action</p></li><li><p>Doubler un dé de dégâts de votre choix</p></li><li><p>Toucher une cible supplémentaire à portée</p></li></ul>",
+      "description": "<p>Votre Origine primordiale vous permet de modifier l’essence de la magie elle-même. Après avoir lancé un sort ou effectué une attaque à l’aide d’une arme qui inflige des dégâts magiques, vous pouvez cocher un Stress pour effectuer l’une des actions suivantes :</p><ul><li><p>Augmenter la portée du sort ou de l’attaque d’un cran</p></li><li><p>Ajouter un bonus de +2 au résultat du jet d’action</p></li><li><p>Doubler un dé de dégâts de votre choix</p></li><li><p>Toucher une cible supplémentaire à portée</p></li></ul>",
       "actions": {
         "KL5l4QJjPtDiDBSv": {
           "name": "Manipuler",
-          "description": "<p>Votre origine primordiale vous permet de modifier l’essence de la magie elle-même. Après avoir lancé un sort ou effectué une attaque avec une arme qui inflige des dégâts magiques, vous pouvez cocher 1 Stress pour effectuer l’une des actions suivantes :</p><ul><li><p>Augmenter la portée du sort ou de l’attaque d’un cran</p></li><li><p>Gagner un bonus de +2 au résultat du jet d’action</p></li><li><p>Doubler un dé de dégâts de votre choix</p></li><li><p>Toucher une cible supplémentaire à portée</p></li></ul>"
+          "description": ""
         }
       }
     },
+    "Martial Artist": {
+      "name": "Maître des arts martiaux",
+      "description": "<p>Optez pour le Maître des arts martiaux si vous voulez recourir à toute une palette de styles de combat pour éliminer vos ennemis.</p>"
+    },
     "Martial Preparation": {
       "name": "Préparation martiale",
-      "description": "<p>Vous êtes un guerrier inspirant pour tous ceux qui voyagent avec vous. Votre groupe peut utiliser le mouvement de repos Préparation martiale. Pour utiliser ce mouvement durant un repos, décrivez comment vous instruisez et entraînez votre groupe. Vous et chaque allié qui choisit ce mouvement de repos gagnez un <strong>d6</strong> Dé du Tueur. Un personnage disposant d’un Dé du Tueur peut le dépenser pour le lancer et ajouter le résultat à un jet d’attaque ou de dégâts de son choix.</p>"
+      "description": "<p>Vous êtes un guerrier inspirant pour vos compagnons de voyage. Votre groupe accède à l’acte de pause Préparation martiale. Pour l’utiliser lors d’un repos, décrivez comment vous entraînez votre groupe et lui enseignez quelques astuces. Vous et chaque allié qui opte pour cet acte de pause gagnez un <strong>d6</strong> comme dé Tueur. Un PJ disposant d’un dé Tueur peut le dépenser pour le lancer et ajouter son résultat à un jet d’attaque ou de dégâts de son choix.</p>"
+    },
+    "Menacing Reach": {
+      "name": "Allonge menaçante",
+      "description": "<p><strong>Dépensez une Faveur</strong> pour augmenter d’un cran la portée de votre arme principale (par exemple de Mêlée à Très courte, ou de Très courte à Courte), jusqu’à une portée Très longue au maximum. Cet effet prend fin lorsque vous réussissez une attaque avec cette arme.</p>",
+      "effects": {
+        "akwjK1zhFDkePo8z": {
+          "name": "Allonge menaçante",
+          "description": "<p>La portée de votre arme principale a augmenté d’un cran (par exemple de Mêlée à Très courte, ou de Très courte à Courte), jusqu’à une portée Très longue au maximum. Cet effet prend fin lorsque vous réussissez une attaque avec cette arme.</p>"
+        }
+      },
+      "actions": {
+        "9dAy5Pd1zPr7Tda8": {
+          "name": "Dépenser une Faveur",
+          "description": ""
+        }
+      }
+    },
+    "Moon": {
+      "name": "Lune",
+      "description": "<p>Optez pour la Lune si vous voulez incarner une puissance céleste qui décuple votre magie.</p>"
+    },
+    "Moonbeam": {
+      "name": "Rayon de lune",
+      "description": "<p>Une fois par session, vous pouvez faire apparaître une colonne de clair de lune qui illumine la zone à Courte portée jusqu’à la fin de la scène. Vos alliés et vous, tant que vous baignez dans cette lumière, gagnez un bonus de +1 aux <strong>jets d’Incantation</strong> et percez à jour les illusions.</p>",
+      "effects": {
+        "91YMJHhyGeGj7zwm": {
+          "name": "Rayon de lune",
+          "description": "<p>Vos alliés et vous, tant que vous baignez dans cette lumière, gagnez un bonus de +1 aux <strong>jets d’Incantation</strong> et percez à jour les illusions.</p>"
+        }
+      },
+      "actions": {
+        "Zb9m9fJdc5aR2sTT": {
+          "name": "",
+          "description": ""
+        }
+      }
     },
     "Natural Evasion": {
       "name": "Esquive naturelle",
-      "description": "<p>Vous pouvez invoquer votre élément pour vous protéger des attaques. Lorsqu’un jet d’attaque contre vous réussit, vous pouvez <strong>cocher 1 Stress</strong> et décrire comment vous utilisez votre élément pour vous défendre. Dans ce cas, lancez 1d6 et ajoutez son résultat à votre Esquive contre cette attaque.</p>",
+      "description": "<p>Vous pouvez faire appel à votre élément pour vous protéger. Lorsque quelqu’un réussit un jet d’attaque contre vous, vous pouvez <strong>cocher un Stress</strong> et décrire comment vous utilisez votre élément pour vous défendre. Lancez ensuite un <strong>d6</strong> et ajoutez son résultat à votre Esquive contre cette attaque.</p>",
       "actions": {
         "amJMKDdSgJHsOsOB": {
           "name": "Esquiver",
-          "description": "<p>Vous pouvez invoquer votre élément pour vous protéger des attaques. Lorsqu’un jet d’attaque contre vous réussit, vous pouvez <strong>cocher 1 Stress</strong> et décrire comment vous utilisez votre élément pour vous défendre. Dans ce cas, lancez 1d6 et ajoutez son résultat à votre Esquive contre cette attaque.</p>"
+          "description": ""
         }
       }
     },
     "Nemesis": {
       "name": "Némésis",
-      "description": "<p><strong>Dépensez 2 Espoirs</strong> pour désigner un ennemi juré jusqu’à votre prochain repos. Tant que vous attaquez cet ennemi, vous pouvez échanger les résultats de vos dés d’Espoir et de Peur. Vous ne pouvez avoir qu’un seul ennemi juré à la fois.</p>",
+      "description": "<p><strong>Dépensez 2 Espoirs</strong> pour Prioriser un adversaire jusqu’à votre prochain repos. Lorsque vous attaquez votre adversaire Priorisé, vous pouvez échanger le résultat de vos dés d’Espoir et de Peur. Vous ne pouvez Prioriser qu’un seul adversaire à la fois.</p>",
       "effects": {
         "JoBFHkhLbm4JyuZm": {
           "name": "Némésis",
-          "description": "<p>Lorsque vous attaquez votre ennemi juré, vous pouvez échanger les résultats de vos dés d’Espoir et de Peur. Vous ne pouvez avoir qu’un seul ennemi juré à la fois.</p>"
+          "description": "<p>Lorsque vous attaquez votre adversaire Priorisé, vous pouvez échanger le résultat de vos dés d’Espoir et de Peur. Vous ne pouvez Prioriser qu’un seul adversaire à la fois.</p>"
         }
       },
       "actions": {
         "Rgc7kBmU3kjHKvfx": {
           "name": "Dépenser 2 Espoirs",
-          "description": "<p><strong>Dépensez 2 Espoirs</strong> pour désigner un ennemi juré jusqu’à votre prochain repos. Lorsque vous attaquez cet ennemi, vous pouvez échanger les résultats de vos dés d’Espoir et de Peur. Vous ne pouvez avoir qu’un seul ennemi juré à la fois.</p>"
+          "description": ""
         }
       }
     },
+    "Night's Glamour": {
+      "name": "Parure nocturne",
+      "description": "<p>Effectuez un <strong>jet d’Incantation (13)</strong> pour revêtir une <em>Parure</em> ensorcelante. Tant que vous portez votre <em>Parure</em>, vous avez un avantage sur les jets qui tirent parti de votre apparence illusoire. De plus, les adversaires à Courte portée doivent cocher un Stress pour vous attaquer.</p><p>À moins que vous ne <strong>cochiez un Stress</strong> pour la maintenir, votre <em>Parure</em> se dissipe lorsque vous cochez un point de Blessure ou infligez des dégâts.</p>",
+      "effects": {
+        "jL8e92ig2yV2KTpJ": {
+          "name": "Sous la Parure",
+          "description": "<p>Tant que vous portez votre <em>Parure</em>, vous avez un avantage sur les jets qui tirent parti de votre apparence illusoire. De plus, les adversaires à Courte portée doivent cocher un Stress pour vous attaquer.</p><p>À moins que vous ne <strong>cochiez un Stress</strong> pour la maintenir, votre <em>Parure</em> se dissipe lorsque vous cochez un point de Blessure ou infligez des dégâts.</p>"
+        }
+      },
+      "actions": {
+        "X4ifJfMZe9ywj6U5": {
+          "name": "Jet d’Incantation",
+          "description": ""
+        }
+      }
+    },
+    "Nightwalker": {
+      "name": "Marchenuit",
+      "description": "<p>Optez pour le Marchenuit si vous voulez manipuler les ombres pour manœuvrer dans votre environnement.</p>"
+    },
+    "Not Done Yet": {
+      "name": "Ce n’est pas fini",
+      "description": "<p>Lorsque vous subissez des dégâts Graves, vous pouvez gagner un Espoir ou effacer un Stress.</p>",
+      "actions": {
+        "wRaYxWWJklfQnGkE": {
+          "name": "Gagner 1 Espoir",
+          "description": ""
+        },
+        "adUe1ZFmH1JWW0b3": {
+          "name": "Effacer un Stress",
+          "description": ""
+        }
+      }
+    },
+    "Otherwordly": {
+      "name": "Surnaturelle",
+      "description": "<p>Lorsque vous réussissez une attaque, vous pouvez infliger des dégâts physiques ou magiques.</p>",
+      "effects": {
+        "RtscqiOS754ouvOM": {
+          "name": "Posture : Surnaturelle",
+          "description": "<p>Lorsque vous réussissez une attaque, vous pouvez infliger des dégâts physiques ou magiques.</p>"
+        }
+      },
+      "actions": {
+        "R6KliyvYNNvAzMbz": {
+          "name": "Adopter la posture",
+          "description": ""
+        }
+      }
+    },
+    "Otherworldly Ire": {
+      "name": "Courroux d’outre-monde",
+      "description": "<p>Une fois par repos, lorsque vous subissez des dégâts, vous pouvez <strong>dépenser autant de Faveurs que vous le souhaitez</strong> pour lancer autant de dés de Protecteur, puis cibler un nombre de créatures à Courte portée égal au résultat le plus élevé. Chaque cible doit cocher un point de Blessure.</p>",
+      "actions": {
+        "r84dWo5C5kKvf9rf": {
+          "name": "Dépenser une Faveur",
+          "description": ""
+        }
+      }
+    },
+    "Overwhelm": {
+      "name": "Déferlement",
+      "description": "<p>Lorsque vous réussissez une attaque contre une cible, vous pouvez <strong>dépenser un Espoir</strong> pour la projeter à Courte portée ou l’obliger à cocher un Stress.</p>",
+      "actions": {
+        "mjIdxGa5T9MzPk3D": {
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Pact of the Endless": {
+      "name": "Pacte de l’Éternel",
+      "description": "<p>Optez pour le Pacte de l’Éternel si vous voulez tenir bon face à vos ennemis et échapper à la mort.</p>"
+    },
+    "Pact of the Wrathful": {
+      "name": "Pacte de la Colère",
+      "description": "<p>Optez pour le Pacte de la Colère si vous voulez anéantir ceux qui agissent contre vous.</p>"
+    },
     "Partner-in-Arms": {
-      "name": "Compagnon d’armes",
-      "description": "<p>Lorsqu’un allié à portée Très courte subit des dégâts, vous pouvez cocher un emplacement d’armure pour réduire la gravité d’un seuil.</p>",
+      "name": "Frères d’armes",
+      "description": "<p>Lorsqu’un allié situé à Très courte portée subit des dégâts, vous pouvez cocher un Emplacement d’armure pour réduire leur sévérité d’un seuil.</p>",
       "actions": {
         "D6ClOGDgu6cLanjE": {
-          "name": "Cocher un emplacement d’armure",
-          "description": "<p>Lorsqu’un allié à portée Très courte subit des dégâts, vous pouvez cocher un emplacement d’armure pour réduire la gravité d’un seuil.</p>"
+          "name": "Cocher un Emplacement d’armure",
+          "description": ""
         }
       }
     },
     "Path Forward": {
       "name": "Itinéraire direct",
-      "description": "<p>Lorsque vous vous rendez à un endroit que vous avez déjà visité ou bien un endroit où se trouvait un objet actuellement en votre possession, vous identifiez le chemin le plus court et le plus direct vers votre destination.</p>"
+      "description": "<p>Vous identifiez le chemin le plus direct vers votre destination tant qu’il s’agit d’un endroit que vous avez déjà visité ou que vous avez sur vous un objet provenant de cet endroit.</p>"
     },
-    "Perfect Recall": {
-      "name": "Souvenir parfait",
-      "description": "<p>Une fois par repos, lorsque vous récupérez une carte de domaine dans votre Caveau, vous pouvez réduire son coût de récupération de 1.</p>",
+    "Patron's Fury": {
+      "name": "Furie du protecteur",
+      "description": "<p><strong>Dépensez une Faveur</strong> pour imprégner vos attaques de la puissance de votre protecteur, jusqu’à ce que vous infligiez des dégâts Graves ou jusqu’à la fin de la scène. Lorsque vous lancez des dégâts alors que cet effet est actif, vous lancez aussi un nombre de dés de Protecteur égal à votre palier et ajoutez leur total aux dégâts infligés.</p>",
+      "effects": {
+        "A8okI37ZgcpYTIL6": {
+          "name": "Furie du protecteur",
+          "description": "<p>Lorsque vous lancez des dégâts alors que cet effet est actif, vous lancez aussi un nombre de dés de Protecteur égal à votre palier et ajoutez leur total aux dégâts infligés.</p>"
+        }
+      },
       "actions": {
-        "rFZj0ZsnJCc0PS3h": {
-          "name": "Récupérer",
-          "description": "<p>Une fois par repos, lorsque vous récupérez une carte de domaine dans votre Caveau, vous pouvez réduire son coût de récupération de 1.</p>"
+        "3oUnlLqQyd0zDHMD": {
+          "name": "Dépenser une Faveur",
+          "description": ""
         }
       }
     },
+    "Patron's Mantle": {
+      "name": "Manteau du protecteur",
+      "description": "<p><strong>Dépensez une Faveur</strong> pour vous draper d’un aspect terrifiant de votre protecteur, jusqu’à ce que vous subissiez des dégâts Graves ou jusqu’à la fin de la scène. Tant que cet effet est actif, vous gagnez un bonus à vos seuils de dégâts égal à votre palier et vous avez un avantage sur les jets d’action visant à intimider une cible.</p>",
+      "effects": {
+        "afUbEgMRpjjlmuOw": {
+          "name": "Manteau du protecteur",
+          "description": "<p>Tant que cet effet est actif, vous gagnez un bonus à vos seuils de dégâts égal à votre palier et vous avez un avantage sur les jets d’action visant à intimider une cible.</p>"
+        }
+      },
+      "actions": {
+        "4rtdJw7LSUvCzsSm": {
+          "name": "Dépenser une Faveur",
+          "description": ""
+        }
+      }
+    },
+    "Perfect Recall": {
+      "name": "Rappel parfait",
+      "description": "<p>Une fois par repos, quand vous récupérez une carte de domaine dans votre caveau, vous pouvez réduire son Prix de rappel de 1.</p>",
+      "actions": {
+        "rFZj0ZsnJCc0PS3h": {
+          "name": "Se souvenir",
+          "description": ""
+        }
+      }
+    },
+    "Poison Compendium": {
+      "name": "Recueil des poisons",
+      "description": "<p>Vous connaissez aussi les poisons suivants :</p><ul><li><p><strong>Vigne de minuit :</strong> la cible subit un désavantage sur ses jets d’attaque jusqu’à ce qu’elle coche un Stress pour se débarrasser de cet état.</p></li><li><p><strong>Racine de gorgone :</strong> la cible devient temporairement <em>Bloquée</em>.</p></li></ul>",
+      "effects": {
+        "bNPKUrkGNZLkWRoF": {
+          "name": "Vigne de minuit",
+          "description": "<p>La cible subit un désavantage sur ses jets d’attaque jusqu’à ce qu’elle coche un Stress pour se débarrasser de cet état.</p>"
+        },
+        "8YpVnj2tXjIZr8PG": {
+          "name": "Racine de gorgone",
+          "description": ""
+        }
+      },
+      "actions": {
+        "GUWDhuWJiqwANvR3": {
+          "name": "Vigne de minuit",
+          "description": "<p>La cible subit un désavantage sur ses jets d’attaque jusqu’à ce qu’elle coche un Stress pour se débarrasser de cet état.</p>"
+        },
+        "tuUUVH5JxDjzF4O9": {
+          "name": "Racine de gorgone",
+          "description": "<p>La cible devient temporairement <em>Bloquée</em>.</p>"
+        }
+      }
+    },
+    "Poisoners Guild": {
+      "name": "Guilde des empoisonneurs",
+      "description": "<p>Optez pour la Guilde des empoisonneurs si vous voulez affaiblir vos cibles par des maux implacables.</p>"
+    },
     "Power of the Gods": {
-      "name": "Pouvoir des dieux",
-      "description": "<p>Lorsque vous volez, vous infligez 1d12 dégâts supplémentaires au lieu de 1d8 grâce à votre spécificité « Ailes de Lumière ».</p>"
+      "name": "Puissance des dieux",
+      "description": "<p>Lorsque vous volez, vous infligez 1d12 dégâts supplémentaires au lieu de 1d8 avec l’aptitude « Ailes de lumière ».</p>"
     },
     "Prepared": {
       "name": "Préparé",
-      "description": "<p>Prenez une carte de domaine supplémentaire de votre niveau ou inférieur, provenant d’un domaine auquel vous avez accès.</p>"
+      "description": "<p>Prenez une carte de domaine supplémentaire d’un niveau égal ou inférieur au vôtre dans un domaine auquel vous avez accès.</p>"
+    },
+    "Primal Origin": {
+      "name": "Origine primordiale",
+      "description": "<p>Optez pour l’Origine primordiale si vous voulez développer la polyvalence de vos sorts pour atteindre une grande puissance.</p>"
+    },
+    "Pummeljoy": {
+      "name": "Ivresse des coups",
+      "description": "<p>Lorsque vous obtenez un succès critique sur une attaque avec une arme de Mêlée, vous gagnez un Espoir supplémentaire, effacez un Stress supplémentaire et gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>",
+      "effects": {
+        "vrE41rsFdA9q6so2": {
+          "name": "Ivresse des coups",
+          "description": "<p>Vous gagnez un bonus de +1 à votre Compétence lors de cette attaque.</p>"
+        }
+      },
+      "actions": {
+        "5FEoHghVphlZp0zQ": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    "Quick": {
+      "name": "Rapide",
+      "description": "<p>Lorsque vous effectuez une attaque, vous pouvez dépenser un Souffle ou <strong>cocher un Stress</strong> pour cibler avec cette attaque une autre créature à portée.</p>",
+      "effects": {
+        "E3nMTwKEtVGuqaqS": {
+          "name": "Posture : Rapide",
+          "description": "<p>Lorsque vous effectuez une attaque, vous pouvez dépenser un Souffle ou <strong>cocher un Stress</strong> pour cibler avec cette attaque une autre créature à portée.</p>"
+        }
+      },
+      "actions": {
+        "PQCbbHf8YZVe6Xqr": {
+          "name": "Adopter la posture",
+          "description": ""
+        }
+      }
     },
     "Regeneration": {
       "name": "Régénération",
-      "description": "<p>Touchez une créature et dépensez 3 Espoirs. Cette créature récupère 1d4 Points de Vie.</p>",
+      "description": "<p>Touchez une créature et dépensez 3 Espoirs. Elle efface 1d4 points de Blessure.</p>",
       "actions": {
         "kD2kWWj0oR7ZxyVs": {
           "name": "Soigner une créature",
-          "description": "<p>Touchez une créature et dépensez 3 Espoirs. Cette créature récupère 1d4 Points de Vie.</p>"
+          "description": ""
         }
       }
     },
     "Regenerative Reach": {
-      "name": "Portée régénératrice",
-      "description": "<p>Vous pouvez cibler des créatures à portée Très courte avec votre spécificité « Régénération ».</p>"
+      "name": "Allonge régénératrice",
+      "description": "<p>Vous pouvez utiliser « Régénération » sur des créatures à Très courte portée.</p>"
     },
     "Reliable Backup": {
-      "name": "Soutien fiable",
-      "description": "<p>Vous pouvez utiliser votre capacité « Un ami dans chaque ville » trois fois par session. Les options suivantes sont ajoutées à la liste des bénéfices que vous pouvez choisir lorsque vous utilisez cette capacité :</p><ul><li><p>Lorsque vous cochez 1 Point de Vie ou plus, ils peuvent se précipiter pour vous protéger, réduisant les Points de Vie cochés de 1.</p></li><li><p>Lorsque vous effectuez un Jet de Présence dans une conversation, ils vous soutiennent. Vous pouvez lancer 1d20 comme votre dé d’Espoir.</p></li></ul>"
+      "name": "Renforts fiables",
+      "description": "<p>Vous pouvez utiliser l’aptitude « Contacts multiples » trois fois par session. Voici de nouvelles options à ajouter à votre liste de choix pour Contacts multiples.</p><ul><li><p>Lorsque vous cochez 1 point de Blessure ou plus, le contact se précipite pour vous protéger et vous réduisez le nombre de points cochés de 1.</p></li><li><p>Il vous apporte son soutien lors d’une conversation nécessitant un jet de Présence. Vous pouvez lancer un d20 comme dé d’Espoir.</p></li></ul>"
+    },
+    "Reliable": {
+      "name": "Fiable",
+      "description": "<p>Vous gagnez un bonus de +1 à vos jets d’attaque.</p>",
+      "effects": {
+        "fwzWT0E4TeDptHek": {
+          "name": "Posture : Fiable",
+          "description": "<p>Vous gagnez un bonus de +1 à vos jets d’attaque.</p>"
+        }
+      },
+      "actions": {
+        "xjwcxV47Ms9zuZdy": {
+          "name": "Adopter la posture",
+          "description": ""
+        }
+      }
     },
     "Revenge": {
-      "name": "Vengeance",
-      "description": "<p>Lorsqu’un adversaire à portée de Mêlée réussit une attaque contre vous, vous pouvez cocher 2 Stress pour contraindre l’attaquant à cocher 1 Point de Vie.</p>",
+      "name": "Revanche",
+      "description": "<p>Lorsqu’un adversaire en Mêlée réussit une attaque contre vous, vous pouvez cocher 2 Stress pour l’obliger à cocher un point de Blessure.</p>",
       "actions": {
         "e00FXbyXZ8bHRY2t": {
-          "name": "Cocher 2 Stress",
-          "description": "<p>Lorsqu’un adversaire à portée de Mêlée réussit une attaque contre vous, vous pouvez cocher 2 Stress pour contraindre l’attaquant à cocher 1 Point de Vie.</p>"
+          "name": "Cocher 1 Stress",
+          "description": ""
         }
       }
     },
     "Rise to the Challenge": {
-      "name": "Se dresser face au danger",
-      "description": "<p>Vous êtes vigilant face au danger croissant. Tant que vous avez 2 Points de Vie ou moins non cochés, vous pouvez lancer un <strong>d20</strong> comme votre dé d’Espoir.</p>"
+      "name": "Relevez le défi",
+      "description": "<p>Vous êtes vigilant face à un danger imminent. Tant qu’il vous reste seulement 2 points de Blessure ou moins non cochés, vous pouvez lancer un <strong>d20</strong> comme dé d’Espoir.</p>",
+      "effects": {
+        "1oRkTWqpjbdPJ8XE": {
+          "name": "Relevez le défi",
+          "description": "<p>Vous êtes vigilant face à un danger imminent. Tant qu’il vous reste seulement 2 points de Blessure ou moins non cochés, vous pouvez lancer un <strong>d20</strong> comme dé d’Espoir.</p>"
+        }
+      }
     },
     "Rousing Speech": {
-      "name": "Discours enflammé",
-      "description": "<p><strong>Une fois par repos long</strong>, vous pouvez prononcer un discours inspirant et sincère. <strong>Tous les alliés</strong> à <strong>portée Longue</strong> <strong>récupèrent 2 Stress</strong>.</p>",
+      "name": "Discours passionné",
+      "description": "<p><strong>Une fois par long repos</strong>, vous pouvez prononcer un discours sincère et inspirant. <strong>Tous les alliés</strong> à <strong>Longue</strong> portée <strong>effacent 2 Stress</strong>.</p>",
       "actions": {
         "WNtHiko4DRGbxKnm": {
-          "name": "Parler à vos alliés !",
-          "description": "<p><span style=\"box-sizing: border-box; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track); color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial\"><strong>Une fois par repos long</strong></span><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">, vous pouvez prononcer un discours inspirant et sincère. </span><span style=\"box-sizing: border-box; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track); color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial\"><strong>Tous les alliés</strong></span><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\"> à portée </span><span style=\"box-sizing: border-box; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track); color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial\"><strong>Longue</strong></span><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\"> </span><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\"><strong>récupèrent 2 Stress</strong></span><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\"><strong>.</strong></span></p>"
+          "name": "Haranguez vos alliés !",
+          "description": "<p><strong>Une fois par long repos</strong>, vous pouvez prononcer un discours sincère et inspirant. <strong>Tous les alliés</strong> à <strong>Longue</strong> portée <strong>effacent 2 Stress</strong><strong>.</strong></p>"
+        }
+      }
+    },
+    "Rugged": {
+      "name": "Coriace",
+      "description": "<p>Vous gagnez un bonus permanent de +3 à votre seuil de dégâts Graves.</p>",
+      "effects": {
+        "SbSlCmhpgMii1NNL": {
+          "name": "Coriace",
+          "description": "<p>Vous gagnez un bonus permanent de +3 à votre seuil de dégâts Graves.</p>"
         }
       }
     },
     "Ruthless Predator": {
       "name": "Prédateur impitoyable",
-      "description": "<p>Lorsque vous effectuez un jet de dégâts, vous pouvez cocher 1 Stress pour gagner un bonus de +1 en Maîtrise. De plus, lorsque vous infligez des dégâts Graves à un adversaire, il doit cocher 1 Stress.</p>",
+      "description": "<p>Lorsque vous effectuez un jet de dégâts, vous pouvez cocher un Stress pour obtenir un bonus de +1 à votre Compétence. De plus, lorsque vous infligez des dégâts Graves à un adversaire, il doit cocher un Stress.</p>",
       "effects": {
         "8BNwCS7ueIQuvn2M": {
           "name": "Prédateur impitoyable",
-          "description": "<p>Lorsque vous effectuez un jet de dégâts, vous pouvez cocher 1 Stress pour gagner un bonus de +1 en Maîtrise. De plus, lorsque vous infligez des dégâts Graves à un adversaire, il doit cocher 1 Stress.</p>"
+          "description": "<p>Lorsque vous effectuez un jet de dégâts, vous pouvez cocher un Stress pour obtenir un bonus de +1 à votre Compétence. De plus, lorsque vous infligez des dégâts Graves à un adversaire, il doit cocher un Stress.</p>"
         }
       },
       "actions": {
         "0YRLL1HC4XS3tX00": {
           "name": "Cocher 1 Stress",
-          "description": "<p>Lorsque vous effectuez un jet de dégâts, vous pouvez cocher 1 Stress pour gagner un bonus de +1 en Maîtrise. De plus, lorsque vous infligez des dégâts Graves à un adversaire, il doit cocher 1 Stress.</p>"
+          "description": ""
         }
       }
     },
     "Sacred Resonance": {
       "name": "Résonance sacrée",
-      "description": "<p>Lorsque vous lancez les dés pour déterminer les dégâts de votre spécificité « Arme spirituelle », tout dé dont le résultat est identique à celui d’un autre dé voit sa valeur doublée. Exemple : si vous lancez deux dés et obtenez deux 5, chacun compte pour 10 points de dégâts, soit un total de 20.</p>"
+      "description": "<p>Lorsque vous lancez les dégâts pour l’aptitude « Arme spirituelle », si vous obtenez deux dés égaux, vous doublez la valeur de chacun. Par exemple, si vous obtenez deux 5, ils comptent comme deux 10.</p>"
+    },
+    "Scary": {
+      "name": "Effrayante",
+      "description": "<p>Lorsque vous réussissez une attaque, la cible doit cocher un Stress.</p>",
+      "effects": {
+        "r0feAH80Gh2x6Hta": {
+          "name": "Posture : Effrayante",
+          "description": "<p>Lorsque vous réussissez une attaque, la cible doit cocher un Stress.</p>"
+        }
+      },
+      "actions": {
+        "00D4ZUNKiBYvwgL6": {
+          "name": "Adopter la posture",
+          "description": ""
+        },
+        "8RhhH4QorYXMAGOj": {
+          "name": "Dégâts de Stress",
+          "description": ""
+        }
+      }
+    },
+    "School Of Knowledge": {
+      "name": "École du savoir",
+      "description": "<p>Optez pour l’École du savoir si vous voulez développer une compréhension approfondie du monde qui vous entoure.</p>"
+    },
+    "School Of War": {
+      "name": "École de la guerre",
+      "description": "<p>Optez pour l’École de la guerre si vous voulez utiliser vos connaissances magiques à des fins violentes.</p>"
+    },
+    "Scorpion's Poise": {
+      "name": "Garde du scorpion",
+      "description": "<p>Vous gagnez un bonus de +2 à votre Esquive contre les attaques d’une créature qui porte votre <em>Marque de mort</em>.</p>",
+      "effects": {
+        "uNKRX6TRyp4PS7xP": {
+          "name": "Garde du scorpion",
+          "description": "<p>Vous gagnez un bonus de +2 à votre Esquive contre les attaques d’une créature qui porte votre <em>Marque de mort</em>.</p>"
+        }
+      }
     },
     "Shadow Stepper": {
-      "name": "Pas de l’ombre",
-      "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone de ténèbres ou dans l’ombre projetée par une autre créature ou un objet, vous pouvez cocher 1 Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. À votre réapparition, vous êtes Dissimulé.</p>",
+      "name": "Pas des ombres",
+      "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous vous déplacez dans une zone d’obscurité ou dans l’ombre projetée par une autre créature ou par un objet, vous pouvez cocher un Stress pour disparaître de l’endroit où vous vous trouvez et réapparaître à l’intérieur d’une autre ombre à Longue portée. Lorsque vous réapparaissez, vous êtes Camouflé.</p>",
       "effects": {
         "RYri0b9z5kq74U5n": {
-          "name": "Pas de l’ombre : Dissimulé",
-          "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone de ténèbres ou dans l’ombre projetée par une autre créature ou un objet, vous pouvez cocher 1 Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. À votre réapparition, vous êtes Dissimulé.</p>"
+          "name": "Pas des ombres : Camouflé",
+          "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous vous déplacez dans une zone d’obscurité ou dans l’ombre projetée par une autre créature ou par un objet, vous pouvez cocher un Stress pour disparaître de l’endroit où vous vous trouvez et réapparaître à l’intérieur d’une autre ombre à Longue portée. Lorsque vous réapparaissez, vous êtes Camouflé.</p>"
         }
       },
       "actions": {
         "g1VIG6VjYKkm11qJ": {
           "name": "Cocher 1 Stress",
-          "description": "<p>Vous pouvez vous déplacer d’ombre en ombre. Lorsque vous entrez dans une zone de ténèbres ou dans l’ombre projetée par une autre créature ou un objet, vous pouvez cocher 1 Stress pour disparaître de l’endroit où vous êtes et réapparaître dans une autre ombre à portée Longue. À votre réapparition, vous êtes Dissimulé.</p>"
+          "description": ""
         }
       }
     },
     "Slayer": {
       "name": "Tueur",
-      "description": "<p>Vous gagnez une réserve de dés appelée Dés de Tueur. Lors d’un jet avec l’Espoir, vous pouvez placer un <strong>d6</strong> sur cette carte au lieu de gagner un point d’Espoir, ajoutant ainsi le dé à la réserve. Vous pouvez stocker un nombre de Dés de Tueur égal à votre Maîtrise. Lorsque vous effectuez un jet d’attaque ou de dégâts, vous pouvez dépenser autant de Dés de Tueur que vous le souhaitez, les lancer et ajouter leur résultat au jet. À la fin de chaque session, retirez tous les Dés de Tueur non utilisés de cette carte et gagnez 1 point d’Espoir par dé retiré.</p>"
+      "description": "<p>Vous gagnez une réserve de dés appelés dés Tueurs. Quand vous effectuez un jet avec Espoir, vous pouvez placer un <strong>d6</strong> sur cette carte et l’ajouter à votre réserve au lieu de gagner de l’Espoir. Vous pouvez stocker un nombre de dés Tueurs égal à votre Compétence. Lorsque vous effectuez un jet d’attaque ou un jet de dégâts, vous pouvez dépenser autant de ces dés que vous le souhaitez pour les lancer aussi et ajouter leur résultat au jet. À la fin de chaque session, vous retirez tous les dés Tueurs de cette carte et vous gagnez un Espoir pour chacun.</p>"
     },
     "Sparing Touch": {
-      "name": "Toucher délicat",
-      "description": "<p>Une fois par repos long, touchez une créature pour lui rendre 2 Points de Vie ou retirer 2 Stress.</p>",
+      "name": "Contact salvateur",
+      "description": "<p>Une fois par long repos, vous touchez une créature et lui effacez 2 points de Blessure ou 2 Stress.</p>",
       "actions": {
         "aanLNQkeO2ZTIqBl": {
-          "name": "Récupérer 2 Points de Vie",
-          "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Une fois par repos long, touchez une créature et faites-lui récupérer 2 Points de Vie ou 2 Stress.</span></p>"
+          "name": "Effacer des points de Blessure",
+          "description": ""
         },
         "cWdzCQJv8RFfi2NR": {
-          "name": "Récupérer 2 Stress",
-          "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Une fois par repos long, touchez une créature et faites-lui récupérer 2 Points de Vie ou 2 Stress.</span></p>"
+          "name": "Effacer un Stress",
+          "description": ""
         }
       }
     },
     "Spirit Weapon": {
       "name": "Arme spirituelle",
-      "description": "<p>Lorsque vous avez une arme équipée avec une portée de Mêlée ou Très courte, elle peut voler de votre main pour attaquer un adversaire situé à portée Courte, puis revenir vers vous. Vous pouvez <strong>cocher un Stress</strong> pour cibler un adversaire supplémentaire dans la même portée avec le même jet d’attaque.</p>",
+      "description": "<p>Lorsque vous avez une arme équipée avec pour portée Mêlée ou Très courte, elle peut quitter votre main et s’envoler attaquer un adversaire à Courte portée avant de vous revenir. Vous pouvez <strong>cocher un Stress</strong> pour cibler un adversaire de plus situé à portée avec le même jet d’attaque.</p>",
       "actions": {
         "TDvWFqAxu7V33UIC": {
-          "name": "Cibler un adversaire supplémentaire",
-          "description": "<p><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Vous pouvez </span><span style=\"box-sizing: border-box; scrollbar-width: thin; scrollbar-color: rgb(93, 20, 43) rgba(0, 0, 0, 0); color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial\">cocher 1 Stress</span><span style=\"color: rgb(239, 230, 216); font-family: Montserrat, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(24, 22, 46, 0.376); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\"> pour cibler un adversaire supplémentaire à portée avec le même jet d’attaque.</span></p>"
+          "name": "Cibler un adversaire de plus",
+          "description": "<p>Vous pouvez cocher un Stress pour cibler un adversaire de plus situé à portée avec le même jet d’attaque.</p>"
         }
       }
     },
+    "Stable": {
+      "name": "Stable",
+      "description": "<p>Vous pouvez dépenser un Souffle au lieu d’un Emplacement d’armure pour réduire des dégâts.</p>",
+      "effects": {
+        "td74xw7ic4NbaYl0": {
+          "name": "Posture : Stable",
+          "description": "<p>Vous pouvez dépenser un Souffle au lieu d’un Emplacement d’armure pour réduire des dégâts.</p>"
+        }
+      },
+      "actions": {
+        "txkpaqhmPRDGtFV2": {
+          "name": "Adopter la posture",
+          "description": ""
+        }
+      }
+    },
+    "Stalwart": {
+      "name": "Robuste",
+      "description": "<p>Optez pour le Robuste si vous voulez parvenir à encaisser des coups puissants tout en continuant à combattre.</p>"
+    },
+    "Stance Fighter": {
+      "name": "Maître des postures",
+      "description": "<p>Vous pouvez puiser dans votre détermination intérieure pour adopter des postures martiales qui vous confèrent des avantages particuliers au combat.</p><p>Prenez la feuille des Postures martiales et choisissez deux postures martiales de palier 1. Chaque fois que votre personnage gagne un niveau, choisissez une posture supplémentaire de votre palier ou d’un palier inférieur.</p><hr><p><em>Pour l’instant, il suffit de prendre les postures souhaitées dans le compendium <strong>Sous-classes —&gt; Aptitudes de sous-classe —&gt; Postures martiales</strong></em></p>"
+    },
+    "Surrounded": {
+      "name": "Encerclé",
+      "description": "<p>Lorsque vous effectuez une attaque avec une arme de Mêlée, vous pouvez <strong>dépenser autant d’Espoirs que vous le souhaitez</strong> pour cibler autant de créatures supplémentaires en Mêlée.</p>",
+      "actions": {
+        "fqSsmnCw9JyQ2Zcb": {
+          "name": "Dépenser des Espoirs",
+          "description": ""
+        }
+      }
+    },
+    "Syndicate": {
+      "name": "Syndicat",
+      "description": "<p>Incarnez le Syndicat si vous voulez disposer d’un réseau de contacts partout où vous allez.</p>"
+    },
     "Thrive in Chaos": {
-      "name": "Prospérer dans le chaos",
-      "description": "<p>Lorsque vous réussissez une attaque, vous pouvez <strong>cocher un Stress</strong> après avoir lancé les dégâts pour forcer la cible à cocher un Point de Vie supplémentaire.</p>",
+      "name": "S’épanouir dans le chaos",
+      "description": "<p>Lorsque vous réussissez une attaque, vous pouvez <strong>cocher un Stress</strong> une fois que vous avez lancé les dés de dégâts pour obliger la cible à cocher un point de Blessure de plus.</p>",
       "actions": {
         "7Z9v7GWswIQFD5YH": {
           "name": "Cocher 1 Stress",
-          "description": "<p>Lorsque vous réussissez une attaque, vous pouvez <strong>cocher 1 Stress</strong> après avoir lancé les dégâts pour contraindre la cible à cocher 1 Point de Vie supplémentaire.</p>"
+          "description": ""
+        }
+      }
+    },
+    "Toxic Concoctions": {
+      "name": "Préparations toxiques",
+      "description": "<p><strong>Cochez un Stress</strong> pour placer <strong>1d4+1</strong> jetons sur cette carte. Lorsque vous réussissez une attaque avec une arme, vous pouvez dépenser un jeton pour infliger un poison à la cible. Vous connaissez les poisons suivants :</p><ul><li><p><strong>Pétale fantôme :</strong> la cible devient temporairement <em>Vulnérable</em>.</p></li><li><p><strong>Spore tombale :</strong> la cible doit aussi cocher un Stress.</p></li><li><p><strong>Herbe-sangsue :</strong> vous infligez <strong>1d6</strong> dégâts supplémentaires lors de cette attaque.</p></li></ul><p>Lorsque vous prenez un long repos, retirez tous les jetons non dépensés.</p>",
+      "effects": {
+        "RfTbHfc8vxmGMjBq": {
+          "name": "Pétale fantôme",
+          "description": "<p>La cible devient temporairement <em>Vulnérable</em>.</p>"
+        }
+      },
+      "actions": {
+        "muouYqVhSxKflJkl": {
+          "name": "Gagner des jetons",
+          "description": "<p><strong>Cochez un Stress</strong> pour placer <strong>1d4+1</strong> jetons sur cette carte.</p>"
+        },
+        "RStmr0d20BrcSQpu": {
+          "name": "Pétale fantôme",
+          "description": "<p>La cible devient temporairement <em>Vulnérable</em>.</p>"
+        },
+        "2cu2lGBt48HOvb3Q": {
+          "name": "Spore tombale",
+          "description": "<p>La cible doit aussi cocher un Stress.</p>"
         }
       }
     },
     "Transcendence": {
       "name": "Transcendance",
-      "description": "<p>Une fois par repos long, vous pouvez vous transformer en une manifestation physique de votre élément. Lorsque vous le faites, décrivez votre transformation et choisissez deux des avantages suivants à conserver jusqu’à votre prochain repos :</p><ul><li><p>Un bonus de +4 à votre seuil de dégâts Graves</p></li><li><p>Un bonus de +1 à un trait de votre choix</p></li><li><p>Un bonus de +1 en Maîtrise</p></li><li><p>Un bonus de +2 en Esquive</p></li></ul>",
+      "description": "<p>Une fois par long repos, vous pouvez vous transformer en une manifestation physique de votre élément. Décrivez alors votre transformation et choisissez deux avantages parmi les suivants que vous conserverez jusqu’à votre prochain repos.</p><ul><li><p>Bonus de +4 à votre seuil de dégâts Graves</p></li><li><p>Bonus de +1 à un trait de personnage de votre choix</p></li><li><p>Bonus de +1 à votre Compétence</p></li><li><p>Bonus de +2 à votre Esquive</p></li></ul>",
       "effects": {
         "zFOpzO3tBJPcZcRc": {
           "name": "Bonus au seuil",
-          "description": "<p><span style=\"box-sizing:border-box;margin:0px;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);font-family:Montserrat, sans-serif\">Bonus de +4 à votre seuil de dégâts Graves</span></p>"
+          "description": "<p>Bonus de +4 à votre seuil de dégâts Graves</p>"
         },
         "cTgSmxkTi89y6sbc": {
           "name": "Bonus au trait",
-          "description": "<p><span style=\"box-sizing:border-box;margin:0px;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);font-family:Montserrat, sans-serif\">Bonus de +1 à un trait de votre choix</span></p>"
+          "description": "<p>Bonus de +1 à un trait de personnage de votre choix</p>"
         },
         "oWf3iXf4dawdbmzd": {
-          "name": "Bonus en Maîtrise",
-          "description": "<p><span style=\"box-sizing:border-box;margin:0px;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);font-family:Montserrat, sans-serif\">Bonus de +1 en Maîtrise</span></p>"
+          "name": "Bonus à la Compétence",
+          "description": "<p>Bonus de +1 à votre Compétence</p>"
         },
         "2LCF6lSnWFqNiPs5": {
-          "name": "Bonus en Esquive",
-          "description": "<p><span style=\"box-sizing:border-box;margin:0px;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);font-family:Montserrat, sans-serif\">Bonus de +2 en Esquive</span></p>"
+          "name": "Bonus à l’Esquive",
+          "description": "<p>Bonus de +2 à votre Esquive</p>"
         }
       },
       "actions": {
         "RIbyJjEkCgqoDmyn": {
           "name": "Se transformer",
-          "description": "<p>Une fois par repos long, vous pouvez vous transformer en une manifestation physique de votre élément. Lorsque vous le faites, décrivez votre transformation et choisissez deux des avantages suivants à conserver jusqu’à votre prochain repos :</p><ul><li><p>Bonus de +4 à votre seuil de dégâts Graves</p></li><li><p>Bonus de +1 à un trait de votre choix</p></li><li><p>Bonus de +1 en Maîtrise</p></li><li><p>Bonus de +2 en Esquive</p></li></ul>"
+          "description": ""
         }
       }
     },
+    "Troubadour": {
+      "name": "Troubadour",
+      "description": "<p>Incarnez un Troubadour si vous voulez jouer de la musique pour aider vos alliés.</p>"
+    },
+    "True Strike": {
+      "name": "Coup assuré",
+      "description": "<p>Une fois par long repos, lorsque vous ratez une attaque, vous pouvez <strong>dépenser un Espoir</strong> pour la transformer en succès.</p>",
+      "actions": {
+        "kECUBjkHOxnSOVqE": {
+          "name": "Dépenser 1 Espoir",
+          "description": ""
+        }
+      }
+    },
+    "Twin Fang": {
+      "name": "Double croc",
+      "description": "<p>Lorsque vous infligez à une cible qui porte votre <em>Marque de mort</em> un poison que vous connaissez, vous pouvez dépenser un jeton supplémentaire pour lui infliger aussi l’effet d’un second poison que vous connaissez.</p>"
+    },
     "Undaunted": {
-      "name": "Intrépide",
-      "description": "<p>Gagnez un bonus permanent de +3 à vos seuils de dégâts.</p>",
+      "name": "Téméraire",
+      "description": "<p>Vous gagnez un bonus permanent de +3 à vos seuils de dégâts.</p>",
       "effects": {
         "zggFRaerHCj1e5F5": {
-          "name": "Intrépide",
-          "description": "<p>Gagnez un bonus permanent de +3 à vos seuils de dégâts.</p>"
+          "name": "Téméraire",
+          "description": "<p>Vous gagnez un bonus permanent de +3 à vos seuils de dégâts.</p>"
         }
       }
     },
     "Unrelenting": {
-      "name": "Inflexible",
-      "description": "<p>Gagnez un bonus permanent de +2 à vos seuils de dégâts.</p>",
+      "name": "Implacable",
+      "description": "<p>Vous gagnez un bonus permanent de +2 à vos seuils de dégâts.</p>",
       "effects": {
         "IKb6yutns8EJZ49M": {
-          "name": "Inflexible",
-          "description": "<p>Gagnez un bonus permanent de +2 à vos seuils de dégâts.</p>"
+          "name": "Implacable",
+          "description": "<p>Vous gagnez un bonus permanent de +2 à vos seuils de dégâts.</p>"
         }
       }
     },
     "Unwavering": {
       "name": "Inébranlable",
-      "description": "<p>Gagnez un bonus permanent de +1 à vos seuils de dégâts.</p>",
+      "description": "<p>Vous gagnez un bonus permanent de +1 à vos seuils de dégâts.</p>",
       "effects": {
         "3wexvo6La4V46aiX": {
           "name": "Inébranlable",
-          "description": "<p>Gagnez un bonus permanent de +1 à vos seuils de dégâts.</p>"
+          "description": "<p>Vous gagnez un bonus permanent de +1 à vos seuils de dégâts.</p>"
         }
       }
     },
     "Vanishing Act": {
-      "name": "Disparition",
-      "description": "<p><strong>Cochez 1 Stress</strong> pour devenir Dissimulé à tout moment. Lorsque vous êtes Dissimulé grâce à cette spécificité, vous effacez automatiquement l’état Entravé si vous le subissez. Vous restez Dissimulé de cette manière jusqu’à ce que vous fassiez un jet avec Peur ou jusqu’à votre prochain repos.</p>",
+      "name": "Disparition totale",
+      "description": "<p>À tout moment, vous pouvez <strong>Cocher un Stress</strong> pour devenir Camouflé. Lorsque vous êtes Camouflé grâce à cette aptitude, vous vous débarrassez automatiquement de l’état Bloqué si vous en souffriez. Vous restez ainsi Camouflé jusqu’à ce que vous fassiez un jet avec Peur ou jusqu’à votre prochain repos.</p>",
       "effects": {
         "czrwqq44sEr0uJ8O": {
-          "name": "Disparition : Dissimulé",
-          "description": "<p>Lorsque vous êtes Dissimulé grâce à cette spécificité, vous effacez automatiquement l’état Entravé si vous le subissez. Vous restez Dissimulé de cette manière jusqu’à ce que vous fassiez un jet avec Peur ou jusqu’à votre prochain repos.</p>"
+          "name": "Disparition totale : Camouflé",
+          "description": "<p>Lorsque vous êtes Camouflé grâce à cette aptitude, vous vous débarrassez automatiquement de l’état Bloqué si vous en souffriez. Vous restez ainsi Camouflé jusqu’à ce que vous fassiez un jet avec Peur ou jusqu’à votre prochain repos.</p>"
         }
       },
       "actions": {
         "BjAECQULugmbVqXU": {
           "name": "Cocher 1 Stress",
-          "description": "<p><strong>Cochez 1 Stress</strong> pour devenir Dissimulé à tout moment. Lorsque vous êtes Dissimulé grâce à cette spécificité, vous effacez automatiquement l’état Entravé si vous le subissez. Vous restez Dissimulé de cette manière jusqu’à ce que vous fassiez un jet avec Peur ou jusqu’à votre prochain repos.</p>"
+          "description": ""
+        }
+      }
+    },
+    "Vengeance": {
+      "name": "Vengeur",
+      "description": "<p>Incarnez le Vengeur si vous voulez faucher les ennemis qui s’en prennent à vos alliés ou à vous.</p>"
+    },
+    "Venomancer": {
+      "name": "Maître des venins",
+      "description": "<p>Vous connaissez aussi les poisons suivants :</p><ul><li><p><strong>Graine de flétrissure :</strong> la cible subit un malus de −3 à ses seuils de dégâts jusqu’à la fin de la scène. Cet effet n’est pas cumulable.</p></li><li><p><strong>Feuille de Peur :</strong> vous infligez des dégâts supplémentaires égaux au résultat de votre dé de Peur lors de cette attaque.</p></li><li><p><strong>Épine de cadavre :</strong> la cible subit un désavantage sur ses jets de réaction jusqu’à la fin de la scène.</p></li></ul>",
+      "effects": {
+        "BAHnbGqeiUj2Eep3": {
+          "name": "Graine de flétrissure",
+          "description": "<p>La cible subit un malus de −3 à ses seuils de dégâts jusqu’à la fin de la scène. Cet effet n’est pas cumulable.</p>"
+        },
+        "QDYqKyEjiJiTEv6C": {
+          "name": "Épine de cadavre",
+          "description": "<p>La cible subit un désavantage sur ses jets de réaction jusqu’à la fin de la scène.</p>"
+        }
+      },
+      "actions": {
+        "uTNhXJiy5YAG0FdS": {
+          "name": "Graine de flétrissure",
+          "description": "<p>La cible subit un malus de −3 à ses seuils de dégâts jusqu’à la fin de la scène. Cet effet n’est pas cumulable.</p>"
+        },
+        "8CcarGtcoIg3Dmah": {
+          "name": "Épine de cadavre",
+          "description": "<p>La cible subit un désavantage sur ses jets de réaction jusqu’à la fin de la scène.</p>"
+        }
+      }
+    },
+    "Vexing Malison": {
+      "name": "Malédiction lancinante",
+      "description": "<p>Vous avez un avantage sur vos attaques contre les créatures frappées d’un Maléfice.</p>",
+      "effects": {
+        "Rmw3sZTEYIejs3Va": {
+          "name": "Malédiction lancinante",
+          "description": "<p>Vous avez un avantage sur vos attaques contre les créatures frappées d’un Maléfice.</p>"
+        }
+      }
+    },
+    "Vigilant": {
+      "name": "Vigilante",
+      "description": "<p>Lorsqu’une attaque vous prend pour cible, vous pouvez <strong>cocher un Stress</strong> pour gagner contre elle un bonus de <strong>[[/r d6]]</strong> à votre Esquive.</p>",
+      "effects": {
+        "3ywLEf7h2TaVzOCf": {
+          "name": "Posture : Vigilante",
+          "description": "<p>Lorsqu’une attaque vous prend pour cible, vous pouvez <strong>cocher un Stress</strong> pour gagner contre elle un bonus de <strong>d6</strong> à votre Esquive.</p>"
+        }
+      },
+      "actions": {
+        "4oZ4pFro1PnCoENs": {
+          "name": "Adopter la posture",
+          "description": ""
+        },
+        "akBB4AYAAZBpxLxA": {
+          "name": "Cocher 1 Stress",
+          "description": ""
         }
       }
     },
     "Virtuoso": {
       "name": "Virtuose",
-      "description": "<p>Vous comptez parmi les plus grands maîtres de votre art et votre talent est sans limites. Vous pouvez exécuter chacune des chansons de votre spécificité <strong>« Interprète talentueux »</strong> <strong>deux fois par repos long.</strong></p>"
+      "description": "<p>Vous faites partie des plus grands artistes et votre talent est sans limites. Vous pouvez interpréter chaque chant de l’aptitude <strong>« Artiste talentueux »</strong> <strong>deux fois par long repos</strong> au lieu d’une seule.</p>"
     },
-    "Warden’s Protection": {
-      "name": "Protection du gardien",
-      "description": "<p>Une fois par repos long, dépensez 2 Espoirs pour faire récupérer 2 Points de Vie à 1d4 alliés à portée Courte.</p>",
+    "Walk Between Worlds": {
+      "name": "Passer entre les mondes",
+      "description": "<p>Lors d’un moment de calme, effectuez un <strong>jet d’Incantation (13)</strong>. Une fois par repos, sur un succès, vous pouvez <strong>cocher un Stress</strong> pour franchir le voile de la mort et vous entretenir avec les esprits des environs. Placez sur cette carte un nombre de jetons égal à votre trait d’Incantation, et retirez-en un chaque fois qu’un esprit répond à une question. Lorsque le dernier jeton est retiré, ou à la fin de la scène, vous regagnez le Royaume mortel à l’endroit même où vous l’aviez quitté.</p>",
       "actions": {
-        "ozYzhQfRt5sp19di": {
-          "name": "Soigner",
-          "description": "<p>Une fois par repos long, dépensez 2 Espoirs pour faire récupérer 2 Points de Vie à [[/r 1d4]] alliés à portée Courte.</p>"
+        "KPwMmCHMYD1ByXDt": {
+          "name": "Jet d’Incantation",
+          "description": ""
         }
       }
     },
+    "Warden of Renewal": {
+      "name": "Protecteur du renouveau",
+      "description": "<p>Incarnez un Protecteur du Renouveau si vous voulez utiliser une puissante magie pour soigner votre groupe.</p>"
+    },
+    "Warden of the Elements": {
+      "name": "Protecteur des éléments",
+      "description": "<p>Optez pour le Protecteur des éléments si vous voulez incarner les éléments naturels du monde sauvage.</p>"
+    },
+    "Warden's Protection": {
+      "name": "Soutien du protecteur",
+      "description": "<p>Une fois par long repos, vous pouvez dépenser 2 Espoirs pour effacer 2 points de Blessure à 1d4 alliés à Courte portée.</p>",
+      "actions": {
+        "ozYzhQfRt5sp19di": {
+          "name": "Soins",
+          "description": "<p>Une fois par long repos, vous pouvez dépenser 2 Espoirs pour effacer 2 points de Blessure à [[/r 1d4]] alliés à Courte portée.</p>"
+        }
+      }
+    },
+    "Wayfinder": {
+      "name": "Explorateur",
+      "description": "<p>Optez pour l’Explorateur si vous voulez traquer vos proies et les frapper avec une puissance destructrice.</p>"
+    },
     "Weapon Specialist": {
       "name": "Spécialiste des armes",
-      "description": "<p>Vous pouvez manier plusieurs armes avec une aisance redoutable. Lorsque vous réussissez une attaque, vous pouvez <strong>dépenser 1 Espoir</strong> pour ajouter l’un des dés de dégâts de votre arme secondaire au jet de dégâts. De plus, une fois par repos long, lorsque vous lancez vos Dés de Tueur, vous pouvez relancer tous les 1.</p>",
+      "description": "<p>Vous pouvez manier plusieurs armes avec une aisance redoutable. Lorsque vous réussissez une attaque, vous pouvez <strong>dépenser un Espoir</strong> pour ajouter l’un des dés de dégâts de votre arme secondaire au jet de dégâts. De plus, une fois par long repos, lorsque vous lancez vos dés Tueurs, relancez tous les 1.</p>",
       "actions": {
         "vay9rVXJS3iksaVR": {
           "name": "Dépenser 1 Espoir",
-          "description": "<p>Vous pouvez manier plusieurs armes avec une aisance redoutable. Lorsque vous réussissez une attaque, vous pouvez <strong>dépenser 1 Espoir</strong> pour ajouter l’un des dés de dégâts de votre arme secondaire au jet de dégâts.</p>"
+          "description": "<p>Vous pouvez manier plusieurs armes avec une aisance redoutable. Lorsque vous réussissez une attaque, vous pouvez <strong>dépenser un Espoir</strong> pour ajouter l’un des dés de dégâts de votre arme secondaire au jet de dégâts.</p>"
         },
         "1bBFfxmywJpx5tfk": {
           "name": "Relancer",
-          "description": "<p>De plus, une fois par repos long, lorsque vous lancez vos Dés de Tueur, relancez tous les 1.</p>"
+          "description": "<p>De plus, une fois par long repos, lorsque vous lancez vos dés Tueurs, relancez tous les 1.</p>"
         }
       }
     },
     "Well-Connected": {
-      "name": "Bien connecté",
-      "description": "<p>Lorsque vous arrivez dans une ville ou un environnement important, vous connaissez quelqu’un qui vit là-bas. Donnez-lui un nom, notez en quoi il pourrait vous être utile, puis choisissez un fait dans la liste suivante :</p><ul><li><p>Ils me doivent une faveur, mais ils seront difficiles à trouver.</p></li><li><p>Ils vont demander quelque chose en échange.</p></li><li><p>Ils ont toujours beaucoup d’ennuis.</p></li><li><p>Nous étions ensemble autrefois. C’est une longue histoire.</p></li><li><p>Nous ne nous sommes pas quittés en bons termes.</p></li></ul>"
+      "name": "Réseau de relations",
+      "description": "<p>Lorsque vous arrivez dans une ville de taille respectable, vous connaissez quelqu’un qui y réside. Donnez-lui un nom, indiquez comment vous pensez qu’il pourra vous être utile et choisissez un élément de la liste suivante.</p><ul><li><p>Il me doit une faveur, mais il va être difficile à trouver.</p></li><li><p>Il va me demander quelque chose en échange.</p></li><li><p>Il a toujours une montagne de problèmes.</p></li><li><p>Nous étions ensemble autrefois. C’est une longue histoire.</p></li><li><p>Nous nous sommes quittés en mauvais termes.</p></li></ul>"
+    },
+    "Winged Sentinel": {
+      "name": "Sentinelle ailée",
+      "description": "<p>Incarnez une Sentinelle ailée si vous voulez vous envoler et porter des coups destructeurs depuis les cieux.</p>"
     },
     "Wings of Light": {
       "name": "Ailes de lumière",
-      "description": "<p>Vous pouvez voler. Tant que vous êtes en vol, vous pouvez :</p><ul><li><p>Cocher 1 Stress pour soulever et transporter une créature consentante de taille similaire à la vôtre ou plus petite.</p></li><li><p>Dépenser 1 Espoir pour infliger +1d8 dégâts supplémentaires lors d’une attaque réussie.</p></li></ul>",
+      "description": "<p>Vous pouvez voler. Tant que vous volez, vous pouvez effectuer les actions suivantes :</p><ul><li><p>Cocher un Stress pour attraper et emporter une créature consentante approximativement de votre taille ou moins.</p></li><li><p>Dépenser un Espoir pour infliger 1d8 dégâts de plus sur une attaque réussie.</p></li></ul>",
       "effects": {
         "PfCwuVbKLxhnrm9X": {
           "name": "Ailes de lumière",
-          "description": "<p>Infligez +1d8 dégâts supplémentaires lors d’une attaque réussie.</p>"
+          "description": "<p>Infliger 1d8 dégâts de plus sur une attaque réussie.</p>"
         }
       },
       "actions": {
         "rg2sLCTqY2rTo861": {
           "name": "Cocher 1 Stress",
-          "description": "<p>Cochez 1 Stress pour soulever et transporter une autre créature consentante d’une taille approximativement égale ou plus petite que la vôtre.</p>"
+          "description": "<p>Cocher un Stress pour attraper et emporter une créature consentante approximativement de votre taille ou moins.</p>"
         },
         "1qjnoz5I7NqrWMkp": {
           "name": "Dépenser 1 Espoir",
-          "description": "<p>Dépensez 1 Espoir pour infliger +1d8 dégâts supplémentaires lors d’une attaque réussie.</p>"
+          "description": "<p>Dépenser un Espoir pour infliger 1d8 dégâts de plus sur une attaque réussie.</p>"
         }
       }
     },
-    "Beastbound": {
-      "name": "Lien bestial",
-      "description": "<p>Vous souhaitez nouer un lien profond avec un allié animal.</p>"
-    },
-    "Call Of The Brave": {
-      "name": "L’appel des braves",
-      "description": "<p>Choisissez « L’appel des braves » si vous souhaitez utiliser la puissance de vos ennemis pour alimenter votre propre force.</p>"
-    },
-    "Call Of The Slayer": {
-      "name": "L’appel du tueur",
-      "description": "<p>Choisissez « L’appel du tueur » si vous souhaitez abattre vos adversaires avec une force immense.</p>"
-    },
-    "Divine Wielder": {
-      "name": "Porteur Divin",
-      "description": "<p>Choisissez « Porteur Divin » si vous souhaitez dominer le champ de bataille avec une arme légendaire.</p>"
-    },
-    "Elemental Origin": {
-      "name": "Origine élémentaire",
-      "description": "<p>Choisissez « Origine élémentaire » si vous souhaitez canaliser la magie brute pour</p><p>prendre la forme d’un élément particulier.</p>"
-    },
-    "Nightwalker": {
-      "name": "Arpenteur des ombres",
-      "description": "<p>Vous souhaitez manipuler les ombres pour vous faufiler dans le décor.</p>"
-    },
-    "Primal Origin": {
-      "name": "Origine primordiale",
-      "description": "<p>Choisissez la carte « Origine primordiale » si vous souhaitez étendre la polyvalence de vos sorts de manière spectaculaire.</p>"
-    },
-    "School Of Knowledge": {
-      "name": "École du savoir",
-      "description": "<p><em>Choisissez « École du savoir » si vous souhaitez développer une compréhension aiguisée du monde qui vous entoure.</em></p>"
-    },
-    "School Of War": {
-      "name": "École de guerre",
-      "description": "<p><em>Choisissez « École de guerre » si vous souhaitez utiliser la magie pour commettre des actes violents.</em></p>"
-    },
-    "Stalwart": {
-      "name": "Robuste",
-      "description": "<p>Vous souhaitez encaisser des coups violents et continuer à vous battre.</p>"
-    },
-    "Syndicate": {
-      "name": "Syndicat",
-      "description": "<p>Vous souhaitez disposer d'un réseau de contacts partout où vous allez.</p>"
-    },
-    "Troubadour": {
-      "name": "Troubadour",
-      "description": "<p>Vous souhaitez jouer de la musique pour encourager vos alliés.</p>"
-    },
-    "Vengeance": {
-      "name": "Vengeance",
-      "description": "<p>Vous souhaitez terrasser les ennemis qui vous nuisent ou nuisent à vos alliés.</p>"
-    },
-    "Warden of Renewal": {
-      "name": "Gardien du renouveau",
-      "description": "<p>Vous souhaitez utiliser une magie puissante pour soigner votre groupe.</p>"
-    },
-    "Warden of the Elements": {
-      "name": "Gardien des éléments",
-      "description": "<p>Vous souhaitez incarner les éléments naturels de la nature sauvage.</p>"
-    },
-    "Wayfinder": {
-      "name": "Traqueur",
-      "description": "<p>Vous souhaitez traquer votre proie et frapper avec une force meurtrière.</p>"
-    },
-    "Winged Sentinel": {
-      "name": "Sentinelle ailée",
-      "description": "<p>Choisissez « Sentinelle ailée » si vous souhaitez prendre votre envol et asséner des coups écrasants depuis le ciel.</p>"
-    },
     "Wordsmith": {
-      "name": "Forgeur de mots",
-      "description": "<p>Vous souhaitez utiliser des jeux de mots habiles et captiver les foules.</p>"
+      "name": "Génie des mots",
+      "description": "<p>Optez pour le Génie des mots si vous voulez user de jeux de mots habiles et captiver les foules.</p>"
     }
   }
 }

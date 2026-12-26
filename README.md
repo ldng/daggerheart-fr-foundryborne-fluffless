@@ -2,7 +2,7 @@
 
 l'original est ici : https://gitlab.com/sasmira/daggerheart-fr-foundryborne
 
-Ce fork enlève le fluff visuel et auditif qui a peu de choses à daire dans une traduction.
+Ce fork enlève le fluff visuel et sonore qui, AMHA, n'ont pas leur place dans une traduction.
 Les goûts, les couleurs, toussa toussa ..
 
 --
@@ -41,4 +41,4 @@ Pour l'installer, suivez les instructions suivantes :
 
 ## Version & Compatibilité
 
-- Compatibilité Foundry VTT v13.
+- Compatibilité Foundry VTT v14.

@@ -1,0 +1,139 @@
+{
+  "label": "Transformations",
+  "mapping": {
+    "description": "system.description",
+    "effects": {
+      "path": "effects",
+      "converter": "effects"
+    },
+    "actions": {
+      "path": "system.actions",
+      "converter": "actions"
+    }
+  },
+  "folders": {
+    "Transformation Features": "Aptitudes de transformation"
+  },
+  "entries": {
+    "Change Shape": {
+      "name": "Changer d’apparence",
+      "description": "<p>Pendant un repos, vous pouvez consacrer un acte de pause à échanger votre ascendance actuelle contre une autre. Décrivez alors comment votre apparence se transforme.</p>"
+    },
+    "Corpse": {
+      "name": "Cadavre",
+      "description": "<p>Pendant un repos, vous ne pouvez effacer des points de Blessure que si vous disposez des restes d’une créature morte récemment. Décrivez comment vous vous servez de ces matériaux pour entretenir votre dépouille.</p>"
+    },
+    "Demigod": {
+      "name": "Demi-dieu",
+      "description": "<p>Les demi-dieux sont des créatures mortelles dans les veines desquelles coule le sang des dieux.</p>"
+    },
+    "Ephemeral": {
+      "name": "Éphémère",
+      "description": "<p>Votre corps oscille sans cesse entre le tangible et l’intangible. Vous êtes résistant aux dégâts physiques, vous subissez le double des dégâts magiques et vous pouvez <strong>cocher 2 Stress</strong> pour traverser un instant un objet solide.</p>",
+      "effects": {
+        "4G5m6sQQ3npqoK77": {
+          "name": "Éphémère",
+          "description": "<p>Votre corps oscille sans cesse entre le tangible et l’intangible. Vous êtes résistant aux dégâts physiques et vous subissez le double des dégâts magiques.</p>"
+        }
+      },
+      "actions": {
+        "pBliCoFhJ1tpOfFN": {
+          "name": "Cocher 2 Stress",
+          "description": "<p><strong>Cochez 2 Stress</strong> pour traverser un instant un objet solide.</p>"
+        }
+      }
+    },
+    "Fangs": {
+      "name": "Crocs",
+      "description": "<p>Effectuez une attaque avec le trait de votre choix pour mordre une cible en Mêlée. Sur un succès, vous lui infligez <strong>d6</strong> dégâts physiques basés sur votre Compétence.</p>",
+      "actions": {
+        "7kgzg2tHOozuendx": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    "Feed": {
+      "name": "Se nourrir",
+      "description": "<p>Lorsque vous réussissez une attaque « Crocs » contre une créature qui peut saigner, vous pouvez <strong>cocher un Stress</strong> pour vous nourrir. Placez sur cette carte autant de jetons que la cible coche de points de Blessure. Vous pouvez garder jusqu’à 6 jetons à la fois. Avant d’effectuer un jet d’action, vous pouvez dépenser un jeton pour que votre dé de Peur devienne un <strong>d20</strong>. Lorsque vous prenez un long repos, retirez un jeton. Tant qu’il n’y a aucun jeton sur cette carte, vous effectuez vos jets d’action et de réaction avec un désavantage.</p>",
+      "actions": {
+        "aIjaPMtGneklpOgS": {
+          "name": "Cocher 1 Stress",
+          "description": "<p>Lorsque vous réussissez une attaque « Crocs » contre une créature qui peut saigner, vous pouvez <strong>cocher un Stress</strong> pour vous nourrir. Placez sur cette carte autant de jetons que la cible coche de points de Blessure.</p>"
+        }
+      }
+    },
+    "Ghost": {
+      "name": "Fantôme",
+      "description": "<p>Les fantômes sont les esprits d’anciens vivants qui restent liés au Royaume mortel.</p>"
+    },
+    "Gifted": {
+      "name": "Doué",
+      "description": "<p>Vous gagnez un bonus de +1 aux jets d’action, de réaction et de dégâts.</p>",
+      "effects": {
+        "W38biQnO2uyIhRny": {
+          "name": "Doué",
+          "description": "<p>Vous gagnez un bonus de +1 aux jets d’action, de réaction et de dégâts.</p>"
+        }
+      }
+    },
+    "Howling Rampage": {
+      "name": "Furie hurlante",
+      "description": "<p>Lorsque vous cochez votre dernier Stress sous votre Forme de loup, vous entrez en furie. Lancez un nombre de <strong>d20</strong> égal à votre palier et infligez le total obtenu en dégâts physiques à toutes les créatures à Très courte portée, puis quittez votre Forme de loup.</p>",
+      "actions": {
+        "aDvVychT2u6QD8xw": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    "Only Skin Deep": {
+      "name": "Simple vernis",
+      "description": "<p>Vous ne bénéficiez que d’une seule des aptitudes de l’ascendance choisie, que vous sélectionnez en même temps que celle-ci. Vous pouvez consacrer un acte de pause à choisir une autre aptitude de cette ascendance.</p>"
+    },
+    "Reanimated": {
+      "name": "Ranimé",
+      "description": "<p>Les ranimés sont des cadavres ramenés à la vie.</p>"
+    },
+    "Shapeshifter": {
+      "name": "Métamorphe",
+      "description": "<p>Les métamorphes sont des créatures capables de changer de forme physique.</p>"
+    },
+    "Unfinished Business": {
+      "name": "Affaire inachevée",
+      "description": "<p>Déterminez avec votre MJ quel dessein ou quel désir vous retient au Royaume mortel. Lorsque vous l’aurez accompli, vous franchirez le voile de la mort.</p>"
+    },
+    "Vampire": {
+      "name": "Vampire",
+      "description": "<p>Les vampires sont des morts-vivants aux crocs acérés qui se nourrissent du sang des vivants.</p>"
+    },
+    "Weight of Divinity": {
+      "name": "Poids de la divinité",
+      "description": "<p>Lorsque vous ratez un jet, vous devez cocher un Stress, sans quoi le MJ gagne une Peur.</p>"
+    },
+    "Werewolf": {
+      "name": "Loup-garou",
+      "description": "<p>Les loups-garous sont des créatures qui se changent en grands loups surnaturels.</p>"
+    },
+    "Wolf Form": {
+      "name": "Forme de loup",
+      "description": "<p>Lorsque vous cochez 1 point de Blessure ou plus, vous pouvez <strong>cocher un Stress</strong> pour prendre votre Forme de loup. Sous cette forme, vous gagnez un bonus de <strong>1d10</strong> aux jets d’attaque et de dégâts. Lorsque vous faites un jet avec Espoir sous votre Forme de loup, vous devez cocher un Stress. Votre Forme de loup dure jusqu’à ce que vous entriez en « Furie hurlante » ou que vous preniez un repos.</p>",
+      "effects": {
+        "G58SsLg2kER9qcNv": {
+          "name": "Forme de loup",
+          "description": "<p>Sous cette forme, vous gagnez un bonus de <strong>1d10</strong> aux jets d’attaque et de dégâts. Lorsque vous faites un jet avec Espoir sous votre Forme de loup, vous devez aussi cocher un Stress. Votre Forme de loup dure jusqu’à ce que vous entriez en « Furie hurlante » ou que vous preniez un repos.</p>"
+        }
+      },
+      "actions": {
+        "zWtTSU2L4I0nFmKb": {
+          "name": "Cocher 1 Stress",
+          "description": ""
+        }
+      }
+    },
+    "Won't Stay Dead": {
+      "name": "Increvable",
+      "description": "<p>Lorsque vous choisissez l’acte de mort Le tout pour le tout et échouez, vous pouvez <strong>cocher définitivement un point de Blessure</strong> pour réussir à la place. Vous utilisez tout de même la valeur du dé d’Espoir pour effacer des points de Blessure et du Stress. Lorsque vous cochez définitivement votre dernier point de Blessure, vous franchissez le voile de la mort.</p>"
+    }
+  }
+}
